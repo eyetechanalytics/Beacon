@@ -3,7 +3,7 @@
 
 ; =============================================================================
 ;                      Beacon Tutorial and Keyboard Shortcuts System
-;                      Version: 4.5 (Announce Commands)
+;                      Version: 4.6 (Command accuracy audit; update prompt with release notes)
 ;                      (Added Read&Write, MAGic, SuperNova, OSK, WSR, NaturalReader)
 ;                      (Ease of Access features guide; reorganized Accessibility menu)
 ;                      (Version notes on all major content; LibreOffice full coverage)
@@ -1046,7 +1046,7 @@ Beacon_OnThemeChange() {
 ; Current version — keep this in sync with the file name for compiled releases
 ; (e.g. Beacon.4.5.exe).  The update checker compares this against the value
 ; in Beacon_version.txt hosted on the download server.
-Global Beacon_Version := "4.5"
+Global Beacon_Version := "4.6"
 
 ; Path to the INI file sitting next to the script
 Global Beacon_SettingsFile := A_ScriptDir . "\Beacon_Settings.ini"
@@ -1481,6 +1481,99 @@ Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion) {
 }
 
 ; -----------------------------------------------------------------------
+; Beacon_FetchText(url)
+;   Returns the text of a small file on the download server, or "" on any
+;   error.  Used for the optional release notes shown in the update prompt.
+; -----------------------------------------------------------------------
+Beacon_FetchText(url) {
+    try {
+        http := ComObject("WinHttp.WinHttpRequest.5.1")
+        http.SetTimeouts(8000, 8000, 8000, 8000)
+        http.Open("GET", url . "?t=" . A_TickCount, false)
+        http.Send()
+        if (http.Status = 200)
+            return http.ResponseText
+    } catch {
+    }
+    return ""
+}
+
+; -----------------------------------------------------------------------
+; Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL)
+;   Screen-reader-friendly update dialog.  Shows the release notes in a
+;   read-only edit box and offers three choices:
+;     Update Now         - download and install immediately
+;     Remind Me Later    - ask again after 7 days (also Escape / Close)
+;     Skip This Version  - do not ask again until a newer version exists
+;   Choices are stored in the [Updates] section of Beacon_Settings.ini.
+; -----------------------------------------------------------------------
+Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL, testMode := false) {
+    global Beacon_Version, Beacon_SettingsFile
+    notes := StrReplace(StrReplace(notes, "`r`n", "`n"), "`n", "`r`n")
+
+    updGui := Gui("+AlwaysOnTop", "Beacon Update Available")
+    updGui.SetFont("s11")
+    updGui.Add("Text", "w600", "Beacon " . latestVersion . " is available. You are using version " . Beacon_Version . ".")
+    updGui.Add("Text", "w600 y+10", "What is new in version " . latestVersion . ":")
+    notesEdit := updGui.Add("Edit", "w600 r14 ReadOnly VScroll", notes)
+    btnNow := updGui.Add("Button", "w180 y+12 Default", "&Update Now")
+    btnLater := updGui.Add("Button", "w190 x+10 yp", "&Remind Me Later")
+    btnSkip := updGui.Add("Button", "w210 x+10 yp", "&Skip This Version")
+    btnNow.OnEvent("Click", UpdateNow)
+    btnLater.OnEvent("Click", RemindLater)
+    btnSkip.OnEvent("Click", SkipVersion)
+    updGui.OnEvent("Close", RemindLater)
+    updGui.OnEvent("Escape", RemindLater)
+    updGui.Show()
+    notesEdit.Focus()
+    try SendMessage(0xB1, 0, 0, notesEdit)   ; EM_SETSEL: clear the select-all highlight
+
+    UpdateNow(*) {
+        updGui.Destroy()
+        if (testMode)
+            FinishTest("Update Now")
+        else
+            Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion)
+    }
+    RemindLater(*) {
+        updGui.Destroy()
+        if (testMode)
+            FinishTest("Remind Me Later")
+        else
+            try IniWrite(DateAdd(A_Now, 7, "Days"), Beacon_SettingsFile, "Updates", "RemindAfter")
+    }
+    SkipVersion(*) {
+        updGui.Destroy()
+        if (testMode)
+            FinishTest("Skip This Version")
+        else
+            try IniWrite(latestVersion, Beacon_SettingsFile, "Updates", "SkippedVersion")
+    }
+    FinishTest(choice) {
+        MsgBox("Test mode: you chose " . choice . ". Nothing was downloaded or saved.",
+            "Beacon Update Test", 64|4096)
+        ExitApp()
+    }
+}
+
+; -----------------------------------------------------------------------
+; Beacon_TestUpdatePrompt()
+;   Shows the update window in test mode (see the /testupdateprompt switch).
+;   Uses Beacon_release_notes.txt beside the program when it exists.
+; -----------------------------------------------------------------------
+Beacon_TestUpdatePrompt() {
+    global Beacon_Version
+    notes := ""
+    notesFile := A_ScriptDir . "\Beacon_release_notes.txt"
+    if FileExist(notesFile) {
+        try notes := FileRead(notesFile, "UTF-8")
+    }
+    if (notes = "")
+        notes := "Sample release notes.`n`n- First fix or feature.`n- Second fix or feature."
+    Beacon_ShowUpdatePrompt(Beacon_Version . " (test)", notes, "", true)
+}
+
+; -----------------------------------------------------------------------
 ; Beacon_CheckForUpdate()
 ;   Fetches Beacon_version.txt from the download server and compares it
 ;   to Beacon_Version.  If a newer version is available, downloads the
@@ -1491,11 +1584,14 @@ Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion) {
 ;   Host it at:
 ;     https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon_version.txt
 ;
+;   Optional release notes shown in the prompt (plain text):
+;     https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon_release_notes.txt
+;
 ;   The versioned download URL is built as:
 ;     https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon.X.Y.Z.exe
 ; -----------------------------------------------------------------------
 Beacon_CheckForUpdate() {
-    global Beacon_Version
+    global Beacon_Version, Beacon_SettingsFile
     versionURL  := "https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon_version.txt"
     downloadBase := "https://eyetechanalytics.com/wp-content/uploads/downloads/"
 
@@ -1517,7 +1613,15 @@ Beacon_CheckForUpdate() {
         if (!Beacon_IsNewerVersion(latestVersion, Beacon_Version))
             return  ; Already up to date
 
-        ; A newer version is available — prompt the user (non-blocking MsgBox)
+        ; Respect the user's earlier choices: "Skip This Version" and "Remind Me Later".
+        skipped := IniRead(Beacon_SettingsFile, "Updates", "SkippedVersion", "")
+        if (skipped = latestVersion)
+            return
+        remindAfter := IniRead(Beacon_SettingsFile, "Updates", "RemindAfter", "")
+        if (remindAfter != "" && IsDigit(remindAfter) && A_Now < remindAfter)
+            return
+
+        ; A newer version is available — prompt the user
         downloadURL := downloadBase . "Beacon." . latestVersion . ".exe"
         if (!Beacon_RemoteFileExists(downloadURL)) {
             MsgBox("Beacon found version " . latestVersion . " in the update manifest, "
@@ -1528,16 +1632,13 @@ Beacon_CheckForUpdate() {
             return
         }
 
-        result := MsgBox(
-            "A new version of Beacon is available!`n`n"
-            . "Your version:   " . Beacon_Version . "`n"
-            . "Latest version: " . latestVersion . "`n`n"
-            . "Would you like Beacon to download and install the update now?`n`n"
-            . "Beacon will close, replace the local Beacon.exe, and restart.",
-            "Beacon Update Available", 4|64|4096)   ; Yes/No, info icon, always on top
-
-        if (result = "Yes")
-            Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion)
+        ; Fetch optional plain-text release notes and show the update prompt.
+        notes := Beacon_FetchText(downloadBase . "Beacon_release_notes.txt")
+        if (notes = "" || InStr(notes, "<html") || InStr(notes, "<!DOCTYPE"))
+            notes := "Release notes are not available right now. Visit https://eyetechanalytics.com/beacon/ for details."
+        if (StrLen(notes) > 8000)
+            notes := SubStr(notes, 1, 8000)
+        Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL)
 
     } catch {
         ; Network unavailable or server unreachable — silently ignore
@@ -5408,6 +5509,15 @@ Beacon_CleanupPendingFile(postMove := false) {
         }
     }
     ; All retries failed — leave the key so the next launch can try again
+}
+
+; Test switch: "Beacon.exe /testupdateprompt" shows the update window with
+; sample release notes and then exits.  Nothing is downloaded, no settings are
+; saved, and hotkeys are suspended so it is safe to run beside a normal Beacon.
+if Beacon_IsRelaunchFlagPresent("/testupdateprompt") {
+    Suspend(true)
+    Beacon_TestUpdatePrompt()
+    return
 }
 
 ; Use AutoHotkey's UIAccess runtime for the source version when available.

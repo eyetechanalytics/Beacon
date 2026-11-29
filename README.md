@@ -1,50 +1,37 @@
 # Beacon
-Beacon (Ultimate Keyboard Shortcuts System)   Project Description: Beacon is a comprehensive, open-source productivity tool built on AutoHotkey v2.0+. It provides a centralized, menu-driven interface (accessible via AppsKey + G) that serves as a high-performance reference guide for keyboard shortcuts across the Windows ecosystem.
 
+Beacon is a free, accessibility-first keyboard shortcut reference for Windows, built with AutoHotkey v2. Press one hotkey to open categorized shortcut guides, or another to see the shortcuts for the app or website you are using right now. Guides are written to read well with screen readers.
 
-# Beacon: Ultimate Keyboard Shortcuts System
+**Version:** 4.6
+**Platform:** Windows 10 and 11
+**Website:** https://eyetechanalytics.com/beacon/
 
-**Version:** 4.5.1  
-**Platform:** Windows (AutoHotkey v2.0+)
+## Hotkeys
 
-Beacon is a modular, centralized reference system designed to boost productivity by providing instant access to keyboard shortcuts for dozens of applications.
+- **Windows + Shift + H:** open the Beacon menu
+- **Windows + Shift + K:** show shortcuts for the focused app or website
+- **Backtick + 1 / Backtick + 2:** legacy equivalents of the two hotkeys above
 
-## ✨ Features
-- **Centralized Menu:** Access everything via a single hotkey (`AppsKey + G`).
-- **Extensive Coverage:** Includes shortcuts for:
-  - **Windows System:** File Explorer, Task Manager, Command Prompt, PowerShell, and more.
-  - **Microsoft Office:** Full support for desktop apps and Office 365 Online.
-  - **Google Suite:** Google Docs, Sheets, Slides, and Gmail.
-  - **Multimedia:** YouTube, VLC, Audacity, and Reaper.
-- **Accessibility Focused:** Comprehensive guides for JAWS, NVDA, Narrator, ZoomText, and Voice Access.
-- **Modern UI:** - Enhanced Dark Mode that follows Windows system settings.
-  - Borderless, clean menu design with mouse hover highlighting.
-  - Fully navigable via keyboard (arrows/Enter) or mouse.
+## What is in 4.6
 
-## 🚀 Getting Started
-### Prerequisites
-- [AutoHotkey v2.0 or higher](https://www.autohotkey.com/)
+- Every guide re-checked against vendor documentation; more than 750 corrections.
+- JAWS guides checked against the key maps installed with JAWS 2027.
+- NVDA guide rewritten for NVDA 2026.3.1; Narrator rewritten for the Standard keyboard layout; ZoomText and Fusion rewritten from the current command list.
+- New update window that lists what changed and offers Update Now, Remind Me Later, or Skip This Version.
 
-### Installation
-1. Download the `Beacon.ahk` and `content.ahk` files.
-2. Ensure both files are in the same folder.
-3. Run `Beacon.ahk`.
+## Coverage
 
-### Usage
-- **Open Menu:** Press `AppsKey + G` (or `Backtick + 1`).
-- **Navigate:** Use Up/Down arrows or hover with your mouse.
-- **Select:** Press `Enter` or click to view a shortcut guide.
-- **Go Back/Close:** Press `Esc` or click the back/close buttons.
+Over 100 guides: JAWS, NVDA, Narrator, ZoomText, Fusion, Windows Magnifier, Voice Access, Dragon, Read&Write, Kurzweil, SuperNova; Microsoft 365 desktop and web apps; Google Workspace; LibreOffice; browsers; Windows built-in apps; and common communication, media and creative tools.
 
-## 🛠 Modular Design
-Beacon is designed for easy expansion. To add new shortcuts:
-1. Define a new content function in `content.ahk`.
-2. Register the metadata in `InitializeShortcutGuides()` within `Beacon.ahk`.
-3. Add the item to the `MenuStructure` array.
+## Install
 
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+- **Program:** download `Beacon.exe` and run it. The executable is code-signed by EyeTech Analytics LLC.
+- **Script:** install [AutoHotkey v2](https://www.autohotkey.com/), download `Beacon.ahk` and `content.ahk` into the same folder, and run `Beacon.ahk`.
 
-## 🤝 Contact
-- **Website:** [www.eyetechanalytics.com](http://www.eyetechanalytics.com)
-- **Email:** beacon@eyetechanalytics.com
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+## Contact
+
+beacon@eyetechanalytics.com

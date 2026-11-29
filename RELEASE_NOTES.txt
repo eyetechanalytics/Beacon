@@ -1,0 +1,17 @@
+Beacon 4.6
+
+Accuracy fixes
+- NVDA guide rewritten and checked against the NVDA 2026.3.1 command reference.
+- JAWS guide corrected: navigation quick keys, sentence reading, table reading, Picture Smart and OCR layers.
+- Narrator guide rewritten for the Standard keyboard layout in Windows 11, including scan mode.
+- ZoomText and Fusion guide rewritten from the current ZoomText command list.
+- Screen reader tips shown with Word, Excel, Outlook, browsers and LibreOffice corrected.
+- More than 600 corrections across the other guides after checking them against vendor documentation, including Voice Access, Read&Write, Kurzweil, SuperNova, Dragon, Microsoft 365, Teams, Google Workspace, Windows Terminal, Calculator, Slack, Spotify, Discord and Zoom.
+
+New commands added
+- NVDA 2026: repeat and copy last spoken text, built-in Magnifier, braille automatic scroll, Remote Access.
+- JAWS 2026 and 2027: Page Explorer and Vispero Companion (formerly FSCompanion).
+- Narrator: speech recap, copy last spoken phrase, status bar, voice and punctuation switching.
+
+Updates
+- This update window now lists what is new and lets you update now, be reminded in a week, or skip a version.
