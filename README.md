@@ -28,9 +28,17 @@ Over 100 guides: JAWS, NVDA, Narrator, ZoomText, Fusion, Windows Magnifier, Voic
 - **Program:** download `Beacon.exe` and run it. The executable is code-signed by EyeTech Analytics LLC.
 - **Script:** install [AutoHotkey v2](https://www.autohotkey.com/), download `Beacon.ahk` and `content.ahk` into the same folder, and run `Beacon.ahk`.
 
+## NVDA add-on
+
+Beacon is also available as an add-on for the NVDA screen reader, with the same guides in English and Spanish. Press NVDA+Alt+B for the focused app or NVDA+Alt+H for the menu of all guides. Download the `.nvda-addon` file from [Releases](https://github.com/eyetechanalytics/Beacon/releases); the source is in [nvda-addon](nvda-addon/).
+
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+Copyright (C) 2026 EyeTech Analytics LLC.
+
+Beacon is free software, released under the GNU General Public License, version 2. See [LICENSE](LICENSE). It comes with no warranty.
+
+Beacon 4.6 and earlier were first published here under the MIT License. From December 2026, Beacon and the Beacon NVDA add-on are licensed under GPL version 2.
 
 ## Contact
 

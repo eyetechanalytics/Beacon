@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: beacon 0.1.0\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "NVDA commands for {app}"
+msgstr "Órdenes de NVDA para {app}"
+
+msgid "Beacon keyboard shortcut guides for NVDA, version {version}."
+msgstr "Guías de atajos de teclado Beacon para NVDA, versión {version}."
+
+msgid "NVDA+Alt+B shows the shortcuts for the application you are using."
+msgstr "NVDA+Alt+B muestra los atajos de la aplicación que está usando."
+
+msgid "NVDA+Alt+H opens the list of all guides."
+msgstr "NVDA+Alt+H abre la lista de todas las guías."
+
+msgid "You can change both commands in NVDA's Input Gestures dialog, under Beacon."
+msgstr "Puede cambiar ambas órdenes en el diálogo Gestos de entrada de NVDA, en la categoría Beacon."
+
+msgid "Beacon is free, from EyeTech Analytics. Beacon for Windows, which also works with JAWS, Narrator and without a screen reader, is at www.eyetechanalytics.com."
+msgstr "Beacon es gratuito, de EyeTech Analytics. Beacon para Windows, que también funciona con JAWS, con Narrador y sin lector de pantalla, está en www.eyetechanalytics.com."
+
+msgid "About Beacon"
+msgstr "Acerca de Beacon"
+
+msgid "EyeTech Analytics &website"
+msgstr "Sitio &web de EyeTech Analytics"
+
+msgid "&About Beacon"
+msgstr "&Acerca de Beacon"
+
+msgid "Beacon"
+msgstr "Beacon"
+
+msgid "&Beacon shortcut guides"
+msgstr "Guías de atajos de &Beacon"
+
+msgid "Shows the keyboard shortcuts for the application that has focus"
+msgstr "Muestra los atajos de teclado de la aplicación que tiene el foco"
+
+msgid "Beacon has no guide for this application. Opening the list of guides."
+msgstr "Beacon no tiene una guía para esta aplicación. Abriendo la lista de guías."
+
+msgid "Opens the menu of all Beacon keyboard shortcut guides"
+msgstr "Abre el menú de todas las guías de atajos de teclado de Beacon"
