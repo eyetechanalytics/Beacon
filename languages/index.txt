@@ -1,0 +1,2 @@
+BeaconLanguageIndex	1
+es	Español (Spanish)	2	4.7	748986	950ea8de75e713eea15ab1428ce516fcae6bd989f99ef6305db901717649a6ff	https://raw.githubusercontent.com/eyetechanalytics/Beacon/main/languages/es.beaconlang
