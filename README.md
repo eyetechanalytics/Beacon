@@ -30,7 +30,7 @@ Over 100 guides: JAWS, NVDA, Narrator, ZoomText, Fusion, Windows Magnifier, Voic
 
 ## NVDA add-on
 
-Beacon is also available as an add-on for the NVDA screen reader, with the same guides in English and Spanish. Press NVDA+Alt+B for the focused app or NVDA+Alt+H for the menu of all guides. Download [beacon-0.1.0.nvda-addon](https://github.com/eyetechanalytics/Beacon/raw/nvda-addon-v0.1.0/nvda-addon/dist/beacon-0.1.0.nvda-addon) and open it while NVDA is running; the source is in [nvda-addon](nvda-addon/).
+Beacon is also available as an add-on for the NVDA screen reader, with the same guides in English and Spanish. Press NVDA+Alt+B for the focused app or NVDA+Alt+H for the menu of all guides. Download [beacon-0.1.0.nvda-addon](https://github.com/eyetechanalytics/Beacon/raw/main/nvda-addon/dist/beacon-0.1.0.nvda-addon) and open it while NVDA is running; the source is in [nvda-addon](nvda-addon/).
 
 ## License
 

@@ -5,7 +5,7 @@ An NVDA add-on with the same guides as Beacon for Windows: more than 100 keyboar
 **Version:** 0.1.0 (first public test version)
 **Requires:** NVDA 2024.1 or later. Tested with NVDA 2026.3.1.
 **Languages:** English and Spanish. The add-on follows NVDA's language.
-**Download:** [beacon-0.1.0.nvda-addon](https://github.com/eyetechanalytics/Beacon/raw/nvda-addon-v0.1.0/nvda-addon/dist/beacon-0.1.0.nvda-addon)
+**Download:** [beacon-0.1.0.nvda-addon](https://github.com/eyetechanalytics/Beacon/raw/main/nvda-addon/dist/beacon-0.1.0.nvda-addon)
 
 ## Commands
 
