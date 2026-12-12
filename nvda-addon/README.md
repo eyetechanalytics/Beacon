@@ -5,7 +5,7 @@ An NVDA add-on with the same guides as Beacon for Windows: more than 100 keyboar
 **Version:** 0.1.0 (first public test version)
 **Requires:** NVDA 2024.1 or later. Tested with NVDA 2026.3.1.
 **Languages:** English and Spanish. The add-on follows NVDA's language.
-**Download:** see [Releases](https://github.com/eyetechanalytics/Beacon/releases)
+**Download:** [beacon-0.1.0.nvda-addon](https://github.com/eyetechanalytics/Beacon/raw/nvda-addon-v0.1.0/nvda-addon/dist/beacon-0.1.0.nvda-addon)
 
 ## Commands
 
@@ -20,7 +20,7 @@ A guide opens as a browse-mode document. Press H to move between sections, the a
 
 ## Install
 
-Download the `.nvda-addon` file from Releases and open it while NVDA is running, then confirm the installation and restart NVDA.
+Download the `.nvda-addon` file from the link above and open it while NVDA is running, then confirm the installation and restart NVDA.
 
 ## Source layout
 
