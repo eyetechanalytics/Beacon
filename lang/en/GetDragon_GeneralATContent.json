@@ -1,0 +1,31 @@
+[
+"-- General Dragon Commands (All Applications) --",
+[
+"[Scratch that]",
+"Delete last utterance"
+],
+[
+"[Undo that]",
+"Undo last action"
+],
+[
+"[Click <control>]",
+"Click any visible button or control by name"
+],
+[
+"[Press <key>]",
+"Press a specific keyboard key by voice"
+],
+[
+"[Microphone off]",
+"Turn microphone off"
+],
+[
+"[What can I say]",
+"Open Dragon command reference"
+],
+[
+"Plus (+) numpad",
+"Toggle microphone on/off"
+]
+]

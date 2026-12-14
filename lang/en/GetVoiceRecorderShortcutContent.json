@@ -1,0 +1,226 @@
+[
+"WINDOWS VOICE RECORDER SHORTCUTS",
+"-- Recording Controls --",
+[
+"Ctrl + R",
+"Start recording"
+],
+[
+"Spacebar",
+"Pause/resume recording"
+],
+[
+"Esc",
+"Stop recording and save it to the list"
+],
+[
+"Ctrl + S",
+"Stop recording and save"
+],
+[
+"Enter",
+"Stop recording"
+],
+[
+"Backspace",
+"Cancel recording (if not saved)"
+],
+"-- Playback Controls --",
+[
+"Spacebar",
+"Play/pause recording"
+],
+[
+"Enter",
+"Play/pause recording"
+],
+[
+"Left Arrow",
+"Rewind/skip backward"
+],
+[
+"Right Arrow",
+"Fast forward/skip forward"
+],
+[
+"Ctrl + Left Arrow",
+"Skip to beginning"
+],
+[
+"Ctrl + Right Arrow",
+"Skip to end"
+],
+[
+"Home",
+"Go to beginning of recording"
+],
+[
+"End",
+"Go to end of recording"
+],
+[
+"M",
+"Mute/unmute playback"
+],
+"-- File Management --",
+[
+"Ctrl + O",
+"Open recording file"
+],
+[
+"Ctrl + S",
+"Save recording"
+],
+[
+"Ctrl + Shift + S",
+"Save recording as..."
+],
+[
+"Delete",
+"Delete selected recording"
+],
+[
+"F2",
+"Rename selected recording"
+],
+[
+"Ctrl + D",
+"Duplicate recording"
+],
+[
+"Ctrl + A",
+"Select all recordings"
+],
+"-- Navigation --",
+[
+"Up/Down Arrow",
+"Navigate through recording list"
+],
+[
+"Page Up/Page Down",
+"Navigate through recording list by page"
+],
+[
+"Home",
+"Go to first recording in list"
+],
+[
+"End",
+"Go to last recording in list"
+],
+[
+"Tab",
+"Move between different sections of the app"
+],
+[
+"Shift + Tab",
+"Move backward between sections"
+],
+[
+"Enter",
+"Select/open highlighted recording"
+],
+"-- Volume and Quality --",
+[
+"Ctrl + Up Arrow",
+"Increase recording volume (if adjustable)"
+],
+[
+"Ctrl + Down Arrow",
+"Decrease recording volume (if adjustable)"
+],
+[
+"Ctrl + M",
+"Mute microphone"
+],
+"-- Editing and Trimming --",
+[
+"Ctrl + T",
+"Trim recording"
+],
+[
+"Ctrl + X",
+"Cut selected portion"
+],
+[
+"Ctrl + C",
+"Copy selected portion"
+],
+[
+"Ctrl + V",
+"Paste audio"
+],
+[
+"Ctrl + Z",
+"Undo last action"
+],
+[
+"Ctrl + Y",
+"Redo last action"
+],
+[
+"Shift + Left/Right",
+"Select audio for editing"
+],
+"-- Sharing --",
+[
+"Ctrl + Shift + E",
+"Share recording"
+],
+[
+"Ctrl + E",
+"Export recording"
+],
+[
+"Ctrl + Shift + C",
+"Copy recording to clipboard"
+],
+"-- View Options --",
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + Plus (+)",
+"Zoom in on waveform"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out on waveform"
+],
+[
+"Ctrl + 0",
+"Reset zoom to default"
+],
+[
+"F5",
+"Refresh recording list"
+],
+"-- General App Controls --",
+[
+"Alt + F4",
+"Close Voice Recorder"
+],
+[
+"F1",
+"Open help"
+],
+[
+"Ctrl + ,",
+"Open settings (if available)"
+],
+[
+"Esc",
+"Cancel current operation or close dialog"
+],
+"-- Quick Actions --",
+[
+"Windows + Alt + R",
+"Start recording globally (if supported)"
+],
+[
+"Windows + H",
+"Use Windows Voice Typing instead"
+],
+"Note: Voice Recorder features and shortcuts may vary between Windows versions. Some advanced features may require Windows 10/11 version updates."
+]

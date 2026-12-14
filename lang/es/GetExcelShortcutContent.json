@@ -1,0 +1,1290 @@
+{
+ "MICROSOFT EXCEL KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT EXCEL",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Excel 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).": "Se aplica a: Microsoft Excel 2016, 2019, 2021, 2024 y Microsoft 365 (escritorio).",
+ "Verified against Microsoft 365 documentation current as of 2026.": "Basado en la documentación de Microsoft 365 vigente en 2026.",
+ "Most shortcuts also apply to Excel 2013. Excel Online shortcuts may differ.": "La mayoría de los atajos también sirven en Excel 2013; los de Excel para la Web pueden ser distintos. Los atajos con letras se probaron uno por uno en Excel de Microsoft 365 en español (diciembre de 2026) y las letras de la cinta se copiaron de la pantalla. Las teclas de símbolos se probaron con un teclado de EE. UU. y pueden estar en otro lugar en un teclado español.",
+ "-- Navigation --": "-- Navegación --",
+ "Arrow Keys\tMove one cell in direction of arrow": [
+  "Arrow Keys",
+  "Moverse una celda en la dirección de la flecha"
+ ],
+ "Tab / Shift + Tab\tMove one cell to the right / left": [
+  "Tab / Shift + Tab",
+  "Moverse una celda a la derecha / izquierda"
+ ],
+ "Enter / Shift + Enter\tMove one cell down / up": [
+  "Enter / Shift + Enter",
+  "Moverse una celda hacia abajo / arriba"
+ ],
+ "Ctrl + Arrow Key\tMove to the edge of the current data region": [
+  "Ctrl + Arrow Key",
+  "Ir al borde de la región de datos actual"
+ ],
+ "Home\tMove to the beginning of the row": [
+  "Home",
+  "Ir al principio de la fila"
+ ],
+ "Ctrl + Home\tMove to the beginning of the worksheet (cell A1)": [
+  "Ctrl + Home",
+  "Ir al principio de la hoja (celda A1)"
+ ],
+ "Ctrl + End\tMove to the last cell on the worksheet, in the lowest used row of the rightmost used column": [
+  "Ctrl + End",
+  "Ir a la última celda de la hoja (la última fila usada de la última columna usada)"
+ ],
+ "Page Up / Page Down\tMove one screen up / down in the worksheet": [
+  "Page Up / Page Down",
+  "Moverse una pantalla hacia arriba / abajo en la hoja"
+ ],
+ "Alt + Page Up / Alt + Page Down\tMove one screen left / right in the worksheet": [
+  "Alt + Page Up / Alt + Page Down",
+  "Moverse una pantalla a la izquierda / derecha en la hoja"
+ ],
+ "F5 or Ctrl + G\tOpen the Go To dialog box": [
+  "=F5 o Ctrl + I",
+  "Abrir el cuadro de diálogo Ir a"
+ ],
+ "Ctrl + Alt + V\tOpen the Paste Special dialog box": [
+  "Ctrl + Alt + V",
+  "Abrir el cuadro de diálogo Pegado especial (tecla de Excel en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + Q\tDisplay Quick Analysis options for selected data": [
+  "Ctrl + Q",
+  "Mostrar las opciones de Análisis rápido de los datos seleccionados (en Excel en español Ctrl + Q abre Crear tabla; la tecla de Análisis rápido no se ha encontrado)"
+ ],
+ "Ctrl + T\tCreate a table (Create Table dialog box; Ctrl + L also works)": [
+  "=Ctrl + T o Ctrl + Q",
+  "Crear una tabla (cuadro de diálogo Crear tabla)"
+ ],
+ "Ctrl + 9\tHide the selected rows": [
+  "Ctrl + 9",
+  "Ocultar las filas seleccionadas"
+ ],
+ "Ctrl + 0\tHide the selected columns": [
+  "Ctrl + 0",
+  "Ocultar las columnas seleccionadas"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Arrow Key\tExtend the selection by one cell": [
+  "Shift + Arrow Key",
+  "Ampliar la selección una celda"
+ ],
+ "Ctrl + Shift + Arrow Key\tExtend the selection to the last nonblank cell in the same column or row as the active cell": [
+  "Ctrl + Shift + Arrow Key",
+  "Ampliar la selección hasta la última celda no vacía de la misma columna o fila"
+ ],
+ "Ctrl + Spacebar\tSelect an entire column": [
+  "Ctrl + Spacebar",
+  "Seleccionar toda la columna"
+ ],
+ "Shift + Spacebar\tSelect an entire row": [
+  "Shift + Spacebar",
+  "Seleccionar toda la fila"
+ ],
+ "Ctrl + A or Ctrl + Shift + Spacebar\tSelect the entire worksheet or current data region": [
+  "=Ctrl + E o Ctrl + Mayús + Espacio",
+  "Seleccionar toda la hoja o la región de datos actual"
+ ],
+ "Shift + F8\tAdd a non-adjacent cell or range to a selection of cells by using the arrow keys": [
+  "Shift + F8",
+  "Agregar a la selección una celda o un rango no adyacentes con las teclas de flecha"
+ ],
+ "-- Editing --": "-- Edición --",
+ "F2\tEdit the active cell and position the insertion point at the end of the cell contents": [
+  "F2",
+  "Modificar la celda activa y colocar el cursor al final de su contenido"
+ ],
+ "Alt + Enter\tStart a new line in the same cell": [
+  "Alt + Enter",
+  "Empezar una línea nueva dentro de la misma celda"
+ ],
+ "Ctrl + ;\tEnter the current date": [
+  "=Ctrl + , (coma)",
+  "Insertar la fecha actual (probado con teclado de EE. UU.)"
+ ],
+ "Ctrl + Shift + :\tEnter the current time": [
+  "=Ctrl + Mayús + : (dos puntos)",
+  "Insertar la hora actual (probado con teclado de EE. UU.)"
+ ],
+ "Ctrl + D\tUse the Fill Down command to copy the contents and format of the topmost cell of a selected range into the cells below": [
+  "=Ctrl + J",
+  "Rellenar hacia abajo: copiar el contenido y el formato de la celda superior del rango en las celdas de abajo"
+ ],
+ "Ctrl + R\tUse the Fill Right command to copy the contents and format of the leftmost cell of a selected range into the cells to the right": [
+  "=Ctrl + D",
+  "Rellenar hacia la derecha: copiar el contenido y el formato de la celda izquierda del rango en las celdas de la derecha"
+ ],
+ "Delete\tClear the content of selected cells": [
+  "Delete",
+  "Borrar el contenido de las celdas seleccionadas"
+ ],
+ "Ctrl + - (minus)\tDisplay the Delete dialog box to delete selected cells": [
+  "Ctrl + - (minus)",
+  "Mostrar el cuadro Eliminar para eliminar las celdas seleccionadas"
+ ],
+ "Ctrl + Shift + + (plus)\tDisplay the Insert dialog box to insert blank cells": [
+  "Ctrl + Shift + + (plus)",
+  "Mostrar el cuadro Insertar para insertar celdas en blanco"
+ ],
+ "Shift + F2\tInsert or edit a cell note": [
+  "Shift + F2",
+  "Insertar o modificar una nota de celda"
+ ],
+ "Ctrl + Shift + F2\tInsert or edit a threaded comment": [
+  "Ctrl + Shift + F2",
+  "Insertar o modificar un comentario encadenado"
+ ],
+ "-- Formatting --": "-- Formato --",
+ "Ctrl + 1\tOpen the Format Cells dialog box": [
+  "Ctrl + 1",
+  "Abrir el cuadro de diálogo Formato de celdas"
+ ],
+ "Ctrl + B\tApply or remove bold formatting": [
+  "=Ctrl + N",
+  "Aplicar o quitar negrita"
+ ],
+ "Ctrl + I\tApply or remove italic formatting": [
+  "=Ctrl + K",
+  "Aplicar o quitar cursiva"
+ ],
+ "Ctrl + U\tApply or remove underlining": [
+  "=Ctrl + S",
+  "Aplicar o quitar subrayado"
+ ],
+ "Ctrl + 5\tApply or remove strikethrough formatting": [
+  "Ctrl + 5",
+  "Aplicar o quitar tachado"
+ ],
+ "Alt + H, B\tAccess Border options on Home tab": [
+  "=Alt + O, B, B",
+  "Abrir las opciones de Bordes de la pestaña Inicio"
+ ],
+ "Ctrl + Shift + ~\tApply the General number format": [
+  "Ctrl + Shift + ~",
+  "Aplicar el formato de número General (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Ctrl + Shift + $\tApply the Currency format with two decimal places": [
+  "Ctrl + Shift + $",
+  "Aplicar el formato Moneda con dos decimales (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Ctrl + Shift + %\tApply the Percentage format with no decimal places": [
+  "Ctrl + Shift + %",
+  "Aplicar el formato Porcentaje sin decimales (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Ctrl + Shift + #\tApply the Date format with the day, month, and year": [
+  "Ctrl + Shift + #",
+  "Aplicar el formato Fecha con día, mes y año (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Ctrl + Shift + @\tApply the Time format with the hour and minute, and AM or PM": [
+  "Ctrl + Shift + @",
+  "Aplicar el formato Hora con hora y minutos (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Ctrl + Shift + !\tApply the Number format with two decimal places, thousands separator, and minus sign (-) for negative values": [
+  "Ctrl + Shift + !",
+  "Aplicar el formato Número con dos decimales, separador de miles y signo menos para los negativos (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "-- Formulas --": "-- Fórmulas --",
+ "= (equals):             Start a formula": "= (igual):             Iniciar una fórmula",
+ "F4\tCycle through all combinations of absolute and relative references in a formula if a cell reference or range is selected": [
+  "F4",
+  "Recorrer las combinaciones de referencias absolutas y relativas de una fórmula cuando hay una referencia o un rango seleccionado"
+ ],
+ "Shift + F3\tOpen the Insert Function dialog box": [
+  "Shift + F3",
+  "Abrir el cuadro de diálogo Insertar función"
+ ],
+ "Ctrl + Grave accent\tSwitch between displaying cell values and cell formulas": [
+  "Ctrl + Grave accent",
+  "Alternar entre mostrar los valores y las fórmulas de las celdas (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "Alt + = (equals)\tInsert the AutoSum formula": [
+  "Alt + = (equals)",
+  "Insertar la fórmula Autosuma (tecla de símbolo sin comprobar en teclado español)"
+ ],
+ "F9\tCalculate all worksheets in all open workbooks": [
+  "F9",
+  "Calcular todas las hojas de todos los libros abiertos"
+ ],
+ "Shift + F9\tCalculate the active worksheet": [
+  "Shift + F9",
+  "Calcular la hoja activa"
+ ],
+ "Ctrl + Shift + U\tExpand or collapse the formula bar": [
+  "Ctrl + Shift + U",
+  "Expandir o contraer la barra de fórmulas"
+ ],
+ "-- Worksheet & Workbook Management --": "-- Hojas y libros --",
+ "Ctrl + Page Down / Ctrl + Page Up\tSwitch to the next / previous worksheet": [
+  "Ctrl + Page Down / Ctrl + Page Up",
+  "Cambiar a la hoja siguiente / anterior"
+ ],
+ "Shift + F11 or Alt + Shift + F1\tAdd / insert a new worksheet (new sheet)": [
+  "Shift + F11 or Alt + Shift + F1",
+  "Insertar una hoja nueva"
+ ],
+ "Ctrl + F4 or Ctrl + W\tClose the selected workbook window": [
+  "=Ctrl + F4 o Ctrl + R",
+  "Cerrar la ventana del libro seleccionado"
+ ],
+ "F11\tCreate a chart of the data in the current range in a separate Chart sheet": [
+  "F11",
+  "Crear un gráfico con los datos del rango actual en una hoja de gráfico aparte"
+ ],
+ "Alt + F1\tCreate an embedded chart of the data in the current range": [
+  "Alt + F1",
+  "Crear un gráfico incrustado con los datos del rango actual"
+ ],
+ "Ctrl + F1\tShow or hide the ribbon": [
+  "Ctrl + F1",
+  "Mostrar u ocultar la cinta de opciones"
+ ],
+ "Ctrl + Tab / Ctrl + Shift + Tab\tSwitch to the next / previous open workbook": [
+  "Ctrl + Tab / Ctrl + Shift + Tab",
+  "Cambiar al libro abierto siguiente / anterior"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access) --": "-- Sugerencias de teclas de la cinta de opciones (acceso con Alt) --",
+ "Press and release Alt (or F10) to show Key Tips (letter badges) on each tab.": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas (letras) en cada pestaña. Las letras cambian con el idioma y la versión de Office: guíese siempre por las que aparecen en pantalla.",
+ "Then press the letter for the tab, followed by the letter(s) for the command.": "Después pulse la letra de la pestaña y luego la letra o letras del comando.",
+ "Press Esc or Alt again to cancel. Key Tips also work on the Quick Access Toolbar.": "Pulse Esc o Alt otra vez para cancelar. Las sugerencias de teclas también funcionan en la barra de herramientas de acceso rápido.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + F\tFile (Backstage view)": [
+  "=Alt + A",
+  "Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + N\tInsert tab": [
+  "=Alt + B, 2",
+  "Pestaña Insertar"
+ ],
+ "Alt + P\tPage Layout tab": [
+  "Alt + P",
+  "Pestaña Disposición de página"
+ ],
+ "Alt + M\tFormulas tab": [
+  "=Alt + U, 1",
+  "Pestaña Fórmulas"
+ ],
+ "Alt + A\tData tab": [
+  "=Alt + D",
+  "Pestaña Datos"
+ ],
+ "Alt + R\tReview tab": [
+  "Alt + R",
+  "Pestaña Revisar"
+ ],
+ "Alt + W\tView tab": [
+  "Alt + W",
+  "Pestaña Vista"
+ ],
+ "Alt + JI\tDraw tab (when enabled)": [
+  "=Alt + J, I",
+  "Pestaña Dibujar (si está activada)"
+ ],
+ "Alt + JP\tPicture Format (contextual, when picture selected)": [
+  "Alt + JP",
+  "Formato de imagen (contextual, con una imagen seleccionada) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + JT\tTable Design (contextual, when table selected)": [
+  "Alt + JT",
+  "Diseño de tabla (contextual, con una tabla seleccionada) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + JC\tChart Design (contextual, when chart selected)": [
+  "Alt + JC",
+  "Diseño de gráfico (contextual, con un gráfico seleccionado) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + JA\tFormat (contextual, chart/shape Format tab)": [
+  "Alt + JA",
+  "Formato (contextual, de gráfico o forma) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + JX\tPivotTable Analyze (contextual)": [
+  "Alt + JX",
+  "Analizar tabla dinámica (contextual) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + JY\tPivotTable Design (contextual)": [
+  "Alt + JY",
+  "Diseño de tabla dinámica (contextual) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Alt + Y\tHelp tab": [
+  "=Alt + N",
+  "Pestaña Ayuda"
+ ],
+ "Alt + Q\tSearch / Tell Me what you want to do": [
+  "Alt + Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "Alt + 1..9\tActivate Quick Access Toolbar item 1-9": [
+  "Alt + 1..9",
+  "Activar el elemento 1 a 9 de la barra de herramientas de acceso rápido"
+ ],
+ "-- File (Backstage) Menu (Alt + F, then) --": "-- Menú Archivo (vista Backstage) (la letra de la pestaña y después) --",
+ "H\tHome": [
+  "=I",
+  "Inicio"
+ ],
+ "N\tNew": [
+  "N",
+  "Nuevo"
+ ],
+ "O\tOpen": [
+  "=Q",
+  "Abrir"
+ ],
+ "I\tInfo": [
+  "=F",
+  "Información"
+ ],
+ "S\tSave": [
+  "=D",
+  "Guardar"
+ ],
+ "A\tSave As": [
+  "=V",
+  "Guardar como"
+ ],
+ "P\tPrint": [
+  "=K",
+  "Imprimir"
+ ],
+ "D\tShare": [
+  "=H",
+  "Compartir"
+ ],
+ "E\tExport": [
+  "=X",
+  "Exportar"
+ ],
+ "T\tOptions": [
+  "=O",
+  "Opciones"
+ ],
+ "C\tClose": [
+  "=E",
+  "Cerrar"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "VS\tPaste Special": [
+  "VS",
+  "Pegado especial (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "VV\tPaste Values": [
+  "VV",
+  "Pegar valores (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "FF\tFont Name": [
+  "=FU",
+  "Nombre de la fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "FG\tIncrease Font Size": [
+  "=FA",
+  "Aumentar tamaño de fuente"
+ ],
+ "FK\tDecrease Font Size": [
+  "=TD",
+  "Disminuir tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "B\tBorders": [
+  "=BB",
+  "Bordes"
+ ],
+ "H\tFill Color": [
+  "=H1",
+  "Color de relleno"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tAlign Center": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "AT\tAlign Top": [
+  "=4",
+  "Alinear arriba"
+ ],
+ "AM\tAlign Middle": [
+  "=K1",
+  "Alinear en el medio"
+ ],
+ "AB\tAlign Bottom": [
+  "AB",
+  "Alinear abajo"
+ ],
+ "6\tDecrease Indent": [
+  "=5",
+  "Disminuir sangría"
+ ],
+ "5\tIncrease Indent": [
+  "=6",
+  "Aumentar sangría"
+ ],
+ "W\tWrap Text": [
+  "=UJ",
+  "Ajustar texto"
+ ],
+ "M\tMerge & Center menu (M=Merge&Center, A=Merge Across, M=Merge Cells, U=Unmerge)": [
+  "=OC",
+  "Menú Combinar y centrar (dentro, siga las letras en pantalla)"
+ ],
+ "N\tNumber Format dropdown": [
+  "=RF",
+  "Lista Formato de número"
+ ],
+ "AN\tAccounting Number Format": [
+  "AN",
+  "Formato de número de contabilidad"
+ ],
+ "P\tPercent Style": [
+  "=WS",
+  "Estilo porcentual (letra sin confirmar)"
+ ],
+ "K\tComma Style": [
+  "=K2",
+  "Estilo millares"
+ ],
+ "0\tIncrease Decimal": [
+  "0",
+  "Aumentar decimales"
+ ],
+ "9\tDecrease Decimal": [
+  "9",
+  "Disminuir decimales"
+ ],
+ "L\tConditional Formatting (H=Highlight, T=Top/Bottom, D=Data Bars, S=Color Scales, I=Icon Sets, N=New Rule, C=Clear, R=Manage)": [
+  "=RO",
+  "Formato condicional (dentro del menú, siga las letras en pantalla)"
+ ],
+ "T\tFormat as Table": [
+  "=P",
+  "Dar formato como tabla"
+ ],
+ "J\tCell Styles": [
+  "=SS",
+  "Estilos de celda"
+ ],
+ "II\tInsert Cells (then R=Rows, C=Columns, S=Sheet)": [
+  "=NI",
+  "Menú Insertar (celdas, filas, columnas, hoja; dentro, siga las letras en pantalla)"
+ ],
+ "IR\tInsert Sheet Rows": [
+  "IR",
+  "Insertar filas de hoja (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "IC\tInsert Sheet Columns": [
+  "IC",
+  "Insertar columnas de hoja (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "IS\tInsert Sheet": [
+  "IS",
+  "Insertar hoja (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "D\tDelete Cells (then R=Rows, C=Columns, S=Sheet)": [
+  "=ML",
+  "Menú Eliminar (celdas, filas, columnas, hoja; dentro, siga las letras en pantalla)"
+ ],
+ "E\tFormat menu (H=Row Height, W=Column Width, A=AutoFit Row, I=AutoFit Column, R=Rename Sheet, M=Move Sheet, T=Tab Color, P=Protect Sheet, L=Lock Cell, E=Format Cells)": [
+  "=HF",
+  "Menú Formato (alto de fila, ancho de columna, autoajustar, cambiar nombre de hoja, proteger hoja, formato de celdas; dentro, siga las letras en pantalla)"
+ ],
+ "U\tAutoSum": [
+  "=WA",
+  "Autosuma"
+ ],
+ "FD\tFill menu (D=Down, R=Right, U=Up, L=Left, S=Series, J=Justify, F=Flash Fill)": [
+  "=GE",
+  "Menú Rellenar (abajo, derecha, arriba, izquierda, series, relleno rápido; dentro, siga las letras en pantalla)"
+ ],
+ "E2\tClear menu (A=All, F=Formats, C=Contents, M=Comments, L=Hyperlinks, R=Remove Hyperlinks)": [
+  "=BO",
+  "Menú Borrar (todo, formatos, contenido, comentarios, hipervínculos; dentro, siga las letras en pantalla)"
+ ],
+ "SO\tSort & Filter (S=A-Z, O=Z-A, U=Custom, F=Filter, C=Clear, Y=Reapply)": [
+  "=DR",
+  "Ordenar y filtrar (dentro del menú, siga las letras en pantalla)"
+ ],
+ "FD2\tFind & Select (F=Find, R=Replace, G=Go To, S=Go To Special, M=Formulas, C=Comments, T=Conditional Formatting, O=Objects)": [
+  "=HU",
+  "Buscar y seleccionar (dentro del menú, siga las letras en pantalla)"
+ ],
+ "FY\tAnalyze Data (Ideas / Analyze Data pane - M365)": [
+  "FY",
+  "Analizar datos (Microsoft 365; en Excel en español está en la pestaña Datos, letras FE) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "-- Insert Tab (Alt + N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "V\tPivotTable (R=Recommended PivotTable)": [
+  "V",
+  "Tabla dinámica"
+ ],
+ "VR\tRecommended PivotTables": [
+  "=SS",
+  "Tablas dinámicas recomendadas"
+ ],
+ "T\tTable": [
+  "=Ñ",
+  "Tabla"
+ ],
+ "SR\tRecommended Charts": [
+  "=LS",
+  "Gráficos recomendados"
+ ],
+ "P\tPictures (PD=This Device, PF=Stock Images, PO=Online Pictures)": [
+  "=I1",
+  "Imágenes (dentro del menú, siga las letras en pantalla)"
+ ],
+ "SH\tShapes": [
+  "=7",
+  "Formas"
+ ],
+ "M\tSmartArt": [
+  "=RM",
+  "SmartArt"
+ ],
+ "S1\tIcons": [
+  "=NS",
+  "Iconos"
+ ],
+ "SC\tScreenshot": [
+  "=AA",
+  "Captura de pantalla"
+ ],
+ "3D\t3D Models": [
+  "=S3",
+  "Modelos 3D"
+ ],
+ "N1\tInsert Column or Bar Chart": [
+  "N1",
+  "Insertar gráfico de columnas o de barras (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N2\tInsert Hierarchy Chart": [
+  "N2",
+  "Insertar gráfico de jerarquía (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N3\tInsert Waterfall/Funnel/Stock Chart": [
+  "N3",
+  "Insertar gráfico de cascada, embudo o cotizaciones (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N4\tInsert Line or Area Chart": [
+  "N4",
+  "Insertar gráfico de líneas o de áreas (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N5\tInsert Statistic Chart": [
+  "N5",
+  "Insertar gráfico estadístico (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N6\tInsert Combo Chart": [
+  "N6",
+  "Insertar gráfico combinado (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N7\tInsert Pie or Doughnut Chart": [
+  "N7",
+  "Insertar gráfico circular o de anillos (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N8\tInsert Scatter or Bubble Chart": [
+  "N8",
+  "Insertar gráfico de dispersión o de burbujas (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "N9\tInsert Surface or Radar Chart": [
+  "N9",
+  "Insertar gráfico de superficie o radial (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "MP\tMaps (filled / 3D)": [
+  "=M",
+  "Mapas"
+ ],
+ "PT\tPivotChart": [
+  "=GO",
+  "Gráfico dinámico"
+ ],
+ "SL\tSlicer": [
+  "=NN",
+  "Segmentación de datos"
+ ],
+ "SE\tTimeline": [
+  "=Q",
+  "Escala de tiempo"
+ ],
+ "I\tLink / Hyperlink": [
+  "=I3",
+  "Vínculo / Hipervínculo"
+ ],
+ "NC\tComment / New Comment": [
+  "=G1",
+  "Comentario / Nuevo comentario"
+ ],
+ "NT\tNote (New Note)": [
+  "NT",
+  "Nota (nueva nota) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "X\tText Box": [
+  "=DC",
+  "Cuadro de texto"
+ ],
+ "H\tHeader & Footer": [
+  "=EN",
+  "Encabezado y pie de página"
+ ],
+ "W\tWordArt": [
+  "W",
+  "WordArt"
+ ],
+ "SG\tSignature Line": [
+  "=AL",
+  "Línea de firma"
+ ],
+ "J\tObject": [
+  "=H",
+  "Objeto"
+ ],
+ "E\tEquation": [
+  "=C3",
+  "Ecuación"
+ ],
+ "U\tSymbol": [
+  "=SO2",
+  "Símbolo"
+ ],
+ "SS\tSparklines (then L=Line, O=Column, W=Win/Loss)": [
+  "=LL / SO1 / BB",
+  "Minigráficos (en español cada uno tiene su letra: Líneas LL, Columnas SO1, Pérdidas y ganancias BB)"
+ ],
+ "-- Page Layout Tab (Alt + P, then) --": "-- Pestaña Disposición de página (la letra de la pestaña y después) --",
+ "TH\tThemes": [
+  "=A1",
+  "Temas"
+ ],
+ "TC\tTheme Colors": [
+  "=C",
+  "Colores del tema"
+ ],
+ "TF\tTheme Fonts": [
+  "=U",
+  "Fuentes del tema"
+ ],
+ "TE\tTheme Effects": [
+  "=9",
+  "Efectos del tema"
+ ],
+ "M\tMargins": [
+  "M",
+  "Márgenes"
+ ],
+ "O\tOrientation": [
+  "=R",
+  "Orientación"
+ ],
+ "SZ\tSize": [
+  "=J",
+  "Tamaño"
+ ],
+ "RP\tPrint Area (S=Set, C=Clear, A=Add to)": [
+  "=V",
+  "Área de impresión (dentro del menú, siga las letras en pantalla)"
+ ],
+ "B\tBreaks (I=Insert, R=Remove, A=Reset)": [
+  "=D",
+  "Saltos (dentro del menú, siga las letras en pantalla)"
+ ],
+ "BG\tBackground": [
+  "=N",
+  "Fondo"
+ ],
+ "I\tPrint Titles (opens Page Setup)": [
+  "=L",
+  "Imprimir títulos (abre Configurar página)"
+ ],
+ "SP\tScale to Width": [
+  "=Q",
+  "Ajustar al ancho"
+ ],
+ "SH\tScale to Height": [
+  "=G",
+  "Ajustar al alto"
+ ],
+ "SC\tScale percentage": [
+  "=S",
+  "Porcentaje de escala"
+ ],
+ "VG\tView Gridlines (toggle)": [
+  "=K",
+  "Ver líneas de división (activar o desactivar)"
+ ],
+ "PG\tPrint Gridlines (toggle)": [
+  "=P",
+  "Imprimir líneas de división (activar o desactivar)"
+ ],
+ "VH\tView Headings": [
+  "=H",
+  "Ver encabezados"
+ ],
+ "PH\tPrint Headings": [
+  "=B",
+  "Imprimir encabezados"
+ ],
+ "AF\tBring Forward": [
+  "=4",
+  "Traer adelante"
+ ],
+ "AE\tSend Backward": [
+  "=IE",
+  "Enviar atrás"
+ ],
+ "APP\tSelection Pane": [
+  "=X",
+  "Panel de selección"
+ ],
+ "AA\tAlign": [
+  "AA",
+  "Alinear"
+ ],
+ "AG\tGroup": [
+  "=ÑG",
+  "Agrupar"
+ ],
+ "RR\tRotate": [
+  "=II",
+  "Girar"
+ ],
+ "-- Formulas Tab (Alt + M, then) --": "-- Pestaña Fórmulas (la letra de la pestaña y después) --",
+ "F\tInsert Function": [
+  "=3",
+  "Insertar función"
+ ],
+ "U\tAutoSum (S=Sum, A=Average, C=Count, I=Min, X=Max, M=More)": [
+  "=WA",
+  "Autosuma (dentro del menú, siga las letras en pantalla)"
+ ],
+ "R\tRecently Used": [
+  "=R1",
+  "Usado recientemente"
+ ],
+ "I\tFinancial": [
+  "=B",
+  "Financieras"
+ ],
+ "E\tLogical": [
+  "=L",
+  "Lógicas"
+ ],
+ "T\tText": [
+  "=X",
+  "Texto"
+ ],
+ "D\tDate & Time": [
+  "=H",
+  "Fecha y hora"
+ ],
+ "L\tLookup & Reference": [
+  "=N",
+  "Búsqueda y referencia"
+ ],
+ "G\tMath & Trig": [
+  "=T",
+  "Matemáticas y trigonométricas"
+ ],
+ "Q\tMore Functions (S=Statistical, E=Engineering, C=Cube, I=Information, P=Compatibility, W=Web)": [
+  "=F",
+  "Más funciones (dentro del menú, siga las letras en pantalla)"
+ ],
+ "MD\tDefine Name (Alt, M, M, D)": [
+  "=I",
+  "Asignar nombre"
+ ],
+ "MN\tDefine Name (Name a cell range)": [
+  "=I",
+  "Asignar nombre (dar nombre a un rango de celdas)"
+ ],
+ "MS\tUse in Formula": [
+  "MS",
+  "Utilizar en la fórmula (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "MC\tCreate from Selection": [
+  "=C",
+  "Crear desde la selección"
+ ],
+ "P\tTrace Precedents": [
+  "=R2",
+  "Rastrear precedentes"
+ ],
+ "D2\tTrace Dependents": [
+  "=S",
+  "Rastrear dependientes"
+ ],
+ "A1\tRemove Arrows": [
+  "=Q",
+  "Quitar flechas"
+ ],
+ "H1\tShow Formulas (toggle - same as Ctrl+)": [
+  "=M",
+  "Mostrar fórmulas (activar o desactivar)"
+ ],
+ "J\tError Checking": [
+  "=P",
+  "Comprobación de errores"
+ ],
+ "V\tEvaluate Formula": [
+  "=U",
+  "Evaluar fórmula"
+ ],
+ "W\tWatch Window": [
+  "=V",
+  "Ventana Inspección"
+ ],
+ "X\tCalculation Options (A=Automatic, D=Automatic Except Tables, M=Manual)": [
+  "=O",
+  "Opciones para el cálculo (dentro del menú, siga las letras en pantalla)"
+ ],
+ "B\tCalculate Now (F9)": [
+  "=1",
+  "Calcular ahora (F9)"
+ ],
+ "J2\tCalculate Sheet (Shift+F9)": [
+  "=J",
+  "Calcular hoja (Mayús + F9)"
+ ],
+ "-- Data Tab (Alt + A, then) --": "-- Pestaña Datos (la letra de la pestaña y después) --",
+ "FT\tFrom Text/CSV": [
+  "FT",
+  "De texto/CSV"
+ ],
+ "FW\tFrom Web": [
+  "FW",
+  "De la web"
+ ],
+ "FS\tFrom SharePoint / Other Sources": [
+  "FS",
+  "De SharePoint / otras fuentes (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "PN\tGet Data / New Query": [
+  "PN",
+  "Obtener datos / Nueva consulta"
+ ],
+ "RA\tRefresh All": [
+  "=K1",
+  "Actualizar todo"
+ ],
+ "R\tRefresh": [
+  "R",
+  "Actualizar (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "QP\tQuery Properties": [
+  "QP",
+  "Propiedades de la consulta (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "SA\tSort A to Z": [
+  "SA",
+  "Ordenar de A a Z (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "SD\tSort Z to A": [
+  "SD",
+  "Ordenar de Z a A (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "SS\tSort dialog": [
+  "=O2",
+  "Cuadro de diálogo Ordenar"
+ ],
+ "T\tFilter (toggle)": [
+  "=6",
+  "Filtro (activar o desactivar)"
+ ],
+ "C\tClear Filter": [
+  "C",
+  "Borrar filtro (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "Y\tReapply Filter": [
+  "Y",
+  "Volver a aplicar el filtro (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "V\tAdvanced Filter": [
+  "=AV",
+  "Filtro avanzado"
+ ],
+ "E\tText to Columns": [
+  "=C",
+  "Texto en columnas"
+ ],
+ "FF\tFlash Fill": [
+  "=L",
+  "Relleno rápido"
+ ],
+ "M\tRemove Duplicates": [
+  "=Q",
+  "Quitar duplicados"
+ ],
+ "D\tData Validation (V=Validation, M=Circle Invalid, R=Clear Circles)": [
+  "=VV",
+  "Validación de datos (dentro del menú, siga las letras en pantalla)"
+ ],
+ "C2\tConsolidate": [
+  "=Ñ",
+  "Consolidar"
+ ],
+ "W\tWhat-If Analysis (S=Scenario Manager, G=Goal Seek, T=Data Table)": [
+  "=Ó",
+  "Análisis de hipótesis (dentro del menú, siga las letras en pantalla)"
+ ],
+ "FC\tForecast Sheet": [
+  "=FV",
+  "Previsión"
+ ],
+ "G\tGroup": [
+  "=AA",
+  "Agrupar"
+ ],
+ "U\tUngroup": [
+  "=J",
+  "Desagrupar"
+ ],
+ "B\tSubtotal": [
+  "=U",
+  "Subtotal"
+ ],
+ "-- Review Tab (Alt + R, then) --": "-- Pestaña Revisar (la letra de la pestaña y después) --",
+ "S\tSpelling (F7)": [
+  "=HR",
+  "Ortografía (F7)"
+ ],
+ "TH\tThesaurus": [
+  "=Ó",
+  "Sinónimos"
+ ],
+ "W\tWorkbook Statistics": [
+  "=B1",
+  "Estadísticas del libro"
+ ],
+ "A\tCheck Accessibility": [
+  "A",
+  "Comprobar accesibilidad"
+ ],
+ "L\tLanguage": [
+  "L",
+  "Idioma (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "LT\tTranslate": [
+  "=T1",
+  "Traducir"
+ ],
+ "AC\tSmart Lookup": [
+  "AC",
+  "Búsqueda inteligente (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "NC\tNew Comment": [
+  "=C2",
+  "Nuevo comentario"
+ ],
+ "DC\tDelete Comment": [
+  "=D1",
+  "Eliminar comentario"
+ ],
+ "PC\tPrevious Comment": [
+  "=V",
+  "Comentario anterior"
+ ],
+ "NE\tNext Comment": [
+  "=N",
+  "Comentario siguiente"
+ ],
+ "SL\tShow Comments": [
+  "=H1",
+  "Mostrar comentarios"
+ ],
+ "N\tNotes (menu: N=New, D=Delete, P=Previous, E=Next, S=Show/Hide, A=Show All, T=Convert to Comments)": [
+  "=T2",
+  "Notas (dentro del menú, siga las letras en pantalla)"
+ ],
+ "P\tProtect Sheet": [
+  "=G",
+  "Proteger hoja"
+ ],
+ "PW\tProtect Workbook": [
+  "=B3",
+  "Proteger libro"
+ ],
+ "AW\tAllow Edit Ranges": [
+  "=U",
+  "Permitir editar rangos"
+ ],
+ "U\tUnshare Workbook (legacy)": [
+  "=D2",
+  "Dejar de compartir el libro (heredado)"
+ ],
+ "H\tHide Ink": [
+  "=O",
+  "Ocultar entrada de lápiz"
+ ],
+ "LO\tRead Aloud (M365)": [
+  "LO",
+  "Leer en voz alta (Microsoft 365) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "-- View Tab (Alt + W, then) --": "-- Pestaña Vista (la letra de la pestaña y después) --",
+ "L\tNormal view": [
+  "L",
+  "Vista Normal"
+ ],
+ "I\tPage Break Preview": [
+  "=E1",
+  "Vista previa de salto de página"
+ ],
+ "P\tPage Layout view": [
+  "=D2",
+  "Vista Diseño de página"
+ ],
+ "CV\tCustom Views": [
+  "=Ñ",
+  "Vistas personalizadas"
+ ],
+ "R\tRuler (toggle, in Page Layout)": [
+  "=X",
+  "Regla (en Diseño de página)"
+ ],
+ "VG\tGridlines (toggle)": [
+  "=K2",
+  "Líneas de cuadrícula (mostrar u ocultar)"
+ ],
+ "FB\tFormula Bar (toggle)": [
+  "=R",
+  "Barra de fórmulas (mostrar u ocultar)"
+ ],
+ "VH\tHeadings (toggle)": [
+  "=H",
+  "Encabezados (mostrar u ocultar)"
+ ],
+ "J\tZoom": [
+  "=GO",
+  "Zoom"
+ ],
+ "1\t100% zoom": [
+  "=0",
+  "Zoom al 100 %"
+ ],
+ "G\tZoom to Selection": [
+  "=P",
+  "Ampliar selección"
+ ],
+ "N2\tNew Window": [
+  "=N",
+  "Nueva ventana"
+ ],
+ "A\tArrange All": [
+  "=O",
+  "Organizar todo"
+ ],
+ "F\tFreeze Panes (F=Freeze Panes, R=Freeze Top Row, C=Freeze First Column, F=Unfreeze)": [
+  "=W",
+  "Inmovilizar (paneles, fila superior, primera columna; dentro, siga las letras en pantalla)"
+ ],
+ "S\tSplit": [
+  "=V1",
+  "Dividir"
+ ],
+ "H\tHide window": [
+  "=C2",
+  "Ocultar ventana"
+ ],
+ "U\tUnhide window": [
+  "=M",
+  "Mostrar ventana"
+ ],
+ "B\tView Side by Side": [
+  "B",
+  "Ver en paralelo (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "SS\tSynchronous Scrolling": [
+  "SS",
+  "Desplazamiento sincrónico (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "RW\tReset Window Position": [
+  "RW",
+  "Restablecer posición de la ventana (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "W\tSwitch Windows": [
+  "=Q",
+  "Cambiar ventanas"
+ ],
+ "MM\tMacros (V=View, R=Record, U=Use Relative References)": [
+  "=A",
+  "Macros (dentro del menú, siga las letras en pantalla)"
+ ],
+ "MR\tRecord Macro": [
+  "MR",
+  "Grabar macro (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "-- Help Tab (Alt + Y, then) --": "-- Pestaña Ayuda (la letra de la pestaña y después) --",
+ "H\tHelp": [
+  "=A",
+  "Ayuda"
+ ],
+ "T\tContact Support": [
+  "=S",
+  "Ponerse en contacto con el soporte técnico"
+ ],
+ "V\tShow Training": [
+  "=M",
+  "Mostrar aprendizaje"
+ ],
+ "N\tWhat's New": [
+  "N",
+  "Novedades"
+ ],
+ "-- Draw Tab (Alt + JI, then, when enabled) --": "-- Pestaña Dibujar (la letra de la pestaña y después) --",
+ "SE\tSelect": [
+  "SE",
+  "Seleccionar (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "EE\tEraser": [
+  "EE",
+  "Borrador (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "P1..P4:                 Pens 1-4": "Lápices y marcadores: se eligen en la galería de herramientas de dibujo",
+ "H1..H2:                 Highlighters": "Las letras de cada lápiz y marcador no se han comprobado en español",
+ "C\tColor": [
+  "C",
+  "Color (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "TK\tThickness": [
+  "TK",
+  "Grosor (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "D\tDraw with Touch (toggle)": [
+  "D",
+  "Dibujar con el tacto (activar o desactivar) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --": "-- Pestaña Programador (se activa en Archivo > Opciones > Personalizar cinta de opciones; letras de Office en inglés, sin comprobar en español) --",
+ "V\tVisual Basic Editor (Alt + F11 equivalent)": [
+  "V",
+  "Editor de Visual Basic (igual que Alt + F11) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "PM\tMacros (Alt + F8)": [
+  "PM",
+  "Macros (Alt + F8) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "R\tRecord Macro": [
+  "R",
+  "Grabar macro (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "U\tUse Relative References": [
+  "U",
+  "Usar referencias relativas (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "PS\tMacro Security": [
+  "PS",
+  "Seguridad de macros (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "P\tAdd-ins": [
+  "P",
+  "Complementos (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "O\tCOM Add-ins / Excel Add-ins": [
+  "O",
+  "Complementos COM / Complementos de Excel (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "I\tInsert Control (Form Control / ActiveX)": [
+  "I",
+  "Insertar control (de formulario o ActiveX) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "D\tDesign Mode (toggle)": [
+  "D",
+  "Modo Diseño (activar o desactivar) (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "XM\tXML Map Properties": [
+  "XM",
+  "Propiedades de la asignación XML (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "XR\tXML Refresh Data": [
+  "XR",
+  "Actualizar datos XML (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "-- Contextual Tabs (appear when an object is selected) --": "-- Pestañas contextuales (aparecen al seleccionar un objeto; letras de Office en inglés, sin comprobar en español) --",
+ "Alt + JT\tTable Design (when inside a table)": [
+  "Alt + JT",
+  "Diseño de tabla (dentro de una tabla)"
+ ],
+ "Alt + JP\tPicture Format (when picture selected)": [
+  "Alt + JP",
+  "Formato de imagen (con una imagen seleccionada)"
+ ],
+ "Alt + JD\tShape Format (when shape / text box selected)": [
+  "Alt + JD",
+  "Formato de forma (con una forma o un cuadro de texto seleccionado)"
+ ],
+ "Alt + JC\tChart Design (when chart selected)": [
+  "Alt + JC",
+  "Diseño de gráfico (con un gráfico seleccionado)"
+ ],
+ "Alt + JA\tChart Format (when chart selected)": [
+  "Alt + JA",
+  "Formato de gráfico (con un gráfico seleccionado)"
+ ],
+ "Alt + JX\tPivotTable Analyze (when inside a PivotTable)": [
+  "Alt + JX",
+  "Analizar tabla dinámica (dentro de una tabla dinámica)"
+ ],
+ "Alt + JY\tPivotTable Design (when inside a PivotTable)": [
+  "Alt + JY",
+  "Diseño de tabla dinámica (dentro de una tabla dinámica)"
+ ],
+ "Alt + JS\tSparkline (when a sparkline cell is active)": [
+  "Alt + JS",
+  "Minigráfico (con una celda de minigráfico activa)"
+ ],
+ "Alt + JR\tSlicer (when a slicer is selected)": [
+  "Alt + JR",
+  "Segmentación de datos (con una segmentación seleccionada)"
+ ],
+ "Alt + JN\tSmartArt Design": [
+  "Alt + JN",
+  "Diseño de SmartArt"
+ ],
+ "-- Quick Access Toolbar --": "-- Barra de herramientas de acceso rápido --",
+ "Alt + 1..9\tActivate QAT button 1-9": [
+  "Alt + 1..9",
+  "Activar el botón 1 a 9 de la barra de acceso rápido"
+ ],
+ "Alt + 01..09\tActivate QAT buttons 10-18": [
+  "Alt + 01..09",
+  "Activar los botones 10 a 18 de la barra de acceso rápido"
+ ]
+}

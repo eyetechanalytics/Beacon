@@ -1,0 +1,130 @@
+[
+"-- Cell Reading --",
+[
+"CapsLock + Tab",
+"Read item (the current cell)"
+],
+[
+"CapsLock + I",
+"Read current line"
+],
+[
+"Ctrl + Shift + Alt + Left Arrow",
+"Read current row header"
+],
+[
+"Ctrl + Shift + Alt + Up Arrow",
+"Read current column header"
+],
+[
+"CapsLock + K",
+"Read current word"
+],
+[
+"CapsLock + Down Arrow",
+"Start reading from the current cell"
+],
+"Narrator automatically announces cell address and value when",
+"navigating with arrow keys.",
+"-- Formula Reading --",
+[
+"F2",
+"Enter cell edit mode; Narrator reads formula bar"
+],
+[
+"CapsLock + I",
+"While in edit mode: read formula bar contents"
+],
+[
+"CapsLock + Comma",
+"Read current character in the formula bar"
+],
+[
+"Escape",
+"Exit edit mode; Narrator announces result"
+],
+"-- Navigation --",
+[
+"CapsLock + Space",
+"Toggle Scan Mode (for formula bar and ribbon areas)"
+],
+[
+"Ctrl + Page Down",
+"Move to next worksheet; Narrator announces sheet name"
+],
+[
+"Ctrl + Page Up",
+"Move to previous worksheet; Narrator announces sheet name"
+],
+[
+"Ctrl + G / F5",
+"Go To dialog; Narrator reads destination"
+],
+[
+"Ctrl + Home",
+"Go to cell A1; Narrator announces position"
+],
+[
+"Ctrl + End",
+"Go to last used cell; Narrator announces position"
+],
+"-- Row/Column & Table Structure --",
+[
+"Ctrl + Shift + Alt + Right Arrow",
+"Read current row"
+],
+[
+"Ctrl + Shift + Alt + Down Arrow",
+"Read current column"
+],
+[
+"Ctrl + Alt + Arrow",
+"Navigate table cells; Narrator reads headers"
+],
+"Narrator announces structured table headers when cursor is inside a",
+"formatted Excel table (Insert > Table).",
+"-- AutoFilter & Dropdowns --",
+[
+"Alt + Down Arrow",
+"Open AutoFilter dropdown; Narrator reads options"
+],
+[
+"Arrow Keys",
+"Navigate filter items; Narrator reads each"
+],
+[
+"Space",
+"Check/uncheck filter item"
+],
+[
+"Enter",
+"Apply filter"
+],
+[
+"Ctrl + Shift + L",
+"Toggle AutoFilter; Narrator announces state"
+],
+"-- Comments & Notes --",
+"Narrator announces 'Contains note' when navigating to a commented cell",
+[
+"Shift + F2",
+"Insert or edit cell note"
+],
+[
+"CapsLock + Tab",
+"Read item when a cell with a note is selected"
+],
+"-- Verbosity & Settings --",
+[
+"CapsLock + V",
+"Increase verbosity (Shift + CapsLock + V decreases)"
+],
+[
+"CapsLock + F2",
+"Show available Narrator commands for current control"
+],
+[
+"Windows + Ctrl + N",
+"Open Narrator settings"
+]
+]

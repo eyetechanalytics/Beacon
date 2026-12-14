@@ -1,0 +1,273 @@
+{
+ "ADOBE READER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE ADOBE READER (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Adobe Acrobat Reader DC and Adobe Acrobat (2020, 2022, 2023+).": "Se aplica a: Adobe Acrobat Reader DC y Adobe Acrobat (2020, 2022, 2023 y posteriores).",
+ "Also applies to Adobe Acrobat Pro. Windows defaults shown.": "También vale para Adobe Acrobat Pro. Se muestran los valores predeterminados de Windows.",
+ "-- Navigation --": "-- Navegación --",
+ "Up Arrow / Down Arrow\tScroll up / down": [
+  "Up Arrow / Down Arrow",
+  "Desplazarse hacia arriba / abajo"
+ ],
+ "Left Arrow / Right Arrow\tGo to previous / next page": [
+  "Left Arrow / Right Arrow",
+  "Ir a la página anterior / siguiente"
+ ],
+ "Space or Page Down\tScroll down one screen": [
+  "Space or Page Down",
+  "Desplazarse una pantalla hacia abajo"
+ ],
+ "Shift + Space or Page Up\tScroll up one screen": [
+  "Shift + Space or Page Up",
+  "Desplazarse una pantalla hacia arriba"
+ ],
+ "Home\tGo to first page": [
+  "Home",
+  "Ir a la primera página"
+ ],
+ "End\tGo to last page": [
+  "End",
+  "Ir a la última página"
+ ],
+ "Ctrl + Page Down\tGo to next page": [
+  "Ctrl + Page Down",
+  "Ir a la página siguiente"
+ ],
+ "Ctrl + Page Up\tGo to previous page": [
+  "Ctrl + Page Up",
+  "Ir a la página anterior"
+ ],
+ "Ctrl + Shift + N\tGo to page...": [
+  "Ctrl + Shift + N",
+  "Ir a la página..."
+ ],
+ "Alt + Left Arrow\tGo back to previous view": [
+  "Alt + Left Arrow",
+  "Volver a la vista anterior"
+ ],
+ "Alt + Right Arrow\tGo forward to next view": [
+  "Alt + Right Arrow",
+  "Avanzar a la vista siguiente"
+ ],
+ "Ctrl + Home\tGo to first page": [
+  "Ctrl + Home",
+  "Ir a la primera página"
+ ],
+ "Ctrl + End\tGo to last page": [
+  "Ctrl + End",
+  "Ir a la última página"
+ ],
+ "-- View --": "-- Vista --",
+ "Ctrl + 0\tFit page to window": [
+  "Ctrl + 0",
+  "Ajustar la página a la ventana"
+ ],
+ "Ctrl + 1\tActual size": [
+  "Ctrl + 1",
+  "Tamaño real"
+ ],
+ "Ctrl + 2\tFit width": [
+  "Ctrl + 2",
+  "Ajustar al ancho"
+ ],
+ "Ctrl + 3\tFit visible": [
+  "Ctrl + 3",
+  "Ajustar a lo visible"
+ ],
+ "Ctrl + Y\tRotate page clockwise": [
+  "Ctrl + Y",
+  "Girar la página en el sentido de las agujas del reloj"
+ ],
+ "Ctrl + Shift + Y\tRotate page counter-clockwise": [
+  "Ctrl + Shift + Y",
+  "Girar la página en sentido contrario a las agujas del reloj"
+ ],
+ "Ctrl + +/-\tZoom in/out": [
+  "Ctrl + +/-",
+  "Acercar / alejar"
+ ],
+ "Ctrl + L\tFull screen mode": [
+  "Ctrl + L",
+  "Modo de pantalla completa"
+ ],
+ "Ctrl + H\tToggle reading mode": [
+  "Ctrl + H",
+  "Activar o desactivar el modo de lectura"
+ ],
+ "Ctrl + 4\tReflow view (wrap text to fit)": [
+  "Ctrl + 4",
+  "Vista de reflujo (ajusta el texto al ancho)"
+ ],
+ "Shift + Ctrl + 5\tChange reading settings for the current document": [
+  "Shift + Ctrl + 5",
+  "Cambiar la configuración de lectura del documento actual"
+ ],
+ "Shift + Ctrl + V\tRead out loud the current page only": [
+  "Shift + Ctrl + V",
+  "Leer en voz alta solo la página actual"
+ ],
+ "Shift + Ctrl + B\tRead out loud the whole document": [
+  "Shift + Ctrl + B",
+  "Leer en voz alta todo el documento"
+ ],
+ "Shift + Ctrl + C\tPause reading out loud": [
+  "Shift + Ctrl + C",
+  "Pausar la lectura en voz alta"
+ ],
+ "Shift + Ctrl + E\tStop reading out loud": [
+  "Shift + Ctrl + E",
+  "Detener la lectura en voz alta"
+ ],
+ "Ctrl + Alt + 0\tView as thumbnails (might vary)": [
+  "Ctrl + Alt + 0",
+  "Ver como miniaturas (puede variar)"
+ ],
+ "Ctrl + U\tReading Mode (formerly Remove page headers and footers, behavior may vary)": [
+  "Ctrl + U",
+  "Modo de lectura (antes quitaba encabezados y pies de página; el comportamiento puede variar)"
+ ],
+ "-- Document Management --": "-- Administración de documentos --",
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + W\tClose file": [
+  "Ctrl + W",
+  "Cerrar el archivo"
+ ],
+ "Ctrl + S\tSave file": [
+  "Ctrl + S",
+  "Guardar el archivo"
+ ],
+ "Ctrl + Shift + S\tSave As": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + F\tFind text": [
+  "Ctrl + F",
+  "Buscar texto"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Shift + F3\tFind previous": [
+  "Shift + F3",
+  "Buscar anterior"
+ ],
+ "Ctrl + Shift + F\tSearch across multiple PDFs": [
+  "Ctrl + Shift + F",
+  "Buscar en varios PDF"
+ ],
+ "Ctrl + D\tDocument Properties": [
+  "Ctrl + D",
+  "Propiedades del documento"
+ ],
+ "Ctrl + Alt + I\tAccessibility Setup Assistant (might vary)": [
+  "Ctrl + Alt + I",
+  "Asistente de configuración de accesibilidad (puede variar)"
+ ],
+ "Ctrl + Shift + P\tPage setup": [
+  "Ctrl + Shift + P",
+  "Configurar página"
+ ],
+ "-- Forms and Fillable PDFs --": "-- Formularios y PDF rellenables --",
+ "Tab\tMove to next form field": [
+  "Tab",
+  "Ir al campo de formulario siguiente"
+ ],
+ "Shift + Tab\tMove to previous form field": [
+  "Shift + Tab",
+  "Ir al campo de formulario anterior"
+ ],
+ "Spacebar\tToggle checkbox / activate button": [
+  "Spacebar",
+  "Marcar o desmarcar una casilla / activar un botón"
+ ],
+ "Enter\tAccept or submit (in fields) / execute default button": [
+  "Enter",
+  "Aceptar o enviar (en los campos) / ejecutar el botón predeterminado"
+ ],
+ "Esc\tCancel / exit field": [
+  "Esc",
+  "Cancelar / salir del campo"
+ ],
+ "Up/Down Arrows\tSelect radio button / list item": [
+  "Up/Down Arrows",
+  "Seleccionar un botón de opción o un elemento de lista"
+ ],
+ "-- Commenting and Review --": "-- Comentarios y revisión --",
+ "S\tAdd a comment (sticky note) tool": [
+  "S",
+  "Herramienta Añadir comentario (nota adhesiva)"
+ ],
+ "T\tEdit text tool": [
+  "T",
+  "Herramienta Editar texto"
+ ],
+ "U\tHighlight text tool": [
+  "U",
+  "Herramienta Resaltar texto"
+ ],
+ "K or J\tAdd a stamp tool": [
+  "K or J",
+  "Herramienta Añadir sello"
+ ],
+ "V\tSelect tool (with single-key accelerators enabled)": [
+  "V",
+  "Herramienta Seleccionar (con los aceleradores de una sola tecla activados)"
+ ],
+ "H\tPan (Hand) tool (with single-key accelerators enabled)": [
+  "H",
+  "Herramienta Mano (con los aceleradores de una sola tecla activados)"
+ ],
+ "D\tSelect current drawing markup tool": [
+  "D",
+  "Seleccionar la herramienta de marca de dibujo actual"
+ ],
+ "Shift + D\tCycle through the drawing markup tools": [
+  "Shift + D",
+  "Recorrer las herramientas de marcas de dibujo"
+ ],
+ "Alt + L, C\tEnable comment tool (via menu)": [
+  "Alt + L, C",
+  "Activar la herramienta de comentarios (por el menú)"
+ ],
+ "-- Menu Mnemonics (Adobe Acrobat Reader/Pro Menu Bar) --": "-- Letras de los menús (barra de menús de Adobe Acrobat Reader/Pro) --",
+ "Press and release Alt (or F10) to activate the menu bar.": "Pulse y suelte Alt (o F10) para activar la barra de menús.",
+ "Alt + F\tFile menu (N Open, R Reopen, B Create, C Combine Files (Pro), P Save, A Save As, T Save as Other, E Export a PDF, U Share File, H Attach to Email, V Revert, O Close, M Compare (Pro), I Properties, P Print, T Setup)": [
+  "Alt + F",
+  "Menú Archivo (abrir, volver a abrir, crear, combinar archivos (Pro), guardar, guardar como, exportar un PDF, compartir, adjuntar a un correo, revertir, cerrar, comparar (Pro), propiedades, imprimir); las letras dependen del idioma, siga las que aparecen subrayadas"
+ ],
+ "Alt + E\tEdit menu (U Undo, R Redo, T Cut, C Copy, P Paste, D Delete, A Select All, L Deselect All, F Find, Advanced Search, K Check Spelling, B Look Up Selected Word, E Protection (Pro), M Accessibility (Pro), S Manage Tools, P Preferences - Ctrl+K)": [
+  "Alt + E",
+  "Menú Edición (deshacer, rehacer, cortar, copiar, pegar, eliminar, seleccionar todo, buscar, búsqueda avanzada, revisar ortografía, protección (Pro), accesibilidad (Pro), administrar herramientas, preferencias con Ctrl+K); las letras dependen del idioma"
+ ],
+ "Alt + V\tView menu (R Rotate View, N Navigation Panels, W Page Display, Z Zoom, O Tools, C Comment, X Show/Hide, B Display Theme (Light/Dark), F Full Screen - Ctrl+L, T Read Out Loud (Shift+Ctrl+Y), L Liquid Mode (if enabled))": [
+  "Alt + V",
+  "Menú Ver (rotar vista, paneles de navegación, presentación de página, zoom, herramientas, comentario, mostrar/ocultar, tema claro u oscuro, pantalla completa con Ctrl+L, leer en voz alta, modo Liquid si está activado); las letras dependen del idioma"
+ ],
+ "Alt + S\tSign menu (Request E-signatures, Fill & Sign, Work with Certificates)": [
+  "Alt + S",
+  "Menú Firmar (solicitar firmas electrónicas, rellenar y firmar, trabajar con certificados)"
+ ],
+ "Alt + W\tWindow menu (C Cascade, T Tile, list of open documents)": [
+  "Alt + W",
+  "Menú Ventana (cascada, mosaico, lista de documentos abiertos)"
+ ],
+ "Alt + H\tHelp menu (A About, W What's New, K Help - F1, V Online Support, C Check for Updates)": [
+  "Alt + H",
+  "Menú Ayuda (acerca de, novedades, ayuda con F1, soporte en línea, buscar actualizaciones)"
+ ],
+ "-- AI Assistant in Acrobat (2024+) --": "-- Asistente de IA en Acrobat (2024 y posteriores) --",
+ "Ctrl + Shift + M (some builds)\tOpen AI Assistant panel (requires Acrobat subscription with AI add-on)": [
+  "Ctrl + Shift + M (some builds)",
+  "Abrir el panel del Asistente de IA (requiere suscripción a Acrobat con el complemento de IA)"
+ ],
+ "Liquid Mode (mobile and desktop): View menu > Liquid Mode, or tap the droplet icon. Reflow content, add bookmarks, resize text.": "Modo Liquid (móvil y escritorio): menú Ver > Modo Liquid, o toque el icono de la gota. Reorganiza el contenido, añade marcadores y cambia el tamaño del texto.",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Adobe Acrobat Reader / Acrobat DC has been renamed simply to Adobe Acrobat. The 2024+ releases added AI Assistant (generative summary and Q&A), Liquid Mode on desktop, Request e-signatures, and cloud collaboration (Share for comment, Send to Word).": "Adobe Acrobat Reader / Acrobat DC ha pasado a llamarse simplemente Adobe Acrobat. Las versiones de 2024 en adelante añadieron el Asistente de IA (resumen generativo y preguntas y respuestas), el modo Liquid en el escritorio, la solicitud de firmas electrónicas y la colaboración en la nube (compartir para comentar, enviar a Word)."
+}

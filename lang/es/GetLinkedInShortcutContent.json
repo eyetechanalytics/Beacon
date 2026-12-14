@@ -1,0 +1,86 @@
+{
+ "LINKEDIN KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE LINKEDIN (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: LinkedIn desktop website. LinkedIn says all members should have Feed keyboard shortcuts, and pressing Tab can expose the hotkey toggle menu.": "Se aplica a: sitio web de LinkedIn para ordenador. Según LinkedIn, todos los miembros deberían tener atajos de teclado en el feed, y al pulsar Tab puede aparecer el menú para activarlos.",
+ "Tip: Press Shift + ? on LinkedIn to open the hotkey cheat sheet.": "Sugerencia: pulse Mayús + ? en LinkedIn para abrir la hoja de atajos.",
+ "-- Feed --": "-- Feed --",
+ "N\tNew post / open share box": [
+  "N",
+  "Publicación nueva / abrir el cuadro para compartir"
+ ],
+ "J\tNext Feed article": [
+  "J",
+  "Artículo siguiente del feed"
+ ],
+ "K\tPrevious Feed article": [
+  "K",
+  "Artículo anterior del feed"
+ ],
+ "L\tLike active Feed post": [
+  "L",
+  "Recomendar la publicación activa del feed"
+ ],
+ "C\tComment on active Feed post": [
+  "C",
+  "Comentar la publicación activa del feed"
+ ],
+ "R\tRepost active Feed post": [
+  "R",
+  "Volver a publicar la publicación activa del feed"
+ ],
+ "S\tSend active Feed post": [
+  "S",
+  "Enviar la publicación activa del feed"
+ ],
+ "-- Notifications --": "-- Notificaciones --",
+ "J\tNext notification": [
+  "J",
+  "Notificación siguiente"
+ ],
+ "K\tPrevious notification": [
+  "K",
+  "Notificación anterior"
+ ],
+ "-- Top Navigation --": "-- Navegación superior --",
+ "/\tSearch LinkedIn": [
+  "/",
+  "Buscar en LinkedIn"
+ ],
+ "G then H:              Home": "G luego H:             Inicio",
+ "G then W:              My Network": "G luego W:             Mi red",
+ "G then J:              Jobs": "G luego J:             Empleos",
+ "G then M:              Messaging": "G luego M:             Mensajes",
+ "G then N:              Notifications": "G luego N:             Notificaciones",
+ "G then P:              Me / profile menu": "G luego P:             Yo / menú del perfil",
+ "Shift + ?\tHotkey cheat sheet modal": [
+  "Shift + ?",
+  "Ventana con la hoja de atajos"
+ ],
+ "-- LinkedIn Learning Videos --": "-- Vídeos de LinkedIn Learning --",
+ "Space\tPlay or pause": [
+  "Space",
+  "Reproducir o pausar"
+ ],
+ "Left / Right Arrow\tScrub back or forward 10 seconds": [
+  "Left / Right Arrow",
+  "Retroceder o avanzar 10 segundos"
+ ],
+ "M\tMute": [
+  "M",
+  "Silenciar"
+ ],
+ "F\tEnter full screen": [
+  "F",
+  "Entrar en pantalla completa"
+ ],
+ "Up / Down Arrow\tIncrease or decrease volume": [
+  "Up / Down Arrow",
+  "Subir o bajar el volumen"
+ ],
+ "C\tToggle captions": [
+  "C",
+  "Activar o desactivar los subtítulos"
+ ],
+ "-- Screen Reader Notes --": "-- Notas para lectores de pantalla --",
+ "LinkedIn hotkeys are desktop-only and depend on visible keyboard focus. If single-letter commands do not work, press Tab to expose focus, confirm hotkeys are enabled, or use your screen reader's focus/application mode for the site command.": "Los atajos de LinkedIn solo existen en el ordenador y dependen de que el foco del teclado esté visible. Si los comandos de una letra no funcionan, pulse Tab para mostrar el foco, compruebe que los atajos están activados o use el modo foco o aplicación de su lector de pantalla."
+}

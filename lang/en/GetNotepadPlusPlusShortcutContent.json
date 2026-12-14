@@ -1,0 +1,318 @@
+[
+"NOTEPAD++ KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Notepad++ v8.x (2022–present, Windows only).",
+"Most shortcuts also apply to Notepad++ v7.x.",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New file"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Alt + S",
+"Save as"
+],
+[
+"Ctrl + Shift + S",
+"Save all"
+],
+[
+"Ctrl + W",
+"Close current tab"
+],
+[
+"Ctrl + Shift + T",
+"Restore recently closed file"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Alt + F4",
+"Exit"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + D",
+"Duplicate current line"
+],
+[
+"Ctrl + L",
+"Cut current line"
+],
+[
+"Ctrl + Shift + L",
+"Delete current line"
+],
+[
+"Ctrl + T",
+"Swap current and previous line"
+],
+[
+"Ctrl + J",
+"Join lines"
+],
+[
+"Ctrl + I",
+"Split lines"
+],
+[
+"Ctrl + Shift + Up",
+"Move line up"
+],
+[
+"Ctrl + Shift + Down",
+"Move line down"
+],
+[
+"Ctrl + U",
+"Convert selection to lowercase"
+],
+[
+"Ctrl + Shift + U",
+"Convert selection to uppercase"
+],
+[
+"Ctrl + Alt + U",
+"Convert selection to sentence case"
+],
+[
+"Ctrl + Q",
+"Toggle single-line comment"
+],
+[
+"Ctrl + Shift + Q",
+"Toggle block comment"
+],
+[
+"Tab",
+"Indent selection"
+],
+[
+"Shift + Tab",
+"Unindent selection"
+],
+[
+"Ctrl + Enter",
+"Auto-complete (when suggestion shown)"
+],
+"-- Search & Navigation --",
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and replace"
+],
+[
+"Ctrl + Shift + F",
+"Find in files"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Shift + F3",
+"Find previous"
+],
+[
+"Ctrl + F3",
+"Find next (current word)"
+],
+[
+"Ctrl + G",
+"Go to line"
+],
+[
+"Ctrl + B",
+"Jump to matching bracket"
+],
+[
+"Ctrl + Home",
+"Go to start of file"
+],
+[
+"Ctrl + End",
+"Go to end of file"
+],
+[
+"Ctrl + Alt + B",
+"Select to matching bracket"
+],
+[
+"Alt + C",
+"Column mode"
+],
+"-- Tabs & Documents --",
+[
+"Ctrl + Tab",
+"Next document"
+],
+[
+"Ctrl + Shift + Tab",
+"Previous document"
+],
+[
+"Ctrl + PageDown",
+"Next document"
+],
+[
+"Ctrl + PageUp",
+"Previous document"
+],
+[
+"Ctrl + Shift + PageDown",
+"Move tab right"
+],
+[
+"Ctrl + Shift + PageUp",
+"Move tab left"
+],
+"-- Bookmarks --",
+[
+"Ctrl + F2",
+"Toggle bookmark on current line"
+],
+[
+"F2",
+"Go to next bookmark"
+],
+[
+"Shift + F2",
+"Go to previous bookmark"
+],
+[
+"Ctrl + Shift + F2",
+"Clear all bookmarks"
+],
+"-- Code Folding --",
+[
+"Ctrl + Alt + F",
+"Fold current level"
+],
+[
+"Ctrl + Alt + Shift + F",
+"Unfold current level"
+],
+[
+"Alt + 0",
+"Fold all"
+],
+[
+"Alt + Shift + 0",
+"Unfold all"
+],
+"-- View --",
+[
+"F11",
+"Toggle full screen"
+],
+[
+"F12",
+"Post-it mode (always on top, no chrome)"
+],
+[
+"Ctrl + Alt + R",
+"Switch text direction to right-to-left (Word wrap has no default shortcut)"
+],
+"-- Macros --",
+[
+"Ctrl + Shift + R",
+"Start / stop recording macro"
+],
+[
+"Ctrl + Shift + P",
+"Play back recorded macro"
+],
+"-- Menu Mnemonics (Notepad++ Menu Bar) --",
+"Press Alt to activate the menu bar.",
+[
+"Alt + F",
+"File menu (N New, O Open, R Open Folder as Workspace, L Reload from Disk, S Save, A Save As, C Save a Copy As, V Save All, M Rename, W Close, L Close All, Close All but Active, E Delete from Disk, Move to Recycle Bin, P Print, T Print Now, X Exit)"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, R Redo, T Cut, C Copy, P Paste, D Delete, L Select All, M Copy Binary, O Begin/End Select, D Character Panel, Column Editor, Paste Special, Clipboard History, Set Read-Only, Clear Read-Only, Auto-completion, EOL Conversion, Blank Operations, Paste Special, Indent, Convert Case to, Line Operations, Comment/Uncomment, Auto-Completion, Sort Lines)"
+],
+[
+"Alt + S",
+"Search menu (F Find - Ctrl+F, R Replace - Ctrl+H, I Find in Files, F Find in Current Document, Find Next/Previous, Select and Find Next, Mark, Jump Up/Down, Go to Line - Ctrl+G, Go to Matching Brace, Select All between Matching Braces, Bookmark, Find characters in range)"
+],
+[
+"Alt + V",
+"View menu (F Toggle Fullscreen - F11, P Post-it mode - F12, D Distraction Free Mode, T Always on Top, Tab, Show Symbol, Zoom, Folding, Project, Tab Management, Summary, Switch to document, Line Numbers, Bookmark, Word Wrap, Document Map, Function List, Browsers, Project Panels (no default shortcuts))"
+],
+[
+"Alt + N",
+"Encoding menu (Encode in ANSI, UTF-8, UTF-8-BOM, UTF-16 BE BOM, UTF-16 LE BOM, Convert to ANSI, UTF-8, UTF-8-BOM, UTF-16 BE BOM, UTF-16 LE BOM, Character sets)"
+],
+[
+"Alt + L",
+"Language menu (choose syntax: C, C++, C#, CSS, HTML, Java, JavaScript, PHP, Perl, Python, Ruby, SQL, XML, YAML, etc. plus Define your language)"
+],
+[
+"Alt + T",
+"Settings menu (P Preferences - opens dialog, S Style Configurator, Y Shortcut Mapper, I Import plugin, Edit Popup ContextMenu, Toolbar Customization)"
+],
+[
+"Alt + O",
+"Tools menu (N NppExec, D Debug info, MD5/SHA-256 submenu, SHA-512 submenu, External tools defined here)"
+],
+[
+"Alt + M",
+"Macro menu (Start/Stop Recording, Play Macro, Run Macro Multiple Times, Save Current Recorded Macro, Modify Shortcut/Delete Macro)"
+],
+[
+"Alt + R",
+"Run menu (Run - F5, Modify Shortcut/Delete Command)"
+],
+[
+"Alt + P",
+"Plugins menu (Plugins Admin, Open Plugins Folder, list of installed plugins)"
+],
+[
+"Alt + W",
+"Window menu (Sort tabs by file name / path / type, Windows dialog, list of open docs)"
+],
+[
+"Alt + ?",
+"? (Help) menu (Help contents, About Notepad++, Update Notepad++, Set Updater Proxy, Debug info, Download current language pack, Get more plugins)"
+],
+"-- Verified: 2026 --",
+"Notepad++ v8.x added Distraction Free mode (no default shortcut), dark mode polish, Plugins Admin, tab color marks, and mouse wheel zoom. Plugin Manager was replaced by Plugins Admin in v7.6."
+]

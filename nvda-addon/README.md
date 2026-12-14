@@ -25,7 +25,7 @@ Download the `.nvda-addon` file from the link above and open it while NVDA is ru
 ## Source layout
 
 - `addon/` is the add-on itself. `addon/globalPlugins/beacon/data/*.json` and `detect.py` are generated files.
-- `tools/build_nvda_addon.py` generates them from Beacon's own guide text, menus and app-detection rules, so the add-on and Beacon for Windows stay in step. It reads the Beacon 4.7 source and translation files, which will be added to this repository when Beacon 4.7 is released.
+- `tools/build_nvda_addon.py`, at the top of this repository, generates them from Beacon's own guide text, menus and app-detection rules, so the add-on and Beacon for Windows stay in step.
 
 ## Spanish
 

@@ -1,0 +1,26 @@
+[
+"-- Kurzweil 1000 is running --",
+"Kurzweil 1000 is designed for standalone document reading.",
+"When running alongside another application, use its global controls:",
+"-- K1000 Global Controls --",
+[
+"F5",
+"Start or stop reading at the cursor (toggle)"
+],
+[
+"F6",
+"Go back one reading unit (line, sentence or paragraph)"
+],
+[
+"F11 / F12",
+"Decrease / Increase reading speed"
+],
+[
+"Ctrl + F5",
+"Return to the previous cursor position"
+],
+[
+"Ctrl + F6",
+"Move to the next open document"
+]
+]

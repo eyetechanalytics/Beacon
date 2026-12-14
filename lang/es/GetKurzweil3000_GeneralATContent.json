@@ -1,0 +1,29 @@
+{
+ "-- Kurzweil 3000 is running --": "-- Kurzweil 3000 está en ejecución --",
+ "Kurzweil 3000's read-aloud and word prediction features can assist": "La lectura en voz alta y la predicción de palabras de Kurzweil 3000 pueden ayudar",
+ "in many applications. Global K3000 shortcuts:": "en muchas aplicaciones. Atajos globales de K3000:",
+ "F3\tRead / Pause reading aloud": [
+  "F3",
+  "Leer en voz alta / pausar"
+ ],
+ "F6\tShift keyboard focus from one group of controls to another": [
+  "F6",
+  "Pasar el foco del teclado de un grupo de controles a otro"
+ ],
+ "Shift + F11\tOpen the Word Prediction dialog": [
+  "Shift + F11",
+  "Abrir el cuadro Predicción de palabras"
+ ],
+ "Ctrl + F5\tOpen the Zone Editor (image documents)": [
+  "Ctrl + F5",
+  "Abrir el Editor de zonas (documentos de imagen)"
+ ],
+ "Ctrl + F6\tRead current sentence": [
+  "Ctrl + F6",
+  "Leer la oración actual"
+ ],
+ "Ctrl + D\tShow the definition of the selected word": [
+  "Ctrl + D",
+  "Mostrar la definición de la palabra seleccionada"
+ ]
+}

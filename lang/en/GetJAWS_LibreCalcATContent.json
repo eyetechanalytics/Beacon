@@ -1,0 +1,117 @@
+[
+"-- Cell Reading --",
+[
+"Insert + Numpad 5",
+"Read current cell contents"
+],
+[
+"Insert + Up Arrow",
+"Read all cells in current row"
+],
+[
+"Insert + Left Arrow",
+"Read column designation for current column"
+],
+[
+"Insert + Tab",
+"Read cell address and coordinates"
+],
+[
+"Insert + F",
+"Report cell formatting (font, number format)"
+],
+"JAWS announces cell address and value automatically when",
+"navigating with arrow keys.",
+"-- Formula Reading --",
+[
+"F2",
+"Enter cell edit mode; JAWS reads formula"
+],
+[
+"Insert + Numpad 5",
+"While in edit mode: read full formula"
+],
+[
+"Escape",
+"Exit edit mode; JAWS announces result"
+],
+"-- Row/Column Header Announcements --",
+[
+"Insert + Shift + H",
+"Toggle automatic row/column header announcement"
+],
+"JAWS reads defined headers when navigating; auto-detects row 1 / column A",
+"-- Sheet & Range Navigation --",
+[
+"Ctrl + Page Down",
+"Move to next sheet; JAWS announces sheet name"
+],
+[
+"Ctrl + Page Up",
+"Move to previous sheet; JAWS announces sheet name"
+],
+[
+"Ctrl + Home",
+"Go to cell A1; JAWS announces position"
+],
+[
+"Ctrl + End",
+"Go to last used cell"
+],
+[
+"F5 / Ctrl + F5",
+"Open Navigator; JAWS reads named ranges"
+],
+[
+"Insert + F3",
+"JAWS search within spreadsheet"
+],
+[
+"Ctrl + G",
+"Go To dialog; JAWS announces destination"
+],
+"-- AutoFilter & Dropdowns --",
+[
+"Ctrl + Shift + L",
+"Toggle AutoFilter; JAWS announces state"
+],
+[
+"Alt + Down Arrow",
+"Open filter dropdown; JAWS reads options"
+],
+[
+"Arrow Keys",
+"Navigate filter items; JAWS reads each"
+],
+[
+"Space",
+"Check/uncheck filter item"
+],
+[
+"Enter",
+"Apply filter"
+],
+"-- Comments & Notes --",
+"JAWS announces 'Contains note' for cells with comments/notes",
+[
+"Shift + F2",
+"Insert or edit cell note; JAWS reads text"
+],
+"-- Verbosity & Settings --",
+[
+"Insert + V",
+"Open JAWS Quick Settings"
+],
+[
+"Insert + Shift + V",
+"Virtualize the current control"
+],
+[
+"Insert + 2",
+"Cycle typing echo (characters, words, both, none)"
+],
+[
+"Insert + 3",
+"Pass the next key through to the application"
+]
+]

@@ -1,0 +1,73 @@
+{
+ "WINDOWS ON-SCREEN KEYBOARD SHORTCUTS": "ATAJOS DEL TECLADO EN PANTALLA DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows On-Screen Keyboard (osk.exe), included": "Se aplica a: Teclado en pantalla de Windows (osk.exe), incluido",
+ "with Windows 10 and Windows 11 (through 25H2).": "en Windows 10 y Windows 11 (hasta la 25H2).",
+ "Verified as current 2026. (Windows 11 also ships a separate Touch Keyboard": "Comprobado como vigente en 2026. (Windows 11 incluye además un Teclado táctil",
+ "for tablet mode; shortcuts for that are handled by the Windows shell.)": "para el modo tableta; sus atajos los gestiona el shell de Windows.)",
+ "-- Opening the On-Screen Keyboard --": "-- Abrir el Teclado en pantalla --",
+ "Windows + Ctrl + O\tOpen On-Screen Keyboard immediately": [
+  "Windows + Ctrl + O",
+  "Abrir el Teclado en pantalla inmediatamente"
+ ],
+ "Settings > Accessibility > Keyboard > On-Screen Keyboard toggle": "Configuración > Accesibilidad > Teclado > activar Teclado en pantalla",
+ "Search bar > type 'On-Screen Keyboard'": "Barra de búsqueda > escriba «Teclado en pantalla»",
+ "Ease of Access Center > Use the computer without a mouse or keyboard": "Centro de accesibilidad > Usar el equipo sin un mouse o teclado",
+ "-- Typing & Interaction --": "-- Escritura e interacción --",
+ "Mouse click\tPress a key on the OSK": [
+  "Mouse click",
+  "Pulsar una tecla del Teclado en pantalla"
+ ],
+ "Touch\tTap key on touchscreen": [
+  "Touch",
+  "Tocar la tecla en una pantalla táctil"
+ ],
+ "Nav / General keys\tSwitch between the simplified navigation layout and the full keyboard": [
+  "Nav / General keys",
+  "Cambiar entre la distribución de navegación simplificada y el teclado completo"
+ ],
+ "-- Input Modes --": "-- Modos de entrada --",
+ "Select the Options key on the OSK and choose an input mode:": "Elija la tecla Opciones del Teclado en pantalla y seleccione un modo de entrada:",
+ "Click on keys:        Click or tap each key to type it": "Hacer clic en las teclas: haga clic o toque cada tecla para escribirla",
+ "Hover over keys:      Point at a key with a mouse or joystick for the set hover duration to type it": "Mantener el puntero sobre las teclas: señale una tecla con el mouse o el joystick durante el tiempo configurado para escribirla",
+ "Scan through keys:    Scans the keyboard continually; select with a chosen keyboard key, switch, joystick, game pad, or mouse click": "Recorrer las teclas:  el teclado se recorre continuamente; se selecciona con una tecla elegida, un pulsador, un joystick, un mando o un clic del mouse",
+ "-- Scanning Mode (Single Switch Access) --": "-- Modo de exploración (acceso con un solo pulsador) --",
+ "Enable via: OSK Options > Scan through keys": "Se activa en: Opciones del Teclado en pantalla > Recorrer las teclas",
+ "Selection key (or switch, joystick, mouse click): Choose it in OSK Options, then use it to select the highlighted keys": "Tecla de selección (o pulsador, joystick, clic del mouse): elíjala en Opciones y úsela para seleccionar las teclas resaltadas",
+ "Scanning speed is configurable with the Scanning speed slider in OSK Options.": "La velocidad de exploración se ajusta con el control deslizante de Opciones.",
+ "-- Key Options --": "-- Opciones de las teclas --",
+ "Shift key on OSK\tToggle shift for one keystroke (click again to lock)": [
+  "Shift key on OSK",
+  "Activar Mayús para una pulsación (haga clic otra vez para bloquearla)"
+ ],
+ "Ctrl, Alt, Windows\tModifier keys stay pressed until next key is clicked": [
+  "Ctrl, Alt, Windows",
+  "Las teclas modificadoras quedan pulsadas hasta que se hace clic en la siguiente tecla"
+ ],
+ "Num Lock key on OSK\tToggle numeric keypad mode": [
+  "Num Lock key on OSK",
+  "Activar o desactivar el modo de teclado numérico"
+ ],
+ "Options > Turn on numeric keypad: Expand the OSK to show a numeric keypad": "Opciones > Activar teclado numérico: amplía el Teclado en pantalla para mostrar el teclado numérico",
+ "Options > Use click sound: Hear a sound when a key is pressed": "Opciones > Usar sonido de clic: suena al pulsar una tecla",
+ "-- Docking & Sizing --": "-- Acoplamiento y tamaño --",
+ "Drag title bar\tMove OSK to any position on screen": [
+  "Drag title bar",
+  "Mover el Teclado en pantalla a cualquier lugar"
+ ],
+ "Drag edge\tResize OSK window": [
+  "Drag edge",
+  "Cambiar el tamaño de la ventana del Teclado en pantalla"
+ ],
+ "Options > Show keys to make it easier to move around the screen: Adds keys for repositioning the OSK": "Opciones > Mostrar teclas para facilitar el desplazamiento por la pantalla: añade teclas para recolocar el Teclado en pantalla",
+ "-- Predictive Text --": "-- Texto predictivo --",
+ "Enable via: OSK Options > Use Text Prediction": "Se activa en: Opciones del Teclado en pantalla > Usar predicción de texto",
+ "Word suggestions appear above keyboard as you type.": "Las sugerencias de palabras aparecen encima del teclado mientras escribe.",
+ "Click a suggestion to insert the word.": "Haga clic en una sugerencia para insertar la palabra.",
+ "-- Closing --": "-- Cerrar --",
+ "Click X on OSK window\tClose (re-open with Windows+Ctrl+O)": [
+  "Click X on OSK window",
+  "Cerrar (se vuelve a abrir con Windows+Ctrl+O)"
+ ],
+ "Toggle in Settings:     Disable OSK from appearing at login": "Opción en Configuración: impedir que el Teclado en pantalla aparezca al iniciar sesión"
+}

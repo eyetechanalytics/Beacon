@@ -1,0 +1,59 @@
+[
+"-- Kurzweil 3000 in Word --",
+"K3000 can read Word documents directly via its Read the Web feature",
+"or when a document is opened inside Kurzweil 3000.",
+"-- Reading Word Documents in K3000 --",
+[
+"F3",
+"Read / Pause reading aloud"
+],
+[
+"F2",
+"Read back (move backward by the selected reading unit)"
+],
+[
+"F4",
+"Read forward (move forward by the selected reading unit)"
+],
+[
+"F6",
+"Shift keyboard focus from one group of controls to another"
+],
+[
+"Ctrl + F5",
+"Open the Zone Editor (image documents)"
+],
+[
+"Ctrl + F6",
+"Read current sentence"
+],
+[
+"Ctrl + Shift + F5",
+"Read current paragraph"
+],
+"-- Writing Support --",
+[
+"Shift + F11",
+"Open Word Prediction"
+],
+[
+"F9",
+"Start a new scan (Shift + F9 cancels)"
+],
+[
+"Ctrl + D",
+"Show the definition of the selected word"
+],
+[
+"Shift + F8",
+"Open the Spell Check dialog"
+],
+[
+"Ctrl + 1 through 4",
+"Highlight with K3000 color 1-4"
+],
+[
+"Ctrl + Shift + X",
+"Extract K3000 highlights to new doc"
+]
+]

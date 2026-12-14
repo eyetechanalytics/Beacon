@@ -1,0 +1,73 @@
+[
+"WINDOWS ON-SCREEN KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Windows On-Screen Keyboard (osk.exe), included",
+"with Windows 10 and Windows 11 (through 25H2).",
+"Verified as current 2026. (Windows 11 also ships a separate Touch Keyboard",
+"for tablet mode; shortcuts for that are handled by the Windows shell.)",
+"-- Opening the On-Screen Keyboard --",
+[
+"Windows + Ctrl + O",
+"Open On-Screen Keyboard immediately"
+],
+"Settings > Accessibility > Keyboard > On-Screen Keyboard toggle",
+"Search bar > type 'On-Screen Keyboard'",
+"Ease of Access Center > Use the computer without a mouse or keyboard",
+"-- Typing & Interaction --",
+[
+"Mouse click",
+"Press a key on the OSK"
+],
+[
+"Touch",
+"Tap key on touchscreen"
+],
+[
+"Nav / General keys",
+"Switch between the simplified navigation layout and the full keyboard"
+],
+"-- Input Modes --",
+"Select the Options key on the OSK and choose an input mode:",
+"Click on keys:        Click or tap each key to type it",
+"Hover over keys:      Point at a key with a mouse or joystick for the set hover duration to type it",
+"Scan through keys:    Scans the keyboard continually; select with a chosen keyboard key, switch, joystick, game pad, or mouse click",
+"-- Scanning Mode (Single Switch Access) --",
+"Enable via: OSK Options > Scan through keys",
+"Selection key (or switch, joystick, mouse click): Choose it in OSK Options, then use it to select the highlighted keys",
+"Scanning speed is configurable with the Scanning speed slider in OSK Options.",
+"-- Key Options --",
+[
+"Shift key on OSK",
+"Toggle shift for one keystroke (click again to lock)"
+],
+[
+"Ctrl, Alt, Windows",
+"Modifier keys stay pressed until next key is clicked"
+],
+[
+"Num Lock key on OSK",
+"Toggle numeric keypad mode"
+],
+"Options > Turn on numeric keypad: Expand the OSK to show a numeric keypad",
+"Options > Use click sound: Hear a sound when a key is pressed",
+"-- Docking & Sizing --",
+[
+"Drag title bar",
+"Move OSK to any position on screen"
+],
+[
+"Drag edge",
+"Resize OSK window"
+],
+"Options > Show keys to make it easier to move around the screen: Adds keys for repositioning the OSK",
+"-- Predictive Text --",
+"Enable via: OSK Options > Use Text Prediction",
+"Word suggestions appear above keyboard as you type.",
+"Click a suggestion to insert the word.",
+"-- Closing --",
+[
+"Click X on OSK window",
+"Close (re-open with Windows+Ctrl+O)"
+],
+"Toggle in Settings:     Disable OSK from appearing at login"
+]

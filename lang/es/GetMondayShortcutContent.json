@@ -1,0 +1,196 @@
+{
+ "MONDAY.COM KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MONDAY.COM (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: monday.com web app on PC/Windows unless noted. monday.com splits its shortcut menu into System navigation and Board navigation. WorkCanvas has its own related shortcut set.": "Se aplica a: aplicación web de monday.com en PC con Windows, salvo que se indique otra cosa. monday.com divide su menú de atajos en navegación del sistema y navegación del tablero. WorkCanvas tiene su propio conjunto de atajos.",
+ "Tip: Press Shift + ? in monday.com to open the in-app shortcut menu.": "Sugerencia: pulse Mayús + ? en monday.com para abrir el menú de atajos de la aplicación.",
+ "-- System Navigation --": "-- Navegación del sistema --",
+ "Shift + ?\tOpen keyboard shortcut menu": [
+  "Shift + ?",
+  "Abrir el menú de atajos de teclado"
+ ],
+ "Ctrl + B\tQuick Search / switch between boards, dashboards, workdocs, and more": [
+  "Ctrl + B",
+  "Búsqueda rápida / cambiar entre tableros, paneles, workdocs y más"
+ ],
+ "Esc\tClose item page": [
+  "Esc",
+  "Cerrar la página del elemento"
+ ],
+ "Esc\tClose dialogs": [
+  "Esc",
+  "Cerrar los cuadros de diálogo"
+ ],
+ "Esc\tClose search": [
+  "Esc",
+  "Cerrar la búsqueda"
+ ],
+ "Ctrl + .\tOpen or close navigation": [
+  "Ctrl + .",
+  "Abrir o cerrar la navegación"
+ ],
+ "-- Board Navigation --": "-- Navegación del tablero --",
+ "Down Arrow\tNavigate down": [
+  "Down Arrow",
+  "Moverse hacia abajo"
+ ],
+ "Up Arrow\tNavigate up": [
+  "Up Arrow",
+  "Moverse hacia arriba"
+ ],
+ "Left Arrow\tNavigate left": [
+  "Left Arrow",
+  "Moverse a la izquierda"
+ ],
+ "Right Arrow\tNavigate right": [
+  "Right Arrow",
+  "Moverse a la derecha"
+ ],
+ "Tab\tNavigate to next cell": [
+  "Tab",
+  "Ir a la celda siguiente"
+ ],
+ "Shift + Tab\tNavigate to previous cell": [
+  "Shift + Tab",
+  "Ir a la celda anterior"
+ ],
+ "Enter\tEdit cell content": [
+  "Enter",
+  "Editar el contenido de la celda"
+ ],
+ "Backspace\tClear cell content": [
+  "Backspace",
+  "Borrar el contenido de la celda"
+ ],
+ "Space\tOpen column view": [
+  "Space",
+  "Abrir la vista de la columna"
+ ],
+ "Ctrl + F\tSearch board": [
+  "Ctrl + F",
+  "Buscar en el tablero"
+ ],
+ "-- Board Editing and Selection --": "-- Edición y selección en el tablero --",
+ "Ctrl + C\tCopy cell content": [
+  "Ctrl + C",
+  "Copiar el contenido de la celda"
+ ],
+ "Ctrl + V\tPaste cell content": [
+  "Ctrl + V",
+  "Pegar el contenido de la celda"
+ ],
+ "Ctrl + X\tCut cell content": [
+  "Ctrl + X",
+  "Cortar el contenido de la celda"
+ ],
+ "Ctrl + Enter\tSelect item": [
+  "Ctrl + Enter",
+  "Seleccionar el elemento"
+ ],
+ "Shift + Enter\tSelect range of items": [
+  "Shift + Enter",
+  "Seleccionar un rango de elementos"
+ ],
+ "Ctrl + Shift + G\tCreate new group": [
+  "Ctrl + Shift + G",
+  "Crear un grupo nuevo"
+ ],
+ "Ctrl + Shift + C\tCreate new column": [
+  "Ctrl + Shift + C",
+  "Crear una columna nueva"
+ ],
+ "Ctrl + Shift + L\tOpen activity log": [
+  "Ctrl + Shift + L",
+  "Abrir el registro de actividad"
+ ],
+ "Ctrl + Left Click\tSort another column": [
+  "Ctrl + Left Click",
+  "Ordenar por otra columna"
+ ],
+ "Ctrl + Shift + E\tExport to Excel": [
+  "Ctrl + Shift + E",
+  "Exportar a Excel"
+ ],
+ "Ctrl + G\tCollapse or expand all groups": [
+  "Ctrl + G",
+  "Contraer o expandir todos los grupos"
+ ],
+ "-- WorkCanvas Shortcuts --": "-- Atajos de WorkCanvas --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + D\tDuplicate": [
+  "Ctrl + D",
+  "Duplicar"
+ ],
+ "Shift + Click\tSelect multiple items": [
+  "Shift + Click",
+  "Seleccionar varios elementos"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Enter\tEdit selected items": [
+  "Enter",
+  "Editar los elementos seleccionados"
+ ],
+ "Esc\tDeselect, quit edit, or switch to cursor": [
+  "Esc",
+  "Anular la selección, salir de la edición o volver al cursor"
+ ],
+ "Backspace/Delete\tDelete selected item": [
+  "Backspace/Delete",
+  "Eliminar el elemento seleccionado"
+ ],
+ "Space + Drag\tMove canvas": [
+  "Space + Drag",
+  "Mover el lienzo"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Shift + Arrow Keys\tExtended move of items": [
+  "Shift + Arrow Keys",
+  "Mover los elementos una distancia mayor"
+ ],
+ "Alt + Drag\tDuplicate item": [
+  "Alt + Drag",
+  "Duplicar el elemento"
+ ],
+ "Alt + 1\tFit to screen": [
+  "Alt + 1",
+  "Ajustar a la pantalla"
+ ],
+ "Alt + 2\tZoom to selected item": [
+  "Alt + 2",
+  "Ampliar el elemento seleccionado"
+ ],
+ "-- Notes --": "-- Notas --",
+ "The main monday.com table and WorkCanvas use different shortcut sets. If a command does not work, check whether focus is in a board/table, item page, search dialog, or WorkCanvas.": "La tabla principal de monday.com y WorkCanvas usan conjuntos de atajos distintos. Si un comando no funciona, compruebe si el foco está en un tablero o tabla, en la página de un elemento, en la búsqueda o en WorkCanvas."
+}

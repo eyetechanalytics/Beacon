@@ -1,0 +1,111 @@
+[
+"WINDOWS STICKY NOTES SHORTCUTS",
+"-- Creating and Managing Notes --",
+[
+"Ctrl + N",
+"Create new note"
+],
+[
+"Ctrl + W",
+"Close current note"
+],
+[
+"Ctrl + D",
+"Delete current note"
+],
+[
+"Ctrl + H",
+"Move focus to the list of all notes"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold text"
+],
+[
+"Ctrl + I",
+"Italic text"
+],
+[
+"Ctrl + U",
+"Underline text"
+],
+[
+"Ctrl + Shift + L",
+"Create bulleted list"
+],
+[
+"Ctrl + T",
+"Apply or remove strikethrough"
+],
+"-- Text Editing --",
+[
+"Ctrl + A",
+"Select all text"
+],
+[
+"Ctrl + X",
+"Cut text"
+],
+[
+"Ctrl + C",
+"Copy text"
+],
+[
+"Ctrl + V",
+"Paste text"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + Shift + Tab",
+"Cycle backward between open notes and the notes list"
+],
+[
+"Ctrl + Home / Ctrl + End",
+"Move to the beginning / end of the note"
+],
+[
+"Ctrl + Backspace",
+"Delete the previous word"
+],
+[
+"Ctrl + Delete",
+"Delete the next word"
+],
+[
+"Alt + F4",
+"Close Sticky Notes"
+],
+[
+"Ctrl + F",
+"Search in any sticky note (when in the notes list)"
+],
+"-- Navigation --",
+[
+"Ctrl + Tab",
+"Cycle forward between open notes and the notes list"
+],
+[
+"Escape",
+"When in the search box, remove the search term and return to the notes list"
+],
+"-- Special Features --",
+"-- Colors and Themes --",
+[
+"Right-click note",
+"Access color options"
+],
+"-- Synchronization --",
+"-- Special Recognition --",
+"Type dates, times, phone numbers, addresses: Sticky Notes will recognize and highlight these for quick actions",
+"Type '@' followed by a name: Creates a mention/reminder",
+"Type website URLs: Automatically creates clickable links",
+"Note: Features may vary based on Windows version and whether you're signed in with a Microsoft account for sync."
+]

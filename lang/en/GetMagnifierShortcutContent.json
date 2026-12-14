@@ -1,0 +1,100 @@
+[
+"WINDOWS MAGNIFIER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Windows Magnifier in Windows 10 (1903+) and Windows 11 (21H2 - 25H2).",
+"Built-in Windows accessibility tool; no separate installation required.",
+"Verified as current 2026 (Microsoft).",
+"-- Starting and Closing --",
+[
+"Windows key + Plus (+)",
+"Turn on Magnifier and zoom in"
+],
+[
+"Windows key + Esc",
+"Turn off Magnifier / Exit"
+],
+"-- Zoom Level Controls --",
+[
+"Windows key + Plus (+)",
+"Zoom in"
+],
+[
+"Windows key + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + Alt + Mouse scroll wheel",
+"Zoom in and out"
+],
+[
+"Ctrl + Alt + Minus (-)",
+"Toggle between current zoom level and 1x"
+],
+"-- Magnifier Views --",
+[
+"Ctrl + Alt + F",
+"Switch to full-screen view"
+],
+[
+"Ctrl + Alt + L",
+"Switch to lens view"
+],
+[
+"Ctrl + Alt + D",
+"Switch to docked view"
+],
+[
+"Ctrl + Alt + M",
+"Cycle through views"
+],
+"-- Navigation (in Full Screen or Lens view) --",
+[
+"Ctrl + Alt + Arrow keys",
+"Pan in the direction of the arrow keys"
+],
+"-- Lens View Specific --",
+[
+"Ctrl + Alt + R",
+"Resize the lens with the mouse"
+],
+[
+"Shift + Alt + Arrow keys",
+"Resize the lens with the keyboard"
+],
+"-- Other --",
+[
+"Ctrl + Alt + I",
+"Invert colors"
+],
+[
+"Windows key + Ctrl + M",
+"Open Magnifier settings"
+],
+[
+"Ctrl + Alt + Spacebar",
+"Temporarily show entire desktop when in full-screen view"
+],
+"-- Reading with Magnifier --",
+"Reading modifier key:     Ctrl + Alt by default; change it in Magnifier settings",
+[
+"Ctrl + Alt + Enter",
+"Start, pause, or resume reading"
+],
+[
+"Ctrl + Alt + Left Mouse Click",
+"Read from mouse pointer"
+],
+[
+"Ctrl + Alt + H",
+"Read previous sentence"
+],
+[
+"Ctrl + Alt + K",
+"Read next sentence"
+],
+[
+"Any key",
+"Stop reading"
+],
+"(Note: If you change the reading modifier key, replace Ctrl + Alt in the reading shortcuts above with your selected modifier.)"
+]

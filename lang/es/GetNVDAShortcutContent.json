@@ -1,0 +1,576 @@
+{
+ "NVDA SCREEN READER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL LECTOR DE PANTALLA NVDA",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: NVDA 2026.3.1 (NV Access, free and open source). Checked against the NVDA 2026.3.1 Commands Quick Reference, November 2026.": "Se aplica a: NVDA 2026.3.1 (NV Access, gratuito y de código abierto). Órdenes comprobadas con la referencia rápida de órdenes de NVDA 2026.3.1, noviembre de 2026. Términos en español tomados de la traducción oficial de NVDA.",
+ "The NVDA key is Insert by default. Caps Lock can also be set as the NVDA key. Keys shown are the desktop layout unless noted.": "La tecla NVDA es Insert de forma predeterminada. También se puede configurar Bloq Mayús como tecla NVDA. Las teclas mostradas corresponden a la distribución de escritorio, salvo que se indique otra cosa.",
+ "-- Basic Commands --": "-- Órdenes básicas --",
+ "NVDA + N\tOpen NVDA menu": [
+  "NVDA + N",
+  "Abrir el menú NVDA"
+ ],
+ "NVDA + Q\tExit NVDA": [
+  "NVDA + Q",
+  "Salir de NVDA"
+ ],
+ "NVDA + 1\tToggle Input Help mode (reports keys as pressed without running them)": [
+  "NVDA + 1",
+  "Activar o desactivar la ayuda de entrada (anuncia las teclas pulsadas sin ejecutarlas)"
+ ],
+ "NVDA + F2\tPass next key through to application": [
+  "NVDA + F2",
+  "Dejar pasar la siguiente tecla a la aplicación"
+ ],
+ "NVDA + S\tCycle speech mode (talk, on-demand, off, beeps)": [
+  "NVDA + S",
+  "Recorrer los modos de voz (hablar, a petición, desactivado, pitidos)"
+ ],
+ "NVDA + Shift + S\tToggle sleep mode for the current application (laptop layout: NVDA + Shift + Z)": [
+  "NVDA + Shift + S",
+  "Activar o desactivar el modo silencioso para la aplicación actual (distribución portátil: NVDA + Mayús + Z)"
+ ],
+ "Ctrl\tStop speech": [
+  "Ctrl",
+  "Detener la voz"
+ ],
+ "Shift\tPause or resume speech": [
+  "Shift",
+  "Pausar o reanudar la voz"
+ ],
+ "NVDA + X\tRepeat last spoken information, press twice to show it in a window (NVDA 2026.2+)": [
+  "NVDA + X",
+  "Repetir la última información verbalizada; púlselo dos veces para mostrarla en una ventana (NVDA 2026.2 y posteriores)"
+ ],
+ "NVDA + Ctrl + X\tCopy last spoken information to the clipboard (NVDA 2026.3+)": [
+  "NVDA + Ctrl + X",
+  "Copiar al portapapeles la última información verbalizada (NVDA 2026.3 y posteriores)"
+ ],
+ "NVDA + F12\tReport current time": [
+  "NVDA + F12",
+  "Anunciar la hora actual"
+ ],
+ "NVDA + F12 (x2)\tReport current date": [
+  "=NVDA + F12 (dos veces)",
+  "Anunciar la fecha actual"
+ ],
+ "NVDA + Shift + B\tReport battery status": [
+  "NVDA + Shift + B",
+  "Anunciar el estado de la batería"
+ ],
+ "NVDA + C\tReport text on clipboard": [
+  "NVDA + C",
+  "Anunciar el texto del portapapeles"
+ ],
+ "NVDA + T\tReport title of active window": [
+  "NVDA + T",
+  "Anunciar el título de la ventana activa"
+ ],
+ "NVDA + B\tRead entire active window": [
+  "NVDA + B",
+  "Leer toda la ventana activa"
+ ],
+ "NVDA + Tab\tReport current focused object": [
+  "NVDA + Tab",
+  "Anunciar el objeto que tiene el foco"
+ ],
+ "NVDA + End\tReport status bar (laptop layout: NVDA + Shift + End)": [
+  "NVDA + End",
+  "Anunciar la barra de estado (distribución portátil: NVDA + Mayús + Fin)"
+ ],
+ "Shift + Numpad 2\tReport shortcut key of the focused object": [
+  "Shift + Numpad 2",
+  "Anunciar la tecla de atajo del objeto que tiene el foco"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "NVDA + Down Arrow\tSay All from current position (laptop layout: NVDA + A)": [
+  "NVDA + Down Arrow",
+  "Verbalizar todo desde la posición actual (distribución portátil: NVDA + A)"
+ ],
+ "NVDA + Up Arrow\tRead current line (laptop layout: NVDA + L)": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual (distribución portátil: NVDA + L)"
+ ],
+ "NVDA + Shift + Up Arrow\tRead selected text (laptop layout: NVDA + Shift + S)": [
+  "NVDA + Shift + Up Arrow",
+  "Leer el texto seleccionado (distribución portátil: NVDA + Mayús + S)"
+ ],
+ "NVDA + F\tReport text formatting at caret": [
+  "NVDA + F",
+  "Anunciar el formato del texto en el cursor"
+ ],
+ "NVDA + K\tReport link destination, press twice to show it in a window": [
+  "NVDA + K",
+  "Anunciar el destino del enlace; púlselo dos veces para mostrarlo en una ventana"
+ ],
+ "NVDA + Numpad Delete\tReport caret location": [
+  "NVDA + Numpad Delete",
+  "Anunciar la posición del cursor"
+ ],
+ "Alt + Down Arrow\tMove to next sentence (where supported)": [
+  "Alt + Down Arrow",
+  "Ir a la oración siguiente (donde se admita)"
+ ],
+ "Alt + Up Arrow\tMove to previous sentence (where supported)": [
+  "Alt + Up Arrow",
+  "Ir a la oración anterior (donde se admita)"
+ ],
+ "NVDA + P\tCycle punctuation/symbol speech level": [
+  "NVDA + P",
+  "Recorrer los niveles de puntuación y símbolos"
+ ],
+ "-- Review Cursor (desktop layout, number pad) --": "-- Cursor de revisión (distribución de escritorio, teclado numérico) --",
+ "Numpad 7 / 8 / 9\tPrevious line / current line / next line": [
+  "Numpad 7 / 8 / 9",
+  "Línea anterior / línea actual / línea siguiente"
+ ],
+ "Numpad 4 / 5 / 6\tPrevious word / current word / next word": [
+  "Numpad 4 / 5 / 6",
+  "Palabra anterior / palabra actual / palabra siguiente"
+ ],
+ "Numpad 1 / 2 / 3\tPrevious character / current character / next character": [
+  "Numpad 1 / 2 / 3",
+  "Carácter anterior / carácter actual / carácter siguiente"
+ ],
+ "Shift + Numpad 7 / Shift + Numpad 9\tTop line / bottom line": [
+  "Shift + Numpad 7 / Shift + Numpad 9",
+  "Primera línea / última línea"
+ ],
+ "Shift + Numpad 1 / Shift + Numpad 3\tStart of line / end of line": [
+  "Shift + Numpad 1 / Shift + Numpad 3",
+  "Principio de la línea / final de la línea"
+ ],
+ "Numpad Plus\tSay All from review cursor": [
+  "Numpad Plus",
+  "Verbalizar todo desde el cursor de revisión"
+ ],
+ "NVDA + Numpad 7 / NVDA + Numpad 1\tNext / previous review mode": [
+  "NVDA + Numpad 7 / NVDA + Numpad 1",
+  "Modo de revisión siguiente / anterior"
+ ],
+ "NVDA + F9\tMark start of text to copy at the review cursor": [
+  "NVDA + F9",
+  "Marcar en el cursor de revisión el inicio del texto que se va a copiar"
+ ],
+ "NVDA + F10\tSelect from marked start to review cursor, press again to copy": [
+  "NVDA + F10",
+  "Seleccionar desde el inicio marcado hasta el cursor de revisión; púlselo otra vez para copiar"
+ ],
+ "NVDA + Shift + F\tReport text formatting at review cursor": [
+  "NVDA + Shift + F",
+  "Anunciar el formato del texto en el cursor de revisión"
+ ],
+ "-- Object Navigation and Mouse (desktop layout) --": "-- Navegación de objetos y ratón (distribución de escritorio) --",
+ "NVDA + Numpad 5\tReport current navigator object": [
+  "NVDA + Numpad 5",
+  "Anunciar el navegador de objetos actual"
+ ],
+ "NVDA + Numpad 8\tMove to containing object": [
+  "NVDA + Numpad 8",
+  "Ir al objeto contenedor"
+ ],
+ "NVDA + Numpad 4 / NVDA + Numpad 6\tMove to previous / next object": [
+  "NVDA + Numpad 4 / NVDA + Numpad 6",
+  "Ir al objeto anterior / siguiente"
+ ],
+ "NVDA + Numpad 2\tMove to first contained object": [
+  "NVDA + Numpad 2",
+  "Ir al primer objeto contenido"
+ ],
+ "NVDA + Numpad Minus\tMove navigator object to the focus": [
+  "NVDA + Numpad Minus",
+  "Llevar el navegador de objetos al foco"
+ ],
+ "NVDA + Numpad Enter\tActivate current navigator object": [
+  "NVDA + Numpad Enter",
+  "Activar el navegador de objetos actual"
+ ],
+ "NVDA + Shift + Numpad Minus\tMove focus to the navigator object": [
+  "NVDA + Shift + Numpad Minus",
+  "Llevar el foco al navegador de objetos"
+ ],
+ "Numpad Divide\tLeft mouse click": [
+  "Numpad Divide",
+  "Clic con el botón izquierdo del ratón"
+ ],
+ "Numpad Multiply\tRight mouse click": [
+  "Numpad Multiply",
+  "Clic con el botón derecho del ratón"
+ ],
+ "NVDA + Numpad Divide\tMove mouse to current navigator object": [
+  "NVDA + Numpad Divide",
+  "Llevar el ratón al navegador de objetos actual"
+ ],
+ "NVDA + Numpad Multiply\tMove navigator object to the item under the mouse": [
+  "NVDA + Numpad Multiply",
+  "Llevar el navegador de objetos al elemento que está bajo el ratón"
+ ],
+ "-- Voice / Speech Settings --": "-- Opciones de voz --",
+ "NVDA + Ctrl + Left Arrow / Right Arrow\tPrevious / next synth setting (rate, pitch, volume, voice)": [
+  "NVDA + Ctrl + Left Arrow / Right Arrow",
+  "Opción anterior / siguiente del sintetizador (velocidad, tono, volumen, voz)"
+ ],
+ "NVDA + Ctrl + Up Arrow\tIncrease current synth setting (rate by default)": [
+  "NVDA + Ctrl + Up Arrow",
+  "Aumentar la opción actual del sintetizador (velocidad, de forma predeterminada)"
+ ],
+ "NVDA + Ctrl + Down Arrow\tDecrease current synth setting (rate by default)": [
+  "NVDA + Ctrl + Down Arrow",
+  "Disminuir la opción actual del sintetizador (velocidad, de forma predeterminada)"
+ ],
+ "NVDA + Ctrl + Page Up / Page Down\tChange current synth setting in larger steps": [
+  "NVDA + Ctrl + Page Up / Page Down",
+  "Cambiar la opción actual del sintetizador en pasos más grandes"
+ ],
+ "NVDA + 2\tToggle speak typed characters": [
+  "NVDA + 2",
+  "Activar o desactivar verbalizar caracteres al escribir"
+ ],
+ "NVDA + 3\tToggle speak typed words": [
+  "NVDA + 3",
+  "Activar o desactivar verbalizar palabras al escribir"
+ ],
+ "NVDA + 4\tToggle speak command keys": [
+  "NVDA + 4",
+  "Activar o desactivar verbalizar teclas de órdenes"
+ ],
+ "NVDA + 5\tToggle reporting of dynamic content changes": [
+  "NVDA + 5",
+  "Activar o desactivar el anuncio de cambios en el contenido dinámico"
+ ],
+ "NVDA + U\tCycle progress bar output": [
+  "NVDA + U",
+  "Recorrer las opciones de salida de las barras de progreso"
+ ],
+ "NVDA + M\tToggle mouse tracking": [
+  "NVDA + M",
+  "Activar o desactivar el seguimiento del ratón"
+ ],
+ "NVDA + Shift + D\tCycle audio ducking mode": [
+  "NVDA + Shift + D",
+  "Recorrer los modos de atenuación de audio"
+ ],
+ "NVDA + Alt + S\tCycle sound split mode (NVDA and other apps in separate ears)": [
+  "NVDA + Alt + S",
+  "Recorrer los modos de separación de sonido (NVDA y las demás aplicaciones en oídos distintos)"
+ ],
+ "-- Browse Mode (Web & Documents) --": "-- Modo exploración (web y documentos) --",
+ "NVDA + Spacebar\tToggle between Browse Mode and Focus Mode": [
+  "NVDA + Spacebar",
+  "Alternar entre el modo exploración y el modo foco"
+ ],
+ "Escape\tReturn to Browse Mode after Focus Mode switched on automatically": [
+  "Escape",
+  "Volver al modo exploración cuando el modo foco se activó automáticamente"
+ ],
+ "NVDA + F5\tRefresh the browse mode document": [
+  "NVDA + F5",
+  "Actualizar el documento en modo exploración"
+ ],
+ "NVDA + Shift + Spacebar\tToggle single letter navigation on or off for this document": [
+  "NVDA + Shift + Spacebar",
+  "Activar o desactivar la navegación con una sola letra en este documento"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-9 / Shift + 1-9\tNext/Previous heading at level 1-9": [
+  "1-9 / Shift + 1-9",
+  "Encabezado siguiente/anterior de nivel 1 a 9"
+ ],
+ "K / Shift + K\tNext/Previous link": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior"
+ ],
+ "U / Shift + U\tNext/Previous unvisited link": [
+  "U / Shift + U",
+  "Enlace no visitado siguiente/anterior"
+ ],
+ "V / Shift + V\tNext/Previous visited link": [
+  "V / Shift + V",
+  "Enlace visitado siguiente/anterior"
+ ],
+ "L / Shift + L\tNext/Previous list": [
+  "L / Shift + L",
+  "Lista siguiente/anterior"
+ ],
+ "I / Shift + I\tNext/Previous list item": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "E / Shift + E\tNext/Previous edit field": [
+  "E / Shift + E",
+  "Campo de edición siguiente/anterior"
+ ],
+ "X / Shift + X\tNext/Previous checkbox": [
+  "X / Shift + X",
+  "Casilla de verificación siguiente/anterior"
+ ],
+ "C / Shift + C\tNext/Previous combo box": [
+  "C / Shift + C",
+  "Cuadro combinado siguiente/anterior"
+ ],
+ "R / Shift + R\tNext/Previous radio button": [
+  "R / Shift + R",
+  "Botón de opción siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "D / Shift + D\tNext/Previous landmark": [
+  "D / Shift + D",
+  "Región siguiente/anterior"
+ ],
+ "N / Shift + N\tNext/Previous non-linked text": [
+  "N / Shift + N",
+  "Texto sin enlaces siguiente/anterior"
+ ],
+ "Q / Shift + Q\tNext/Previous block quote": [
+  "Q / Shift + Q",
+  "Cita siguiente/anterior"
+ ],
+ "S / Shift + S\tNext/Previous separator": [
+  "S / Shift + S",
+  "Separador siguiente/anterior"
+ ],
+ "M / Shift + M\tNext/Previous frame": [
+  "M / Shift + M",
+  "Marco siguiente/anterior"
+ ],
+ "O / Shift + O\tNext/Previous embedded object": [
+  "O / Shift + O",
+  "Objeto integrado siguiente/anterior"
+ ],
+ "A / Shift + A\tNext/Previous annotation (comment, editor revision)": [
+  "A / Shift + A",
+  "Anotación siguiente/anterior (comentario, revisión del editor)"
+ ],
+ "P / Shift + P\tNext/Previous text paragraph": [
+  "P / Shift + P",
+  "Párrafo de texto siguiente/anterior"
+ ],
+ "W / Shift + W\tNext/Previous spelling error": [
+  "W / Shift + W",
+  "Error de ortografía siguiente/anterior"
+ ],
+ "Comma:                  Move past the end of the current container (list, table)": "Coma:                  Ir más allá del final del contenedor actual (lista, tabla)",
+ "Shift + Comma\tMove to the start of the current container": [
+  "Shift + Comma",
+  "Ir al principio del contenedor actual"
+ ],
+ "NVDA + F7\tElements List (links, headings, form fields, buttons, landmarks)": [
+  "NVDA + F7",
+  "Lista de Elementos (enlaces, encabezados, campos de formulario, botones, regiones)"
+ ],
+ "NVDA + Ctrl + F\tNVDA Find": [
+  "NVDA + Ctrl + F",
+  "Buscar de NVDA"
+ ],
+ "NVDA + F3\tFind next": [
+  "NVDA + F3",
+  "Buscar siguiente"
+ ],
+ "NVDA + Shift + F3\tFind previous": [
+  "NVDA + Shift + F3",
+  "Buscar anterior"
+ ],
+ "NVDA + Ctrl + Spacebar\tMove out of an embedded object to the containing document": [
+  "NVDA + Ctrl + Spacebar",
+  "Salir de un objeto integrado al documento que lo contiene"
+ ],
+ "NVDA + Shift + F10\tToggle native selection mode": [
+  "NVDA + Shift + F10",
+  "Activar o desactivar el modo de selección nativa"
+ ],
+ "NVDA + Alt + M\tInteract with math content": [
+  "NVDA + Alt + M",
+  "Interactuar con contenido matemático"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Ctrl + Alt + Arrow Keys\tMove to the next or previous column or row": [
+  "Ctrl + Alt + Arrow Keys",
+  "Ir a la columna o fila siguiente o anterior"
+ ],
+ "Ctrl + Alt + Home / End\tFirst / last column in the current row": [
+  "Ctrl + Alt + Home / End",
+  "Primera / última columna de la fila actual"
+ ],
+ "Ctrl + Alt + Page Up / Page Down\tFirst / last row in the current column": [
+  "Ctrl + Alt + Page Up / Page Down",
+  "Primera / última fila de la columna actual"
+ ],
+ "NVDA + Ctrl + Alt + Left Arrow\tRead entire row": [
+  "NVDA + Ctrl + Alt + Left Arrow",
+  "Leer toda la fila"
+ ],
+ "NVDA + Ctrl + Alt + Up Arrow\tRead entire column": [
+  "NVDA + Ctrl + Alt + Up Arrow",
+  "Leer toda la columna"
+ ],
+ "NVDA + Ctrl + Alt + Right Arrow\tSay All in row from the current cell": [
+  "NVDA + Ctrl + Alt + Right Arrow",
+  "Verbalizar todo en la fila desde la celda actual"
+ ],
+ "NVDA + Ctrl + Alt + Down Arrow\tSay All in column from the current cell": [
+  "NVDA + Ctrl + Alt + Down Arrow",
+  "Verbalizar todo en la columna desde la celda actual"
+ ],
+ "NVDA + Shift + C\tSet column headers in Word and Excel (press twice to clear)": [
+  "NVDA + Shift + C",
+  "Establecer los encabezados de columna en Word y Excel (púlselo dos veces para borrarlos)"
+ ],
+ "NVDA + Shift + R\tSet row headers in Word and Excel (press twice to clear)": [
+  "NVDA + Shift + R",
+  "Establecer los encabezados de fila en Word y Excel (púlselo dos veces para borrarlos)"
+ ],
+ "NVDA + Alt + C\tReport comment in Word or note in Excel at the cursor": [
+  "NVDA + Alt + C",
+  "Anunciar el comentario de Word o la nota de Excel en el cursor"
+ ],
+ "-- Settings and Configuration --": "-- Opciones y configuración --",
+ "NVDA + Ctrl + G\tOpen General settings": [
+  "NVDA + Ctrl + G",
+  "Abrir las opciones generales"
+ ],
+ "NVDA + Ctrl + V\tOpen Speech settings": [
+  "NVDA + Ctrl + V",
+  "Abrir las opciones de voz"
+ ],
+ "NVDA + Ctrl + S\tOpen Select Synthesizer dialog": [
+  "NVDA + Ctrl + S",
+  "Abrir el diálogo Seleccionar Sintetizador"
+ ],
+ "NVDA + Ctrl + A\tOpen Select Braille Display dialog": [
+  "NVDA + Ctrl + A",
+  "Abrir el diálogo para seleccionar la pantalla braille"
+ ],
+ "NVDA + Ctrl + U\tOpen Audio settings": [
+  "NVDA + Ctrl + U",
+  "Abrir las opciones de audio"
+ ],
+ "NVDA + Ctrl + K\tOpen Keyboard settings": [
+  "NVDA + Ctrl + K",
+  "Abrir las opciones de teclado"
+ ],
+ "NVDA + Ctrl + M\tOpen Mouse settings": [
+  "NVDA + Ctrl + M",
+  "Abrir las opciones de ratón"
+ ],
+ "NVDA + Ctrl + O\tOpen Object Presentation settings": [
+  "NVDA + Ctrl + O",
+  "Abrir las opciones de Presentación de Objetos"
+ ],
+ "NVDA + Ctrl + B\tOpen Browse Mode settings": [
+  "NVDA + Ctrl + B",
+  "Abrir las opciones del Modo Exploración"
+ ],
+ "NVDA + Ctrl + D\tOpen Document Formatting settings": [
+  "NVDA + Ctrl + D",
+  "Abrir las opciones de Formateado de Documentos"
+ ],
+ "NVDA + Ctrl + W\tOpen Magnifier settings": [
+  "NVDA + Ctrl + W",
+  "Abrir las opciones del magnificador"
+ ],
+ "NVDA + Ctrl + P\tOpen Configuration Profiles dialog": [
+  "NVDA + Ctrl + P",
+  "Abrir el diálogo Perfiles de Configuración"
+ ],
+ "NVDA + Ctrl + C\tSave current configuration": [
+  "NVDA + Ctrl + C",
+  "Guardar la configuración actual"
+ ],
+ "NVDA + Ctrl + R\tRevert to saved configuration (press three times for factory defaults)": [
+  "NVDA + Ctrl + R",
+  "Volver a la configuración guardada (púlselo tres veces para restaurar los valores de fábrica)"
+ ],
+ "NVDA + N, then Tools > Add-on Store\tOpen the Add-on Store": [
+  "=NVDA + N, luego Herramientas > Tienda de complementos",
+  "Abrir la Tienda de complementos"
+ ],
+ "-- Magnifier, Screen Curtain and OCR --": "-- Magnificador, cortina de pantalla y OCR --",
+ "NVDA + Shift + W\tToggle the built-in Magnifier (NVDA 2026.2+)": [
+  "NVDA + Shift + W",
+  "Activar o desactivar el magnificador integrado (NVDA 2026.2 y posteriores)"
+ ],
+ "NVDA + Shift + Equals\tIncrease magnification (starts the Magnifier if needed)": [
+  "NVDA + Shift + Equals",
+  "Aumentar la magnificación (inicia el magnificador si hace falta). Con el teclado español, el mapa de gestos de NVDA asigna NVDA + guion (-)."
+ ],
+ "NVDA + Shift + Minus\tDecrease magnification": [
+  "NVDA + Shift + Minus",
+  "Disminuir la magnificación"
+ ],
+ "NVDA + Shift + I\tCycle Magnifier color filter (normal, grayscale, inverted)": [
+  "NVDA + Shift + I",
+  "Recorrer los filtros de color del magnificador (normal, escala de grises, invertido)"
+ ],
+ "NVDA + Shift + L\tTemporarily show an overview of the entire screen": [
+  "NVDA + Shift + L",
+  "Mostrar temporalmente una vista general de toda la pantalla"
+ ],
+ "NVDA + Alt + Arrow Keys\tPan the magnified view": [
+  "NVDA + Alt + Arrow Keys",
+  "Desplazar la vista ampliada"
+ ],
+ "NVDA + Shift + Alt + Arrow Keys\tPan the magnified view to a screen edge": [
+  "NVDA + Shift + Alt + Arrow Keys",
+  "Desplazar la vista ampliada hasta un borde de la pantalla"
+ ],
+ "NVDA + Ctrl + Escape\tToggle Screen Curtain": [
+  "NVDA + Ctrl + Escape",
+  "Activar o desactivar la cortina de pantalla"
+ ],
+ "NVDA + R\tRecognize text in current navigator object (Windows OCR)": [
+  "NVDA + R",
+  "Reconocer el texto del navegador de objetos actual (OCR de Windows)"
+ ],
+ "-- Remote Access and Braille --": "-- Acceso remoto y braille --",
+ "NVDA + Alt + R\tStart or disconnect a Remote Access session": [
+  "NVDA + Alt + R",
+  "Iniciar una sesión de Acceso Remoto o desconectarse de ella"
+ ],
+ "NVDA + Alt + Tab\tSwitch between controlling the remote and local computer": [
+  "NVDA + Alt + Tab",
+  "Alternar entre controlar el equipo remoto y el local"
+ ],
+ "NVDA + Ctrl + T\tCycle braille tether (focus, review, automatic)": [
+  "NVDA + Ctrl + T",
+  "Recorrer las opciones de seguimiento del braille (foco, revisión, automático)"
+ ],
+ "NVDA + Alt + T\tCycle braille mode (follow cursors, display speech output)": [
+  "NVDA + Alt + T",
+  "Recorrer los modos de braille (seguir cursores, mostrar la salida de voz)"
+ ],
+ "NVDA + Alt + K\tToggle braille automatic scroll (NVDA 2026.2+)": [
+  "NVDA + Alt + K",
+  "Activar o desactivar el desplazamiento automático en braille (NVDA 2026.2 y posteriores)"
+ ],
+ "NVDA + Alt + L / NVDA + Alt + J\tIncrease / decrease braille automatic scroll rate": [
+  "NVDA + Alt + L / NVDA + Alt + J",
+  "Aumentar / disminuir la velocidad del desplazamiento automático en braille"
+ ],
+ "-- Tools --": "-- Herramientas --",
+ "NVDA + F1\tOpen the log viewer with developer information for the current object": [
+  "NVDA + F1",
+  "Abrir el visualizador del registro con información para desarrolladores sobre el objeto actual"
+ ],
+ "NVDA + Ctrl + F3\tReload plugins": [
+  "NVDA + Ctrl + F3",
+  "Recargar plugins"
+ ],
+ "-- Verified: November 2026 --": "-- Verificado: noviembre de 2026 --",
+ "NVDA 2026.2 added the built-in Magnifier, NVDA + X to repeat the last spoken information, and braille automatic scroll. NVDA 2026.3 added NVDA + Ctrl + X and sentence navigation in more places. Every NVDA command can be changed in the Input Gestures dialog.": "NVDA 2026.2 añadió el magnificador integrado, NVDA + X para repetir la última información verbalizada y el desplazamiento automático en braille. NVDA 2026.3 añadió NVDA + Ctrl + X y la navegación por oraciones en más lugares. Todas las órdenes de NVDA se pueden cambiar en el diálogo Gestos de Entrada."
+}

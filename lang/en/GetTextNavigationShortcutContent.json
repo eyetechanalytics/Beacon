@@ -1,0 +1,147 @@
+[
+"TEXT NAVIGATION SHORTCUTS",
+"-- Basic Cursor Movement (Arrow Keys) --",
+[
+"Up Arrow",
+"Move cursor up one line."
+],
+[
+"Down Arrow",
+"Move cursor down one line."
+],
+[
+"Left Arrow",
+"Move cursor left one character."
+],
+[
+"Right Arrow",
+"Move cursor right one character."
+],
+"-- Word and Paragraph Navigation (Ctrl + Arrow Keys) --",
+[
+"Ctrl + Left Arrow",
+"Move cursor to the beginning of the previous word."
+],
+[
+"Ctrl + Right Arrow",
+"Move cursor to the beginning of the next word."
+],
+[
+"Ctrl + Up Arrow",
+"Move cursor to the beginning of the previous paragraph (behavior may vary by application)."
+],
+[
+"Ctrl + Down Arrow",
+"Move cursor to the beginning of the next paragraph (behavior may vary by application)."
+],
+"-- Navigating to Beginning/End of Line/Document --",
+[
+"Home",
+"Move cursor to the beginning of the current line."
+],
+[
+"End",
+"Move cursor to the end of the current line."
+],
+[
+"Ctrl + Home",
+"Move cursor to the beginning of the document/text field."
+],
+[
+"Ctrl + End",
+"Move cursor to the end of the document/text field."
+],
+"-- Page Navigation --",
+[
+"Page Up",
+"Move cursor up one screen or page."
+],
+[
+"Page Down",
+"Move cursor down one screen or page."
+],
+[
+"Ctrl + Page Up",
+"Move to the top of the previous page (in document views) or previous tab (in some apps)."
+],
+[
+"Ctrl + Page Down",
+"Move to the top of the next page (in document views) or next tab (in some apps)."
+],
+"-- Text Selection (Shift + Navigation Keys) --",
+[
+"Shift + Arrow Key (any)",
+"Extend selection character by character or line by line."
+],
+[
+"Shift + Ctrl + Arrow Key (Left/Right)",
+"Extend selection word by word."
+],
+[
+"Shift + Ctrl + Arrow Key (Up/Down)",
+"Extend selection paragraph by paragraph (behavior varies)."
+],
+[
+"Shift + Home",
+"Extend selection to the beginning of the current line."
+],
+[
+"Shift + End",
+"Extend selection to the end of the current line."
+],
+[
+"Shift + Page Up",
+"Extend selection up one screen."
+],
+[
+"Shift + Page Down",
+"Extend selection down one screen."
+],
+[
+"Ctrl + Shift + Home",
+"Extend selection to the beginning of the document/text field."
+],
+[
+"Ctrl + Shift + End",
+"Extend selection to the end of the document/text field."
+],
+[
+"Ctrl + A",
+"Select all text."
+],
+"-- F6 Key Navigation --",
+[
+"F6",
+"Cycle keyboard focus through different panes or sections of an application window (e.g., in web browsers between address bar, bookmarks, page content; in IDEs between editor, project explorer, console)."
+],
+[
+"Shift + F6",
+"Cycle keyboard focus in the reverse direction through panes/sections."
+],
+[
+"Ctrl + F6",
+"In some MDI (Multiple Document Interface) applications (like older Office versions), switch between open documents within that application."
+],
+"-- Other Control Key Navigation --",
+[
+"Tab",
+"Move to the next control, link, or form field. In text editors, may insert a tab character."
+],
+[
+"Shift + Tab",
+"Move to the previous control, link, or form field."
+],
+[
+"Ctrl + F",
+"Open Find dialog to search for text."
+],
+[
+"Ctrl + G or F5 (in some apps)",
+"Go To a specific line, page, or section."
+],
+[
+"Esc",
+"Often used to close dialogs, cancel an action, or deselect text."
+],
+"Note: The exact behavior of these shortcuts can sometimes vary slightly between different applications and operating system versions."
+]

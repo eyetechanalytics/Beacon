@@ -1,0 +1,196 @@
+[
+"-- Browse / Focus Mode --",
+[
+"NVDA + Space",
+"Toggle between Browse Mode and Focus Mode"
+],
+"Browse Mode: use quick-nav keys to navigate document structure",
+"Focus Mode:  type normally; NVDA reads as you type",
+"-- Document Structure Quick Navigation (Browse Mode) --",
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"A / Shift + A",
+"Next/Previous annotation (tracked change or comment)"
+],
+[
+"E / Shift + E",
+"Next/Previous edit field"
+],
+"-- Reading Commands --",
+[
+"NVDA + Down Arrow",
+"Say All (read from cursor to end of document)"
+],
+[
+"NVDA + Up Arrow",
+"Read current line"
+],
+[
+"NVDA + Shift + Up Arrow",
+"Read selected text"
+],
+[
+"Ctrl + Left Arrow",
+"Move to and read previous word"
+],
+[
+"Ctrl + Right Arrow",
+"Move to and read next word"
+],
+[
+"Numpad 5",
+"Read current word (review cursor)"
+],
+[
+"Numpad 1",
+"Read previous character (review cursor)"
+],
+[
+"Numpad 3",
+"Read next character (review cursor)"
+],
+[
+"Numpad 2",
+"Read current character (desktop layout)"
+],
+[
+"Ctrl + Up Arrow",
+"Move to and read previous paragraph"
+],
+[
+"Ctrl + Down Arrow",
+"Move to and read next paragraph"
+],
+[
+"Alt + Up Arrow",
+"Move to and read previous sentence"
+],
+[
+"Alt + Down Arrow",
+"Move to and read next sentence"
+],
+[
+"Ctrl",
+"Interrupt speech"
+],
+"-- Formatting & Document Information --",
+[
+"NVDA + F",
+"Report font, size, and attributes at caret"
+],
+[
+"NVDA + T",
+"Report window title (includes the document name)"
+],
+[
+"NVDA + D",
+"Report summary of annotation details at the caret"
+],
+[
+"NVDA + Ctrl + D",
+"Open Document Formatting settings (choose which formatting is reported)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find dialog (search within document)"
+],
+[
+"NVDA + F7",
+"Elements List (headings, links, annotations, fields)"
+],
+"-- Table Navigation --",
+[
+"Ctrl + Alt + Arrow",
+"Navigate table cells in any direction"
+],
+[
+"NVDA + Alt + C",
+"Report comment at the caret (press twice to show it in a window)"
+],
+[
+"NVDA + Ctrl + Alt + Left Arrow",
+"Read entire row (Up Arrow reads the entire column)"
+],
+[
+"NVDA + Shift + C",
+"Set column header range for current table"
+],
+[
+"NVDA + Shift + R",
+"Set row header range for current table"
+],
+"NVDA announces row and column headers automatically when defined",
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open spell check; NVDA reads misspelled word and context"
+],
+[
+"Alt + F7",
+"Jump to next spelling or grammar error in document"
+],
+"NVDA reads 'Misspelled' or 'Grammar Error' when cursor is on flagged text",
+[
+"W / Shift + W",
+"Next/Previous spelling error (Browse Mode)"
+],
+"In Spelling dialog: NVDA reads suggestions; use Up/Down arrows to select",
+"-- Track Changes & Comments --",
+[
+"Ctrl + ]",
+"Move to next tracked change"
+],
+[
+"Ctrl + [",
+"Move to previous tracked change"
+],
+"NVDA reads comment text automatically when cursor is near a comment",
+[
+"A / Shift + A",
+"Next/Previous annotation (in Browse Mode)"
+],
+"-- Verbosity & Settings --",
+[
+"NVDA + P",
+"Cycle punctuation announcement level"
+],
+[
+"NVDA + 2",
+"Toggle speak typed characters"
+],
+[
+"NVDA + 3",
+"Toggle speak typed words"
+],
+[
+"NVDA + S",
+"Cycle speech mode (talk, on-demand, off, beeps)"
+]
+]

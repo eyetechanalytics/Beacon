@@ -1,0 +1,97 @@
+{
+ "-- Scan Mode (browse the page) --": "-- Modo de examen (explorar la página) --",
+ "CapsLock + Space\tToggle Scan Mode on/off": [
+  "CapsLock + Space",
+  "Activar o desactivar el modo de examen"
+ ],
+ "H / Shift + H\tNext/Previous heading (Scan Mode)": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior (modo de examen)"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading level 1-6 (Scan Mode)": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6 (modo de examen)"
+ ],
+ "K / Shift + K\tNext/Previous link (Scan Mode)": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior (modo de examen)"
+ ],
+ "T / Shift + T\tNext/Previous table (Scan Mode)": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior (modo de examen)"
+ ],
+ "B / Shift + B\tNext/Previous button (Scan Mode)": [
+  "B / Shift + B",
+  "Botón siguiente/anterior (modo de examen)"
+ ],
+ "F / Shift + F\tNext/Previous form field (Scan Mode)": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior (modo de examen)"
+ ],
+ "L / Shift + L\tNext/Previous list (Scan Mode)": [
+  "L / Shift + L",
+  "Lista siguiente/anterior (modo de examen)"
+ ],
+ "I / Shift + I\tNext/Previous list item (Scan Mode)": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior (modo de examen)"
+ ],
+ "D / Shift + D\tNext/Previous landmark (Scan Mode)": [
+  "D / Shift + D",
+  "Punto de referencia siguiente/anterior (modo de examen)"
+ ],
+ "Enter\tInteract with selected element (exit Scan Mode locally)": [
+  "Enter",
+  "Interactuar con el elemento seleccionado (sale del modo de examen en ese elemento)"
+ ],
+ "Escape\tExit Scan Mode": [
+  "Escape",
+  "Salir del modo de examen"
+ ],
+ "-- Reading --": "-- Lectura --",
+ "CapsLock + Down Arrow\tStart reading the page from the current position": [
+  "CapsLock + Down Arrow",
+  "Empezar a leer la página desde la posición actual"
+ ],
+ "CapsLock + R\tRead from cursor to end of page": [
+  "CapsLock + R",
+  "Leer desde el cursor hasta el final de la página"
+ ],
+ "CapsLock + I\tRead current line": [
+  "CapsLock + I",
+  "Leer la línea actual"
+ ],
+ "CapsLock + T\tRead window title": [
+  "CapsLock + T",
+  "Leer el título de la ventana"
+ ],
+ "CapsLock + F5\tList of landmarks": [
+  "CapsLock + F5",
+  "Lista de puntos de referencia"
+ ],
+ "Ctrl\tStop Narrator": [
+  "Ctrl",
+  "Detener el Narrador"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "CapsLock + N\tMove to main landmark": [
+  "CapsLock + N",
+  "Ir al punto de referencia principal"
+ ],
+ "CapsLock + F6\tList of headings": [
+  "CapsLock + F6",
+  "Lista de encabezados"
+ ],
+ "CapsLock + F7\tList of links": [
+  "CapsLock + F7",
+  "Lista de enlaces"
+ ],
+ "CapsLock + F2\tShow commands available for current item": [
+  "CapsLock + F2",
+  "Mostrar los comandos disponibles para el elemento actual"
+ ],
+ "CapsLock + Ctrl + F\tNarrator Find (CapsLock + F3 continues the search)": [
+  "CapsLock + Ctrl + F",
+  "Buscar del Narrador (Bloq Mayús + F3 continúa la búsqueda)"
+ ]
+}

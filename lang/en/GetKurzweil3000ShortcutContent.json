@@ -1,0 +1,145 @@
+[
+"KURZWEIL 3000 KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Kurzweil 3000 v20 - v25 (desktop) and kurzweil3000.com (web edition).",
+"Designed to support reading, writing, and learning for students with dyslexia",
+"and other reading challenges.",
+"Verified as current 2026 (Kurzweil Education / Cambium Learning).",
+"-- Reading Controls --",
+[
+"F3",
+"Read / Pause reading aloud"
+],
+[
+"F2",
+"Read back (move backward by the selected reading unit)"
+],
+[
+"F4",
+"Read forward (move forward by the selected reading unit)"
+],
+[
+"F6",
+"Shift keyboard focus from one group of controls to another"
+],
+[
+"F12",
+"Read slower (decrease reading speed)"
+],
+[
+"F11",
+"Read faster (increase reading speed)"
+],
+[
+"Ctrl + F5",
+"Open the Zone Editor (image documents)"
+],
+[
+"Ctrl + F6",
+"Read current sentence"
+],
+[
+"Ctrl + Shift + F5",
+"Read current paragraph"
+],
+[
+"Ctrl + Left/Right",
+"Jump back/forward one word while reading"
+],
+"-- Document Navigation --",
+[
+"Ctrl + G",
+"Go to page"
+],
+[
+"Ctrl + F",
+"Find / search within document"
+],
+[
+"Page Up / Page Down",
+"Scroll up/down by one page"
+],
+[
+"Ctrl + Home / End",
+"Go to document beginning/end"
+],
+"-- Writing Support --",
+[
+"Shift + F11",
+"Open Word Prediction"
+],
+[
+"F9",
+"Start a new scan (Shift + F9 cancels)"
+],
+[
+"Ctrl + Shift + P",
+"Open Writing Tools toolbar"
+],
+[
+"Ctrl + D",
+"Show the definition of the selected word"
+],
+[
+"Shift + F8",
+"Open the Spell Check dialog"
+],
+[
+"Ctrl + F11",
+"Start speech to text / dictation"
+],
+[
+"Ctrl + Q",
+"Show synonyms (thesaurus) for the selected word"
+],
+[
+"Ctrl + Shift + B",
+"Open Brainstorm view"
+],
+[
+"Ctrl + Shift + O",
+"Open Draft view (distraction-free writing)"
+],
+"-- Highlighting & Study Tools --",
+[
+"Ctrl + 1 through 4",
+"Apply Highlight color 1-4 to selection"
+],
+[
+"Ctrl + Shift + X",
+"Extract highlighted text to a new document"
+],
+[
+"Ctrl + Shift + N",
+"Insert a sticky note at cursor"
+],
+[
+"Ctrl + F12",
+"Open the Bookmarks dialog"
+],
+"-- File & Window --",
+[
+"Ctrl + O",
+"Open document"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + F4",
+"Close document"
+],
+[
+"Ctrl + N",
+"New text file"
+],
+[
+"F1",
+"Kurzweil 3000 Help"
+]
+]

@@ -1,0 +1,143 @@
+{
+ "-- Cell Reading --": "-- Lectura de celdas --",
+ "NVDA + Numpad 5\tReport current navigator object (the current cell)": [
+  "NVDA + Numpad 5",
+  "Anunciar el navegador de objetos actual (la celda actual)"
+ ],
+ "NVDA + Up Arrow\tRead current line (the current cell)": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual (la celda actual)"
+ ],
+ "NVDA + Tab\tReport the focused cell": [
+  "NVDA + Tab",
+  "Anunciar la celda que tiene el foco"
+ ],
+ "NVDA + F\tReport cell formatting (font, number format, borders)": [
+  "NVDA + F",
+  "Anunciar el formato de la celda (fuente, formato de número, bordes)"
+ ],
+ "NVDA automatically announces cell address and value when navigating": "NVDA anuncia automáticamente la dirección y el valor de la celda al moverse",
+ "with arrow keys; also reads column/row headers when defined.": "con las teclas de flecha; también lee los encabezados de columna y de fila cuando están definidos.",
+ "-- Formula Reading --": "-- Lectura de fórmulas --",
+ "F2\tEnter cell edit mode; NVDA reads formula text": [
+  "F2",
+  "Entrar en el modo de edición de la celda; NVDA lee el texto de la fórmula"
+ ],
+ "NVDA + Up Arrow\tWhile in edit mode: read the formula text (current line)": [
+  "NVDA + Up Arrow",
+  "En el modo de edición: leer el texto de la fórmula (línea actual)"
+ ],
+ "NVDA + F\tReport cell formatting and number format": [
+  "NVDA + F",
+  "Anunciar el formato de la celda y el formato de número"
+ ],
+ "Escape\tExit edit mode; NVDA announces calculated result": [
+  "Escape",
+  "Salir del modo de edición; NVDA anuncia el resultado calculado"
+ ],
+ "-- Row/Column Header Configuration --": "-- Configuración de encabezados de fila y columna --",
+ "NVDA + Shift + C\tSet column headers — NVDA reads selected row as headers": [
+  "NVDA + Shift + C",
+  "Establecer los encabezados de columna: NVDA lee la fila seleccionada como encabezados"
+ ],
+ "NVDA + Shift + R\tSet row headers — NVDA reads selected column as headers": [
+  "NVDA + Shift + R",
+  "Establecer los encabezados de fila: NVDA lee la columna seleccionada como encabezados"
+ ],
+ "Once set, NVDA announces header labels automatically when navigating": "Una vez establecidos, NVDA anuncia automáticamente los encabezados al moverse",
+ "-- Range & Sheet Navigation --": "-- Navegación por rangos y hojas --",
+ "NVDA + F7\tElements List (named ranges, charts, sheets)": [
+  "NVDA + F7",
+  "Lista de Elementos (rangos con nombre, gráficos, hojas)"
+ ],
+ "NVDA + Ctrl + F\tNVDA Find within spreadsheet": [
+  "NVDA + Ctrl + F",
+  "Buscar de NVDA en la hoja de cálculo"
+ ],
+ "Arrow Keys\tMove between cells, NVDA announces headers set with NVDA + Shift + C or R": [
+  "Arrow Keys",
+  "Moverse entre las celdas; NVDA anuncia los encabezados establecidos con NVDA + Mayús + C o R"
+ ],
+ "Ctrl + G / F5\tGo To dialog; NVDA announces destination": [
+  "=F5 (en Excel en español, también Ctrl + I)",
+  "Cuadro Ir a; NVDA anuncia el destino"
+ ],
+ "Ctrl + Page Down\tMove to next worksheet; NVDA announces sheet name": [
+  "Ctrl + Page Down",
+  "Ir a la hoja siguiente; NVDA anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Page Up\tMove to previous worksheet; NVDA announces sheet name": [
+  "Ctrl + Page Up",
+  "Ir a la hoja anterior; NVDA anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Home\tGo to cell A1; NVDA announces position": [
+  "Ctrl + Home",
+  "Ir a la celda A1; NVDA anuncia la posición"
+ ],
+ "Ctrl + End\tGo to last used cell; NVDA announces position": [
+  "Ctrl + End",
+  "Ir a la última celda usada; NVDA anuncia la posición"
+ ],
+ "-- AutoFilter & Dropdowns --": "-- Autofiltro y listas desplegables --",
+ "Alt + Down Arrow\tOpen AutoFilter dropdown or data validation list": [
+  "Alt + Down Arrow",
+  "Abrir la lista desplegable del autofiltro o de la validación de datos"
+ ],
+ "Arrow Keys\tNavigate filter options; NVDA reads each item": [
+  "Arrow Keys",
+  "Moverse por las opciones del filtro; NVDA lee cada elemento"
+ ],
+ "Space\tCheck/uncheck item in AutoFilter list": [
+  "Space",
+  "Marcar o desmarcar un elemento de la lista del autofiltro"
+ ],
+ "Enter\tApply selection; NVDA announces active filter": [
+  "Enter",
+  "Aplicar la selección; NVDA anuncia el filtro activo"
+ ],
+ "Ctrl + Shift + L\tToggle AutoFilter; NVDA announces state": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar el autofiltro; NVDA anuncia el estado"
+ ],
+ "-- Comments & Notes --": "-- Comentarios y notas --",
+ "NVDA announces 'Has comment' when navigating to a cell with a note": "NVDA anuncia que la celda tiene un comentario al llegar a una celda con nota",
+ "Shift + F2\tInsert or edit cell note; NVDA reads content": [
+  "Shift + F2",
+  "Insertar o editar la nota de la celda; NVDA lee el contenido"
+ ],
+ "NVDA + Alt + C\tReport note for the current cell (press twice to show it in a window)": [
+  "NVDA + Alt + C",
+  "Anunciar la nota de la celda actual (púlselo dos veces para mostrarla en una ventana)"
+ ],
+ "-- Charts & Objects --": "-- Gráficos y objetos --",
+ "F6 (when chart selected)\tEnter chart; NVDA announces chart type and title": [
+  "=F6 (con un gráfico seleccionado)",
+  "Entrar en el gráfico; NVDA anuncia el tipo y el título del gráfico"
+ ],
+ "Arrow Keys (in chart)\tNavigate chart elements; NVDA reads series and values": [
+  "=Teclas de flecha (en el gráfico)",
+  "Moverse por los elementos del gráfico; NVDA lee las series y los valores"
+ ],
+ "Escape\tExit chart navigation": [
+  "Escape",
+  "Salir de la navegación por el gráfico"
+ ],
+ "-- Status Bar & Selection --": "-- Barra de estado y selección --",
+ "NVDA + End\tRead status bar (Sum, Average, Count for selection)": [
+  "NVDA + End",
+  "Leer la barra de estado (suma, promedio y recuento de la selección)"
+ ],
+ "NVDA + Shift + Up Arrow\tRead current selection": [
+  "NVDA + Shift + Up Arrow",
+  "Leer la selección actual"
+ ],
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "NVDA + P\tCycle punctuation announcement level": [
+  "NVDA + P",
+  "Recorrer los niveles de puntuación"
+ ],
+ "NVDA + S\tCycle speech mode (talk, on-demand, off, beeps)": [
+  "NVDA + S",
+  "Recorrer los modos de voz (hablar, a petición, desactivado, pitidos)"
+ ]
+}

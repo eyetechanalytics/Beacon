@@ -1,0 +1,217 @@
+{
+ "LIBREOFFICE IMPRESS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE LIBREOFFICE IMPRESS (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: LibreOffice Impress 7.x and 24.x (The Document Foundation, free).": "Se aplica a: LibreOffice Impress 7.x y 24.x (The Document Foundation, gratuito).",
+ "Windows defaults shown.": "Se muestran los valores predeterminados de Windows.",
+ "-- Slide Management --": "-- Gestión de diapositivas --",
+ "Ctrl + N\tNew presentation": [
+  "Ctrl + N",
+  "Presentación nueva"
+ ],
+ "Ctrl + M\tInsert new slide": [
+  "Ctrl + M",
+  "Insertar una diapositiva nueva"
+ ],
+ "Ctrl + D\tDuplicate current slide": [
+  "Ctrl + D",
+  "Duplicar la diapositiva actual"
+ ],
+ "Tab\tSelect first object on slide (or next object)": [
+  "Tab",
+  "Seleccionar el primer objeto de la diapositiva (o el siguiente)"
+ ],
+ "Escape\tDeselect current object / exit text edit": [
+  "Escape",
+  "Anular la selección del objeto actual / salir de la edición de texto"
+ ],
+ "Delete\tDelete selected slide or object": [
+  "Delete",
+  "Eliminar la diapositiva o el objeto seleccionado"
+ ],
+ "Ctrl + Page Down\tMove to next slide": [
+  "Ctrl + Page Down",
+  "Ir a la diapositiva siguiente"
+ ],
+ "Ctrl + Page Up\tMove to previous slide": [
+  "Ctrl + Page Up",
+  "Ir a la diapositiva anterior"
+ ],
+ "Ctrl + Home\tGo to first slide": [
+  "Ctrl + Home",
+  "Ir a la primera diapositiva"
+ ],
+ "Ctrl + End\tGo to last slide": [
+  "Ctrl + End",
+  "Ir a la última diapositiva"
+ ],
+ "-- Text Editing --": "-- Edición de texto --",
+ "F2\tEnter text edit mode on selected object": [
+  "F2",
+  "Entrar en el modo de edición de texto del objeto seleccionado"
+ ],
+ "F3\tEnter group": [
+  "F3",
+  "Entrar en el grupo"
+ ],
+ "Ctrl + F3\tExit group": [
+  "Ctrl + F3",
+  "Salir del grupo"
+ ],
+ "F4\tPosition and Size dialog": [
+  "F4",
+  "Cuadro de diálogo Posición y tamaño"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + L/E/R\tAlign left / center / right": [
+  "Ctrl + L/E/R",
+  "Alinear a la izquierda / centrar / alinear a la derecha"
+ ],
+ "Ctrl + 1-5\tApply Heading/Outline level style": [
+  "Ctrl + 1-5",
+  "Aplicar el estilo de título o de nivel de esquema"
+ ],
+ "F11\tOpen Styles sidebar": [
+  "F11",
+  "Abrir la barra lateral Estilos"
+ ],
+ "-- Slide Show --": "-- Presentación --",
+ "F5\tStart presentation from first slide": [
+  "F5",
+  "Iniciar la presentación desde la primera diapositiva"
+ ],
+ "Shift + F5\tStart presentation from current slide": [
+  "Shift + F5",
+  "Iniciar la presentación desde la diapositiva actual"
+ ],
+ "Space / Right Arrow\tNext slide during presentation": [
+  "Space / Right Arrow",
+  "Diapositiva siguiente durante la presentación"
+ ],
+ "Backspace / Left Arrow\tPrevious slide during presentation": [
+  "Backspace / Left Arrow",
+  "Diapositiva anterior durante la presentación"
+ ],
+ "Escape\tEnd presentation": [
+  "Escape",
+  "Terminar la presentación"
+ ],
+ "B\tBlack screen (pause presentation)": [
+  "B",
+  "Pantalla negra (pausa la presentación)"
+ ],
+ "W\tWhite screen (pause presentation)": [
+  "W",
+  "Pantalla blanca (pausa la presentación)"
+ ],
+ "-- View & Navigation --": "-- Vista y navegación --",
+ "Ctrl + F\tFind text": [
+  "Ctrl + F",
+  "Buscar texto"
+ ],
+ "Ctrl + H\tFind & Replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "F7\tSpellcheck": [
+  "F7",
+  "Revisar la ortografía"
+ ],
+ "Ctrl + Shift + F5\tOpen Navigator": [
+  "Ctrl + Shift + F5",
+  "Abrir el Navegador"
+ ],
+ "Ctrl + Shift + G\tGroup selected objects": [
+  "Ctrl + Shift + G",
+  "Agrupar los objetos seleccionados (en PowerPoint en español Ctrl + G guarda; la tecla para agrupar no se ha comprobado)"
+ ],
+ "Ctrl + 1\tNormal view": [
+  "Ctrl + 1",
+  "Vista Normal"
+ ],
+ "Ctrl + 2\tOutline view": [
+  "Ctrl + 2",
+  "Vista Esquema"
+ ],
+ "Ctrl + 3\tSlide Sorter view": [
+  "Ctrl + 3",
+  "Vista Clasificador de diapositivas"
+ ],
+ "Tab (in Slide panel)\tMove between slides in panel": [
+  "Tab (in Slide panel)",
+  "Moverse entre las diapositivas del panel"
+ ],
+ "-- Menu Mnemonics (Alt Menu Access) --": "-- Letras de los menús (acceso a los menús con Alt) --",
+ "Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name.": "Pulse y suelte Alt (o F10) para activar la barra de menús y después pulse la letra subrayada del nombre del menú. Las letras de abajo son las de la interfaz en inglés y no se han comprobado en español.",
+ "Alt + F\tFile menu (N New, O Open, C Recent Documents, W Close, S Save, A Save As, V Save a Copy, R Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)": [
+  "Alt + F",
+  "Menú Archivo (nuevo, abrir, documentos recientes, cerrar, guardar, guardar como, exportar, exportar a PDF, enviar, propiedades, firmas digitales, plantillas, imprimir, salir)"
+ ],
+ "Alt + E\tEdit menu (U Undo, R Redo, T Repeat, X Cut, C Copy, P Paste, S Paste Special, A Select All, M Mode, F Find, H Find & Replace, D Duplicate, L Links, O Object)": [
+  "Alt + E",
+  "Menú Editar (deshacer, rehacer, repetir, cortar, copiar, pegar, pegado especial, seleccionar todo, buscar, buscar y reemplazar, duplicar, enlaces, objeto)"
+ ],
+ "Alt + V\tView menu (N Normal, O Outline, S Slide Sorter, B Slide Master, M Master Slide, H Handout Master, N Notes, L Navigator, T Toolbars, A Status Bar, R Rulers, G Guides, Z Zoom, F Full Screen, C Color/Grayscale)": [
+  "Alt + V",
+  "Menú Ver (normal, esquema, clasificador de diapositivas, patrón de diapositivas, patrón de folleto, notas, Navegador, barras de herramientas, barra de estado, reglas, guías, escala, pantalla completa, color o escala de grises)"
+ ],
+ "Alt + I\tInsert menu (M New Slide, T Text Box, H Hyperlink, S Special Character, F Formatting Mark, N Slide Number, P Page Break, H Header and Footer, D Date and Time, I Image, M Media, O Object, C Chart, T Table, A Animated Image, E Comment)": [
+  "Alt + I",
+  "Menú Insertar (diapositiva nueva, cuadro de texto, hiperenlace, carácter especial, marca de formato, número de diapositiva, cabecera y pie, fecha y hora, imagen, multimedia, objeto, gráfico, tabla, imagen animada, comentario)"
+ ],
+ "Alt + O\tFormat menu (H Character, P Paragraph, B Bullets and Numbering, S Slide Layout, P Slide Properties, M Master Slide, I Image, C Clear Direct Formatting, N Spacing, L Align, W Wrap, R Anchor, G Group, F Flip, O Rotate, V Arrange)": [
+  "Alt + O",
+  "Menú Formato (carácter, párrafo, viñetas y numeración, disposición de diapositiva, propiedades de diapositiva, patrón de diapositivas, imagen, limpiar formato directo, alinear, agrupar, voltear, girar, organizar)"
+ ],
+ "Alt + Y\tStyles menu (E Edit Style, M Manage Styles - F11)": [
+  "Alt + Y",
+  "Menú Estilos (editar estilo, gestionar estilos con F11)"
+ ],
+ "Alt + L\tSlide menu (N New Slide, D Duplicate Slide, I Insert Slide from File, L Slide Properties, S Summary Slide, V Save Background Image, M Master Slide, H Hide Slide, C Change Slide Layout, R Rename Slide, O Move Slide submenu, A Arrange)": [
+  "Alt + L",
+  "Menú Diapositiva (diapositiva nueva, duplicar, insertar desde archivo, propiedades, diapositiva de resumen, patrón, ocultar, cambiar disposición, cambiar nombre, mover, organizar)"
+ ],
+ "Alt + S\tSlide Show menu (S Start from First Slide - F5, C Start from Current Slide - Shift+F5, E Slide Show Settings, T Rehearse Timings, C Custom Slide Show, R Record)": [
+  "Alt + S",
+  "Menú Presentación (iniciar desde la primera diapositiva con F5, iniciar desde la actual con Mayús+F5, configuración, ensayar tiempos, presentación personalizada, grabar)"
+ ],
+ "Alt + T\tTools menu (S Spelling - F7, A Automatic Spell Checking, L Language, M Macros, B Basic Macros, N Extensions, C Customize, I Image Compression, O Options)": [
+  "Alt + T",
+  "Menú Herramientas (ortografía con F7, revisión ortográfica automática, idioma, macros, extensiones, personalizar, compresión de imágenes, opciones)"
+ ],
+ "Alt + W\tWindow menu (W New Window, C Close Window, list of open documents)": [
+  "Alt + W",
+  "Menú Ventana (ventana nueva, cerrar ventana, lista de documentos abiertos)"
+ ],
+ "Alt + H\tHelp menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, L License Information, C Check for Updates, A About)": [
+  "Alt + H",
+  "Menú Ayuda (ayuda de LibreOffice con F1, ¿qué es esto?, guías de usuario, ayuda en línea, enviar comentarios, reiniciar en modo seguro, licencia, buscar actualizaciones, acerca de)"
+ ],
+ "-- Notebookbar (Optional Tabbed UI / Ribbon-style) --": "-- Barra de pestañas (interfaz opcional de tipo cinta) --",
+ "Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).": "Para activarla: Ver > Interfaz de usuario > (En pestañas, En pestañas compacta, Agrupada compacta, Contextual sencilla o Contextual en grupos).",
+ "The Tabbed mode presents File / Home / Insert / Slide / Layout / References / Review / View tabs in Impress.": "El modo En pestañas muestra en Impress las pestañas Archivo, Inicio, Insertar, Diapositiva, Disposición, Referencias, Revisión y Ver.",
+ "Access keys: the classic Alt menu mnemonics above still work in all UI modes.": "Teclas de acceso: las letras de menú clásicas con Alt siguen funcionando en todos los modos de interfaz.",
+ "Ctrl + Alt + Shift + Home\tToggle main menu bar visibility": [
+  "Ctrl + Alt + Shift + Home",
+  "Mostrar u ocultar la barra de menús principal"
+ ],
+ "F10\tActivate the menu bar (move focus to File menu)": [
+  "F10",
+  "Activar la barra de menús (lleva el foco al menú Archivo)"
+ ],
+ "Esc\tReturn focus to the slide from the menu or toolbar": [
+  "Esc",
+  "Devolver el foco a la diapositiva desde el menú o la barra de herramientas"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --"
+}

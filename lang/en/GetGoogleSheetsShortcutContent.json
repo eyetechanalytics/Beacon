@@ -1,0 +1,275 @@
+[
+"GOOGLE SHEETS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Sheets (web-based, browser version, 2022–present).",
+"Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.",
+"-- Navigation --",
+[
+"Arrow keys",
+"Move to adjacent cell"
+],
+[
+"Tab / Shift + Tab",
+"Move right/left one cell"
+],
+[
+"Enter / Shift + Enter",
+"Move down/up one cell"
+],
+[
+"Home",
+"Move to beginning of row"
+],
+[
+"Ctrl + Home",
+"Move to cell A1"
+],
+[
+"Ctrl + End",
+"Move to last cell with content"
+],
+[
+"Page Down / Page Up",
+"Move one screen down/up"
+],
+[
+"Alt + Page Down / Alt + Page Up",
+"Move one screen right/left"
+],
+[
+"Ctrl + Arrow keys",
+"Move to edge of data region"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and replace"
+],
+[
+"Ctrl + Enter",
+"Fill range"
+],
+"-- Selection --",
+[
+"Shift + Arrow keys",
+"Extend selection"
+],
+[
+"Ctrl + Spacebar",
+"Select entire column"
+],
+[
+"Shift + Spacebar",
+"Select entire row"
+],
+[
+"Ctrl + A or Ctrl + Shift + Spacebar",
+"Select all / current data region"
+],
+"-- Editing and Formatting --",
+[
+"F2 or Enter (on cell)",
+"Edit cell"
+],
+[
+"Ctrl + ;",
+"Insert current date"
+],
+[
+"Ctrl + Shift + ;",
+"Insert current time"
+],
+[
+"Ctrl + Alt + Shift + ;",
+"Insert current date and time"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y or Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Shift + V",
+"Paste values only"
+],
+[
+"Delete / Backspace",
+"Delete cell contents"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Alt + Shift + 5",
+"Strikethrough"
+],
+[
+"Ctrl + \\\\",
+"Clear formatting"
+],
+[
+"Ctrl + K",
+"Insert link"
+],
+[
+"Ctrl + /",
+"Show keyboard shortcuts list"
+],
+"-- Data Operations --",
+[
+"Ctrl + D",
+"Fill down (copy from above cell)"
+],
+[
+"Ctrl + R",
+"Fill right (copy from left cell)"
+],
+[
+"Ctrl + ~",
+"Show all formulas (toggle displaying values and formulas)"
+],
+[
+"Ctrl + Alt + R",
+"Open drop-down menu on filtered cell"
+],
+"(Export / Download: no direct shortcut — use File menu > Download > choose format)",
+"-- Formulas and Functions --",
+"= (equals sign): Start a formula",
+[
+"F4 (editing cell ref)",
+"Toggle absolute/relative references"
+],
+[
+"Ctrl + Shift + Enter",
+"Array formula"
+],
+[
+"Alt + = (equals sign)",
+"Insert SUM function for selected cells"
+],
+[
+"Ctrl + E",
+"Collapse an expanded array formula"
+],
+"-- Sheet and Workbook Management --",
+[
+"Shift + F11",
+"Add / insert a new sheet"
+],
+[
+"Alt + Shift + K",
+"Display sheet list"
+],
+[
+"Alt + Down Arrow",
+"Move to next sheet"
+],
+[
+"Alt + Up Arrow",
+"Move to previous sheet"
+],
+"Note: The Alt + <letter> sequences below are menu-driven. In Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. The suffix letters are the same.",
+[
+"Alt + O, H, R",
+"Rename sheet (via menus)"
+],
+[
+"Alt + Shift + S",
+"Open sheet menu (copy, delete, and other sheet actions)"
+],
+[
+"Alt + I, R, R",
+"Insert row above"
+],
+[
+"Alt + I, R, B",
+"Insert row below"
+],
+[
+"Alt + I, C, C",
+"Insert column left"
+],
+[
+"Alt + I, C, O",
+"Insert column right"
+],
+[
+"Alt + E, D, D",
+"Delete rows"
+],
+[
+"Ctrl + Alt + - (minus)",
+"Open delete menu (with cells selected)"
+],
+[
+"Alt + E, D, E",
+"Delete columns"
+],
+"-- Menu Access Keys (Google Sheets Menu Bar) --",
+"Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)",
+[
+"Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+"File menu (New, Open, Import, Make a copy, Share, Email, Download, Version history, Rename, Move, Add shortcut, Move to trash, Details, Spreadsheet settings, Page setup, Print)"
+],
+[
+"Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+"Edit menu (Undo, Redo, Cut, Copy, Paste, Paste special submenu, Find and replace, Delete values, Delete row, Delete column)"
+],
+[
+"Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+"View menu (Show - gridlines/formulas/protected ranges, Freeze submenu, Group submenu, Hidden sheets, Zoom, Full screen)"
+],
+[
+"Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+"Insert menu (Cells submenu, Rows, Columns, Sheet, Chart, Image, Drawing, Form, Function submenu, Link, Checkbox, Dropdown, Emoji, Smart chip, People chip, Comment, Note)"
+],
+[
+"Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+"Format menu (Theme, Number submenu, Text, Alignment, Wrapping, Rotation, Conditional formatting, Alternating colors, Clear formatting)"
+],
+[
+"Alt + D (Chrome) / Alt + Shift + D (other browsers)",
+"Data menu (Sort sheet, Sort range, Create a filter, Create filter view, Add slicer, Protect sheets and ranges, Named ranges, Randomize range, Column stats, Data validation, Data cleanup submenu, Split text to columns, Named functions, Query)"
+],
+[
+"Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+"Tools menu (Create a form, Script editor/Apps Script, Macros submenu, Notification settings, Accessibility, Autocomplete, Enable suggestion controls, Spelling submenu)"
+],
+[
+"Alt + N (Chrome) / Alt + Shift + N (other browsers)",
+"Extensions menu (Add-ons, Apps Script, AppSheet, Macros)"
+],
+[
+"Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+"Help menu (Help, Function list, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)"
+],
+"-- Verified: 2026 --",
+"Google Sheets adds 'Help me organize' AI, enhanced Smart Fill, timeline view, and improved Connected Sheets. Tables (Alt+O, B) let you structure ranges with header styling and filters."
+]

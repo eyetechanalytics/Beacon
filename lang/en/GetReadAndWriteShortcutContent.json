@@ -1,0 +1,98 @@
+[
+"READ&WRITE BY TEXTHELP SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Read&Write for Windows version 12.x - 13.x (Texthelp).",
+"Also available for Mac, Chrome, Edge, Google Docs, and Microsoft Word.",
+"Shortcuts may vary slightly across versions and license types.",
+"Verified as current 2026.",
+"-- Overview --",
+"Read&Write is a floating literacy toolbar that sits above any",
+"application. Most functions are activated via toolbar buttons,",
+"but core reading and launch shortcuts are listed below.",
+"-- Launching & Toolbar --",
+[
+"Ctrl + Alt + K",
+"Keyboard access to Read&Write (move keyboard focus to the toolbar)"
+],
+"Windows key then type 'Read&Write' to launch the application.",
+"-- Text-to-Speech (Reading) --",
+[
+"Ctrl + Alt + Z",
+"Speak current (read aloud)"
+],
+[
+"Ctrl + Alt + X",
+"Pause speech"
+],
+[
+"Ctrl + Alt + C",
+"Stop speech"
+],
+[
+"Ctrl + Alt + Q",
+"Rewind speech"
+],
+[
+"Ctrl + Alt + W",
+"Fast forward speech"
+],
+"Read&Write highlights each word as it is spoken (dual colour",
+"highlighting: sentence highlight + word highlight).",
+"-- Screenshot Reader --",
+"Draw a box around any text in an image or inaccessible window",
+"and Read&Write will read it aloud using OCR.",
+"-- Word Prediction --",
+[
+"Ctrl + Alt + P",
+"Open Prediction (word prediction)"
+],
+"Suggests completions as you type. Press Tab or number key to",
+"insert the highlighted prediction.",
+"-- Dictionary & Reference --",
+[
+"Ctrl + Alt + D",
+"Look up the selected word in the Dictionary"
+],
+[
+"Ctrl + Alt + F",
+"Look up the selected word in the Picture Dictionary"
+],
+"-- Writing Support --",
+[
+"Ctrl + Alt + B",
+"Open Spelling (Read&Write spell checker)"
+],
+[
+"Ctrl + Alt + V",
+"Check It"
+],
+"Reads each error aloud and suggests corrections with definitions.",
+"-- Talking & Typing (Speech Input) --",
+"Uses Windows Speech Recognition or Dictation engine under the hood.",
+"-- Study Skills --",
+"Collect Highlights, Voice Notes, and Fact Mapper are activated via",
+"toolbar buttons or the Read&Write menu — no default hotkeys.",
+"-- PDF Reader --",
+"When a PDF is open in the Read&Write PDF Reader, the same speech",
+"shortcuts (Ctrl + Alt + Z, X, C) apply for play/pause/stop. The toolbar reacts to the PDF context",
+"automatically.",
+[
+"Ctrl + Alt + A",
+"Open the PDF Reader"
+],
+[
+"Ctrl + Alt + S",
+"Scan Text"
+],
+"-- Using Read&Write with Screen Readers --",
+"Read&Write and JAWS/NVDA can run simultaneously. To avoid speech",
+"conflicts, mute the screen reader's speech while Read&Write is reading,",
+"or configure each product to use a different speech synthesizer.",
+"-- 2024+ AI Features --",
+"Read&Write 13 adds AI-powered summarization, simplification, and",
+"generative writing assistance accessible via the toolbar's 'AI Assistant'",
+"button. Available in Microsoft Edge, Chrome, and Google Docs editions.",
+"-- Verified: 2026 --",
+"Covers Read&Write desktop v12/v13, browser extensions, and AI features",
+"rolled out in 2024-2026."
+]

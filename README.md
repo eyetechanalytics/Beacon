@@ -2,7 +2,8 @@
 
 Beacon is a free, accessibility-first keyboard shortcut reference for Windows, built with AutoHotkey v2. Press one hotkey to open categorized shortcut guides, or another to see the shortcuts for the app or website you are using right now. Guides are written to read well with screen readers.
 
-**Version:** 4.6
+**Version:** 4.7
+**Languages:** English and Spanish
 **Platform:** Windows 10 and 11
 **Website:** https://eyetechanalytics.com/beacon/
 
@@ -12,12 +13,13 @@ Beacon is a free, accessibility-first keyboard shortcut reference for Windows, b
 - **Windows + Shift + K:** show shortcuts for the focused app or website
 - **Backtick + 1 / Backtick + 2:** legacy equivalents of the two hotkeys above
 
-## What is in 4.6
+## What is in 4.7
 
-- Every guide re-checked against vendor documentation; more than 750 corrections.
-- JAWS guides checked against the key maps installed with JAWS 2027.
-- NVDA guide rewritten for NVDA 2026.3.1; Narrator rewritten for the Standard keyboard layout; ZoomText and Fusion rewritten from the current command list.
-- New update window that lists what changed and offers Update Now, Remind Me Later, or Skip This Version.
+- **Spanish.** Menus, windows, messages and every guide are available in Spanish. Beacon can follow the Windows display language or use the language chosen in Settings. The Spanish text has not yet been reviewed by a native speaker.
+- **Downloadable languages.** Settings has a "Get more languages" button, so languages added later do not need a new version of Beacon.
+- **Settings in tabs**, with a "Check for updates now" button.
+- **Safer updates.** An update replaces the copy you are running and keeps your settings and downloaded languages. If it cannot be installed, the version you had starts again.
+- **GPL version 2.** Beacon is now free software under the GNU General Public License, version 2.
 
 ## Coverage
 
@@ -26,7 +28,13 @@ Over 100 guides: JAWS, NVDA, Narrator, ZoomText, Fusion, Windows Magnifier, Voic
 ## Install
 
 - **Program:** download `Beacon.exe` and run it. The executable is code-signed by EyeTech Analytics LLC.
-- **Script:** install [AutoHotkey v2](https://www.autohotkey.com/), download `Beacon.ahk` and `content.ahk` into the same folder, and run `Beacon.ahk`.
+- **Script:** install [AutoHotkey v2](https://www.autohotkey.com/), download `Beacon.zip`, extract it, and run `Beacon.ahk`. The script needs `Beacon.ahk`, `content.ahk`, `i18n.ahk` and `lang_es.ahk` in the same folder.
+
+## Building and translating
+
+- `tools/Compile-Beacon.ps1` compiles `Beacon.ahk` to `Beacon.exe` with Ahk2Exe.
+- Translations live in `lang/<code>/` as JSON keyed by the English text. `python tools/build_lang.py build` turns them into `lang_<code>.ahk` (built in) and a downloadable pack.
+- `python tools/build_nvda_addon.py` generates the NVDA add-on's data from the same source.
 
 ## NVDA add-on
 

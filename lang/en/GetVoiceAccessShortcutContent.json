@@ -1,0 +1,132 @@
+[
+"WINDOWS VOICE ACCESS",
+"Windows Voice Access allows you to control your PC and dictate text using your voice.",
+"Available in Windows 11 22H2+; substantially enhanced in 23H2, 24H2, and 25H2.",
+"Verified as current 2026 (Microsoft).",
+"-- Starting and Stopping Voice Access --",
+"Turn on/off: Search 'Voice Access' in Windows Settings and toggle it on, or use voice command if wake word is enabled.",
+"Keyboard Shortcut to wake up or put Voice Access to sleep: Alt + Shift + B",
+"Keyboard Shortcut to turn the microphone off or on: Alt + Shift + C",
+"-- Basic Voice Commands --",
+[
+"'Voice access wake up' / 'Unmute'",
+"Start listening."
+],
+[
+"'Voice access sleep' / 'Mute'",
+"Stop listening but keep Voice Access active."
+],
+[
+"'Turn off microphone'",
+"Turns the microphone off (different from Mute; turn it back on with the Microphone button or Alt + Shift + C)."
+],
+[
+"'Turn off voice access'",
+"Closes Voice Access."
+],
+[
+"'What can I say?'",
+"Shows a list of available commands."
+],
+[
+"'Open voice access guide'",
+"Opens the interactive guide"
+],
+[
+"'Commands mode' / 'Dictation mode' / 'Default mode'",
+"Switch between commands only, dictation only, or both"
+],
+"-- Mouse and Pointer Control --",
+[
+"'Show grid' / 'Mouse grid'",
+"Displays a numbered grid to click or move the mouse."
+],
+"(Then say number(s) to refine, then 'Click' or 'Double click')",
+[
+"'Show numbers'",
+"Overlays numbers on all clickable items."
+],
+"(Then say 'Click [number]')",
+[
+"'Move mouse [direction] [distance]'",
+"e.g., 'Move mouse right 50'"
+],
+[
+"'Mark' / 'Mark [number]'",
+"Marks an object to drag"
+],
+[
+"'Drag'",
+"Drops the marked object at a location"
+],
+[
+"'Scroll [direction]'",
+"e.g., 'Scroll down'"
+],
+"-- Text Dictation and Editing --",
+"(Dictate text naturally when in a text field)",
+[
+"'Select [text]'",
+"Selects the specified text."
+],
+"'Select previous/next [number] words/characters/lines/paragraphs'.",
+[
+"'Delete that' / 'Scratch that'",
+"Deletes the last dictated phrase."
+],
+"'Delete previous [number] words'.",
+"'Backspace' / 'Press backspace'.",
+"'Press Enter' / 'Newline'.",
+[
+"'Correct [text]'",
+"Opens correction menu for specified text."
+],
+[
+"'Spell that'",
+"Opens spelling mode for the selected text or last dictation."
+],
+"Punctuation: Say 'Period', 'Comma', 'Question mark', 'Exclamation point', 'Open quotes', 'Close quotes', etc.",
+"-- Application and Window Control --",
+[
+"'Open [application name]'",
+"e.g., 'Open Word'"
+],
+"'Switch to [application name / window title]'",
+"'Close window' / 'Minimize window' / 'Maximize window'",
+"'Press Windows key' / 'Press Alt Tab', etc.",
+"-- Tips --",
+"- Requires microphone setup in Windows settings.",
+"- Speak clearly. Performance may vary based on microphone quality and background noise.",
+"- Check Windows Accessibility settings for Voice Access options and language support.",
+"- For the most current list of commands, use the 'What can I say?' command within Voice Access or refer to Microsoft's official documentation.",
+"-- Voice Access Additions (Windows 11 23H2 / 24H2 / 25H2) --",
+[
+"'Open voice shortcuts'",
+"Opens the Voice shortcuts page where you create custom commands"
+],
+[
+"'Open voice access settings'",
+"Direct jump to Voice Access settings"
+],
+[
+"'Spell out'",
+"Spells out text letter by letter"
+],
+"Voice access bar > Settings > Language: Switch the voice access language",
+[
+"'Turn on fluid dictation' / 'Turn off fluid dictation'",
+"Smoother dictation on Copilot+ PCs"
+],
+"-- Keyboard Shortcuts (Voice Access window) --",
+[
+"Alt + Shift + C",
+"Turn the microphone off or on"
+],
+[
+"Alt + Shift + B",
+"Wake up Voice Access or put it to sleep (listening / sleep)"
+],
+"-- Verified: 2026 --",
+"Covers Voice Access in Windows 11 23H2, 24H2, and 25H2, including custom commands,",
+"multilingual voice input, and Copilot+ PC accessibility extensions."
+]

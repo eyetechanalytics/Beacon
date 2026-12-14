@@ -1,0 +1,443 @@
+{
+ "VISUAL STUDIO CODE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE VISUAL STUDIO CODE (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Visual Studio Code 1.70 and later (Microsoft, free and open source).": "Se aplica a: Visual Studio Code 1.70 y posteriores (Microsoft, gratuito y de código abierto).",
+ "Shortcuts shown are Windows/Linux defaults. Mac substitutes Cmd for Ctrl.": "Se muestran los valores predeterminados de Windows y Linux. En Mac se usa Cmd en lugar de Ctrl.",
+ "Note: Windows/Linux defaults. Mac uses Cmd instead of Ctrl.": "Nota: valores predeterminados de Windows y Linux. En Mac se usa Cmd en lugar de Ctrl.",
+ "-- Command Palette & Quick Open --": "-- Paleta de comandos y apertura rápida --",
+ "Ctrl + Shift + P / F1\tCommand Palette (search all commands)": [
+  "Ctrl + Shift + P / F1",
+  "Paleta de comandos (buscar todos los comandos)"
+ ],
+ "Ctrl + Shift + N\tNew window / instance": [
+  "Ctrl + Shift + N",
+  "Ventana o instancia nueva"
+ ],
+ "Ctrl + P\tQuick Open (go to file)": [
+  "Ctrl + P",
+  "Apertura rápida (ir a un archivo)"
+ ],
+ "Ctrl + Shift + O\tGo to symbol in file": [
+  "Ctrl + Shift + O",
+  "Ir a un símbolo del archivo"
+ ],
+ "Ctrl + T\tGo to symbol in workspace": [
+  "Ctrl + T",
+  "Ir a un símbolo del área de trabajo"
+ ],
+ "Ctrl + G\tGo to line number": [
+  "Ctrl + G",
+  "Ir a un número de línea"
+ ],
+ "Ctrl + Shift + M\tShow Problems panel": [
+  "Ctrl + Shift + M",
+  "Mostrar el panel Problemas"
+ ],
+ "Ctrl +\tToggle integrated terminal": [
+  "Ctrl +",
+  "Mostrar u ocultar el terminal integrado"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew file": [
+  "Ctrl + N",
+  "Archivo nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Shift + S\tSave as": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + K  S\tSave all": [
+  "Ctrl + K  S",
+  "Guardar todo"
+ ],
+ "Ctrl + W\tClose editor tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña del editor"
+ ],
+ "Ctrl + K Ctrl + W\tClose all editors": [
+  "Ctrl + K Ctrl + W",
+  "Cerrar todos los editores"
+ ],
+ "Ctrl + Shift + T\tReopen last closed editor": [
+  "Ctrl + Shift + T",
+  "Volver a abrir el último editor cerrado"
+ ],
+ "Ctrl + Tab\tSwitch between open editors": [
+  "Ctrl + Tab",
+  "Cambiar entre los editores abiertos"
+ ],
+ "Ctrl + K  Ctrl + S\tOpen keyboard shortcuts": [
+  "Ctrl + K  Ctrl + S",
+  "Abrir los métodos abreviados de teclado"
+ ],
+ "Ctrl + ,\tOpen user settings": [
+  "Ctrl + ,",
+  "Abrir la configuración de usuario"
+ ],
+ "-- Basic Editing --": "-- Edición básica --",
+ "Ctrl + X\tCut line (no selection needed)": [
+  "Ctrl + X",
+  "Cortar la línea (sin necesidad de selección)"
+ ],
+ "Ctrl + C\tCopy line (no selection needed)": [
+  "Ctrl + C",
+  "Copiar la línea (sin necesidad de selección)"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Alt + Up / Down\tMove line up / down": [
+  "Alt + Up / Down",
+  "Mover la línea hacia arriba / abajo"
+ ],
+ "Shift + Alt + Up / Down\tCopy line up / down": [
+  "Shift + Alt + Up / Down",
+  "Copiar la línea hacia arriba / abajo"
+ ],
+ "Ctrl + Shift + K\tDelete line": [
+  "Ctrl + Shift + K",
+  "Eliminar la línea"
+ ],
+ "Ctrl + Enter\tInsert line below": [
+  "Ctrl + Enter",
+  "Insertar una línea debajo"
+ ],
+ "Ctrl + Shift + Enter\tInsert line above": [
+  "Ctrl + Shift + Enter",
+  "Insertar una línea encima"
+ ],
+ "Ctrl + Shift + \\\tJump to matching bracket": [
+  "Ctrl + Shift + \\",
+  "Ir al paréntesis o llave correspondiente"
+ ],
+ "Ctrl + ] / [\tIndent / outdent line": [
+  "Ctrl + ] / [",
+  "Aumentar / reducir la sangría de la línea"
+ ],
+ "Ctrl + /\tToggle line comment": [
+  "Ctrl + /",
+  "Activar o desactivar el comentario de línea"
+ ],
+ "Ctrl + K Ctrl + C\tAdd line comment": [
+  "Ctrl + K Ctrl + C",
+  "Añadir un comentario de línea"
+ ],
+ "Ctrl + K Ctrl + U\tRemove line comment": [
+  "Ctrl + K Ctrl + U",
+  "Quitar el comentario de línea"
+ ],
+ "Shift + Alt + A\tToggle block comment": [
+  "Shift + Alt + A",
+  "Activar o desactivar el comentario de bloque"
+ ],
+ "Alt + Z\tToggle word wrap": [
+  "Alt + Z",
+  "Activar o desactivar el ajuste de línea"
+ ],
+ "Ctrl + D\tAdd next occurrence of selection to multi-select": [
+  "Ctrl + D",
+  "Añadir la siguiente aparición de la selección a la selección múltiple"
+ ],
+ "Ctrl + Shift + L\tSelect all occurrences of current selection": [
+  "Ctrl + Shift + L",
+  "Seleccionar todas las apariciones de la selección actual"
+ ],
+ "Ctrl + F2\tSelect all occurrences of current word": [
+  "Ctrl + F2",
+  "Seleccionar todas las apariciones de la palabra actual"
+ ],
+ "Alt + Click\tAdd cursor at click position": [
+  "Alt + Click",
+  "Añadir un cursor donde se hace clic"
+ ],
+ "Ctrl + U\tUndo last cursor operation": [
+  "Ctrl + U",
+  "Deshacer la última operación de cursor"
+ ],
+ "Ctrl + Alt + Up / Down\tAdd cursor above / below": [
+  "Ctrl + Alt + Up / Down",
+  "Añadir un cursor encima / debajo"
+ ],
+ "Ctrl + L\tSelect current line": [
+  "Ctrl + L",
+  "Seleccionar la línea actual"
+ ],
+ "Shift + Alt + Right / Left\tExpand / shrink selection": [
+  "Shift + Alt + Right / Left",
+  "Ampliar / reducir la selección"
+ ],
+ "-- Search & Replace --": "-- Buscar y reemplazar --",
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tReplace": [
+  "Ctrl + H",
+  "Reemplazar"
+ ],
+ "Ctrl + Shift + F\tSearch across files": [
+  "Ctrl + Shift + F",
+  "Buscar en todos los archivos"
+ ],
+ "Ctrl + Shift + H\tReplace across files": [
+  "Ctrl + Shift + H",
+  "Reemplazar en todos los archivos"
+ ],
+ "F3 / Shift + F3\tFind next / previous": [
+  "F3 / Shift + F3",
+  "Buscar siguiente / anterior"
+ ],
+ "Alt + Enter\tSelect all find matches": [
+  "Alt + Enter",
+  "Seleccionar todas las coincidencias de la búsqueda"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Home / End\tGo to beginning / end of file": [
+  "Ctrl + Home / End",
+  "Ir al principio / final del archivo"
+ ],
+ "Ctrl + Left / Right\tMove word by word": [
+  "Ctrl + Left / Right",
+  "Moverse palabra por palabra"
+ ],
+ "Alt + Left / Right\tGo back / forward (navigation history)": [
+  "Alt + Left / Right",
+  "Ir atrás / adelante (historial de navegación)"
+ ],
+ "F8 / Shift + F8\tNext / previous error or warning": [
+  "F8 / Shift + F8",
+  "Error o advertencia siguiente / anterior"
+ ],
+ "Ctrl + Shift + Tab\tNavigate editor group history": [
+  "Ctrl + Shift + Tab",
+  "Recorrer el historial del grupo de editores"
+ ],
+ "-- Rich Language Editing --": "-- Edición con ayuda del lenguaje --",
+ "Ctrl + Space\tTrigger IntelliSense / suggestion": [
+  "Ctrl + Space",
+  "Activar IntelliSense / sugerencias"
+ ],
+ "Ctrl + Shift + Space\tTrigger parameter hints": [
+  "Ctrl + Shift + Space",
+  "Activar las sugerencias de parámetros"
+ ],
+ "Shift + Alt + F\tFormat document": [
+  "Shift + Alt + F",
+  "Dar formato al documento"
+ ],
+ "Ctrl + K  Ctrl + F\tFormat selection": [
+  "Ctrl + K  Ctrl + F",
+  "Dar formato a la selección"
+ ],
+ "F12\tGo to definition": [
+  "F12",
+  "Ir a la definición"
+ ],
+ "Alt + F12\tPeek definition": [
+  "Alt + F12",
+  "Ver la definición sin salir"
+ ],
+ "Shift + F12\tShow all references": [
+  "Shift + F12",
+  "Mostrar todas las referencias"
+ ],
+ "F2\tRename symbol": [
+  "F2",
+  "Cambiar el nombre del símbolo"
+ ],
+ "Ctrl + .\tQuick fix / code actions": [
+  "Ctrl + .",
+  "Corrección rápida / acciones de código"
+ ],
+ "-- Editor Layout --": "-- Diseño del editor --",
+ "Ctrl + \\\tSplit editor": [
+  "Ctrl + \\",
+  "Dividir el editor"
+ ],
+ "Ctrl + 1 / 2 / 3\tFocus editor group 1 / 2 / 3": [
+  "Ctrl + 1 / 2 / 3",
+  "Llevar el foco al grupo de editores 1 / 2 / 3"
+ ],
+ "Ctrl + B\tToggle sidebar": [
+  "Ctrl + B",
+  "Mostrar u ocultar la barra lateral"
+ ],
+ "Ctrl + Shift + E\tExplorer sidebar": [
+  "Ctrl + Shift + E",
+  "Barra lateral Explorador"
+ ],
+ "Ctrl + Shift + G\tSource control sidebar": [
+  "Ctrl + Shift + G",
+  "Barra lateral Control de código fuente"
+ ],
+ "Ctrl + Shift + D\tDebug sidebar": [
+  "Ctrl + Shift + D",
+  "Barra lateral Depuración"
+ ],
+ "Ctrl + Shift + X\tExtensions sidebar": [
+  "Ctrl + Shift + X",
+  "Barra lateral Extensiones"
+ ],
+ "Ctrl + K  Z\tZen mode (distraction-free)": [
+  "Ctrl + K  Z",
+  "Modo zen (sin distracciones)"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + = / -\tZoom in / out": [
+  "Ctrl + = / -",
+  "Acercar / alejar"
+ ],
+ "-- Code Folding --": "-- Plegado de código --",
+ "Ctrl + Shift + [\tFold region": [
+  "Ctrl + Shift + [",
+  "Plegar la región"
+ ],
+ "Ctrl + Shift + ]\tUnfold region": [
+  "Ctrl + Shift + ]",
+  "Desplegar la región"
+ ],
+ "Ctrl + K  Ctrl + 0\tFold all": [
+  "Ctrl + K  Ctrl + 0",
+  "Plegar todo"
+ ],
+ "Ctrl + K  Ctrl + J\tUnfold all": [
+  "Ctrl + K  Ctrl + J",
+  "Desplegar todo"
+ ],
+ "-- Debug --": "-- Depuración --",
+ "F5\tStart / continue debugging": [
+  "F5",
+  "Iniciar o continuar la depuración"
+ ],
+ "Shift + F5\tStop debugging": [
+  "Shift + F5",
+  "Detener la depuración"
+ ],
+ "F9\tToggle breakpoint": [
+  "F9",
+  "Poner o quitar un punto de interrupción"
+ ],
+ "F10\tStep over": [
+  "F10",
+  "Paso a paso por procedimientos"
+ ],
+ "F11\tStep into": [
+  "F11",
+  "Paso a paso por instrucciones"
+ ],
+ "Shift + F11\tStep out": [
+  "Shift + F11",
+  "Salir del paso a paso"
+ ],
+ "Ctrl + K  Ctrl + I\tShow hover info": [
+  "Ctrl + K  Ctrl + I",
+  "Mostrar la información flotante"
+ ],
+ "-- Terminal --": "-- Terminal --",
+ "Ctrl +\tToggle terminal panel": [
+  "Ctrl +",
+  "Mostrar u ocultar el panel del terminal"
+ ],
+ "Ctrl + Shift +\tNew terminal instance": [
+  "Ctrl + Shift +",
+  "Instancia nueva del terminal"
+ ],
+ "Ctrl + Shift + 5\tSplit terminal": [
+  "Ctrl + Shift + 5",
+  "Dividir el terminal"
+ ],
+ "Ctrl + PageUp / Down\tSwitch between terminals": [
+  "Ctrl + PageUp / Down",
+  "Cambiar de terminal"
+ ],
+ "-- GitHub Copilot (VS Code 2023+, extension) --": "-- GitHub Copilot (VS Code 2023 y posteriores, extensión) --",
+ "Tab\tAccept Copilot inline suggestion": [
+  "Tab",
+  "Aceptar la sugerencia en línea de Copilot"
+ ],
+ "Esc\tDismiss inline suggestion": [
+  "Esc",
+  "Descartar la sugerencia en línea"
+ ],
+ "Alt + ] / Alt + [\tNext / previous alternative suggestion": [
+  "Alt + ] / Alt + [",
+  "Sugerencia alternativa siguiente / anterior"
+ ],
+ "Ctrl + Enter\tOpen Copilot completions pane (multiple suggestions)": [
+  "Ctrl + Enter",
+  "Abrir el panel de finalizaciones de Copilot (varias sugerencias)"
+ ],
+ "Ctrl + I\tInline Chat (Copilot chat in the editor or terminal)": [
+  "Ctrl + I",
+  "Chat en línea (chat de Copilot en el editor o el terminal)"
+ ],
+ "Ctrl + Alt + I\tOpen Copilot Chat side panel": [
+  "Ctrl + Alt + I",
+  "Abrir el panel lateral de Copilot Chat"
+ ],
+ "Ctrl + Shift + I\tEdit with Copilot (multi-file edit, 2024+)": [
+  "Ctrl + Shift + I",
+  "Editar con Copilot (edición de varios archivos, 2024 y posteriores)"
+ ],
+ "Ctrl + Shift + Alt + L\tOpen Quick Chat": [
+  "Ctrl + Shift + Alt + L",
+  "Abrir el chat rápido"
+ ],
+ "(Copilot suggestions require the extension and an active GitHub Copilot subscription.)": "(Las sugerencias de Copilot requieren la extensión y una suscripción activa a GitHub Copilot.)",
+ "-- Menu Mnemonics (VS Code Menu Bar) --": "-- Letras de los menús (barra de menús de VS Code) --",
+ "Press Alt to show Key Tips on the menu bar.": "Pulse Alt para ver las letras de la barra de menús. Las de abajo son las de la interfaz en inglés y no se han comprobado en español.",
+ "Alt + F\tFile menu": [
+  "Alt + F",
+  "Menú Archivo"
+ ],
+ "Alt + E\tEdit menu": [
+  "Alt + E",
+  "Menú Editar"
+ ],
+ "Alt + S\tSelection menu": [
+  "Alt + S",
+  "Menú Selección"
+ ],
+ "Alt + V\tView menu": [
+  "Alt + V",
+  "Menú Ver"
+ ],
+ "Alt + G\tGo menu": [
+  "Alt + G",
+  "Menú Ir"
+ ],
+ "Alt + R\tRun menu": [
+  "Alt + R",
+  "Menú Ejecutar"
+ ],
+ "Alt + T\tTerminal menu": [
+  "Alt + T",
+  "Menú Terminal"
+ ],
+ "Alt + H\tHelp menu": [
+  "Alt + H",
+  "Menú Ayuda"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "VS Code 1.95+ added Copilot Edits (multi-file edit mode), Copilot Workspace integration, built-in chat participants (@workspace, @vscode, @terminal, #file), Settings Profiles, and Sticky Scroll. The default theme switched to 'Modern'.": "VS Code 1.95 y posteriores añadieron Copilot Edits (edición de varios archivos), la integración con Copilot Workspace, participantes de chat integrados (@workspace, @vscode, @terminal, #file), perfiles de configuración y el desplazamiento fijo. El tema predeterminado pasó a ser Modern."
+}

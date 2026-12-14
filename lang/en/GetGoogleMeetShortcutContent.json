@@ -1,0 +1,81 @@
+[
+"GOOGLE MEET KEYBOARD SHORTCUTS",
+"-- In-Meeting Controls --",
+[
+"Ctrl + D (Cmd + D on Mac)",
+"Toggle mute/unmute microphone"
+],
+[
+"Ctrl + E (Cmd + E on Mac)",
+"Toggle camera on/off"
+],
+[
+"Ctrl + Alt + T (Ctrl + Cmd + T on Mac)",
+"Start presenting"
+],
+[
+"Ctrl + Alt + M (Ctrl + Cmd + M on Mac)",
+"Minimize or expand your video"
+],
+[
+"Shift + M",
+"Open picture-in-picture mode"
+],
+[
+"Ctrl + Alt + K / Ctrl + Alt + J",
+"Increase / decrease number of participant tiles"
+],
+[
+"Ctrl + Alt + I (Ctrl + Cmd + I on Mac)",
+"Announce current information about the room (screen reader)"
+],
+[
+"Ctrl + Alt + S (Ctrl + Cmd + S on Mac)",
+"Announce who is currently speaking (for screen reader users)"
+],
+[
+"Ctrl + Alt + C (Ctrl + Cmd + C on Mac)",
+"Show or hide meeting chat window"
+],
+[
+"Ctrl + Alt + P (Ctrl + Cmd + P on Mac)",
+"Show or hide participants"
+],
+[
+"Ctrl + Alt + A (Cmd + Option + A on Mac)",
+"Open/close activities panel (polls, Q&A, etc.)"
+],
+[
+"? (Shift + /)",
+"Show keyboard shortcuts (this list, when in Meet)"
+],
+"-- Accessibility --",
+"Toggle closed captions (when available): Press 'C'",
+"Change caption language (if multiple available): Access through settings menu",
+"-- Layout and Viewing --",
+"(Layout changes are typically done via the on-screen menu 'More options' > 'Change layout')",
+"-- Presenting --",
+"(Starting/stopping presentation is usually done via on-screen buttons)",
+"-- General --",
+[
+"Esc",
+"Close current dialog or pop-up, or exit full screen presentation view"
+],
+"Note: Some shortcuts might require you to first click into the Meet window/tab to ensure it has focus. Availability of features like captions depends on the meeting host's settings and your Google Workspace edition.",
+"Always check Google's official documentation for the most up-to-date list as shortcuts can change.",
+"-- Additional Google Meet Shortcuts (verified per Google support, 2026) --",
+[
+"Ctrl + Alt + H (Ctrl + Cmd + H on Mac)",
+"Raise or lower your hand"
+],
+[
+"Spacebar (press and hold, when muted)",
+"Push-to-talk temporary unmute (must be enabled in Settings > Audio > 'Push to talk')"
+],
+"-- Not official keyboard shortcuts (do via on-screen UI) --",
+"Recording (host only): Use Activities panel (Ctrl + Alt + A) > Recording — no keyboard shortcut",
+"Live captions: Show or hide with C or Shift + C (see Shift + ? list for your platform), or use the CC button on the bottom bar",
+"Noise cancellation / background effects / blur: Settings gear > Audio or Video tabs, or the effects panel next to the camera preview",
+"Gemini 'Take notes for me' / 'Translated captions': Enabled via the Activities panel or Settings — no keyboard shortcut",
+"Note: Google periodically revises Meet shortcuts. For the authoritative list press ? inside a Meet call, or see support.google.com/meet > Keyboard shortcuts."
+]

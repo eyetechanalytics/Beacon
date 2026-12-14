@@ -1,0 +1,147 @@
+{
+ "TEXT NAVIGATION SHORTCUTS": "ATAJOS PARA NAVEGAR POR EL TEXTO",
+ "-- Basic Cursor Movement (Arrow Keys) --": "-- Movimiento básico del cursor (teclas de flecha) --",
+ "Up Arrow\tMove cursor up one line.": [
+  "Up Arrow",
+  "Subir el cursor una línea."
+ ],
+ "Down Arrow\tMove cursor down one line.": [
+  "Down Arrow",
+  "Bajar el cursor una línea."
+ ],
+ "Left Arrow\tMove cursor left one character.": [
+  "Left Arrow",
+  "Mover el cursor un carácter a la izquierda."
+ ],
+ "Right Arrow\tMove cursor right one character.": [
+  "Right Arrow",
+  "Mover el cursor un carácter a la derecha."
+ ],
+ "-- Word and Paragraph Navigation (Ctrl + Arrow Keys) --": "-- Navegación por palabras y párrafos (Ctrl + teclas de flecha) --",
+ "Ctrl + Left Arrow\tMove cursor to the beginning of the previous word.": [
+  "Ctrl + Left Arrow",
+  "Mover el cursor al principio de la palabra anterior."
+ ],
+ "Ctrl + Right Arrow\tMove cursor to the beginning of the next word.": [
+  "Ctrl + Right Arrow",
+  "Mover el cursor al principio de la palabra siguiente."
+ ],
+ "Ctrl + Up Arrow\tMove cursor to the beginning of the previous paragraph (behavior may vary by application).": [
+  "Ctrl + Up Arrow",
+  "Mover el cursor al principio del párrafo anterior (el comportamiento puede variar según la aplicación)."
+ ],
+ "Ctrl + Down Arrow\tMove cursor to the beginning of the next paragraph (behavior may vary by application).": [
+  "Ctrl + Down Arrow",
+  "Mover el cursor al principio del párrafo siguiente (el comportamiento puede variar según la aplicación)."
+ ],
+ "-- Navigating to Beginning/End of Line/Document --": "-- Ir al principio o al final de la línea o del documento --",
+ "Home\tMove cursor to the beginning of the current line.": [
+  "Home",
+  "Mover el cursor al principio de la línea actual."
+ ],
+ "End\tMove cursor to the end of the current line.": [
+  "End",
+  "Mover el cursor al final de la línea actual."
+ ],
+ "Ctrl + Home\tMove cursor to the beginning of the document/text field.": [
+  "Ctrl + Home",
+  "Mover el cursor al principio del documento o del campo de texto."
+ ],
+ "Ctrl + End\tMove cursor to the end of the document/text field.": [
+  "Ctrl + End",
+  "Mover el cursor al final del documento o del campo de texto."
+ ],
+ "-- Page Navigation --": "-- Navegación por páginas --",
+ "Page Up\tMove cursor up one screen or page.": [
+  "Page Up",
+  "Subir el cursor una pantalla o una página."
+ ],
+ "Page Down\tMove cursor down one screen or page.": [
+  "Page Down",
+  "Bajar el cursor una pantalla o una página."
+ ],
+ "Ctrl + Page Up\tMove to the top of the previous page (in document views) or previous tab (in some apps).": [
+  "Ctrl + Page Up",
+  "Ir al principio de la página anterior (en vistas de documento) o a la pestaña anterior (en algunas aplicaciones)."
+ ],
+ "Ctrl + Page Down\tMove to the top of the next page (in document views) or next tab (in some apps).": [
+  "Ctrl + Page Down",
+  "Ir al principio de la página siguiente (en vistas de documento) o a la pestaña siguiente (en algunas aplicaciones)."
+ ],
+ "-- Text Selection (Shift + Navigation Keys) --": "-- Selección de texto (Mayús + teclas de navegación) --",
+ "Shift + Arrow Key (any)\tExtend selection character by character or line by line.": [
+  "=Mayús + Tecla de flecha (cualquiera)",
+  "Ampliar la selección carácter a carácter o línea a línea."
+ ],
+ "Shift + Ctrl + Arrow Key (Left/Right)\tExtend selection word by word.": [
+  "=Mayús + Ctrl + Flecha izquierda o derecha",
+  "Ampliar la selección palabra a palabra."
+ ],
+ "Shift + Ctrl + Arrow Key (Up/Down)\tExtend selection paragraph by paragraph (behavior varies).": [
+  "=Mayús + Ctrl + Flecha arriba o abajo",
+  "Ampliar la selección párrafo a párrafo (el comportamiento varía)."
+ ],
+ "Shift + Home\tExtend selection to the beginning of the current line.": [
+  "Shift + Home",
+  "Ampliar la selección hasta el principio de la línea actual."
+ ],
+ "Shift + End\tExtend selection to the end of the current line.": [
+  "Shift + End",
+  "Ampliar la selección hasta el final de la línea actual."
+ ],
+ "Shift + Page Up\tExtend selection up one screen.": [
+  "Shift + Page Up",
+  "Ampliar la selección una pantalla hacia arriba."
+ ],
+ "Shift + Page Down\tExtend selection down one screen.": [
+  "Shift + Page Down",
+  "Ampliar la selección una pantalla hacia abajo."
+ ],
+ "Ctrl + Shift + Home\tExtend selection to the beginning of the document/text field.": [
+  "Ctrl + Shift + Home",
+  "Ampliar la selección hasta el principio del documento o del campo de texto."
+ ],
+ "Ctrl + Shift + End\tExtend selection to the end of the document/text field.": [
+  "Ctrl + Shift + End",
+  "Ampliar la selección hasta el final del documento o del campo de texto."
+ ],
+ "Ctrl + A\tSelect all text.": [
+  "Ctrl + A",
+  "Seleccionar todo el texto. En las versiones en español de Word y de otras aplicaciones de Office es Ctrl + E."
+ ],
+ "-- F6 Key Navigation --": "-- Navegación con la tecla F6 --",
+ "F6\tCycle keyboard focus through different panes or sections of an application window (e.g., in web browsers between address bar, bookmarks, page content; in IDEs between editor, project explorer, console).": [
+  "F6",
+  "Pasar el foco del teclado por los distintos paneles o secciones de la ventana de una aplicación (por ejemplo, en los navegadores, entre la barra de direcciones, los favoritos y el contenido de la página; en los entornos de programación, entre el editor, el explorador de proyectos y la consola)."
+ ],
+ "Shift + F6\tCycle keyboard focus in the reverse direction through panes/sections.": [
+  "Shift + F6",
+  "Pasar el foco del teclado por los paneles o secciones en sentido inverso."
+ ],
+ "Ctrl + F6\tIn some MDI (Multiple Document Interface) applications (like older Office versions), switch between open documents within that application.": [
+  "Ctrl + F6",
+  "En algunas aplicaciones de interfaz de múltiples documentos (como las versiones antiguas de Office), cambiar entre los documentos abiertos en esa aplicación."
+ ],
+ "-- Other Control Key Navigation --": "-- Otras teclas de navegación --",
+ "Tab\tMove to the next control, link, or form field. In text editors, may insert a tab character.": [
+  "Tab",
+  "Ir al siguiente control, enlace o campo de formulario. En los editores de texto puede insertar un carácter de tabulación."
+ ],
+ "Shift + Tab\tMove to the previous control, link, or form field.": [
+  "Shift + Tab",
+  "Ir al control, enlace o campo de formulario anterior."
+ ],
+ "Ctrl + F\tOpen Find dialog to search for text.": [
+  "Ctrl + F",
+  "Abrir el cuadro Buscar para buscar texto. En las versiones en español de Office suele ser Ctrl + B."
+ ],
+ "Ctrl + G or F5 (in some apps)\tGo To a specific line, page, or section.": [
+  "=Ctrl + G o F5 (en algunas aplicaciones)",
+  "Ir a una línea, página o sección concreta."
+ ],
+ "Esc\tOften used to close dialogs, cancel an action, or deselect text.": [
+  "Esc",
+  "Se usa a menudo para cerrar cuadros de diálogo, cancelar una acción o anular la selección de texto."
+ ],
+ "Note: The exact behavior of these shortcuts can sometimes vary slightly between different applications and operating system versions.": "Nota: el comportamiento exacto de estos atajos puede variar ligeramente entre aplicaciones y versiones del sistema operativo."
+}

@@ -1,0 +1,226 @@
+[
+"AUDACITY KEYBOARD SHORTCUTS",
+"-- Playback and Recording --",
+[
+"Spacebar",
+"Play/Stop"
+],
+[
+"Shift + Spacebar",
+"Play Once/Stop (plays the looping region once)"
+],
+[
+"P",
+"Pause"
+],
+[
+"B",
+"Play to Selection"
+],
+[
+"R",
+"Record"
+],
+[
+"Shift + R",
+"Record New Track"
+],
+[
+"L",
+"Loop on/off"
+],
+[
+"X",
+"Play/Stop and Set Cursor"
+],
+[
+"C",
+"Play Cut Preview"
+],
+"-- Navigation --",
+[
+"Home",
+"Go to Start of Project"
+],
+[
+"End",
+"Go to End of Project"
+],
+[
+"Left Arrow",
+"Move Cursor Left"
+],
+[
+"Right Arrow",
+"Move Cursor Right"
+],
+[
+"Shift + Left/Right Arrow",
+"Extend Selection Left/Right"
+],
+[
+"Alt + Left/Right Arrow",
+"Move to Previous/Next Label"
+],
+[
+"J",
+"Move Cursor to Track Start"
+],
+[
+"K",
+"Move Cursor to Track End"
+],
+"-- Editing --",
+[
+"Ctrl + A",
+"Select All"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + K",
+"Delete without moving clipboard"
+],
+[
+"Ctrl + T",
+"Trim Audio (outside selection)"
+],
+[
+"Ctrl + Alt + K",
+"Delete and leave gap (nothing to the right is shifted)"
+],
+[
+"Ctrl + D",
+"Duplicate Selection"
+],
+[
+"Ctrl + Alt + I",
+"Split New (Full shortcut set only, not a default)"
+],
+[
+"Ctrl + I",
+"Split Clip"
+],
+[
+"Ctrl + J",
+"Join Clips (Full shortcut set only, not a default)"
+],
+[
+"Ctrl + L",
+"Silence Audio Selection"
+],
+[
+"Ctrl + B",
+"Add Label at Selection"
+],
+[
+"Ctrl + M",
+"Add Label at Playback Position"
+],
+"-- Zooming --",
+[
+"Ctrl + 1",
+"Zoom In"
+],
+[
+"Ctrl + 2",
+"Zoom Normal"
+],
+[
+"Ctrl + 3",
+"Zoom Out"
+],
+[
+"Ctrl + E",
+"Zoom to Selection"
+],
+[
+"Ctrl + F",
+"Fit to Width (zoom out until the whole project fits in the window)"
+],
+[
+"Ctrl + Shift + F",
+"Fit to Height (all tracks fit the window)"
+],
+[
+"Shift + Z",
+"Zoom Toggle (between two preset levels)"
+],
+"-- File Management --",
+[
+"Ctrl + N",
+"New Project"
+],
+[
+"Ctrl + O",
+"Open Project"
+],
+[
+"Ctrl + S",
+"Save Project"
+],
+[
+"Ctrl + Shift + E",
+"Export Audio..."
+],
+[
+"Ctrl + Shift + L",
+"Export Multiple..."
+],
+[
+"Ctrl + Shift + I",
+"Import Audio..."
+],
+[
+"Ctrl + W",
+"Close Window/Project"
+],
+[
+"Ctrl + Q",
+"Exit Audacity"
+],
+[
+"Ctrl + P",
+"Open Preferences"
+],
+"-- Tools --",
+[
+"F1",
+"Selection Tool"
+],
+[
+"F2",
+"Envelope Tool"
+],
+[
+"F3",
+"Draw Tool"
+],
+[
+"F4",
+"Zoom Tool"
+],
+[
+"F6",
+"Multi-Tool Mode"
+],
+"Note: Audacity allows extensive customization of shortcuts via Edit > Preferences > Keyboard."
+]

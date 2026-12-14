@@ -1,0 +1,244 @@
+{
+ "ZOOMTEXT KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE ZOOMTEXT",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: ZoomText and Fusion 2024 through 2027 (Freedom Scientific / Vispero), desktop keyboard layout.": "Se aplica a: ZoomText y Fusion 2024 a 2027 (Freedom Scientific / Vispero), distribución de teclado de escritorio.",
+ "Checked against the ZoomText User Guide and the Freedom Scientific ZoomText and Fusion hotkey pages, November 2026.": "Comprobado con la guía del usuario de ZoomText y las páginas de teclas rápidas de ZoomText y Fusion de Freedom Scientific, noviembre de 2026. Los nombres de las funciones no se han comprobado con la versión en español de ZoomText.",
+ "Hotkeys can be changed in the ZoomText Command Keys dialog.": "Las teclas rápidas se pueden cambiar en el cuadro Teclas de comando de ZoomText.",
+ "-- Program Commands --": "-- Comandos del programa --",
+ "Caps Lock + Ctrl + Enter\tTurn ZoomText on or off without exiting": [
+  "Caps Lock + Ctrl + Enter",
+  "Activar o desactivar ZoomText sin salir"
+ ],
+ "Caps Lock + F4\tExit ZoomText": [
+  "Caps Lock + F4",
+  "Salir de ZoomText"
+ ],
+ "Caps Lock + Ctrl + U\tShow the ZoomText user interface": [
+  "Caps Lock + Ctrl + U",
+  "Mostrar la interfaz de ZoomText"
+ ],
+ "Caps Lock + Right Mouse Click\tOpen the Quick Access Bar": [
+  "Caps Lock + Right Mouse Click",
+  "Abrir la barra de acceso rápido"
+ ],
+ "Caps Lock + Spacebar\tStart layered command mode, then press a command key": [
+  "Caps Lock + Spacebar",
+  "Iniciar el modo de comandos por capas; después, pulse una tecla de comando"
+ ],
+ "Caps Lock + M\tOpen Message Center": [
+  "Caps Lock + M",
+  "Abrir el Centro de mensajes"
+ ],
+ "Caps Lock + Ctrl + S\tSave application settings": [
+  "Caps Lock + Ctrl + S",
+  "Guardar la configuración de la aplicación"
+ ],
+ "Caps Lock + Ctrl + M\tManage application settings": [
+  "Caps Lock + Ctrl + M",
+  "Administrar la configuración de las aplicaciones"
+ ],
+ "-- Magnification Commands --": "-- Comandos de ampliación --",
+ "Caps Lock + Up Arrow\tZoom in": [
+  "Caps Lock + Up Arrow",
+  "Acercar"
+ ],
+ "Caps Lock + Down Arrow\tZoom out": [
+  "Caps Lock + Down Arrow",
+  "Alejar"
+ ],
+ "Caps Lock + Enter\tToggle between the current zoom level and 1x": [
+  "Caps Lock + Enter",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "Caps Lock + Shift + Mouse Wheel\tZoom in and out with the mouse wheel": [
+  "Caps Lock + Shift + Mouse Wheel",
+  "Acercar y alejar con la rueda del ratón"
+ ],
+ "Caps Lock + Z\tChange zoom window type": [
+  "Caps Lock + Z",
+  "Cambiar el tipo de ventana de zoom"
+ ],
+ "Caps Lock + A\tZoom window adjust tool": [
+  "Caps Lock + A",
+  "Herramienta de ajuste de la ventana de zoom"
+ ],
+ "Caps Lock + O\tOverview mode on or off": [
+  "Caps Lock + O",
+  "Activar o desactivar el modo de vista general"
+ ],
+ "Caps Lock + C\tEnhance colors on or off": [
+  "Caps Lock + C",
+  "Activar o desactivar la mejora de colores"
+ ],
+ "Caps Lock + P\tEnhance pointer on or off": [
+  "Caps Lock + P",
+  "Activar o desactivar la mejora del puntero"
+ ],
+ "Caps Lock + R\tEnhance cursor on or off": [
+  "Caps Lock + R",
+  "Activar o desactivar la mejora del cursor"
+ ],
+ "Caps Lock + F\tEnhance focus on or off": [
+  "Caps Lock + F",
+  "Activar o desactivar la mejora del foco"
+ ],
+ "Caps Lock + I\tSmart Invert on or off": [
+  "Caps Lock + I",
+  "Activar o desactivar la inversión inteligente"
+ ],
+ "Caps Lock + X\tChange smoothing mode": [
+  "Caps Lock + X",
+  "Cambiar el modo de suavizado"
+ ],
+ "Caps Lock + B\txFont bold on or off": [
+  "Caps Lock + B",
+  "Activar o desactivar la negrita de xFont"
+ ],
+ "Caps Lock + E\tLive Text View on or off": [
+  "Caps Lock + E",
+  "Activar o desactivar la vista de texto en vivo"
+ ],
+ "-- Scrolling and Views --": "-- Desplazamiento y vistas --",
+ "Caps Lock + Shift + Arrow Keys\tScroll the magnified view": [
+  "Caps Lock + Shift + Arrow Keys",
+  "Desplazar la vista ampliada"
+ ],
+ "Caps Lock + Shift + Enter\tStop scrolling": [
+  "Caps Lock + Shift + Enter",
+  "Detener el desplazamiento"
+ ],
+ "Caps Lock + Ctrl + Arrow Keys\tJump to the edge of the screen in that direction": [
+  "Caps Lock + Ctrl + Arrow Keys",
+  "Ir al borde de la pantalla en esa dirección"
+ ],
+ "Caps Lock + Ctrl + Home\tJump to the center of the screen": [
+  "Caps Lock + Ctrl + Home",
+  "Ir al centro de la pantalla"
+ ],
+ "-- Speech and Reading (ZoomText Magnifier/Reader) --": "-- Voz y lectura (ZoomText Magnifier/Reader) --",
+ "Caps Lock + Alt + Enter\tVoice on or off": [
+  "Caps Lock + Alt + Enter",
+  "Activar o desactivar la voz"
+ ],
+ "Caps Lock + Alt + Up Arrow\tVoice faster": [
+  "Caps Lock + Alt + Up Arrow",
+  "Voz más rápida"
+ ],
+ "Caps Lock + Alt + Down Arrow\tVoice slower": [
+  "Caps Lock + Alt + Down Arrow",
+  "Voz más lenta"
+ ],
+ "Caps Lock + Alt + V\tSelect voice": [
+  "Caps Lock + Alt + V",
+  "Seleccionar la voz"
+ ],
+ "Caps Lock + Alt + K\tCycle keyboard echo mode": [
+  "Caps Lock + Alt + K",
+  "Recorrer los modos de eco del teclado"
+ ],
+ "Caps Lock + Alt + M\tCycle mouse echo mode": [
+  "Caps Lock + Alt + M",
+  "Recorrer los modos de eco del ratón"
+ ],
+ "Caps Lock + Alt + B\tCycle verbosity level": [
+  "Caps Lock + Alt + B",
+  "Recorrer los niveles de verbosidad"
+ ],
+ "Caps Lock + Alt + R\tLaunch AppReader": [
+  "Caps Lock + Alt + R",
+  "Iniciar AppReader"
+ ],
+ "Caps Lock + Alt + Left Mouse Click\tLaunch AppReader and read from the pointer": [
+  "Caps Lock + Alt + Left Mouse Click",
+  "Iniciar AppReader y leer desde el puntero"
+ ],
+ "Caps Lock + Alt + A\tLaunch AppReader in App View": [
+  "Caps Lock + Alt + A",
+  "Iniciar AppReader en la vista de aplicación"
+ ],
+ "Caps Lock + Alt + T\tLaunch AppReader in Text View": [
+  "Caps Lock + Alt + T",
+  "Iniciar AppReader en la vista de texto"
+ ],
+ "Caps Lock + Alt + S\tLaunch the SpeakIt tool": [
+  "Caps Lock + Alt + S",
+  "Iniciar la herramienta SpeakIt"
+ ],
+ "Caps Lock + Alt + Right Arrow\tSay next sentence": [
+  "Caps Lock + Alt + Right Arrow",
+  "Leer la oración siguiente"
+ ],
+ "Caps Lock + Alt + Left Arrow\tSay previous sentence": [
+  "Caps Lock + Alt + Left Arrow",
+  "Leer la oración anterior"
+ ],
+ "Caps Lock + Spacebar, Y, then T or D\tSay the current time or date": [
+  "=Bloq Mayús + Espacio, Y, luego T o D",
+  "Decir la hora o la fecha actuales"
+ ],
+ "Caps Lock + Spacebar, Y, then W or S\tSay the window title or selected text": [
+  "=Bloq Mayús + Espacio, Y, luego W o S",
+  "Decir el título de la ventana o el texto seleccionado"
+ ],
+ "-- Tools --": "-- Herramientas --",
+ "Caps Lock + Ctrl + F\tLaunch Finder": [
+  "Caps Lock + Ctrl + F",
+  "Iniciar el Buscador (Finder)"
+ ],
+ "Caps Lock + Ctrl + C\tLaunch Camera": [
+  "Caps Lock + Ctrl + C",
+  "Iniciar la Cámara"
+ ],
+ "Caps Lock + Ctrl + B\tLaunch Background Reader": [
+  "Caps Lock + Ctrl + B",
+  "Iniciar el Lector en segundo plano"
+ ],
+ "Caps Lock + Ctrl + D\tLaunch Recorder": [
+  "Caps Lock + Ctrl + D",
+  "Iniciar la Grabadora"
+ ],
+ "Caps Lock + Ctrl + O\tRecognize text with OCR": [
+  "Caps Lock + Ctrl + O",
+  "Reconocer texto con OCR"
+ ],
+ "Caps Lock + Alt + C\tCreate a reading zone": [
+  "Caps Lock + Alt + C",
+  "Crear una zona de lectura"
+ ],
+ "Caps Lock + Alt + L\tList reading zones": [
+  "Caps Lock + Alt + L",
+  "Lista de zonas de lectura"
+ ],
+ "Caps Lock + Alt + 1 through 0\tTrigger reading zone 1 through 10": [
+  "=Bloq Mayús + Alt + 1 a 0",
+  "Activar la zona de lectura 1 a 10"
+ ],
+ "-- Fusion (ZoomText with JAWS) --": "-- Fusion (ZoomText con JAWS) --",
+ "In Fusion, JAWS provides the speech, so the ZoomText speech hotkeys above are replaced by JAWS commands. See the JAWS guide.": "En Fusion, la voz la proporciona JAWS, por lo que las teclas rápidas de voz de ZoomText anteriores se sustituyen por los comandos de JAWS. Consulte la guía de JAWS.",
+ "Caps Lock + Ctrl + Enter\tAll magnification and speech on or off without exiting Fusion": [
+  "Caps Lock + Ctrl + Enter",
+  "Activar o desactivar toda la ampliación y la voz sin salir de Fusion"
+ ],
+ "Caps Lock + Alt + Enter\tVoice on or off (also Insert + Space, S)": [
+  "Caps Lock + Alt + Enter",
+  "Activar o desactivar la voz (también Insert + Espacio, S)"
+ ],
+ "Insert + Space, F1\tVispero Companion AI assistant (named FSCompanion before 2027)": [
+  "Insert + Space, F1",
+  "Asistente de IA Vispero Companion (llamado FSCompanion antes de 2027)"
+ ],
+ "Insert + Space, P\tOpen the Picture Smart layer": [
+  "Insert + Space, P",
+  "Abrir la capa de Picture Smart"
+ ],
+ "Insert + Space, O, M\tOCR Mouse Mode": [
+  "Insert + Space, O, M",
+  "Modo de ratón de OCR"
+ ],
+ "Insert + Space, P, M\tPicture Smart Mouse Mode": [
+  "Insert + Space, P, M",
+  "Modo de ratón de Picture Smart"
+ ],
+ "-- Verified: November 2026 --": "-- Verificado: noviembre de 2026 --",
+ "This is a selection of common commands. The ZoomText Command Keys dialog lists every command and lets you reassign them.": "Esta es una selección de los comandos más habituales. El cuadro Teclas de comando de ZoomText muestra todos los comandos y permite reasignarlos."
+}

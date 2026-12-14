@@ -1,0 +1,593 @@
+[
+"MICROSOFT EXCEL ONLINE SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Excel for the Web (Microsoft 365), verified as current 2026.",
+"Tip: Press Ctrl + / at any time for the in-app shortcuts list.",
+"Some keyboard shortcuts that work in desktop Excel are captured by the browser",
+"in the web version. Press Alt + Windows key (or F10) to access ribbon Key Tips.",
+"-- General Navigation --",
+[
+"Arrow Keys",
+"Move between cells"
+],
+[
+"Tab",
+"Move to next cell (right)"
+],
+[
+"Shift + Tab",
+"Move to previous cell (left)"
+],
+[
+"Enter",
+"Move down one cell"
+],
+[
+"Shift + Enter",
+"Move up one cell"
+],
+[
+"Ctrl + Home",
+"Go to cell A1"
+],
+[
+"Ctrl + G",
+"Go to a specific cell"
+],
+[
+"Ctrl + End",
+"Go to last used cell"
+],
+[
+"Ctrl + Arrow Keys",
+"Move to edge of data region"
+],
+[
+"Page Up/Page Down",
+"Move one screen up/down"
+],
+[
+"Ctrl + Alt + Page Up/Down",
+"Switch between worksheets (Ctrl + Page Up/Down in Teams or non-Chrome browsers)"
+],
+[
+"Shift + F11",
+"Add / insert a new worksheet (new sheet)"
+],
+"-- Selection --",
+[
+"Shift + Arrow Keys",
+"Extend selection"
+],
+[
+"Ctrl + A",
+"Select all data or entire worksheet"
+],
+[
+"Ctrl + Spacebar",
+"Select entire column"
+],
+[
+"Shift + Spacebar",
+"Select entire row"
+],
+[
+"Ctrl + Shift + End",
+"Select to last used cell"
+],
+[
+"Ctrl + Shift + Arrow",
+"Select to edge of data"
+],
+"-- Editing --",
+[
+"F2",
+"Edit active cell"
+],
+[
+"Delete",
+"Clear cell contents"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + D",
+"Fill down"
+],
+[
+"Ctrl + R",
+"Fill right"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Alt + Enter",
+"Start a new line in the same cell"
+],
+"-- Formulas --",
+"= (equals):             Start formula",
+[
+"Alt + = (equals)",
+"AutoSum"
+],
+[
+"F4",
+"Toggle absolute/relative references"
+],
+[
+"Ctrl + ` (grave)",
+"Show/hide formulas"
+],
+[
+"Ctrl + Shift + Enter",
+"Enter array formula"
+],
+[
+"F9",
+"Calculate all worksheets"
+],
+"-- Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + 1",
+"Format Cells dialog"
+],
+[
+"Ctrl + Shift + $",
+"Currency format"
+],
+[
+"Ctrl + Shift + %",
+"Percentage format"
+],
+[
+"Ctrl + Shift + #",
+"Date format"
+],
+[
+"Ctrl + Shift + @",
+"Time format"
+],
+[
+"Ctrl + Shift + !",
+"Number format"
+],
+"-- Data Management --",
+[
+"Alt + Down Arrow",
+"Show AutoFilter dropdown"
+],
+[
+"Ctrl + Shift + L",
+"Apply/remove filter"
+],
+[
+"Alt + WinKey, H, I, R",
+"Insert row above the current row"
+],
+[
+"Alt + WinKey, H, I, C",
+"Insert column to the left of the current column"
+],
+[
+"Alt + H, D, R",
+"Delete row"
+],
+[
+"Alt + H, D, C",
+"Delete column"
+],
+"-- File Operations --",
+[
+"Ctrl + N",
+"New workbook"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Alt + F2",
+"Save As"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and Replace"
+],
+[
+"Alt + Q",
+"Jump to Search (Tell Me)"
+],
+[
+"Alt + F1",
+"Insert a chart"
+],
+[
+"Alt + Shift + A",
+"Open the Accessibility Shortcuts Menu"
+],
+"-- Ribbon Key Tips (Excel for the Web) --",
+"Press Alt + Windows key (or F10) to display Key Tips on each tab.",
+"Press Esc to cancel Key Tips.",
+"-- Top-Level Tabs --",
+[
+"Alt + WinKey, F",
+"File"
+],
+[
+"Alt + WinKey, H",
+"Home"
+],
+[
+"Alt + WinKey, N",
+"Insert"
+],
+[
+"Alt + WinKey, G",
+"Draw (when enabled)"
+],
+[
+"Alt + WinKey, P",
+"Page Layout"
+],
+[
+"Alt + WinKey, M",
+"Formulas"
+],
+[
+"Alt + WinKey, A",
+"Data"
+],
+[
+"Alt + WinKey, R",
+"Review"
+],
+[
+"Alt + WinKey, W",
+"View"
+],
+[
+"Alt + WinKey, Y",
+"Help"
+],
+[
+"Alt + WinKey, Q",
+"Search / Tell Me"
+],
+"-- Home Tab (Alt + WinKey, H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"B",
+"Borders"
+],
+[
+"H",
+"Fill Color"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"W",
+"Wrap Text"
+],
+[
+"M",
+"Merge & Center"
+],
+[
+"N",
+"Number Format"
+],
+[
+"P",
+"Percent Style"
+],
+[
+"K",
+"Comma Style"
+],
+[
+"L",
+"Conditional Formatting"
+],
+[
+"T",
+"Format as Table"
+],
+[
+"J",
+"Cell Styles"
+],
+[
+"I",
+"Insert cells menu"
+],
+[
+"D",
+"Delete cells menu"
+],
+[
+"U",
+"AutoSum"
+],
+[
+"FD",
+"Fill down"
+],
+[
+"E",
+"Clear"
+],
+[
+"SO",
+"Sort & Filter"
+],
+[
+"FD2",
+"Find & Select"
+],
+"-- Insert Tab (Alt + WinKey, N, then) --",
+[
+"V",
+"PivotTable"
+],
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"C",
+"Chart"
+],
+[
+"I",
+"Link"
+],
+[
+"NC",
+"Comment"
+],
+[
+"CH",
+"Check Box (new in 2024)"
+],
+"N1..N8:                 Chart type menus (see desktop Excel)",
+"-- Page Layout (Alt + WinKey, P, then) --",
+[
+"M",
+"Margins"
+],
+[
+"O",
+"Orientation"
+],
+[
+"SZ",
+"Size"
+],
+[
+"VG",
+"View Gridlines"
+],
+[
+"PG",
+"Print Gridlines"
+],
+[
+"VH",
+"View Headings"
+],
+"-- Formulas (Alt + WinKey, M, then) --",
+[
+"F",
+"Insert Function"
+],
+[
+"R",
+"Recently Used"
+],
+[
+"I",
+"Financial"
+],
+[
+"E",
+"Logical"
+],
+[
+"T",
+"Text"
+],
+[
+"D",
+"Date & Time"
+],
+[
+"L",
+"Lookup & Reference"
+],
+[
+"G",
+"Math & Trig"
+],
+[
+"Q",
+"More Functions"
+],
+[
+"X",
+"Calculation Options"
+],
+"-- Data (Alt + WinKey, A, then) --",
+[
+"RA",
+"Refresh All"
+],
+[
+"SA",
+"Sort A to Z"
+],
+[
+"SD",
+"Sort Z to A"
+],
+[
+"T",
+"Filter"
+],
+[
+"E",
+"Text to Columns"
+],
+[
+"M",
+"Remove Duplicates"
+],
+[
+"FC",
+"Forecast"
+],
+"-- Review (Alt + WinKey, R, then) --",
+[
+"S",
+"Check Accessibility"
+],
+[
+"NC",
+"New Comment"
+],
+[
+"DC",
+"Delete Comment"
+],
+[
+"SL",
+"Show Comments"
+],
+"-- View (Alt + WinKey, W, then) --",
+[
+"FB",
+"Formula Bar"
+],
+[
+"VG",
+"Gridlines"
+],
+[
+"VH",
+"Headings"
+],
+[
+"F",
+"Freeze Panes"
+],
+[
+"J",
+"Zoom"
+],
+[
+"R",
+"Reading View"
+],
+"Note: Some advanced Excel features may be limited in the online version."
+]

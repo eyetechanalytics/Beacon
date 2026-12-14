@@ -1,0 +1,172 @@
+[
+"DRAGON NATURALLYSPEAKING / DRAGON PROFESSIONAL",
+"-- Version Note --",
+"Applicable to: Dragon Professional v15/v16 (desktop), Dragon Home v15,",
+"Dragon Professional Anywhere (cloud), Dragon Legal Anywhere, and",
+"Dragon Professional v16.x (Nuance / Microsoft, 2024-2026).",
+"Voice commands shown in [brackets]. Keyboard shortcuts shown normally.",
+"Verified as current 2026.",
+"-- Microphone Control --",
+[
+"Plus (+) on numpad",
+"Toggle microphone on/off"
+],
+"Slash (/) on numpad: Put the microphone to sleep or wake it",
+[
+"Minus (-) on numpad",
+"Open the Correction menu"
+],
+"Asterisk (*) on numpad: Open the DragonBar Profile menu",
+[
+"[Microphone off]",
+"Turn microphone off by voice"
+],
+[
+"[Go to sleep]",
+"Put microphone in sleep mode"
+],
+[
+"[Wake up]",
+"Wake microphone from sleep"
+],
+"-- Basic Dictation --",
+[
+"[New line]",
+"Insert a new line (like pressing Enter)"
+],
+[
+"[New paragraph]",
+"Insert a new paragraph"
+],
+[
+"[Cap <word>]",
+"Capitalize the next dictated word"
+],
+[
+"[All caps on/off]",
+"Toggle all-caps mode"
+],
+[
+"[No space on/off]",
+"Toggle automatic spacing"
+],
+[
+"[Scratch that]",
+"Undo the last utterance"
+],
+[
+"[Undo that]",
+"Undo the last action"
+],
+[
+"[Delete that]",
+"Delete the last dictated phrase"
+],
+[
+"[Resume with]",
+"Delete from last phrase to point of resume"
+],
+"-- Correction & Editing --",
+[
+"[Correct that]",
+"Open correction dialog for last phrase"
+],
+[
+"Ctrl + Shift + N",
+"Select the next variable field (Voice field) in an auto-text"
+],
+[
+"[Correct <phrase>]",
+"Open correction dialog for a specific phrase"
+],
+[
+"[Select <phrase>]",
+"Select a specific word or phrase in text"
+],
+[
+"[Select again]",
+"Select the previous occurrence of last selection"
+],
+[
+"[Unselect that]",
+"Deselect without moving cursor"
+],
+[
+"[Delete <phrase>]",
+"Delete a specific phrase in the document"
+],
+[
+"[Bold / Italicize / Underline] that",
+"Format the selected text"
+],
+[
+"Ctrl + Z",
+"Undo (keyboard shortcut, always works)"
+],
+"-- Navigation by Voice --",
+[
+"[Go to top / bottom]",
+"Move cursor to beginning or end of document"
+],
+[
+"[Go to beginning/end of line]",
+"Move to start/end of current line"
+],
+[
+"[Move up/down <N> lines]",
+"Move cursor up or down N lines"
+],
+[
+"[Go to next/previous paragraph]",
+"Jump by paragraph"
+],
+[
+"[Insert before/after <phrase>]",
+"Place cursor before or after a phrase"
+],
+"-- DragonBar & Settings --",
+[
+"Ctrl + Shift + D",
+"Open the Dictation Box (default hot key)"
+],
+[
+"[Open DragonPad]",
+"Open Dragon's built-in notepad"
+],
+[
+"[Show Dragon sidebar]",
+"Show the sidebar panel"
+],
+[
+"[What can I say]",
+"Open Dragon command reference help"
+],
+"-- Dragon Professional v16.x / Anywhere 2024-2026 Additions --",
+[
+"[Transcribe <source>]",
+"Transcribe recorded audio (Dragon Anywhere / Pro v16)"
+],
+[
+"[Open vocabulary editor]",
+"Manage user vocabulary (Pro v16)"
+],
+[
+"[Train word]",
+"Adapt recognition for specific word"
+],
+[
+"[Add new command]",
+"Open MyCommands / Auto-Transcription editor"
+],
+[
+"[Summarize this]",
+"Summarize focused text (Dragon + Copilot, 2025+)"
+],
+[
+"[Format that]",
+"Apply formatting menu by voice"
+],
+"-- Verified: 2026 --",
+"Covers Dragon Professional v15/v16, Dragon Home v15, Dragon Professional Anywhere,",
+"and Dragon Legal Anywhere editions active through 2026."
+]

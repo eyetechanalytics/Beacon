@@ -1,0 +1,243 @@
+{
+ "GITHUB WEBSITE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL SITIO WEB DE GITHUB (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: GitHub.com. Press ? on GitHub to show shortcuts for the current page. Character-key shortcuts can be disabled in GitHub Accessibility settings while modifier-key shortcuts remain available.": "Se aplica a: GitHub.com. Pulse ? en GitHub para ver los atajos de la página actual. Los atajos de una sola tecla se pueden desactivar en la configuración de accesibilidad de GitHub; los que usan teclas modificadoras siguen disponibles.",
+ "-- Site-Wide --": "-- En todo el sitio --",
+ "S or /\tFocus the search bar": [
+  "S or /",
+  "Llevar el foco a la barra de búsqueda"
+ ],
+ "G then N:              Go to notifications": "G luego N:             Ir a las notificaciones",
+ "Alt + Up Arrow\tMove focus from an element to its hovercard": [
+  "Alt + Up Arrow",
+  "Mover el foco de un elemento a su tarjeta flotante"
+ ],
+ "Esc\tClose a hovercard and return focus": [
+  "Esc",
+  "Cerrar una tarjeta flotante y devolver el foco"
+ ],
+ "-- Repositories --": "-- Repositorios --",
+ "G then C:              Go to Code tab": "G luego C:             Ir a la pestaña Code",
+ "G then I:              Go to Issues tab": "G luego I:             Ir a la pestaña Issues",
+ "G then P:              Go to Pull requests tab": "G luego P:             Ir a la pestaña Pull requests",
+ "G then A:              Go to Actions tab": "G luego A:             Ir a la pestaña Actions",
+ "G then W:              Go to Wiki tab": "G luego W:             Ir a la pestaña Wiki",
+ "G then G:              Go to Discussions tab": "G luego G:             Ir a la pestaña Discussions",
+ "G then S:              Go to Security tab": "G luego S:             Ir a la pestaña Security",
+ "-- Source Code Browsing --": "-- Exploración del código fuente --",
+ ". (period):            Open repository or pull request in github.dev editor": ". (punto):             Abrir el repositorio o la pull request en el editor github.dev",
+ ">:                     Open repository or pull request in github.dev in a new tab": ">:                     Abrir el repositorio o la pull request en github.dev en una pestaña nueva",
+ "T\tActivate file finder": [
+  "T",
+  "Activar el buscador de archivos"
+ ],
+ "L\tJump to a line in code": [
+  "L",
+  "Ir a una línea del código"
+ ],
+ "W\tSwitch branch or tag": [
+  "W",
+  "Cambiar de rama o de etiqueta"
+ ],
+ "Y\tExpand URL to canonical permanent link": [
+  "Y",
+  "Convertir la URL en el enlace permanente canónico"
+ ],
+ "I\tShow or hide comments on diffs": [
+  "I",
+  "Mostrar u ocultar los comentarios en las diferencias"
+ ],
+ "A\tShow or hide annotations on diffs": [
+  "A",
+  "Mostrar u ocultar las anotaciones en las diferencias"
+ ],
+ "B\tOpen blame view": [
+  "B",
+  "Abrir la vista blame"
+ ],
+ "Shift + J\tHighlight selected line in code file": [
+  "Shift + J",
+  "Resaltar la línea seleccionada del archivo de código"
+ ],
+ "Shift + Alt + C\tOpen line menu for selected code line": [
+  "Shift + Alt + C",
+  "Abrir el menú de la línea de código seleccionada"
+ ],
+ "Ctrl + Enter\tHighlight selected code symbol and occurrences": [
+  "Ctrl + Enter",
+  "Resaltar el símbolo de código seleccionado y sus apariciones"
+ ],
+ "-- Markdown Editing and Comments --": "-- Edición en Markdown y comentarios --",
+ "Ctrl + B\tBold Markdown": [
+  "Ctrl + B",
+  "Negrita en Markdown"
+ ],
+ "Ctrl + I\tItalic Markdown": [
+  "Ctrl + I",
+  "Cursiva en Markdown"
+ ],
+ "Ctrl + E\tInline code Markdown": [
+  "Ctrl + E",
+  "Código en línea en Markdown"
+ ],
+ "Ctrl + K\tCreate Markdown link": [
+  "Ctrl + K",
+  "Crear un enlace en Markdown"
+ ],
+ "Ctrl + Shift + V\tPaste HTML link as plain text": [
+  "Ctrl + Shift + V",
+  "Pegar un enlace HTML como texto sin formato"
+ ],
+ "Ctrl + Shift + 7\tOrdered list": [
+  "Ctrl + Shift + 7",
+  "Lista numerada"
+ ],
+ "Ctrl + Shift + 8\tUnordered list": [
+  "Ctrl + Shift + 8",
+  "Lista con viñetas"
+ ],
+ "Ctrl + Shift + .\tQuote": [
+  "Ctrl + Shift + .",
+  "Cita"
+ ],
+ "Ctrl + Shift + P\tToggle Write / Preview tabs": [
+  "Ctrl + Shift + P",
+  "Alternar entre las pestañas Write y Preview"
+ ],
+ "Ctrl + Enter\tSubmit comment": [
+  "Ctrl + Enter",
+  "Enviar el comentario"
+ ],
+ "Ctrl + G\tInsert a suggestion in a comment": [
+  "Ctrl + G",
+  "Insertar una sugerencia en un comentario"
+ ],
+ "Ctrl + . then Ctrl + number\tOpen saved replies and autofill a reply": [
+  "Ctrl + . then Ctrl + number",
+  "Abrir las respuestas guardadas y rellenar una respuesta"
+ ],
+ "R\tQuote selected text in reply": [
+  "R",
+  "Citar en la respuesta el texto seleccionado"
+ ],
+ "-- Issues and Pull Requests --": "-- Issues y pull requests --",
+ "C\tCreate an issue from issue or pull request list": [
+  "C",
+  "Crear una issue desde la lista de issues o pull requests"
+ ],
+ "Ctrl + /\tFocus issue or pull request search bar": [
+  "Ctrl + /",
+  "Llevar el foco a la barra de búsqueda de issues o pull requests"
+ ],
+ "U\tFilter by author": [
+  "U",
+  "Filtrar por autor"
+ ],
+ "L\tFilter by or edit labels / apply label": [
+  "L",
+  "Filtrar por etiquetas o editarlas / aplicar una etiqueta"
+ ],
+ "M\tFilter by or edit milestones / set milestone": [
+  "M",
+  "Filtrar por hitos o editarlos / establecer un hito"
+ ],
+ "A\tFilter by or edit assignee / set assignee": [
+  "A",
+  "Filtrar por persona asignada o editarla / asignar"
+ ],
+ "O or Enter\tOpen issue": [
+  "O or Enter",
+  "Abrir la issue"
+ ],
+ "Q\tRequest a reviewer": [
+  "Q",
+  "Solicitar un revisor"
+ ],
+ "X\tLink an issue or pull request": [
+  "X",
+  "Vincular una issue o pull request"
+ ],
+ "Alt + Shift + C\tCreate a new sub-issue": [
+  "Alt + Shift + C",
+  "Crear una subissue nueva"
+ ],
+ "Alt + Shift + A\tAdd an existing issue as a sub-issue": [
+  "Alt + Shift + A",
+  "Añadir una issue existente como subissue"
+ ],
+ "Alt + Shift + P\tEdit parent issue": [
+  "Alt + Shift + P",
+  "Editar la issue principal"
+ ],
+ "-- Pull Request Files Changed --": "-- Archivos modificados de una pull request --",
+ "C\tOpen commits dropdown": [
+  "C",
+  "Abrir la lista desplegable de commits"
+ ],
+ "T\tFocus Filter changed files field": [
+  "T",
+  "Llevar el foco al campo de filtro de archivos modificados"
+ ],
+ "Ctrl + Shift + Enter\tSubmit a review comment": [
+  "Ctrl + Shift + Enter",
+  "Enviar un comentario de revisión"
+ ],
+ "-- Projects, Actions, and Notifications --": "-- Proyectos, Actions y notificaciones --",
+ "Ctrl + F\tFocus project filter field": [
+  "Ctrl + F",
+  "Llevar el foco al campo de filtro del proyecto"
+ ],
+ "Arrow Keys\tMove focus in a project": [
+  "Arrow Keys",
+  "Mover el foco dentro de un proyecto"
+ ],
+ "Ctrl + Shift + \\\tOpen row actions menu in a project": [
+  "Ctrl + Shift + \\",
+  "Abrir el menú de acciones de la fila en un proyecto"
+ ],
+ "Enter\tToggle edit mode / start or complete moving selected project card": [
+  "Enter",
+  "Activar o desactivar el modo de edición / empezar o terminar de mover la tarjeta seleccionada"
+ ],
+ "Esc\tCancel edit or card move": [
+  "Esc",
+  "Cancelar la edición o el movimiento de la tarjeta"
+ ],
+ "Shift + Space\tSelect project item": [
+  "Shift + Space",
+  "Seleccionar un elemento del proyecto"
+ ],
+ "Space\tOpen selected project item": [
+  "Space",
+  "Abrir el elemento de proyecto seleccionado"
+ ],
+ "E\tArchive selected project items / mark notification done": [
+  "E",
+  "Archivar los elementos de proyecto seleccionados / marcar la notificación como hecha"
+ ],
+ "Ctrl + Space\tGet suggestions in workflow editor": [
+  "Ctrl + Space",
+  "Obtener sugerencias en el editor de flujos de trabajo"
+ ],
+ "G then F:              Go to workflow file": "G luego F:             Ir al archivo del flujo de trabajo",
+ "T or Shift + T\tToggle timestamps in Actions logs": [
+  "T or Shift + T",
+  "Mostrar u ocultar las marcas de tiempo en los registros de Actions"
+ ],
+ "F or Shift + F\tToggle full-screen Actions logs": [
+  "F or Shift + F",
+  "Activar o desactivar la pantalla completa en los registros de Actions"
+ ],
+ "Shift + U\tMark notification unread": [
+  "Shift + U",
+  "Marcar la notificación como no leída"
+ ],
+ "Shift + I\tMark notification read": [
+  "Shift + I",
+  "Marcar la notificación como leída"
+ ],
+ "Shift + M\tUnsubscribe from notification": [
+  "Shift + M",
+  "Cancelar la suscripción a la notificación"
+ ]
+}

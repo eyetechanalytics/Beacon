@@ -1,0 +1,98 @@
+[
+"KEYBOARD MODIFIER KEYS",
+"-- Standard Modifier Keys --",
+[
+"Ctrl",
+"Control key - used for common commands"
+],
+[
+"Alt",
+"Alternate key - activates menu commands"
+],
+[
+"Shift",
+"Used to type uppercase or alternate characters"
+],
+[
+"Windows",
+"Opens Start menu or activates Windows commands"
+],
+"Apps/Menu:  Activates context menu (same as right-click)",
+"-- Special Keys --",
+[
+"Esc",
+"Escape - cancels operations or closes dialogs"
+],
+[
+"Tab",
+"Tabulation - moves between fields or indents text"
+],
+[
+"Caps Lock",
+"Toggles all letters to uppercase when typing"
+],
+[
+"Num Lock",
+"Toggles number pad between numbers and navigation"
+],
+"Scroll Lock:  Rarely used legacy function, changes arrow key behavior in some programs",
+[
+"Insert",
+"Toggles between insert and overwrite mode"
+],
+[
+"Delete",
+"Removes character after cursor or selected content"
+],
+[
+"Backspace",
+"Removes character before cursor"
+],
+[
+"Enter",
+"Confirms action or creates new line"
+],
+"-- Function Keys --",
+[
+"F1",
+"Help"
+],
+[
+"F2",
+"Rename selected item (in Windows)"
+],
+[
+"F3",
+"Search"
+],
+[
+"F4",
+"Repeat last action (in some applications)"
+],
+[
+"F5",
+"Refresh or Run"
+],
+[
+"F6",
+"Move to address bar (in browsers)"
+],
+[
+"F10",
+"Activate menu bar"
+],
+[
+"F11",
+"Full screen mode (in browsers)"
+],
+[
+"F12",
+"Developer tools (in browsers) or Save As (in MS Office)"
+],
+"-- Key Combinations in AutoHotkey --",
+"^  Represents the Ctrl key",
+"!  Represents the Alt key",
+"+  Represents the Shift key",
+"#  Represents the Windows key",
+"&  Used to combine two keys for a custom hotkey"
+]

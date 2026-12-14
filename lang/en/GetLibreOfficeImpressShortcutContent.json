@@ -1,0 +1,217 @@
+[
+"LIBREOFFICE IMPRESS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: LibreOffice Impress 7.x and 24.x (The Document Foundation, free).",
+"Windows defaults shown.",
+"-- Slide Management --",
+[
+"Ctrl + N",
+"New presentation"
+],
+[
+"Ctrl + M",
+"Insert new slide"
+],
+[
+"Ctrl + D",
+"Duplicate current slide"
+],
+[
+"Tab",
+"Select first object on slide (or next object)"
+],
+[
+"Escape",
+"Deselect current object / exit text edit"
+],
+[
+"Delete",
+"Delete selected slide or object"
+],
+[
+"Ctrl + Page Down",
+"Move to next slide"
+],
+[
+"Ctrl + Page Up",
+"Move to previous slide"
+],
+[
+"Ctrl + Home",
+"Go to first slide"
+],
+[
+"Ctrl + End",
+"Go to last slide"
+],
+"-- Text Editing --",
+[
+"F2",
+"Enter text edit mode on selected object"
+],
+[
+"F3",
+"Enter group"
+],
+[
+"Ctrl + F3",
+"Exit group"
+],
+[
+"F4",
+"Position and Size dialog"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + L/E/R",
+"Align left / center / right"
+],
+[
+"Ctrl + 1-5",
+"Apply Heading/Outline level style"
+],
+[
+"F11",
+"Open Styles sidebar"
+],
+"-- Slide Show --",
+[
+"F5",
+"Start presentation from first slide"
+],
+[
+"Shift + F5",
+"Start presentation from current slide"
+],
+[
+"Space / Right Arrow",
+"Next slide during presentation"
+],
+[
+"Backspace / Left Arrow",
+"Previous slide during presentation"
+],
+[
+"Escape",
+"End presentation"
+],
+[
+"B",
+"Black screen (pause presentation)"
+],
+[
+"W",
+"White screen (pause presentation)"
+],
+"-- View & Navigation --",
+[
+"Ctrl + F",
+"Find text"
+],
+[
+"Ctrl + H",
+"Find & Replace"
+],
+[
+"F7",
+"Spellcheck"
+],
+[
+"Ctrl + Shift + F5",
+"Open Navigator"
+],
+[
+"Ctrl + Shift + G",
+"Group selected objects"
+],
+[
+"Ctrl + 1",
+"Normal view"
+],
+[
+"Ctrl + 2",
+"Outline view"
+],
+[
+"Ctrl + 3",
+"Slide Sorter view"
+],
+[
+"Tab (in Slide panel)",
+"Move between slides in panel"
+],
+"-- Menu Mnemonics (Alt Menu Access) --",
+"Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name.",
+[
+"Alt + F",
+"File menu (N New, O Open, C Recent Documents, W Close, S Save, A Save As, V Save a Copy, R Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, R Redo, T Repeat, X Cut, C Copy, P Paste, S Paste Special, A Select All, M Mode, F Find, H Find & Replace, D Duplicate, L Links, O Object)"
+],
+[
+"Alt + V",
+"View menu (N Normal, O Outline, S Slide Sorter, B Slide Master, M Master Slide, H Handout Master, N Notes, L Navigator, T Toolbars, A Status Bar, R Rulers, G Guides, Z Zoom, F Full Screen, C Color/Grayscale)"
+],
+[
+"Alt + I",
+"Insert menu (M New Slide, T Text Box, H Hyperlink, S Special Character, F Formatting Mark, N Slide Number, P Page Break, H Header and Footer, D Date and Time, I Image, M Media, O Object, C Chart, T Table, A Animated Image, E Comment)"
+],
+[
+"Alt + O",
+"Format menu (H Character, P Paragraph, B Bullets and Numbering, S Slide Layout, P Slide Properties, M Master Slide, I Image, C Clear Direct Formatting, N Spacing, L Align, W Wrap, R Anchor, G Group, F Flip, O Rotate, V Arrange)"
+],
+[
+"Alt + Y",
+"Styles menu (E Edit Style, M Manage Styles - F11)"
+],
+[
+"Alt + L",
+"Slide menu (N New Slide, D Duplicate Slide, I Insert Slide from File, L Slide Properties, S Summary Slide, V Save Background Image, M Master Slide, H Hide Slide, C Change Slide Layout, R Rename Slide, O Move Slide submenu, A Arrange)"
+],
+[
+"Alt + S",
+"Slide Show menu (S Start from First Slide - F5, C Start from Current Slide - Shift+F5, E Slide Show Settings, T Rehearse Timings, C Custom Slide Show, R Record)"
+],
+[
+"Alt + T",
+"Tools menu (S Spelling - F7, A Automatic Spell Checking, L Language, M Macros, B Basic Macros, N Extensions, C Customize, I Image Compression, O Options)"
+],
+[
+"Alt + W",
+"Window menu (W New Window, C Close Window, list of open documents)"
+],
+[
+"Alt + H",
+"Help menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, L License Information, C Check for Updates, A About)"
+],
+"-- Notebookbar (Optional Tabbed UI / Ribbon-style) --",
+"Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).",
+"The Tabbed mode presents File / Home / Insert / Slide / Layout / References / Review / View tabs in Impress.",
+"Access keys: the classic Alt menu mnemonics above still work in all UI modes.",
+[
+"Ctrl + Alt + Shift + Home",
+"Toggle main menu bar visibility"
+],
+[
+"F10",
+"Activate the menu bar (move focus to File menu)"
+],
+[
+"Esc",
+"Return focus to the slide from the menu or toolbar"
+],
+"-- Verified: 2026 --"
+]

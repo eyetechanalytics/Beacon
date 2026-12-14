@@ -1,0 +1,145 @@
+{
+ "KURZWEIL 3000 KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE KURZWEIL 3000 (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Kurzweil 3000 v20 - v25 (desktop) and kurzweil3000.com (web edition).": "Se aplica a: Kurzweil 3000 v20 a v25 (escritorio) y kurzweil3000.com (edición web).",
+ "Designed to support reading, writing, and learning for students with dyslexia": "Diseñado para apoyar la lectura, la escritura y el aprendizaje de estudiantes con dislexia",
+ "and other reading challenges.": "y otras dificultades de lectura.",
+ "Verified as current 2026 (Kurzweil Education / Cambium Learning).": "Comprobado como vigente en 2026 (Kurzweil Education / Cambium Learning).",
+ "-- Reading Controls --": "-- Controles de lectura --",
+ "F3\tRead / Pause reading aloud": [
+  "F3",
+  "Leer en voz alta / pausar"
+ ],
+ "F2\tRead back (move backward by the selected reading unit)": [
+  "F2",
+  "Leer hacia atrás (retrocede una unidad de lectura)"
+ ],
+ "F4\tRead forward (move forward by the selected reading unit)": [
+  "F4",
+  "Leer hacia delante (avanza una unidad de lectura)"
+ ],
+ "F6\tShift keyboard focus from one group of controls to another": [
+  "F6",
+  "Pasar el foco del teclado de un grupo de controles a otro"
+ ],
+ "F12\tRead slower (decrease reading speed)": [
+  "F12",
+  "Leer más despacio"
+ ],
+ "F11\tRead faster (increase reading speed)": [
+  "F11",
+  "Leer más deprisa"
+ ],
+ "Ctrl + F5\tOpen the Zone Editor (image documents)": [
+  "Ctrl + F5",
+  "Abrir el Editor de zonas (documentos de imagen)"
+ ],
+ "Ctrl + F6\tRead current sentence": [
+  "Ctrl + F6",
+  "Leer la oración actual"
+ ],
+ "Ctrl + Shift + F5\tRead current paragraph": [
+  "Ctrl + Shift + F5",
+  "Leer el párrafo actual"
+ ],
+ "Ctrl + Left/Right\tJump back/forward one word while reading": [
+  "Ctrl + Left/Right",
+  "Saltar una palabra hacia atrás / delante durante la lectura"
+ ],
+ "-- Document Navigation --": "-- Navegación por el documento --",
+ "Ctrl + G\tGo to page": [
+  "Ctrl + G",
+  "Ir a una página"
+ ],
+ "Ctrl + F\tFind / search within document": [
+  "Ctrl + F",
+  "Buscar en el documento"
+ ],
+ "Page Up / Page Down\tScroll up/down by one page": [
+  "Page Up / Page Down",
+  "Desplazarse una página hacia arriba / abajo"
+ ],
+ "Ctrl + Home / End\tGo to document beginning/end": [
+  "Ctrl + Home / End",
+  "Ir al principio / final del documento"
+ ],
+ "-- Writing Support --": "-- Ayuda para la escritura --",
+ "Shift + F11\tOpen Word Prediction": [
+  "Shift + F11",
+  "Abrir la Predicción de palabras"
+ ],
+ "F9\tStart a new scan (Shift + F9 cancels)": [
+  "F9",
+  "Iniciar un escaneo nuevo (Mayús + F9 lo cancela)"
+ ],
+ "Ctrl + Shift + P\tOpen Writing Tools toolbar": [
+  "Ctrl + Shift + P",
+  "Abrir la barra de herramientas de escritura"
+ ],
+ "Ctrl + D\tShow the definition of the selected word": [
+  "Ctrl + D",
+  "Mostrar la definición de la palabra seleccionada"
+ ],
+ "Shift + F8\tOpen the Spell Check dialog": [
+  "Shift + F8",
+  "Abrir el cuadro de revisión ortográfica"
+ ],
+ "Ctrl + F11\tStart speech to text / dictation": [
+  "Ctrl + F11",
+  "Iniciar el dictado (voz a texto)"
+ ],
+ "Ctrl + Q\tShow synonyms (thesaurus) for the selected word": [
+  "Ctrl + Q",
+  "Mostrar sinónimos de la palabra seleccionada"
+ ],
+ "Ctrl + Shift + B\tOpen Brainstorm view": [
+  "Ctrl + Shift + B",
+  "Abrir la vista Lluvia de ideas"
+ ],
+ "Ctrl + Shift + O\tOpen Draft view (distraction-free writing)": [
+  "Ctrl + Shift + O",
+  "Abrir la vista Borrador (escritura sin distracciones)"
+ ],
+ "-- Highlighting & Study Tools --": "-- Resaltado y herramientas de estudio --",
+ "Ctrl + 1 through 4\tApply Highlight color 1-4 to selection": [
+  "Ctrl + 1 through 4",
+  "Aplicar a la selección el color de resaltado 1 a 4"
+ ],
+ "Ctrl + Shift + X\tExtract highlighted text to a new document": [
+  "Ctrl + Shift + X",
+  "Extraer el texto resaltado a un documento nuevo"
+ ],
+ "Ctrl + Shift + N\tInsert a sticky note at cursor": [
+  "Ctrl + Shift + N",
+  "Insertar una nota adhesiva en el cursor"
+ ],
+ "Ctrl + F12\tOpen the Bookmarks dialog": [
+  "Ctrl + F12",
+  "Abrir el cuadro Marcadores"
+ ],
+ "-- File & Window --": "-- Archivo y ventana --",
+ "Ctrl + O\tOpen document": [
+  "Ctrl + O",
+  "Abrir un documento"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + F4\tClose document": [
+  "Ctrl + F4",
+  "Cerrar el documento"
+ ],
+ "Ctrl + N\tNew text file": [
+  "Ctrl + N",
+  "Archivo de texto nuevo"
+ ],
+ "F1\tKurzweil 3000 Help": [
+  "F1",
+  "Ayuda de Kurzweil 3000"
+ ]
+}

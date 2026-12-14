@@ -1,0 +1,143 @@
+[
+"-- Cell Reading --",
+[
+"NVDA + Numpad 5",
+"Report current navigator object (the current cell)"
+],
+[
+"NVDA + Up Arrow",
+"Read current line (the current cell)"
+],
+[
+"NVDA + Tab",
+"Report the focused cell"
+],
+[
+"NVDA + F",
+"Report cell formatting (font, number format, borders)"
+],
+"NVDA automatically announces cell address and value when navigating",
+"with arrow keys; also reads column/row headers when defined.",
+"-- Formula Reading --",
+[
+"F2",
+"Enter cell edit mode; NVDA reads formula text"
+],
+[
+"NVDA + Up Arrow",
+"While in edit mode: read the formula text (current line)"
+],
+[
+"NVDA + F",
+"Report cell formatting and number format"
+],
+[
+"Escape",
+"Exit edit mode; NVDA announces calculated result"
+],
+"-- Row/Column Header Configuration --",
+[
+"NVDA + Shift + C",
+"Set column headers — NVDA reads selected row as headers"
+],
+[
+"NVDA + Shift + R",
+"Set row headers — NVDA reads selected column as headers"
+],
+"Once set, NVDA announces header labels automatically when navigating",
+"-- Range & Sheet Navigation --",
+[
+"NVDA + F7",
+"Elements List (named ranges, charts, sheets)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find within spreadsheet"
+],
+[
+"Arrow Keys",
+"Move between cells, NVDA announces headers set with NVDA + Shift + C or R"
+],
+[
+"Ctrl + G / F5",
+"Go To dialog; NVDA announces destination"
+],
+[
+"Ctrl + Page Down",
+"Move to next worksheet; NVDA announces sheet name"
+],
+[
+"Ctrl + Page Up",
+"Move to previous worksheet; NVDA announces sheet name"
+],
+[
+"Ctrl + Home",
+"Go to cell A1; NVDA announces position"
+],
+[
+"Ctrl + End",
+"Go to last used cell; NVDA announces position"
+],
+"-- AutoFilter & Dropdowns --",
+[
+"Alt + Down Arrow",
+"Open AutoFilter dropdown or data validation list"
+],
+[
+"Arrow Keys",
+"Navigate filter options; NVDA reads each item"
+],
+[
+"Space",
+"Check/uncheck item in AutoFilter list"
+],
+[
+"Enter",
+"Apply selection; NVDA announces active filter"
+],
+[
+"Ctrl + Shift + L",
+"Toggle AutoFilter; NVDA announces state"
+],
+"-- Comments & Notes --",
+"NVDA announces 'Has comment' when navigating to a cell with a note",
+[
+"Shift + F2",
+"Insert or edit cell note; NVDA reads content"
+],
+[
+"NVDA + Alt + C",
+"Report note for the current cell (press twice to show it in a window)"
+],
+"-- Charts & Objects --",
+[
+"F6 (when chart selected)",
+"Enter chart; NVDA announces chart type and title"
+],
+[
+"Arrow Keys (in chart)",
+"Navigate chart elements; NVDA reads series and values"
+],
+[
+"Escape",
+"Exit chart navigation"
+],
+"-- Status Bar & Selection --",
+[
+"NVDA + End",
+"Read status bar (Sum, Average, Count for selection)"
+],
+[
+"NVDA + Shift + Up Arrow",
+"Read current selection"
+],
+"-- Verbosity & Settings --",
+[
+"NVDA + P",
+"Cycle punctuation announcement level"
+],
+[
+"NVDA + S",
+"Cycle speech mode (talk, on-demand, off, beeps)"
+]
+]

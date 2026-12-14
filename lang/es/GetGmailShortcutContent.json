@@ -1,0 +1,236 @@
+{
+ "GMAIL KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE GMAIL",
+ "-- Note: Gmail shortcuts must be enabled in Gmail Settings first (Settings > See all settings > General > Keyboard shortcuts > Keyboard shortcuts on). --": "-- Nota: primero hay que activar los atajos en la configuración de Gmail (Configuración > Ver todos los ajustes > General > Combinaciones de teclas > Habilitar combinaciones de teclas). --",
+ "-- Navigation --": "-- Navegación --",
+ "J / K\tNext/previous conversation (older/newer in list)": [
+  "J / K",
+  "Conversación siguiente / anterior (más antigua / más reciente en la lista)"
+ ],
+ "N / P\tNext/previous message in an open conversation": [
+  "N / P",
+  "Mensaje siguiente / anterior en una conversación abierta"
+ ],
+ "O or Enter\tOpen conversation / Expand or collapse message": [
+  "O or Enter",
+  "Abrir la conversación / expandir o contraer el mensaje"
+ ],
+ "U\tReturn to conversation list": [
+  "U",
+  "Volver a la lista de conversaciones"
+ ],
+ "G then I: Go to Inbox": "G luego I: Ir a Recibidos",
+ "G then S: Go to Starred": "G luego S: Ir a Destacados",
+ "G then T: Go to Sent mail": "G luego T: Ir a Enviados",
+ "G then D: Go to Drafts": "G luego D: Ir a Borradores",
+ "G then A: Go to All mail": "G luego A: Ir a Todos",
+ "G then B: Go to Snoozed": "G luego B: Ir a Pospuestos",
+ "G then K: Go to Tasks": "G luego K: Ir a Tasks",
+ "G then L: Go to Label... (type label name)": "G luego L: Ir a una etiqueta (escriba el nombre de la etiqueta)",
+ "/\tFocus on search bar": [
+  "/",
+  "Llevar el foco a la barra de búsqueda"
+ ],
+ "?\tOpen keyboard shortcut help": [
+  "?",
+  "Abrir la ayuda de atajos de teclado"
+ ],
+ "-- Actions --": "-- Acciones --",
+ "C\tCompose new message": [
+  "C",
+  "Redactar un mensaje nuevo"
+ ],
+ "D\tCompose in a new tab": [
+  "D",
+  "Redactar en una pestaña nueva"
+ ],
+ "R\tReply": [
+  "R",
+  "Responder"
+ ],
+ "A\tReply all": [
+  "A",
+  "Responder a todos"
+ ],
+ "F\tForward": [
+  "F",
+  "Reenviar"
+ ],
+ "Shift + R / A / F\tReply / Reply all / Forward in a new window": [
+  "Shift + R / A / F",
+  "Responder / Responder a todos / Reenviar en una ventana nueva"
+ ],
+ "E\tArchive conversation": [
+  "E",
+  "Archivar la conversación"
+ ],
+ "# (Shift + 3)\tDelete conversation": [
+  "# (Shift + 3)",
+  "Eliminar la conversación"
+ ],
+ "L\tLabel conversation...": [
+  "L",
+  "Etiquetar la conversación..."
+ ],
+ "V\tMove conversation to...": [
+  "V",
+  "Mover la conversación a..."
+ ],
+ "! (Shift + 1)\tReport as spam": [
+  "! (Shift + 1)",
+  "Marcar como spam"
+ ],
+ "S\tStar/unstar a message or conversation": [
+  "S",
+  "Destacar o dejar de destacar un mensaje o una conversación"
+ ],
+ "Z\tUndo last action (if available)": [
+  "Z",
+  "Deshacer la última acción (si es posible)"
+ ],
+ "M\tMute conversation": [
+  "M",
+  "Silenciar la conversación"
+ ],
+ "X\tSelect conversation": [
+  "X",
+  "Seleccionar la conversación"
+ ],
+ "+ or =\tMark as important": [
+  "+ or =",
+  "Marcar como importante"
+ ],
+ "- (hyphen): Mark as not important": "- (guion): Marcar como no importante",
+ "Shift + I\tMark as read": [
+  "Shift + I",
+  "Marcar como leído"
+ ],
+ "Shift + U\tMark as unread": [
+  "Shift + U",
+  "Marcar como no leído"
+ ],
+ "B\tSnooze": [
+  "B",
+  "Posponer"
+ ],
+ "Shift + T\tAdd conversation to Tasks": [
+  "Shift + T",
+  "Añadir la conversación a Tasks"
+ ],
+ "_ (underscore): Mark as unread from selected message": "_ (guion bajo): Marcar como no leído a partir del mensaje seleccionado",
+ "-- Selection (in conversation list) --": "-- Selección (en la lista de conversaciones) --",
+ "* then A\tSelect all conversations": [
+  "* then A",
+  "Seleccionar todas las conversaciones"
+ ],
+ "* then N\tDeselect all conversations": [
+  "* then N",
+  "Anular la selección de todas las conversaciones"
+ ],
+ "* then R\tSelect read conversations": [
+  "* then R",
+  "Seleccionar las conversaciones leídas"
+ ],
+ "* then U\tSelect unread conversations": [
+  "* then U",
+  "Seleccionar las conversaciones no leídas"
+ ],
+ "* then S\tSelect starred conversations": [
+  "* then S",
+  "Seleccionar las conversaciones destacadas"
+ ],
+ "* then T\tSelect unstarred conversations": [
+  "* then T",
+  "Seleccionar las conversaciones no destacadas"
+ ],
+ "-- Composing --": "-- Redacción --",
+ "Ctrl + Enter or Tab then Enter\tSend message": [
+  "Ctrl + Enter or Tab then Enter",
+  "Enviar el mensaje"
+ ],
+ "Ctrl + Shift + C\tAdd Cc recipients": [
+  "Ctrl + Shift + C",
+  "Añadir destinatarios en Cc"
+ ],
+ "Ctrl + Shift + B\tAdd Bcc recipients": [
+  "Ctrl + Shift + B",
+  "Añadir destinatarios en Cco"
+ ],
+ "Ctrl + Shift + F\tAccess custom From": [
+  "Ctrl + Shift + F",
+  "Ir al campo De personalizado"
+ ],
+ "Ctrl + K\tInsert link": [
+  "Ctrl + K",
+  "Insertar un enlace"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + Shift + 7\tNumbered list": [
+  "Ctrl + Shift + 7",
+  "Lista numerada"
+ ],
+ "Ctrl + Shift + 8\tBulleted list": [
+  "Ctrl + Shift + 8",
+  "Lista con viñetas"
+ ],
+ "Ctrl + Shift + 9\tQuote": [
+  "Ctrl + Shift + 9",
+  "Cita"
+ ],
+ "Ctrl + [\tDecrease indent": [
+  "Ctrl + [",
+  "Reducir la sangría"
+ ],
+ "Ctrl + ]\tIncrease indent": [
+  "Ctrl + ]",
+  "Aumentar la sangría"
+ ],
+ "Ctrl + Shift + L\tAlign left": [
+  "Ctrl + Shift + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + Shift + E\tAlign center": [
+  "Ctrl + Shift + E",
+  "Centrar"
+ ],
+ "Ctrl + Shift + R\tAlign right": [
+  "Ctrl + Shift + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + \\\\\tRemove formatting": [
+  "Ctrl + \\\\",
+  "Quitar el formato"
+ ],
+ "Esc (in compose)\tSave draft and close compose window": [
+  "=Esc (al redactar)",
+  "Guardar el borrador y cerrar la ventana de redacción"
+ ],
+ "Ctrl + Shift + D or Ctrl + Backspace (on empty To field)\tDiscard draft": [
+  "=Ctrl + Mayús + D o Ctrl + Retroceso (con el campo Para vacío)",
+  "Descartar el borrador"
+ ],
+ "-- Gemini / Help Me Write (2024+) --": "-- Gemini / Ayúdame a escribir (2024 y posteriores) --",
+ "Help me write: Open via the pencil/sparkle icon in the compose toolbar (no default keyboard shortcut; Gmail does not assign one because Ctrl+H is reserved by the browser for History). Requires Workspace Gemini entitlement.": "Ayúdame a escribir: se abre con el icono del lápiz con destello de la barra de redacción (no tiene atajo predeterminado; Gmail no le asigna uno porque el navegador reserva Ctrl+H para el Historial). Requiere Gemini para Workspace.",
+ "Tab (with Help me write popup focused)\tAccept or insert the suggested text": [
+  "=Tab (con el foco en la ventana de Ayúdame a escribir)",
+  "Aceptar o insertar el texto sugerido"
+ ],
+ "Esc\tDismiss the Help me write popup": [
+  "Esc",
+  "Cerrar la ventana de Ayúdame a escribir"
+ ],
+ "-- Keyboard Profiles --": "-- Conjuntos de atajos --",
+ "Gmail supports a limited 'Default keyboard shortcuts' set (always on) and a full 'Custom keyboard shortcuts' set (opt-in at Settings > Advanced > Custom keyboard shortcuts). Both require the general 'Keyboard shortcuts on' setting.": "Gmail tiene un conjunto limitado de atajos predeterminados (siempre activo) y un conjunto completo de atajos personalizados (se activa en Configuración > Avanzadas > Combinaciones de teclas personalizadas). Ambos requieren tener activada la opción general de combinaciones de teclas.",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Gmail's web redesign (2022+) uses a sidebar with integrated Chat, Spaces, and Meet. Shortcuts above apply to mail view; switching to Chat/Spaces/Meet changes the available shortcuts.": "El rediseño web de Gmail (2022 y posteriores) usa una barra lateral con Chat, Espacios y Meet integrados. Los atajos anteriores valen para la vista de correo; al cambiar a Chat, Espacios o Meet cambian los atajos disponibles."
+}

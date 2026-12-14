@@ -1,0 +1,170 @@
+[
+"WINDOWS SETTINGS APP SHORTCUTS",
+"-- Opening Settings --",
+[
+"Windows + I",
+"Open Settings app"
+],
+[
+"Windows + U",
+"Open Accessibility settings"
+],
+[
+"Windows + K",
+"Open Cast in Quick Settings"
+],
+[
+"Windows + P",
+"Open Project settings"
+],
+"-- Navigation --",
+[
+"Tab",
+"Cycle forward through regions"
+],
+[
+"Shift + Tab",
+"Cycle backward through regions"
+],
+[
+"Arrow Keys",
+"Navigate within categories"
+],
+[
+"Enter",
+"Select the current item in focus"
+],
+[
+"Spacebar",
+"Toggle switch or select"
+],
+[
+"Backspace",
+"Go back to previous page"
+],
+[
+"Alt + Left Arrow",
+"Go back"
+],
+[
+"Esc",
+"Close Settings or go back"
+],
+"-- Search --",
+[
+"Ctrl + F",
+"Search settings"
+],
+[
+"Windows + S, then type 'Settings'",
+"Quick search and open"
+],
+[
+"Enter",
+"Execute search"
+],
+[
+"Esc",
+"Clear search"
+],
+"-- Quick Access to Categories --",
+"Type and press Enter when Settings is open:",
+[
+"'System'",
+"Go to System settings"
+],
+[
+"'Devices'",
+"Go to Devices settings"
+],
+[
+"'Phone'",
+"Go to Phone settings"
+],
+[
+"'Network'",
+"Go to Network & Internet"
+],
+[
+"'Personalization'",
+"Go to Personalization"
+],
+[
+"'Apps'",
+"Go to Apps settings"
+],
+[
+"'Accounts'",
+"Go to Accounts settings"
+],
+[
+"'Time'",
+"Go to Time & Language"
+],
+[
+"'Gaming'",
+"Go to Gaming settings"
+],
+[
+"'Ease'",
+"Go to Accessibility"
+],
+[
+"'Privacy'",
+"Go to Privacy & Security"
+],
+[
+"'Update'",
+"Go to Windows Update"
+],
+"-- Common Settings Shortcuts --",
+[
+"Windows + X",
+"Quick admin menu (Power User menu)"
+],
+[
+"Windows + R, type 'ms-settings:'",
+"Direct settings shortcuts"
+],
+"Examples:",
+"ms-settings:display  - Display settings",
+"ms-settings:sound    - Sound settings",
+"ms-settings:network-wifi - Wi-Fi settings",
+"ms-settings:bluetooth - Bluetooth settings",
+"ms-settings:privacy-microphone - Microphone privacy",
+"-- Within Settings Pages --",
+[
+"F5",
+"Refresh current page"
+],
+[
+"Ctrl + R",
+"Refresh current page"
+],
+[
+"Page Up/Page Down",
+"Scroll within settings page"
+],
+[
+"Home",
+"Go to top of page"
+],
+[
+"End",
+"Go to bottom of page"
+],
+"-- Accessibility in Settings --",
+[
+"F6",
+"Cycle through page sections"
+],
+[
+"Ctrl + F6",
+"Cycle through panes"
+],
+[
+"Alt + D",
+"Go to address/breadcrumb area"
+],
+"Note: Settings app layout and shortcuts may vary between Windows versions."
+]

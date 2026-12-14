@@ -1,0 +1,382 @@
+{
+ "WINDOWS WORDPAD SHORTCUTS": "ATAJOS DE TECLADO DE WORDPAD DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew document": [
+  "Ctrl + N",
+  "Documento nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "F12\tSave As": [
+  "F12",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + W or Alt + F4\tClose": [
+  "Ctrl + W or Alt + F4",
+  "Cerrar"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Delete\tDelete selected text": [
+  "Delete",
+  "Eliminar el texto seleccionado"
+ ],
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + =\tSubscript": [
+  "Ctrl + =",
+  "Subíndice"
+ ],
+ "Ctrl + Shift + =\tSuperscript": [
+  "Ctrl + Shift + =",
+  "Superíndice"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + Shift + A\tAll caps": [
+  "Ctrl + Shift + A",
+  "Todo en mayúsculas"
+ ],
+ "Shift + F3\tChange case": [
+  "Shift + F3",
+  "Cambiar mayúsculas y minúsculas"
+ ],
+ "-- Paragraph Formatting --": "-- Formato de párrafo --",
+ "Ctrl + L\tAlign left": [
+  "Ctrl + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + E\tCenter": [
+  "Ctrl + E",
+  "Centrar"
+ ],
+ "Ctrl + R\tAlign right": [
+  "Ctrl + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + J\tJustify": [
+  "Ctrl + J",
+  "Justificar"
+ ],
+ "Ctrl + 1\tSingle line spacing": [
+  "Ctrl + 1",
+  "Interlineado sencillo"
+ ],
+ "Ctrl + 2\tDouble line spacing": [
+  "Ctrl + 2",
+  "Interlineado doble"
+ ],
+ "Ctrl + 5\t1.5 line spacing": [
+  "Ctrl + 5",
+  "Interlineado de 1,5"
+ ],
+ "Ctrl + Shift + L\tBullet list": [
+  "Ctrl + Shift + L",
+  "Lista con viñetas"
+ ],
+ "Ctrl + M\tIncrease indent": [
+  "Ctrl + M",
+  "Aumentar la sangría"
+ ],
+ "Ctrl + Shift + M\tDecrease indent": [
+  "Ctrl + Shift + M",
+  "Reducir la sangría"
+ ],
+ "-- Find and Replace --": "-- Buscar y reemplazar --",
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Ctrl + H\tReplace": [
+  "Ctrl + H",
+  "Reemplazar"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Home\tBeginning of document": [
+  "Ctrl + Home",
+  "Principio del documento"
+ ],
+ "Ctrl + End\tEnd of document": [
+  "Ctrl + End",
+  "Final del documento"
+ ],
+ "Ctrl + Left/Right\tMove by word": [
+  "Ctrl + Left/Right",
+  "Moverse palabra por palabra"
+ ],
+ "Page Up/Page Down\tMove by page": [
+  "Page Up/Page Down",
+  "Moverse página por página"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Arrow keys\tExtend selection": [
+  "Shift + Arrow keys",
+  "Ampliar la selección"
+ ],
+ "Ctrl + Shift + Left/Right\tSelect by word": [
+  "Ctrl + Shift + Left/Right",
+  "Seleccionar palabra por palabra"
+ ],
+ "Ctrl + Shift + Home/End\tSelect to beginning/end": [
+  "Ctrl + Shift + Home/End",
+  "Seleccionar hasta el principio / final"
+ ],
+ "-- Insert --": "-- Insertar --",
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "F5\tInsert date and time": [
+  "F5",
+  "Insertar la fecha y la hora"
+ ],
+ "Ctrl + Enter\tPage break": [
+  "Ctrl + Enter",
+  "Salto de página"
+ ],
+ "-- View --": "-- Vista --",
+ "Ctrl + 1\t100% zoom": [
+  "Ctrl + 1",
+  "Zoom al 100 %"
+ ],
+ "Ctrl + 2\t75% zoom": [
+  "Ctrl + 2",
+  "Zoom al 75 %"
+ ],
+ "F11\tToggle ribbon": [
+  "F11",
+  "Mostrar u ocultar la cinta"
+ ],
+ "Alt\tShow keyboard shortcut Key Tips on the ribbon": [
+  "Alt",
+  "Mostrar las sugerencias de teclas de la cinta"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access) --": "-- Sugerencias de teclas de la cinta de opciones (acceso con Alt) --",
+ "Press and release Alt (or F10) to show Key Tips, then press the displayed letter for the tab, then the letter for the command.": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas, después pulse la letra de la pestaña y luego la del comando. Las letras de abajo son las de Windows en inglés.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + F\tFile menu (Backstage: New, Open, Save, Save As, Print, Send in email, About)": [
+  "Alt + F",
+  "Menú Archivo (nuevo, abrir, guardar, guardar como, imprimir, enviar por correo, acerca de)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + P\tView tab": [
+  "Alt + P",
+  "Pestaña Vista"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "F, F\tFont Face": [
+  "F, F",
+  "Tipo de fuente"
+ ],
+ "F, S\tFont Size": [
+  "F, S",
+  "Tamaño de fuente"
+ ],
+ "F, G\tGrow font": [
+  "F, G",
+  "Agrandar fuente"
+ ],
+ "F, K\tShrink font": [
+  "F, K",
+  "Reducir fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "4\tStrikethrough": [
+  "4",
+  "Tachado"
+ ],
+ "5\tSubscript": [
+  "5",
+  "Subíndice"
+ ],
+ "6\tSuperscript": [
+  "6",
+  "Superíndice"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "I\tText Highlight Color": [
+  "I",
+  "Color de resaltado del texto"
+ ],
+ "U\tBullets": [
+  "=ÑV",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=IN",
+  "Numeración"
+ ],
+ "AO\tDecrease Indent": [
+  "=KI",
+  "Disminuir sangría"
+ ],
+ "AI\tIncrease Indent": [
+  "=QU",
+  "Aumentar sangría"
+ ],
+ "K\tLine Spacing": [
+  "=EI",
+  "Interlineado"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "AJ\tJustify": [
+  "=UU",
+  "Justificar"
+ ],
+ "PG\tParagraph dialog": [
+  "=P",
+  "Cuadro de diálogo Párrafo"
+ ],
+ "PI\tPicture": [
+  "PI",
+  "Imagen"
+ ],
+ "PD\tPaint drawing": [
+  "PD",
+  "Dibujo de Paint"
+ ],
+ "D\tDate and time": [
+  "D",
+  "Fecha y hora"
+ ],
+ "J\tInsert object": [
+  "J",
+  "Insertar objeto"
+ ],
+ "FD\tFind": [
+  "=BU",
+  "Buscar (Buscar y reemplazar)"
+ ],
+ "R\tReplace": [
+  "=RE",
+  "Reemplazar"
+ ],
+ "SA\tSelect All": [
+  "SA",
+  "Seleccionar todo"
+ ],
+ "-- View Tab (Alt + P, then) --": "-- Pestaña Ver (la letra de la pestaña y después; letras de Windows en inglés) --",
+ "I\tZoom In": [
+  "I",
+  "Acercar"
+ ],
+ "O\tZoom Out": [
+  "O",
+  "Alejar"
+ ],
+ "J\t100%": [
+  "J",
+  "100 %"
+ ],
+ "R\tRuler": [
+  "R",
+  "Regla"
+ ],
+ "S\tStatus Bar": [
+  "S",
+  "Barra de estado"
+ ],
+ "W\tWord Wrap submenu (N no wrap, W wrap to window, R wrap to ruler)": [
+  "W",
+  "Submenú Ajuste de línea (sin ajuste, ajustar a la ventana, ajustar a la regla)"
+ ],
+ "M\tMeasurement units submenu": [
+  "M",
+  "Submenú Unidades de medida"
+ ],
+ "IMPORTANT: WordPad is removed from all editions of Windows starting with Windows 11, version 24H2 and Windows Server 2025, so Windows no longer has a built-in RTF reader. These shortcuts apply to Windows 10 and Windows 11 23H2 or earlier. Microsoft recommends Microsoft Word for .doc and .rtf files and Notepad for plain text files.": "IMPORTANTE: WordPad se ha quitado de todas las ediciones de Windows a partir de Windows 11 versión 24H2 y Windows Server 2025, así que Windows ya no trae un lector de RTF. Estos atajos valen para Windows 10 y Windows 11 23H2 o anteriores. Microsoft recomienda Microsoft Word para los archivos .doc y .rtf y el Bloc de notas para el texto sin formato."
+}

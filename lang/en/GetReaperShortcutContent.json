@@ -1,0 +1,568 @@
+[
+"REAPER KEYBOARD SHORTCUTS",
+"REAPER is fully customizable — press ? to open the Actions List to search,",
+"view, and reassign any shortcut. These are standard default shortcuts.",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New project"
+],
+[
+"Ctrl + O",
+"Open project"
+],
+[
+"Ctrl + Shift + O",
+"Open project in new project tab"
+],
+[
+"Ctrl + S",
+"Save project"
+],
+[
+"Ctrl + Shift + S",
+"Save project as..."
+],
+[
+"Alt + Shift + S",
+"Save copy of project as..."
+],
+[
+"Ctrl + W",
+"Close current project tab"
+],
+[
+"Ctrl + Q",
+"Quit REAPER"
+],
+"-- Undo / Redo --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + Y",
+"Redo (alternative)"
+],
+"-- Transport & Playback --",
+[
+"Spacebar",
+"Toggle play / stop (from edit cursor)"
+],
+[
+"Enter",
+"Pause playback (at the current play cursor position)"
+],
+[
+"Shift + Spacebar",
+"Play from start of time selection"
+],
+[
+"Ctrl + Alt + Spacebar",
+"Play / stop and return to play position"
+],
+[
+"Backspace",
+"Stop and return to start of project"
+],
+[
+"Home",
+"Move edit cursor to start of project"
+],
+[
+"End",
+"Move edit cursor to end of project"
+],
+[
+"Ctrl + R",
+"Start / stop recording"
+],
+[
+"F9",
+"Toggle metronome / click track"
+],
+[
+"F10",
+"Toggle auto-arm selected track on selection change"
+],
+[
+"R",
+"Toggle repeat (loop) mode"
+],
+[
+"Ctrl + L",
+"Toggle show all takes (when room)"
+],
+"-- Edit Cursor & Timeline Navigation --",
+[
+"Left Arrow",
+"Move edit cursor left by one grid unit"
+],
+[
+"Right Arrow",
+"Move edit cursor right by one grid unit"
+],
+[
+"Ctrl + Left Arrow",
+"Move edit cursor left by one measure"
+],
+[
+"Ctrl + Right Arrow",
+"Move edit cursor right by one measure"
+],
+[
+"Ctrl + J",
+"Jump To dialog (go to a specific time or marker)"
+],
+[
+"[",
+"Go to previous marker or region"
+],
+[
+"]",
+"Go to next marker or region"
+],
+[
+"Ctrl + [",
+"Go to start of previous region"
+],
+[
+"Ctrl + ]",
+"Go to start of next region"
+],
+[
+"Ctrl + Alt + Up Arrow",
+"Go to previous track"
+],
+[
+"Ctrl + Alt + Down Arrow",
+"Go to next track"
+],
+[
+"Ctrl + Up Arrow",
+"Move selected track(s) up in the track list"
+],
+[
+"Ctrl + Down Arrow",
+"Move selected track(s) down in the track list"
+],
+[
+"Ctrl + Shift + J",
+"Scroll arrange view to show edit cursor"
+],
+"-- Zoom --",
+[
+"Page Up",
+"Make all tracks the same height and size up"
+],
+[
+"Page Down",
+"Make all tracks the same height and size down"
+],
+[
+"Ctrl + Page Up",
+"Zoom to time selection"
+],
+[
+"Ctrl + Page Down",
+"Zoom back to project"
+],
+[
+"+ / - (plus / minus)",
+"Zoom in / out horizontally"
+],
+[
+"Ctrl + =",
+"Zoom in horizontally"
+],
+[
+"Ctrl + -",
+"Zoom out horizontally"
+],
+[
+"Ctrl + Shift + H",
+"Zoom to selected items / time selection"
+],
+[
+"Ctrl + Shift + A",
+"Zoom out to show all items"
+],
+"Mouse Wheel: Zoom timeline horizontally (Alt + Mouse Wheel scrolls horizontally)",
+[
+"Ctrl + Scroll Wheel",
+"Zoom track heights vertically"
+],
+"-- Track Management --",
+[
+"Ctrl + T",
+"Insert new track (below the selected track)"
+],
+[
+"Ctrl + Shift + T",
+"Insert track after selected track"
+],
+[
+"Delete",
+"Remove selected tracks (when track header focused)"
+],
+[
+"F2",
+"Rename selected track"
+],
+[
+"F5",
+"Toggle solo for selected track(s)"
+],
+[
+"F6",
+"Unsolo all tracks"
+],
+[
+"F7",
+"Toggle mute for selected track(s)"
+],
+[
+"F8",
+"Unmute all tracks"
+],
+[
+"Ctrl + G",
+"Group selected tracks into a folder track"
+],
+[
+"Ctrl + Shift + N",
+"Insert virtual instrument on new track"
+],
+[
+"Ctrl + Shift + I",
+"Open track audio input settings"
+],
+[
+"F",
+"Open / close FX chain for selected track(s)"
+],
+[
+"Shift + F",
+"Open the FX Browser"
+],
+"-- Item / Media Editing --",
+[
+"S",
+"Split selected items at edit cursor"
+],
+[
+"Shift + S",
+"Split items at time selection (or razor edit)"
+],
+[
+"G",
+"Group selected items"
+],
+[
+"T",
+"Go to next take"
+],
+[
+"Shift + T",
+"Go to previous take"
+],
+[
+"I",
+"Set item start to edit cursor (trim left edge)"
+],
+[
+"O",
+"Set item end to edit cursor (trim right edge)"
+],
+[
+"Ctrl + A",
+"Select all items on all tracks"
+],
+[
+"Ctrl + D",
+"Duplicate selected items"
+],
+[
+"Ctrl + X",
+"Cut selected items"
+],
+[
+"Ctrl + C",
+"Copy selected items"
+],
+[
+"Ctrl + V",
+"Paste at edit cursor"
+],
+[
+"Ctrl + Shift + V",
+"Paste in place (at original time position)"
+],
+[
+"Delete",
+"Remove selected items (in arrange view)"
+],
+[
+"F2",
+"Open item properties for selected item(s)"
+],
+[
+"Alt + Left Arrow",
+"Scroll view left"
+],
+[
+"Alt + Right Arrow",
+"Scroll view right"
+],
+[
+"Ctrl + Shift + E",
+"Open item properties dialog"
+],
+[
+"E",
+"Open FX chain for selected item(s)"
+],
+[
+"Escape",
+"Deselect all items / clear time selection"
+],
+"-- Time Selection --",
+[
+"Shift + Left Arrow",
+"Extend time selection to the left"
+],
+[
+"Shift + Right Arrow",
+"Extend time selection to the right"
+],
+[
+"Ctrl + Shift + Home",
+"Extend time selection to project start"
+],
+[
+"Ctrl + Shift + End",
+"Extend time selection to project end"
+],
+[
+"Alt + [",
+"Set time selection start to edit cursor"
+],
+[
+"Alt + ]",
+"Set time selection end to edit cursor"
+],
+[
+"Ctrl + Shift + X",
+"Cut selected area of items (items inside the time selection)"
+],
+[
+"Escape",
+"Clear time selection"
+],
+"-- Markers & Regions --",
+[
+"M",
+"Insert marker at edit cursor (or play position)"
+],
+[
+"Shift + M",
+"Insert and immediately name a marker"
+],
+[
+"Shift + R",
+"Create region from time selection"
+],
+[
+"Shift + Ctrl + M",
+"Insert and name region from time selection"
+],
+"1 - 0:                      Go to marker 1 through 10 (number keys)",
+[
+"Ctrl + 1 - 0",
+"Set/move marker 1-10 to edit cursor"
+],
+[
+"Ctrl + Shift + G",
+"Open Go To Marker / Region dialog"
+],
+[
+"Shift + Delete",
+"Remove selected marker or region"
+],
+"-- Envelopes & Automation --",
+[
+"Ctrl + E",
+"Open Screensets / Layouts window"
+],
+[
+"V",
+"Toggle volume envelope for selected track"
+],
+[
+"Alt + L",
+"Open Snap/Grid settings"
+],
+[
+"Alt + R",
+"Open Routing Matrix"
+],
+[
+"Alt + W",
+"Set automation mode: Write for selected tracks"
+],
+[
+"Alt + T",
+"Set automation mode: Trim/Read for selected tracks"
+],
+[
+"Alt + O",
+"Set automation mode: Off for selected tracks"
+],
+"-- MIDI Editing (Piano Roll / MIDI Editor) --",
+[
+"Double-click MIDI item",
+"Open item in MIDI editor"
+],
+[
+"Ctrl + A",
+"Select all MIDI notes"
+],
+[
+"Ctrl + Shift + A",
+"Deselect all MIDI notes"
+],
+[
+"Delete",
+"Delete selected MIDI notes"
+],
+[
+"Ctrl + D",
+"Duplicate selected notes"
+],
+[
+"Ctrl + X",
+"Cut selected notes"
+],
+[
+"Ctrl + C",
+"Copy selected notes"
+],
+[
+"Ctrl + V",
+"Paste notes at edit cursor"
+],
+[
+"Ctrl + Q",
+"Quantize selected notes"
+],
+[
+"Shift + Q",
+"Open Quantize Settings dialog"
+],
+[
+"Ctrl + Left Arrow",
+"Move selected notes left by one grid unit"
+],
+[
+"Ctrl + Right Arrow",
+"Move selected notes right by one grid unit"
+],
+[
+"Ctrl + Up Arrow",
+"Transpose selected notes up by one semitone (or NumPad 8)"
+],
+[
+"Ctrl + Down Arrow",
+"Transpose selected notes down by one semitone (or NumPad 2)"
+],
+[
+"Alt + NumPad 8",
+"Transpose selected notes up by one octave"
+],
+[
+"Alt + NumPad 2",
+"Transpose selected notes down by one octave"
+],
+[
+"Ctrl + E",
+"Open MIDI event list editor"
+],
+[
+"Ctrl + H",
+"Humanize MIDI notes (randomize timing/velocity)"
+],
+[
+"Alt + Scroll Wheel",
+"Zoom piano roll horizontally"
+],
+[
+"Ctrl + Scroll Wheel",
+"Zoom piano roll vertically"
+],
+"-- FX & Plugins --",
+[
+"F",
+"Open FX chain for selected track(s)"
+],
+"-- Views & Windows --",
+[
+"Ctrl + Alt + M",
+"Show / hide master track"
+],
+[
+"Ctrl + Alt + Y",
+"Show / hide Media Explorer"
+],
+[
+"Ctrl + Alt + T",
+"Show / hide Transport bar"
+],
+[
+"Ctrl + Alt + E",
+"Show / hide MIDI editor"
+],
+[
+"Ctrl + P",
+"Open REAPER Preferences"
+],
+[
+"Ctrl + Alt + P",
+"Show / hide Performance Meter"
+],
+[
+"Alt + Enter",
+"Open Project Settings"
+],
+[
+"?",
+"Open Actions List (search/assign shortcuts)"
+],
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + Alt + Shift + S",
+"Save new version of project (auto-increment name)"
+],
+"-- Rendering & Export --",
+[
+"Ctrl + Alt + R",
+"Open Render dialog (export/bounce project)"
+],
+[
+"Ctrl + Shift + R",
+"Re-render using previous render settings"
+],
+[
+"Ctrl + Shift + B",
+"Batch render stems / regions"
+],
+"Note: REAPER allows complete shortcut customization via the Actions List (?).",
+"Many commands have no default shortcut and can be freely assigned.",
+"Check Extensions > ReaPack for additional scripts and action packages."
+]

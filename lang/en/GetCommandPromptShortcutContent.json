@@ -1,0 +1,248 @@
+[
+"COMMAND PROMPT KEYBOARD SHORTCUTS",
+"-- Navigation --",
+[
+"Up/Down Arrow",
+"Cycle through command history"
+],
+[
+"Left/Right Arrow",
+"Move cursor within command"
+],
+[
+"Home",
+"Move cursor to beginning of line"
+],
+[
+"End",
+"Move cursor to end of line"
+],
+[
+"Ctrl + Left/Right",
+"Move cursor by word"
+],
+[
+"Page Up/Page Down",
+"Scroll through output"
+],
+[
+"Ctrl + Home",
+"If the command line is empty, move the viewport to the top of the buffer; otherwise delete all characters left of the cursor"
+],
+[
+"Ctrl + End",
+"If the command line is empty, move the viewport to the command line; otherwise delete all characters right of the cursor"
+],
+"-- Text Selection and Editing --",
+[
+"Ctrl + A",
+"Select all text"
+],
+[
+"Ctrl + C",
+"Copy selected text to clipboard"
+],
+[
+"Ctrl + V",
+"Paste from clipboard"
+],
+[
+"Ctrl + X",
+"Cut selected text"
+],
+[
+"Shift + Arrow Keys",
+"Select text"
+],
+[
+"Shift + Home",
+"Select from cursor to beginning of line"
+],
+[
+"Shift + End",
+"Select from cursor to end of line"
+],
+[
+"Ctrl + Shift + Left/Right",
+"Select by word"
+],
+[
+"Ctrl + Shift + Home",
+"Select from cursor to beginning of buffer"
+],
+[
+"Ctrl + Shift + End",
+"Select from cursor to end of buffer"
+],
+"-- Command Editing --",
+[
+"Backspace",
+"Delete character before cursor"
+],
+[
+"Delete",
+"Delete character after cursor"
+],
+[
+"Ctrl + Backspace",
+"Delete word before cursor"
+],
+[
+"Ctrl + Delete",
+"Delete word after cursor"
+],
+[
+"Ctrl + M",
+"Enter Mark mode"
+],
+[
+"Ctrl + Up/Down Arrow",
+"Move up/down one line in the output history"
+],
+[
+"Alt + F7",
+"Delete all commands stored in the history buffer"
+],
+[
+"Esc",
+"Clear current command line"
+],
+[
+"F1",
+"Paste single character from previous command"
+],
+[
+"F2",
+"Paste from previous command up to specified character"
+],
+[
+"F3",
+"Paste remainder of previous command"
+],
+[
+"F4",
+"Delete up to specified character"
+],
+[
+"F5",
+"Copy the previous command (template) into the current command line"
+],
+[
+"F6",
+"Insert Ctrl+Z character"
+],
+[
+"F7",
+"Display command history in a dialog"
+],
+[
+"F8",
+"Search command history"
+],
+[
+"F9",
+"Select command by number from history"
+],
+"-- View and Window Management --",
+[
+"Alt + Enter",
+"Toggle full screen mode"
+],
+[
+"Alt + F4",
+"Close Command Prompt"
+],
+[
+"Alt + Space",
+"Open window system menu"
+],
+[
+"Ctrl + Plus (+)",
+"Increase font size"
+],
+[
+"Ctrl + Minus (-)",
+"Decrease font size"
+],
+[
+"Ctrl + Mouse Wheel",
+"Zoom in/out"
+],
+[
+"Ctrl + Shift + Mouse Wheel",
+"Change window transparency"
+],
+[
+"Ctrl + 0",
+"Reset font size to default"
+],
+[
+"Alt + F10",
+"Delete all doskey macro definitions"
+],
+"-- Search --",
+[
+"Ctrl + F",
+"Open Find dialog"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Shift + F3",
+"Find previous"
+],
+"-- Control Commands --",
+[
+"Ctrl + C",
+"Interrupt/terminate running command"
+],
+[
+"Ctrl + Z",
+"Suspend current command (Ctrl+C preferred)"
+],
+[
+"Ctrl + Break",
+"Force break"
+],
+[
+"Ctrl + S",
+"Pause output scrolling"
+],
+[
+"Ctrl + Q",
+"Resume output scrolling"
+],
+[
+"Tab",
+"Auto-complete file/folder names"
+],
+[
+"Ctrl + D",
+"End of file marker (some commands)"
+],
+"-- Window Operations --",
+[
+"Alt + Tab",
+"Switch between open windows"
+],
+[
+"Windows + Number",
+"Switch to specific Command Prompt window"
+],
+[
+"Shift + Right-click",
+"Open Command Prompt here (in File Explorer)"
+],
+"-- Special Characters --",
+[
+"Ctrl + Shift + 2",
+"Insert null character"
+],
+[
+"Ctrl + ]",
+"Insert escape character"
+],
+"Note: Some shortcuts may require Windows 10 version 1803 or later for full functionality."
+]

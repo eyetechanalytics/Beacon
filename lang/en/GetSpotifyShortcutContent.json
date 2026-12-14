@@ -1,0 +1,141 @@
+[
+"SPOTIFY KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Spotify desktop app for Windows (2022–present).",
+"Web player shortcuts may differ; Mac uses Cmd instead of Ctrl.",
+"Note: Windows desktop app defaults.",
+"-- Playback --",
+[
+"Spacebar",
+"Play / Pause"
+],
+[
+"M",
+"Mute / unmute"
+],
+[
+"Alt + Shift + B",
+"Like / dislike current song"
+],
+[
+"Ctrl + Right",
+"Next track"
+],
+[
+"Ctrl + Left",
+"Previous track"
+],
+[
+"Ctrl + Shift + Right",
+"Seek forward"
+],
+[
+"Ctrl + Shift + Left",
+"Seek backward"
+],
+[
+"Ctrl + Up",
+"Volume up"
+],
+[
+"Ctrl + Down",
+"Volume down"
+],
+[
+"Ctrl + Shift + Up",
+"Maximum volume"
+],
+[
+"Ctrl + Shift + Down",
+"Mute"
+],
+[
+"Ctrl + R",
+"Toggle repeat mode (off / context / track)"
+],
+[
+"Ctrl + S",
+"Toggle shuffle"
+],
+"-- Navigation --",
+[
+"Ctrl + L",
+"Focus search bar"
+],
+[
+"Ctrl + K",
+"Open Search"
+],
+[
+"Alt + Shift + Q",
+"Go to Queue"
+],
+[
+"Ctrl + /",
+"Open Help"
+],
+[
+"Ctrl + F",
+"Filter the current list"
+],
+[
+"Alt + Left",
+"Navigate back"
+],
+[
+"Alt + Right",
+"Navigate forward"
+],
+[
+"Alt + Shift + J",
+"Go to Now Playing"
+],
+[
+"Alt + Shift + H",
+"Go to Home"
+],
+[
+"Alt + Shift + 0",
+"Go to Your Library"
+],
+[
+"Alt + Shift + S",
+"Go to Liked Songs"
+],
+"-- Library --",
+[
+"Ctrl + N",
+"Create new playlist"
+],
+[
+"Ctrl + Shift + N",
+"Create new playlist folder"
+],
+[
+"Delete",
+"Remove from playlist / library"
+],
+[
+"Ctrl + E",
+"Open current artist page"
+],
+"-- Window --",
+[
+"Ctrl + ,",
+"Open Preferences"
+],
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + M",
+"Minimize to taskbar"
+],
+[
+"Ctrl + Q",
+"Quit Spotify"
+],
+"Note: Many Spotify actions are also controllable via media keys on",
+"keyboards that support them (Play/Pause, Next, Previous, Volume)."
+]

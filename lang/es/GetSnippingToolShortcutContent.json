@@ -1,0 +1,210 @@
+{
+ "SNIPPING TOOL & SNIP & SKETCH SHORTCUTS": "ATAJOS DE LA HERRAMIENTA RECORTES Y DE RECORTE Y ANOTACIÓN (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Windows Screenshot Shortcuts --": "-- Atajos de captura de pantalla de Windows --",
+ "Windows + Shift + S\tOpen the Snipping Tool overlay to capture a region": [
+  "Windows + Shift + S",
+  "Abrir la superposición de la Herramienta Recortes para capturar una zona"
+ ],
+ "Print Screen\tCopy full screen to clipboard": [
+  "Print Screen",
+  "Copiar la pantalla completa al portapapeles"
+ ],
+ "Alt + Print Screen\tCopy active window to clipboard": [
+  "Alt + Print Screen",
+  "Copiar la ventana activa al portapapeles"
+ ],
+ "Windows + Print Screen\tSave full screen to Pictures folder": [
+  "Windows + Print Screen",
+  "Guardar la pantalla completa en la carpeta Imágenes"
+ ],
+ "-- Snip & Sketch (Screen Sketch) --": "-- Recorte y anotación --",
+ "After pressing Windows + Shift + S:": "Después de pulsar Windows + Mayús + S:",
+ "Mouse selection\tDrag to select area": [
+  "Mouse selection",
+  "Arrastrar para seleccionar la zona"
+ ],
+ "Esc\tCancel snipping": [
+  "Esc",
+  "Cancelar el recorte"
+ ],
+ "Enter\tCapture selected area": [
+  "Enter",
+  "Capturar la zona seleccionada"
+ ],
+ "-- In Snip & Sketch App --": "-- En la aplicación Recorte y anotación --",
+ "Ctrl + N\tNew snip": [
+  "Ctrl + N",
+  "Recorte nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Shift + S\tSave As": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + C\tCopy to clipboard": [
+  "Ctrl + C",
+  "Copiar al portapapeles"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "-- Annotation Tools --": "-- Herramientas de anotación --",
+ "P\tPen tool": [
+  "P",
+  "Herramienta Pluma"
+ ],
+ "H\tHighlighter": [
+  "H",
+  "Marcador de resaltado"
+ ],
+ "E\tEraser": [
+  "E",
+  "Borrador (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "R\tRuler": [
+  "R",
+  "Regla"
+ ],
+ "C\tCrop": [
+  "C",
+  "Recortar"
+ ],
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0\tActual size": [
+  "Ctrl + 0",
+  "Tamaño real"
+ ],
+ "F11\tFull screen": [
+  "F11",
+  "Pantalla completa"
+ ],
+ "-- Classic Snipping Tool (if available) --": "-- Herramienta Recortes clásica (si está disponible; letras de Windows en inglés) --",
+ "Alt + M\tChoose snip mode": [
+  "Alt + M",
+  "Elegir el modo de recorte"
+ ],
+ "Alt + N\tCreate new snip": [
+  "Alt + N",
+  "Crear un recorte nuevo"
+ ],
+ "Ctrl + S\tSave snip": [
+  "Ctrl + S",
+  "Guardar el recorte"
+ ],
+ "Ctrl + C\tCopy snip to clipboard": [
+  "Ctrl + C",
+  "Copiar el recorte al portapapeles"
+ ],
+ "Alt + D\tDelay snip (1-5 seconds)": [
+  "Alt + D",
+  "Retrasar el recorte (1 a 5 segundos)"
+ ],
+ "Shift + Arrow Keys\tMove the cursor to select a snip type": [
+  "Shift + Arrow Keys",
+  "Mover el cursor para elegir un tipo de recorte"
+ ],
+ "Windows + Shift + R\tOpen the Snipping Tool overlay to record a screen video": [
+  "Windows + Shift + R",
+  "Abrir la superposición de la Herramienta Recortes para grabar un vídeo de la pantalla"
+ ],
+ "-- Quick Actions --": "-- Acciones rápidas --",
+ "Windows + Shift + S, then:": "Windows + Mayús + S y después:",
+ "1. Select area": "1. Seleccione la zona",
+ "2. Click notification to edit": "2. Haga clic en la notificación para editar",
+ "3. Use tools to annotate": "3. Use las herramientas para anotar",
+ "4. Save or share": "4. Guarde o comparta",
+ "-- Windows 11 Snipping Tool (2023+) New Features --": "-- Novedades de la Herramienta Recortes de Windows 11 (2023 y posteriores) --",
+ "Ctrl + R\tNew screen recording (switches to Record mode)": [
+  "Ctrl + R",
+  "Grabación de pantalla nueva (cambia al modo Grabar)"
+ ],
+ "Ctrl + Shift + R\tStart / stop recording (in Record mode)": [
+  "Ctrl + Shift + R",
+  "Iniciar o detener la grabación (en el modo Grabar)"
+ ],
+ "Ctrl + M\tToggle mode (Snip / Record)": [
+  "Ctrl + M",
+  "Cambiar de modo (Recortar / Grabar)"
+ ],
+ "Ctrl + T\tText actions / Text extraction (OCR — copy text from image)": [
+  "Ctrl + T",
+  "Acciones de texto / extracción de texto (OCR: copiar el texto de la imagen)"
+ ],
+ "Ctrl + Shift + T\tQuick redact detected emails / phone numbers (Text actions)": [
+  "Ctrl + Shift + T",
+  "Ocultar rápidamente los correos y teléfonos detectados (acciones de texto)"
+ ],
+ "Ctrl + I\tColor picker / eyedropper (Windows 11 24H2+)": [
+  "Ctrl + I",
+  "Selector de color / cuentagotas (Windows 11 24H2 y posteriores)"
+ ],
+ "Ctrl + E\tEdit in Paint": [
+  "Ctrl + E",
+  "Editar en Paint"
+ ],
+ "Ctrl + L\tAnnotate with Copilot (where available)": [
+  "Ctrl + L",
+  "Anotar con Copilot (donde esté disponible)"
+ ],
+ "Ctrl + Shift + C\tCopy to clipboard": [
+  "Ctrl + Shift + C",
+  "Copiar al portapapeles"
+ ],
+ "Windows + Print Screen\tSave to Screenshots folder": [
+  "Windows + Print Screen",
+  "Guardar en la carpeta Capturas de pantalla"
+ ],
+ "Windows + Alt + R\tStart / stop Xbox Game Bar recording (full-screen app)": [
+  "Windows + Alt + R",
+  "Iniciar o detener la grabación de Xbox Game Bar (aplicación a pantalla completa)"
+ ],
+ "-- Delay Timer (Alt + D, then) --": "-- Temporizador de retraso (Alt + D y después) --",
+ "Alt + D, 0\tNo delay": [
+  "Alt + D, 0",
+  "Sin retraso"
+ ],
+ "Alt + D, 3\t3-second delay": [
+  "Alt + D, 3",
+  "Retraso de 3 segundos"
+ ],
+ "Alt + D, 5\t5-second delay": [
+  "Alt + D, 5",
+  "Retraso de 5 segundos"
+ ],
+ "Alt + D, 10\t10-second delay": [
+  "Alt + D, 10",
+  "Retraso de 10 segundos"
+ ],
+ "Note: Windows 11 Snipping Tool (2023+) merged Snip & Sketch and the classic Snipping Tool. Screen recording, text extraction (OCR), quick redact, and the color picker are Windows 11 22H2 / 23H2 / 24H2 additions. The classic Snipping Tool was removed from Windows 11 24H2; legacy shortcuts apply only to Windows 10.": "Nota: la Herramienta Recortes de Windows 11 (2023 y posteriores) unió Recorte y anotación y la Herramienta Recortes clásica. La grabación de pantalla, la extracción de texto (OCR), la ocultación rápida y el selector de color llegaron con Windows 11 22H2, 23H2 y 24H2. La Herramienta Recortes clásica se quitó en Windows 11 24H2; los atajos antiguos solo valen para Windows 10."
+}

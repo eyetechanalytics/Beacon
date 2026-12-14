@@ -1,0 +1,62 @@
+{
+ "-- Reading Messages --": "-- Lectura de mensajes --",
+ "CapsLock + Down Arrow\tStart reading the message in the reading pane": [
+  "CapsLock + Down Arrow",
+  "Empezar a leer el mensaje en el panel de lectura"
+ ],
+ "Ctrl + CapsLock + K\tRead current paragraph in message": [
+  "Ctrl + CapsLock + K",
+  "Leer el párrafo actual del mensaje"
+ ],
+ "CapsLock + I\tRead current line": [
+  "CapsLock + I",
+  "Leer la línea actual"
+ ],
+ "CapsLock + Space\tToggle Scan Mode (navigate message body structure)": [
+  "CapsLock + Space",
+  "Activar o desactivar el modo de examen (para moverse por la estructura del cuerpo del mensaje)"
+ ],
+ "-- Scan Mode in Message Body --": "-- Modo de examen en el cuerpo del mensaje --",
+ "H / Shift + H\tNext/Previous heading (Scan Mode)": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior (modo de examen)"
+ ],
+ "K / Shift + K\tNext/Previous link (Scan Mode)": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior (modo de examen)"
+ ],
+ "T / Shift + T\tNext/Previous table (Scan Mode)": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior (modo de examen)"
+ ],
+ "Enter\tInteract with item (activate link, etc.)": [
+  "Enter",
+  "Interactuar con el elemento (activar un enlace, etc.)"
+ ],
+ "Escape\tExit Scan Mode": [
+  "Escape",
+  "Salir del modo de examen"
+ ],
+ "-- Pane Navigation --": "-- Navegación por los paneles --",
+ "F6\tSwitch between Folder List, Message List, Reading Pane": [
+  "F6",
+  "Cambiar entre la lista de carpetas, la lista de mensajes y el panel de lectura"
+ ],
+ "Tab\tNavigate between message header fields": [
+  "Tab",
+  "Moverse entre los campos del encabezado del mensaje"
+ ],
+ "CapsLock + Tab\tRead the current item": [
+  "CapsLock + Tab",
+  "Leer el elemento actual"
+ ],
+ "-- Compose --": "-- Redacción --",
+ "CapsLock + R\tRead compose body from cursor": [
+  "CapsLock + R",
+  "Leer desde el cursor el cuerpo del mensaje que se redacta"
+ ],
+ "CapsLock + F2\tShow Narrator commands for current compose field": [
+  "CapsLock + F2",
+  "Mostrar los comandos del Narrador para el campo de redacción actual"
+ ]
+}

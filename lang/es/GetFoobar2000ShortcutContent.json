@@ -1,0 +1,135 @@
+{
+ "FOOBAR2000 KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE FOOBAR2000",
+ "Note: Default shortcuts. Foobar2000 allows full customization": "Nota: atajos predeterminados. Foobar2000 permite personalizarlos por completo",
+ "via File > Preferences > Keyboard Shortcuts.": "en File > Preferences > Keyboard Shortcuts.",
+ "-- Playback --": "-- Reproducción --",
+ "Enter\tPlay selected track": [
+  "Enter",
+  "Reproducir la pista seleccionada"
+ ],
+ "Space / C\tPause / resume playback": [
+  "Space / C",
+  "Pausar o reanudar la reproducción"
+ ],
+ "X\tPlay (restart from beginning)": [
+  "X",
+  "Reproducir (volver a empezar desde el principio)"
+ ],
+ "V\tStop": [
+  "V",
+  "Detener"
+ ],
+ "B\tNext track": [
+  "B",
+  "Pista siguiente"
+ ],
+ "Z\tPrevious track": [
+  "Z",
+  "Pista anterior"
+ ],
+ "Ctrl + Up\tVolume up": [
+  "Ctrl + Up",
+  "Subir el volumen"
+ ],
+ "Ctrl + Down\tVolume down": [
+  "Ctrl + Down",
+  "Bajar el volumen"
+ ],
+ "Ctrl + Shift + Up\tMaximum volume": [
+  "Ctrl + Shift + Up",
+  "Volumen máximo"
+ ],
+ "Ctrl + Shift + Down\tMute volume": [
+  "Ctrl + Shift + Down",
+  "Silenciar el sonido"
+ ],
+ "Left Arrow\tSeek backward 5 seconds": [
+  "Left Arrow",
+  "Retroceder 5 segundos"
+ ],
+ "Right Arrow\tSeek forward 5 seconds": [
+  "Right Arrow",
+  "Avanzar 5 segundos"
+ ],
+ "Ctrl + Left\tSeek backward 1 minute": [
+  "Ctrl + Left",
+  "Retroceder 1 minuto"
+ ],
+ "Ctrl + Right\tSeek forward 1 minute": [
+  "Ctrl + Right",
+  "Avanzar 1 minuto"
+ ],
+ "-- Playlist --": "-- Lista de reproducción --",
+ "Ctrl + A\tSelect all tracks": [
+  "Ctrl + A",
+  "Seleccionar todas las pistas"
+ ],
+ "Ctrl + O\tOpen / add files to playlist": [
+  "Ctrl + O",
+  "Abrir o añadir archivos a la lista de reproducción"
+ ],
+ "Ctrl + N\tCreate new playlist tab": [
+  "Ctrl + N",
+  "Crear una pestaña de lista de reproducción nueva"
+ ],
+ "Ctrl + W\tClose current playlist tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña de lista de reproducción actual"
+ ],
+ "Ctrl + S\tSave playlist": [
+  "Ctrl + S",
+  "Guardar la lista de reproducción"
+ ],
+ "Delete\tRemove selected tracks from playlist": [
+  "Delete",
+  "Quitar de la lista las pistas seleccionadas"
+ ],
+ "Ctrl + Z\tUndo playlist change": [
+  "Ctrl + Z",
+  "Deshacer el cambio en la lista"
+ ],
+ "Ctrl + Y\tRedo playlist change": [
+  "Ctrl + Y",
+  "Rehacer el cambio en la lista"
+ ],
+ "Ctrl + Shift + Up\tMove selected tracks up in playlist": [
+  "Ctrl + Shift + Up",
+  "Subir las pistas seleccionadas en la lista"
+ ],
+ "Ctrl + Shift + Down\tMove selected tracks down in playlist": [
+  "Ctrl + Shift + Down",
+  "Bajar las pistas seleccionadas en la lista"
+ ],
+ "Ctrl + F\tSearch / filter playlist": [
+  "Ctrl + F",
+  "Buscar o filtrar en la lista"
+ ],
+ "Ctrl + I\tShow file properties / metadata": [
+  "Ctrl + I",
+  "Mostrar las propiedades y los metadatos del archivo"
+ ],
+ "Ctrl + Q\tAdd to queue": [
+  "Ctrl + Q",
+  "Añadir a la cola"
+ ],
+ "Ctrl + E\tOpen media library search": [
+  "Ctrl + E",
+  "Abrir la búsqueda de la biblioteca"
+ ],
+ "-- Playback Order --": "-- Orden de reproducción --",
+ "Assign in Preferences:      Toggle shuffle / random": "Asignar en Preferencias:    Activar o desactivar el orden aleatorio",
+ "Assign in Preferences:      Toggle repeat": "Asignar en Preferencias:    Activar o desactivar la repetición",
+ "-- Application --": "-- Aplicación --",
+ "Ctrl + P\tOpen Preferences": [
+  "Ctrl + P",
+  "Abrir Preferencias"
+ ],
+ "Ctrl + K\tStop after current track (toggle)": [
+  "Ctrl + K",
+  "Detener después de la pista actual (activar o desactivar)"
+ ],
+ "Alt + F4\tExit foobar2000": [
+  "Alt + F4",
+  "Salir de foobar2000"
+ ]
+}

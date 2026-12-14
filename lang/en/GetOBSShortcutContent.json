@@ -1,0 +1,107 @@
+[
+"OBS STUDIO KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: OBS Studio 28.x and later (free, open source, Windows/Mac/Linux).",
+"Many shortcuts are unbound by default and must be assigned in Settings > Hotkeys.",
+"Note: Many OBS shortcuts are unbound by default and must be assigned",
+"in Settings > Hotkeys. The entries below include both defaults and",
+"the most commonly assigned hotkeys.",
+"-- Streaming & Recording --",
+"Assign in Settings:         Start / stop streaming",
+"Assign in Settings:         Start / stop recording",
+"Assign in Settings:         Pause / resume recording",
+"Assign in Settings:         Split recording (create new file segment)",
+"Assign in Settings:         Start / stop virtual camera",
+"-- Scenes --",
+"Assign in Settings:         Switch to Scene 1, 2, 3... (per scene)",
+[
+"Alt + Up / Down",
+"Select previous / next scene in list"
+],
+[
+"Ctrl + Up / Down",
+"Move selected source up / down in the sources list"
+],
+[
+"Ctrl + D",
+"Center selected source to screen"
+],
+[
+"Delete",
+"Remove selected scene or source"
+],
+[
+"F2",
+"Rename selected scene or source"
+],
+"-- Studio Mode --",
+"Assign in Settings:         Toggle Studio Mode",
+"Assign in Settings:         Transition (cut preview to program)",
+[
+"Space (hold) + drag",
+"Move the preview (preview set to Fixed Scaling)"
+],
+"-- Sources & Mixing --",
+"Assign in Settings:         Mute / unmute specific audio source",
+"Assign in Settings:         Push-to-talk / push-to-mute",
+[
+"Ctrl + E",
+"Edit transform of selected source"
+],
+[
+"Ctrl + F",
+"Fit selected source to screen"
+],
+[
+"Ctrl + A",
+"Select all sources in scene"
+],
+[
+"Ctrl + C / V",
+"Copy / paste source"
+],
+[
+"Ctrl + Home / End",
+"Move selected source to top / bottom of sources list"
+],
+[
+"Ctrl + G",
+"Group selected sources"
+],
+[
+"Alt + Drag edge",
+"Crop source in preview"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+"-- Preview & Layout --",
+[
+"Ctrl + R",
+"Reset source position / size"
+],
+[
+"Arrow keys",
+"Nudge selected source (when its bounding box is active in the preview)"
+],
+"-- Application --",
+[
+"Ctrl + S",
+"Stretch selected source to screen"
+],
+[
+"Ctrl + Z",
+"Undo last action"
+],
+[
+"Ctrl + Q",
+"Quit OBS"
+],
+"Tip: Go to Settings > Hotkeys to assign shortcuts for everything above",
+"including per-scene switching, recording control, and audio mixing."
+]

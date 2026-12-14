@@ -1,0 +1,81 @@
+[
+"CLIPBOARD KEYBOARD SHORTCUTS",
+"-- Standard Clipboard Operations --",
+[
+"Ctrl + C",
+"Copy the selected item(s) to the clipboard."
+],
+[
+"Ctrl + Insert",
+"Copy the selected item(s) to the clipboard (same as Ctrl + C)."
+],
+[
+"Ctrl + Shift + V",
+"Paste as plain text (may not work in all applications)."
+],
+[
+"Ctrl + X or Shift + Delete",
+"Cut the selected item(s) to the clipboard."
+],
+[
+"Ctrl + V or Shift + Insert",
+"Paste the most recent item from the clipboard."
+],
+[
+"Ctrl + Z",
+"Undo the last action (often includes paste)."
+],
+[
+"Print Screen (PrtScn)",
+"Select a region of the screen to capture to the clipboard (default; can be turned off in Settings > Accessibility > Keyboard)"
+],
+[
+"Alt + Print Screen",
+"Copy a screenshot of the active window to the clipboard."
+],
+"-- Windows Clipboard History (Windows 10 October 2018 Update and later) --",
+"Note: Clipboard history must be enabled in Windows Settings (Settings > System > Clipboard).",
+[
+"Windows key + V",
+"Open Clipboard History panel. You can then select an item to paste."
+],
+"- In Clipboard History panel:",
+[
+"- Arrow keys",
+"Navigate through clipboard items."
+],
+[
+"- Enter",
+"Paste the selected item."
+],
+[
+"- Delete",
+"Delete the selected item from history."
+],
+[
+"- Tab / Shift + Tab",
+"Navigate between items and options (e.g., Pin, Clear all)."
+],
+[
+"- P (when item selected)",
+"Pin the selected item so it's not removed when history clears or PC restarts."
+],
+[
+"- C (when item selected, if 'Clear all' is focused)",
+"Clear all unpinned items from history."
+],
+"-- Snipping Tool / Snip & Sketch --",
+[
+"Windows key + Shift + S",
+"Open the Snipping Tool overlay to capture a region of your screen to the clipboard."
+],
+"Options typically include Rectangular Snip, Freeform Snip, Window Snip, and Fullscreen Snip.",
+"-- Office Clipboard (Microsoft Office Applications) --",
+"Office applications have their own clipboard pane that can store multiple items.",
+[
+"Ctrl + C (twice quickly)",
+"May open the Office Clipboard pane in some versions/configurations."
+],
+"Access via Home tab > Clipboard group (click the dialog launcher arrow).",
+"Tip: Many applications allow you to right-click to access Cut, Copy, and Paste commands via a context menu."
+]

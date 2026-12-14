@@ -1,0 +1,54 @@
+[
+"-- Windows Magnifier is running --",
+"Magnifier is a system-wide zoom tool and does not add",
+"application-specific shortcut commands.",
+"-- Magnifier Controls (reminder) --",
+[
+"Win + Plus (+)",
+"Zoom in"
+],
+[
+"Win + Minus (-)",
+"Zoom out"
+],
+[
+"Win + Esc",
+"Exit Magnifier"
+],
+[
+"Ctrl + Alt + F",
+"Full-screen view"
+],
+[
+"Ctrl + Alt + L",
+"Lens view"
+],
+[
+"Ctrl + Alt + D",
+"Docked view"
+],
+[
+"Ctrl + Alt + M",
+"Cycle through views"
+],
+[
+"Ctrl + Alt + Minus (-)",
+"Toggle between current zoom level and 1x"
+],
+[
+"Ctrl + Alt + Arrow",
+"Pan the magnified view"
+],
+[
+"Ctrl + Alt + R",
+"Resize the lens with the mouse"
+],
+[
+"Shift + Alt + Arrow",
+"Resize the lens with the keyboard"
+],
+[
+"Win + Ctrl + M",
+"Open Magnifier Settings"
+]
+]

@@ -1,0 +1,81 @@
+{
+ "GOOGLE MEET KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE GOOGLE MEET",
+ "-- In-Meeting Controls --": "-- Controles durante la reunión --",
+ "Ctrl + D (Cmd + D on Mac)\tToggle mute/unmute microphone": [
+  "Ctrl + D (Cmd + D on Mac)",
+  "Silenciar o reactivar el micrófono"
+ ],
+ "Ctrl + E (Cmd + E on Mac)\tToggle camera on/off": [
+  "Ctrl + E (Cmd + E on Mac)",
+  "Activar o desactivar la cámara"
+ ],
+ "Ctrl + Alt + T (Ctrl + Cmd + T on Mac)\tStart presenting": [
+  "Ctrl + Alt + T (Ctrl + Cmd + T on Mac)",
+  "Empezar a presentar"
+ ],
+ "Ctrl + Alt + M (Ctrl + Cmd + M on Mac)\tMinimize or expand your video": [
+  "Ctrl + Alt + M (Ctrl + Cmd + M on Mac)",
+  "Minimizar o ampliar su vídeo"
+ ],
+ "Shift + M\tOpen picture-in-picture mode": [
+  "Shift + M",
+  "Abrir el modo imagen en imagen"
+ ],
+ "Ctrl + Alt + K / Ctrl + Alt + J\tIncrease / decrease number of participant tiles": [
+  "Ctrl + Alt + K / Ctrl + Alt + J",
+  "Aumentar o reducir el número de mosaicos de participantes"
+ ],
+ "Ctrl + Alt + I (Ctrl + Cmd + I on Mac)\tAnnounce current information about the room (screen reader)": [
+  "Ctrl + Alt + I (Ctrl + Cmd + I on Mac)",
+  "Anunciar la información actual de la sala (lector de pantalla)"
+ ],
+ "Ctrl + Alt + S (Ctrl + Cmd + S on Mac)\tAnnounce who is currently speaking (for screen reader users)": [
+  "Ctrl + Alt + S (Ctrl + Cmd + S on Mac)",
+  "Anunciar quién está hablando (para usuarios de lector de pantalla)"
+ ],
+ "Ctrl + Alt + C (Ctrl + Cmd + C on Mac)\tShow or hide meeting chat window": [
+  "Ctrl + Alt + C (Ctrl + Cmd + C on Mac)",
+  "Mostrar u ocultar el chat de la reunión"
+ ],
+ "Ctrl + Alt + P (Ctrl + Cmd + P on Mac)\tShow or hide participants": [
+  "Ctrl + Alt + P (Ctrl + Cmd + P on Mac)",
+  "Mostrar u ocultar los participantes"
+ ],
+ "Ctrl + Alt + A (Cmd + Option + A on Mac)\tOpen/close activities panel (polls, Q&A, etc.)": [
+  "Ctrl + Alt + A (Cmd + Option + A on Mac)",
+  "Abrir o cerrar el panel Actividades (encuestas, preguntas y respuestas, etc.)"
+ ],
+ "? (Shift + /)\tShow keyboard shortcuts (this list, when in Meet)": [
+  "? (Shift + /)",
+  "Mostrar los atajos de teclado (dentro de Meet)"
+ ],
+ "-- Accessibility --": "-- Accesibilidad --",
+ "Toggle closed captions (when available): Press 'C'": "Activar o desactivar los subtítulos (si están disponibles): pulse C",
+ "Change caption language (if multiple available): Access through settings menu": "Cambiar el idioma de los subtítulos (si hay varios): desde el menú de configuración",
+ "-- Layout and Viewing --": "-- Diseño y visualización --",
+ "(Layout changes are typically done via the on-screen menu 'More options' > 'Change layout')": "(El diseño se cambia normalmente con el menú en pantalla Más opciones > Cambiar diseño)",
+ "-- Presenting --": "-- Presentar --",
+ "(Starting/stopping presentation is usually done via on-screen buttons)": "(Para empezar o dejar de presentar se usan normalmente los botones en pantalla)",
+ "-- General --": "-- General --",
+ "Esc\tClose current dialog or pop-up, or exit full screen presentation view": [
+  "Esc",
+  "Cerrar el cuadro o la ventana emergente actual, o salir de la presentación a pantalla completa"
+ ],
+ "Note: Some shortcuts might require you to first click into the Meet window/tab to ensure it has focus. Availability of features like captions depends on the meeting host's settings and your Google Workspace edition.": "Nota: algunos atajos requieren hacer clic antes en la ventana o pestaña de Meet para que tenga el foco. Funciones como los subtítulos dependen de la configuración del anfitrión y de su edición de Google Workspace.",
+ "Always check Google's official documentation for the most up-to-date list as shortcuts can change.": "Consulte siempre la documentación oficial de Google para ver la lista más reciente, porque los atajos pueden cambiar.",
+ "-- Additional Google Meet Shortcuts (verified per Google support, 2026) --": "-- Otros atajos de Google Meet (según la ayuda de Google, 2026) --",
+ "Ctrl + Alt + H (Ctrl + Cmd + H on Mac)\tRaise or lower your hand": [
+  "Ctrl + Alt + H (Ctrl + Cmd + H on Mac)",
+  "Levantar o bajar la mano"
+ ],
+ "Spacebar (press and hold, when muted)\tPush-to-talk temporary unmute (must be enabled in Settings > Audio > 'Push to talk')": [
+  "=Espacio (mantener pulsada, con el micrófono silenciado)",
+  "Pulsar para hablar: reactiva el micrófono mientras se mantiene pulsada (hay que activarlo en Configuración > Audio > Pulsar para hablar)"
+ ],
+ "-- Not official keyboard shortcuts (do via on-screen UI) --": "-- Sin atajo de teclado oficial (se hace con los controles en pantalla) --",
+ "Recording (host only): Use Activities panel (Ctrl + Alt + A) > Recording — no keyboard shortcut": "Grabación (solo el anfitrión): use el panel Actividades (Ctrl + Alt + A) > Grabación; no tiene atajo de teclado",
+ "Live captions: Show or hide with C or Shift + C (see Shift + ? list for your platform), or use the CC button on the bottom bar": "Subtítulos en directo: se muestran u ocultan con C o Mayús + C (consulte la lista de Mayús + ? de su plataforma) o con el botón de subtítulos de la barra inferior",
+ "Noise cancellation / background effects / blur: Settings gear > Audio or Video tabs, or the effects panel next to the camera preview": "Cancelación de ruido, efectos de fondo y desenfoque: engranaje de Configuración > pestañas Audio o Vídeo, o el panel de efectos junto a la vista previa de la cámara",
+ "Gemini 'Take notes for me' / 'Translated captions': Enabled via the Activities panel or Settings — no keyboard shortcut": "Gemini «Tomar notas por mí» y «Subtítulos traducidos»: se activan desde el panel Actividades o desde Configuración; no tienen atajo de teclado",
+ "Note: Google periodically revises Meet shortcuts. For the authoritative list press ? inside a Meet call, or see support.google.com/meet > Keyboard shortcuts.": "Nota: Google revisa periódicamente los atajos de Meet. Para ver la lista oficial pulse ? dentro de una llamada de Meet o consulte support.google.com/meet > Combinaciones de teclas."
+}

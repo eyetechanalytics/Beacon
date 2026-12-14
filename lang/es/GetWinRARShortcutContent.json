@@ -1,0 +1,116 @@
+{
+ "WINRAR KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE WINRAR (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Enter\tOpen archive or folder": [
+  "Enter",
+  "Abrir el archivo comprimido o la carpeta"
+ ],
+ "Backspace\tGo up one level": [
+  "Backspace",
+  "Subir un nivel"
+ ],
+ "F3\tFind files within archive": [
+  "F3",
+  "Buscar archivos dentro del archivo comprimido"
+ ],
+ "Tab\tToggle between archive and extraction path": [
+  "Tab",
+  "Alternar entre el archivo comprimido y la ruta de extracción"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Alt + A\tAdd files to archive": [
+  "Alt + A",
+  "Añadir archivos al archivo comprimido"
+ ],
+ "Alt + E\tExtract files": [
+  "Alt + E",
+  "Extraer archivos"
+ ],
+ "Alt + T\tTest archive integrity": [
+  "Alt + T",
+  "Comprobar la integridad del archivo comprimido"
+ ],
+ "Alt + V\tView selected file": [
+  "Alt + V",
+  "Ver el archivo seleccionado"
+ ],
+ "Alt + I\tShow archive information": [
+  "Alt + I",
+  "Mostrar la información del archivo comprimido"
+ ],
+ "Delete\tDelete selected files from archive": [
+  "Delete",
+  "Eliminar del archivo comprimido los archivos seleccionados"
+ ],
+ "F2\tRename selected archive": [
+  "F2",
+  "Cambiar el nombre del archivo comprimido seleccionado"
+ ],
+ "Alt + Enter\tShow archive or file properties": [
+  "Alt + Enter",
+  "Mostrar las propiedades del archivo"
+ ],
+ "Ctrl + P\tPrint file list": [
+  "Ctrl + P",
+  "Imprimir la lista de archivos"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all files": [
+  "Ctrl + A",
+  "Seleccionar todos los archivos"
+ ],
+ "Space\tSelect / deselect file (and move down)": [
+  "Space",
+  "Seleccionar el archivo o anular su selección (y bajar)"
+ ],
+ "Insert\tSelect / deselect file": [
+  "Insert",
+  "Seleccionar el archivo o anular su selección"
+ ],
+ "+ (Plus key)\tSelect files by mask": [
+  "+ (Plus key)",
+  "Seleccionar archivos por máscara"
+ ],
+ "- (Minus key):              Deselect files by mask": "- (tecla Menos):            Anular la selección de archivos por máscara",
+ "* (Asterisk)\tInvert selection": [
+  "* (Asterisk)",
+  "Invertir la selección"
+ ],
+ "Ctrl + I\tInvert selection": [
+  "Ctrl + I",
+  "Invertir la selección"
+ ],
+ "-- View & Sorting --": "-- Vista y ordenación --",
+ "Ctrl + F5\tRefresh file list": [
+  "Ctrl + F5",
+  "Actualizar la lista de archivos"
+ ],
+ "Ctrl + Alt + S\tSort by name": [
+  "Ctrl + Alt + S",
+  "Ordenar por nombre"
+ ],
+ "Ctrl + Alt + T\tSort by type": [
+  "Ctrl + Alt + T",
+  "Ordenar por tipo"
+ ],
+ "Ctrl + Alt + D\tSort by date": [
+  "Ctrl + Alt + D",
+  "Ordenar por fecha"
+ ],
+ "Ctrl + Alt + Z\tSort by size": [
+  "Ctrl + Alt + Z",
+  "Ordenar por tamaño"
+ ],
+ "F5\tRefresh": [
+  "F5",
+  "Actualizar"
+ ],
+ "F1\tOpen help": [
+  "F1",
+  "Abrir la ayuda"
+ ],
+ "Alt + O\tOpen Options dialog": [
+  "Alt + O",
+  "Abrir el cuadro de opciones"
+ ]
+}

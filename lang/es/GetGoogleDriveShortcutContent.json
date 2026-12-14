@@ -1,0 +1,224 @@
+{
+ "GOOGLE DRIVE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE GOOGLE DRIVE",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Drive on the web, current first-letter shortcut model. Windows and ChromeOS shortcuts shown; Mac generally uses Option or Command where Google lists it.": "Se aplica a: Google Drive en la web, con el modelo actual de atajos por primera letra. Se muestran los atajos de Windows y ChromeOS; en Mac se usa normalmente Opción o Comando donde Google lo indica.",
+ "Tip: Press Ctrl + / to open Google's in-app shortcut list. Some shortcuts may vary by language, keyboard, or whether Drive has updated shortcuts enabled.": "Sugerencia: pulse Ctrl + / para abrir la lista de atajos de Google. Las letras son las de Drive en inglés y no se han comprobado con Drive en español; algunos atajos cambian según el idioma, el teclado o si Drive tiene activados los atajos actualizados.",
+ "-- Navigation and Views --": "-- Navegación y vistas --",
+ "Alt + G then F\tGo to navigation panel (folders list)": [
+  "Alt + G then F",
+  "Ir al panel de navegación (lista de carpetas)"
+ ],
+ "Alt + G then I\tGo to items view": [
+  "Alt + G then I",
+  "Ir a la vista de elementos"
+ ],
+ "Alt + G then C\tGo to page content": [
+  "Alt + G then C",
+  "Ir al contenido de la página"
+ ],
+ "Alt + G then D\tGo to details pane": [
+  "Alt + G then D",
+  "Ir al panel de detalles"
+ ],
+ "Alt + G then T\tGo to top of application / Google bar": [
+  "Alt + G then T",
+  "Ir a la parte superior de la aplicación (barra de Google)"
+ ],
+ "Alt + G then A\tGo to download status": [
+  "Alt + G then A",
+  "Ir al estado de las descargas"
+ ],
+ "Alt + G then U\tGo to upload status": [
+  "Alt + G then U",
+  "Ir al estado de las subidas"
+ ],
+ "Alt + V then L\tSwitch between grid and list view": [
+  "Alt + V then L",
+  "Cambiar entre la vista de cuadrícula y la de lista"
+ ],
+ "Alt + V then D\tShow or hide details pane": [
+  "Alt + V then D",
+  "Mostrar u ocultar el panel de detalles"
+ ],
+ "Alt + V then A\tShow or hide activity pane": [
+  "Alt + V then A",
+  "Mostrar u ocultar el panel de actividad"
+ ],
+ "Alt + V then E\tShow or hide approvals pane": [
+  "Alt + V then E",
+  "Mostrar u ocultar el panel de aprobaciones"
+ ],
+ "Alt + Up Arrow\tMove up one folder in the path": [
+  "Alt + Up Arrow",
+  "Subir una carpeta en la ruta"
+ ],
+ "/\tSearch your Drive": [
+  "/",
+  "Buscar en su Drive"
+ ],
+ "-- Select and Move Through Items --": "-- Seleccionar elementos y moverse entre ellos --",
+ "Arrow Keys\tMove to next item in the indicated direction": [
+  "Arrow Keys",
+  "Ir al elemento siguiente en la dirección indicada"
+ ],
+ "Ctrl + Arrow Keys\tMove without changing selection": [
+  "Ctrl + Arrow Keys",
+  "Moverse sin cambiar la selección"
+ ],
+ "Shift + Space\tSelect or deselect item": [
+  "Shift + Space",
+  "Seleccionar el elemento o anular su selección"
+ ],
+ "Shift + Arrow Keys\tExtend selection in the indicated direction": [
+  "Shift + Arrow Keys",
+  "Ampliar la selección en la dirección indicada"
+ ],
+ "Ctrl + A\tSelect all visible items": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos visibles"
+ ],
+ "Esc\tClear all selections / close preview or dialogs": [
+  "Esc",
+  "Anular todas las selecciones / cerrar la vista previa o los cuadros de diálogo"
+ ],
+ "-- File and Folder Actions --": "-- Acciones con archivos y carpetas --",
+ "Enter\tOpen selected item": [
+  "Enter",
+  "Abrir el elemento seleccionado"
+ ],
+ "Ctrl + Enter\tOpen selected item in a new tab": [
+  "Ctrl + Enter",
+  "Abrir el elemento seleccionado en una pestaña nueva"
+ ],
+ "F2\tRename selected item": [
+  "F2",
+  "Cambiar el nombre del elemento seleccionado"
+ ],
+ "Delete or #            Remove selected item": "Supr o #               Quitar el elemento seleccionado",
+ "Ctrl + Alt + A\tShare selected item": [
+  "Ctrl + Alt + A",
+  "Compartir el elemento seleccionado"
+ ],
+ "Ctrl + Alt + M\tMove selected item to a new folder": [
+  "Ctrl + Alt + M",
+  "Mover el elemento seleccionado a otra carpeta"
+ ],
+ "Ctrl + Alt + S\tStar or unstar selected item": [
+  "Ctrl + Alt + S",
+  "Destacar el elemento seleccionado o dejar de destacarlo"
+ ],
+ "Ctrl + Alt + R\tCreate shortcut to selected item": [
+  "Ctrl + Alt + R",
+  "Crear un acceso directo al elemento seleccionado"
+ ],
+ "Ctrl + Alt + L\tCopy selected item URLs to clipboard": [
+  "Ctrl + Alt + L",
+  "Copiar al portapapeles las URL de los elementos seleccionados"
+ ],
+ "Ctrl + Shift + C\tCopy selected item titles to clipboard": [
+  "Ctrl + Shift + C",
+  "Copiar al portapapeles los títulos de los elementos seleccionados"
+ ],
+ "Ctrl + X\tCut selected item to clipboard": [
+  "Ctrl + X",
+  "Cortar el elemento seleccionado al portapapeles"
+ ],
+ "Ctrl + Shift + V\tPaste items from clipboard / move items from clipboard": [
+  "Ctrl + Shift + V",
+  "Pegar o mover los elementos del portapapeles"
+ ],
+ "Ctrl + Z\tUndo last action": [
+  "Ctrl + Z",
+  "Deshacer la última acción"
+ ],
+ "Ctrl + Y\tRedo last undone action": [
+  "Ctrl + Y",
+  "Rehacer la última acción deshecha"
+ ],
+ "-- Create and Upload --": "-- Crear y subir --",
+ "Alt + N\tOpen Create menu": [
+  "Alt + N",
+  "Abrir el menú Crear"
+ ],
+ "Alt + C then F\tCreate folder": [
+  "Alt + C then F",
+  "Crear una carpeta"
+ ],
+ "Alt + C then T\tCreate Google Docs document": [
+  "Alt + C then T",
+  "Crear un documento de Documentos de Google"
+ ],
+ "Alt + C then S\tCreate Google Sheets spreadsheet": [
+  "Alt + C then S",
+  "Crear una hoja de cálculo de Hojas de cálculo de Google"
+ ],
+ "Alt + C then P\tCreate Google Slides presentation": [
+  "Alt + C then P",
+  "Crear una presentación de Presentaciones de Google"
+ ],
+ "Alt + C then D\tCreate drawing": [
+  "Alt + C then D",
+  "Crear un dibujo"
+ ],
+ "Alt + C then O\tCreate form": [
+  "Alt + C then O",
+  "Crear un formulario"
+ ],
+ "Alt + C then U\tUpload file": [
+  "Alt + C then U",
+  "Subir un archivo"
+ ],
+ "Alt + C then I\tUpload folder": [
+  "Alt + C then I",
+  "Subir una carpeta"
+ ],
+ "-- Menus and Preview --": "-- Menús y vista previa --",
+ "Shift + F10 or Alt + A\tOpen More actions menu": [
+  "Shift + F10 or Alt + A",
+  "Abrir el menú Más acciones"
+ ],
+ "Alt + Shift + A\tOpen current folder actions menu": [
+  "Alt + Shift + A",
+  "Abrir el menú de acciones de la carpeta actual"
+ ],
+ "Alt + R\tOpen Sort menu": [
+  "Alt + R",
+  "Abrir el menú Ordenar"
+ ],
+ "Ctrl + Shift + S\tOpen Settings menu": [
+  "Ctrl + Shift + S",
+  "Abrir el menú Configuración"
+ ],
+ "Ctrl + Alt + P\tPreview selected item": [
+  "Ctrl + Alt + P",
+  "Ver la vista previa del elemento seleccionado"
+ ],
+ "Space\tPlay or pause in preview": [
+  "Space",
+  "Reproducir o pausar en la vista previa"
+ ],
+ "+ or =\tZoom in preview": [
+  "+ or =",
+  "Acercar en la vista previa"
+ ],
+ "-\tZoom out preview": [
+  "-",
+  "Alejar en la vista previa"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + F\tFind or find next": [
+  "Ctrl + F",
+  "Buscar o buscar siguiente"
+ ],
+ "Alt + T then Q\tChoose next visual density (list view)": [
+  "Alt + T then Q",
+  "Elegir la siguiente densidad visual (vista de lista)"
+ ],
+ "Alt + G then K\tShow last message": [
+  "Alt + G then K",
+  "Mostrar el último mensaje"
+ ]
+}

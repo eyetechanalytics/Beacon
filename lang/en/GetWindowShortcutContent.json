@@ -1,0 +1,307 @@
+[
+"WINDOWS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Windows 10 21H2+ and Windows 11 (including 24H2 / 25H2).",
+"Shortcuts introduced only in specific releases are noted in parentheses.",
+"-- General Navigation --",
+[
+"Windows key",
+"Open or close Start menu"
+],
+[
+"Windows key + A",
+"Open Quick Settings (Windows 11) / Action Center (Windows 10)"
+],
+[
+"Windows key + N",
+"Open Notification Center (Windows 11)"
+],
+[
+"Windows key + D",
+"Display and hide the desktop (Peek / Show Desktop)"
+],
+[
+"Windows key + E",
+"Open File Explorer"
+],
+[
+"Windows key + I",
+"Open Settings"
+],
+[
+"Windows key + L",
+"Lock your PC or switch accounts"
+],
+[
+"Windows key + M",
+"Minimize all windows"
+],
+[
+"Windows key + Shift + M",
+"Restore minimized windows to the desktop"
+],
+[
+"Windows key + R",
+"Open the Run dialog box"
+],
+[
+"Windows key + S or Q",
+"Open Search"
+],
+[
+"Windows key + Tab",
+"Open Task View"
+],
+[
+"Windows key + X",
+"Open the Quick Link menu (Power User menu)"
+],
+[
+"Windows key + C",
+"Open Microsoft Copilot or Microsoft 365 Copilot (opens Windows search if Copilot is not available)"
+],
+[
+"Ctrl + Shift + Esc",
+"Open Task Manager"
+],
+[
+"Alt + Tab",
+"Switch between open apps"
+],
+[
+"Alt + Esc",
+"Cycle through open apps in the order they were opened"
+],
+[
+"Alt + F4",
+"Close the active item, or exit the active app"
+],
+[
+"Alt + Space",
+"Open the window system menu (move/size/close)"
+],
+[
+"Windows key + F",
+"Open Feedback Hub"
+],
+"-- Window Management --",
+[
+"Windows key + Left Arrow",
+"Snap app window to the left"
+],
+[
+"Windows key + Right Arrow",
+"Snap app window to the right"
+],
+[
+"Windows key + Up Arrow",
+"Maximize window / Snap to top half (if already snapped left/right)"
+],
+[
+"Windows key + Down Arrow",
+"Minimize window / Snap to bottom half / Remove from snap"
+],
+[
+"Windows key + Home",
+"Minimize all except the active desktop window (Aero Shake)"
+],
+[
+"Windows key + Shift + Up",
+"Stretch window to top and bottom of screen"
+],
+[
+"Windows key + Shift + Down",
+"Restore/minimize active window vertically, maintain width"
+],
+[
+"Windows key + Shift + Left/Right Arrow",
+"Move app or window from one monitor to another"
+],
+[
+"Windows key + Z",
+"Open Snap Layouts menu (Windows 11)"
+],
+[
+"Windows key + Alt + Up",
+"Snap window to upper half (Windows 11 22H2+)"
+],
+[
+"Windows key + Alt + Down",
+"Snap window to lower half (Windows 11 22H2+)"
+],
+"-- Virtual Desktops --",
+[
+"Windows key + Ctrl + D",
+"Add a virtual desktop"
+],
+[
+"Windows key + Ctrl + Right Arrow",
+"Switch to the virtual desktop on the right"
+],
+[
+"Windows key + Ctrl + Left Arrow",
+"Switch to the virtual desktop on the left"
+],
+[
+"Windows key + Ctrl + F4",
+"Close the active virtual desktop"
+],
+"-- System & Accessibility --",
+[
+"Windows key + P",
+"Choose a presentation display mode"
+],
+[
+"Windows key + U",
+"Open Accessibility settings"
+],
+[
+"Windows key + Ctrl + O",
+"Toggle On-Screen Keyboard"
+],
+[
+"Windows key + Ctrl + N",
+"Open Narrator settings (Windows 11)"
+],
+[
+"Windows key + Ctrl + Enter",
+"Toggle Narrator on/off (also Ctrl+Windows+Enter)"
+],
+[
+"Windows key + Plus (+)",
+"Turn on Magnifier / zoom in"
+],
+[
+"Windows key + Minus (-)",
+"Zoom out (Magnifier)"
+],
+[
+"Windows key + Esc",
+"Exit Magnifier"
+],
+[
+"Windows key + Ctrl + M",
+"Magnifier Settings"
+],
+[
+"Windows key + Ctrl + L",
+"Toggle Live Captions (Windows 11 22H2+)"
+],
+[
+"Windows key + Alt + H",
+"When voice typing is open, set the focus to the keyboard"
+],
+[
+"Windows key + PrtScn",
+"Take a full-screen screenshot and save to Pictures > Screenshots"
+],
+[
+"Alt + PrtScn",
+"Take a screenshot of the active window (copy to clipboard)"
+],
+[
+"Windows key + Shift + S",
+"Take a screen snippet with Snipping Tool"
+],
+[
+"Windows key + Shift + R",
+"Start a screen recording (Snipping Tool, Windows 11 23H2+)"
+],
+[
+"Windows key + V",
+"Open clipboard history (if enabled)"
+],
+[
+"Windows key + . (period) or ; (semicolon)",
+"Open emoji / symbols / GIF panel"
+],
+[
+"Windows key + G",
+"Open Game Bar"
+],
+[
+"Windows key + Alt + G",
+"Record last 30 seconds (with Game Bar)"
+],
+[
+"Windows key + Alt + R",
+"Start/stop Game Bar screen recording"
+],
+[
+"Windows key + H",
+"Start voice typing (dictation)"
+],
+[
+"Windows key + Alt + K",
+"Mute or unmute the microphone in supported apps"
+],
+[
+"Windows key + K",
+"Open Cast / Connect menu"
+],
+[
+"Windows key + W",
+"Open Widgets (Windows 11)"
+],
+[
+"Windows key + Ctrl + V",
+"Sound output picker (Windows 11 22H2+)"
+],
+[
+"Windows key + Ctrl + Q",
+"Open Quick Assist"
+],
+[
+"Windows key + Ctrl + Shift + B",
+"Wake the device when the screen is blank or black"
+],
+"-- Taskbar --",
+[
+"Windows key + T",
+"Cycle through apps on the taskbar"
+],
+[
+"Windows key + [Number]",
+"Start / switch to app pinned in the position indicated by the number."
+],
+[
+"Windows key + Shift + [Number]",
+"Start a new instance of the pinned app."
+],
+[
+"Windows key + Ctrl + [Number]",
+"Switch to the last active window of the pinned app."
+],
+[
+"Windows key + Alt + [Number]",
+"Open the Jump List for the pinned app."
+],
+[
+"Windows key + B",
+"Set focus to the notification area / system tray"
+],
+[
+"Windows key + Alt + D",
+"Show/hide date and time on the desktop"
+],
+[
+"Windows key + J",
+"Open Recall (available on devices that meet the minimum system requirements)"
+],
+[
+"Windows key + Alt + B",
+"Turn high dynamic range (HDR) on or off"
+],
+[
+"Windows key + Ctrl + C",
+"If turned on in settings, enable or disable color filters"
+],
+[
+"Windows key + Shift + V",
+"Cycle through notifications"
+],
+[
+"Windows key + Pause",
+"Open Settings to the System > About page"
+]
+]

@@ -1,0 +1,345 @@
+{
+ "LIBREOFFICE WRITER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE LIBREOFFICE WRITER (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: LibreOffice Writer 7.x and 24.x (The Document Foundation, free).": "Se aplica a: LibreOffice Writer 7.x y 24.x (The Document Foundation, gratuito).",
+ "Shortcuts match OpenOffice Writer. Windows defaults shown.": "Los atajos coinciden con los de OpenOffice Writer. Se muestran los valores predeterminados de Windows.",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew document": [
+  "Ctrl + N",
+  "Documento nuevo"
+ ],
+ "Ctrl + O\tOpen document": [
+  "Ctrl + O",
+  "Abrir un documento"
+ ],
+ "Ctrl + S\tSave document": [
+  "Ctrl + S",
+  "Guardar el documento"
+ ],
+ "Ctrl + Shift + S\tSave As": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint document": [
+  "Ctrl + P",
+  "Imprimir el documento"
+ ],
+ "Ctrl + W\tClose document": [
+  "Ctrl + W",
+  "Cerrar el documento"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + Shift + P\tSuperscript": [
+  "Ctrl + Shift + P",
+  "Superíndice"
+ ],
+ "Ctrl + Shift + B\tSubscript": [
+  "Ctrl + Shift + B",
+  "Subíndice"
+ ],
+ "Ctrl + L\tAlign left": [
+  "Ctrl + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + E\tCenter": [
+  "Ctrl + E",
+  "Centrar"
+ ],
+ "Ctrl + R\tAlign right": [
+  "Ctrl + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + J\tJustify": [
+  "Ctrl + J",
+  "Justificar"
+ ],
+ "Ctrl + M\tRemove direct formatting": [
+  "Ctrl + M",
+  "Quitar el formato directo"
+ ],
+ "Ctrl + D\tDouble underline": [
+  "Ctrl + D",
+  "Subrayado doble"
+ ],
+ "Ctrl + Shift + Space\tNon-breaking space": [
+  "Ctrl + Shift + Space",
+  "Espacio indivisible"
+ ],
+ "Ctrl + F10\tNonprinting characters on / off": [
+  "Ctrl + F10",
+  "Activar o desactivar los caracteres no imprimibles"
+ ],
+ "Ctrl + Shift + X\tStrikethrough": [
+  "Ctrl + Shift + X",
+  "Tachado"
+ ],
+ "-- Paragraph Styles (apply to current paragraph) --": "-- Estilos de párrafo (se aplican al párrafo actual) --",
+ "Ctrl + 1\tApply Heading 1 paragraph style": [
+  "Ctrl + 1",
+  "Aplicar el estilo de párrafo Título 1"
+ ],
+ "Ctrl + 2\tApply Heading 2 paragraph style": [
+  "Ctrl + 2",
+  "Aplicar el estilo de párrafo Título 2"
+ ],
+ "Ctrl + 3\tApply Heading 3 paragraph style": [
+  "Ctrl + 3",
+  "Aplicar el estilo de párrafo Título 3"
+ ],
+ "Ctrl + 4\tApply Heading 4 paragraph style": [
+  "Ctrl + 4",
+  "Aplicar el estilo de párrafo Título 4"
+ ],
+ "Ctrl + 5\tApply Heading 5 paragraph style": [
+  "Ctrl + 5",
+  "Aplicar el estilo de párrafo Título 5"
+ ],
+ "Ctrl + 0\tApply Body Text paragraph style": [
+  "Ctrl + 0",
+  "Aplicar el estilo de párrafo Cuerpo de texto"
+ ],
+ "F11\tOpen Styles sidebar (all styles)": [
+  "F11",
+  "Abrir la barra lateral Estilos (todos los estilos)"
+ ],
+ "F12\tToggle numbered list": [
+  "F12",
+  "Activar o desactivar la lista numerada"
+ ],
+ "Shift + F12\tToggle bullet list": [
+  "Shift + F12",
+  "Activar o desactivar la lista con viñetas"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Home\tGo to beginning of document": [
+  "Ctrl + Home",
+  "Ir al principio del documento"
+ ],
+ "Ctrl + End\tGo to end of document": [
+  "Ctrl + End",
+  "Ir al final del documento"
+ ],
+ "Ctrl + Left/Right\tMove word by word": [
+  "Ctrl + Left/Right",
+  "Moverse palabra por palabra"
+ ],
+ "Ctrl + Up/Down\tMove paragraph by paragraph": [
+  "Ctrl + Up/Down",
+  "Moverse párrafo por párrafo"
+ ],
+ "Ctrl + Shift + F5\tNavigator on, go to page number": [
+  "Ctrl + Shift + F5",
+  "Abrir el Navegador e ir al número de página"
+ ],
+ "F5\tNavigator on / off": [
+  "F5",
+  "Mostrar u ocultar el Navegador"
+ ],
+ "Shift + F5\tReturn to last editing position": [
+  "Shift + F5",
+  "Volver a la última posición de edición"
+ ],
+ "Page Up / Page Down\tScroll by screen": [
+  "Page Up / Page Down",
+  "Desplazarse una pantalla"
+ ],
+ "Ctrl + Page Up / Page Down\tSwitch cursor between text and header / footer (or go to start / end of current page)": [
+  "Ctrl + Page Up / Page Down",
+  "Pasar el cursor entre el texto y la cabecera o el pie (o ir al principio / final de la página actual)"
+ ],
+ "-- Find & Replace --": "-- Buscar y reemplazar --",
+ "Ctrl + F\tOpen Find toolbar": [
+  "Ctrl + F",
+  "Abrir la barra de búsqueda"
+ ],
+ "Ctrl + H\tOpen Find & Replace dialog": [
+  "Ctrl + H",
+  "Abrir el cuadro de diálogo Buscar y reemplazar"
+ ],
+ "Ctrl + Shift + F\tSearch for the last entered search term": [
+  "Ctrl + Shift + F",
+  "Buscar el último término introducido"
+ ],
+ "Shift + F3\tFind previous occurrence": [
+  "Shift + F3",
+  "Buscar la aparición anterior"
+ ],
+ "-- Spell Check & Grammar --": "-- Ortografía y gramática --",
+ "F7\tOpen Spellcheck dialog": [
+  "F7",
+  "Abrir el cuadro de diálogo de ortografía"
+ ],
+ "Ctrl + F7\tOpen Thesaurus": [
+  "Ctrl + F7",
+  "Abrir el diccionario de sinónimos"
+ ],
+ "F9\tUpdate fields": [
+  "F9",
+  "Actualizar los campos"
+ ],
+ "-- Track Changes & Comments --": "-- Control de cambios y comentarios --",
+ "Ctrl + Shift + C\tToggle Track Changes (Record Changes) on/off": [
+  "Ctrl + Shift + C",
+  "Activar o desactivar el control de cambios (grabar cambios)"
+ ],
+ "Ctrl + Shift + E\tShow/hide tracked changes": [
+  "Ctrl + Shift + E",
+  "Mostrar u ocultar los cambios registrados"
+ ],
+ "Ctrl + Alt + C\tInsert comment at cursor": [
+  "Ctrl + Alt + C",
+  "Insertar un comentario en el cursor"
+ ],
+ "Ctrl + Shift + A\tAccept all tracked changes": [
+  "Ctrl + Shift + A",
+  "Aceptar todos los cambios registrados"
+ ],
+ "Ctrl + Alt + Page Down\tJump to next tracked change": [
+  "Ctrl + Alt + Page Down",
+  "Ir al siguiente cambio registrado"
+ ],
+ "Ctrl + Alt + Page Up\tJump to previous tracked change": [
+  "Ctrl + Alt + Page Up",
+  "Ir al cambio registrado anterior"
+ ],
+ "-- Tables --": "-- Tablas --",
+ "Tab\tMove to next table cell": [
+  "Tab",
+  "Ir a la celda siguiente de la tabla"
+ ],
+ "Shift + Tab\tMove to previous table cell": [
+  "Shift + Tab",
+  "Ir a la celda anterior de la tabla"
+ ],
+ "Ctrl + Tab\tInsert a tab character inside a table cell": [
+  "Ctrl + Tab",
+  "Insertar un tabulador dentro de una celda de tabla"
+ ],
+ "Alt + Insert\tInsert row/column in table (opens submenu)": [
+  "Alt + Insert",
+  "Insertar una fila o columna en la tabla (abre un submenú)"
+ ],
+ "Alt + Delete\tDelete row/column in table": [
+  "Alt + Delete",
+  "Eliminar una fila o columna de la tabla"
+ ],
+ "F2 (in table)\tOpen formula bar for cell calculations": [
+  "F2 (in table)",
+  "Abrir la barra de fórmulas para cálculos en la celda"
+ ],
+ "-- Miscellaneous --": "-- Varios --",
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + X / C / V\tCut / Copy / Paste": [
+  "Ctrl + X / C / V",
+  "Cortar / Copiar / Pegar"
+ ],
+ "Ctrl + Shift + V\tPaste Special (choose format)": [
+  "Ctrl + Shift + V",
+  "Pegado especial (elegir el formato)"
+ ],
+ "F3\tInsert AutoText expansion": [
+  "F3",
+  "Expandir el texto automático"
+ ],
+ "Ctrl + F3\tOpen AutoText dialog": [
+  "Ctrl + F3",
+  "Abrir el cuadro de diálogo Texto automático"
+ ],
+ "Ctrl + Enter\tInsert manual page break": [
+  "Ctrl + Enter",
+  "Insertar un salto de página manual"
+ ],
+ "Ctrl + Shift + Enter\tInsert manual column break": [
+  "Ctrl + Shift + Enter",
+  "Insertar un salto de columna manual"
+ ],
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "F8\tToggle Extended Selection mode": [
+  "F8",
+  "Activar o desactivar el modo de selección extendida"
+ ],
+ "-- Menu Mnemonics (Alt Menu Access) --": "-- Letras de los menús (acceso a los menús con Alt) --",
+ "Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name. Sub-menu items reveal more mnemonics after opening.": "Pulse y suelte Alt (o F10) para activar la barra de menús y después pulse la letra subrayada del nombre del menú. Las letras de abajo son las de la interfaz en inglés y no se han comprobado en español.",
+ "Alt + F\tFile menu (N New, O Open, C Recent, W Close, S Save, A Save As, R Save a Copy, V Versions, L Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)": [
+  "Alt + F",
+  "Menú Archivo (nuevo, abrir, recientes, cerrar, guardar, guardar como, versiones, recargar, exportar, exportar a PDF, enviar, propiedades, firmas digitales, plantillas, imprimir, salir)"
+ ],
+ "Alt + E\tEdit menu (U Undo, R Redo, T Repeat Last Action, X Cut, C Copy, P Paste, S Paste Special, Alt+E A Select All, M Mode submenu, F Find, H Find & Replace, O Track Changes submenu, C Comment, R References, L Links to External Files, E Object submenu)": [
+  "Alt + E",
+  "Menú Editar (deshacer, rehacer, repetir, cortar, copiar, pegar, pegado especial, seleccionar todo, buscar, buscar y reemplazar, control de cambios, comentario, referencias, enlaces a archivos externos, objeto)"
+ ],
+ "Alt + V\tView menu (N Normal, W Web, S Full Screen, F Formatting Marks, B Field Shadings, N Field Names, C Comments, H Hidden Paragraphs, R Rulers, A Toolbars, S Status Bar, X Text Boundaries, I Images and Charts, M Media, Z Zoom)": [
+  "Alt + V",
+  "Menú Ver (normal, web, pantalla completa, marcas de formato, sombreado de campos, nombres de campos, comentarios, párrafos ocultos, reglas, barras de herramientas, barra de estado, límites de texto, escala)"
+ ],
+ "Alt + I\tInsert menu (P Page Break, H Header and Footer, F Footnote, T Text Box, I Image, D Media, O Object, H Chart, S Horizontal Line, R Hyperlink, B Bookmark, C Cross-reference, S Special Character, M Formatting Mark, T Table, F Frame, T AutoText, F Field, S Section, E Envelope, C Comment)": [
+  "Alt + I",
+  "Menú Insertar (salto de página, cabecera y pie, nota al pie, cuadro de texto, imagen, multimedia, objeto, gráfico, línea horizontal, hiperenlace, marcador, remisión, carácter especial, tabla, marco, texto automático, campo, sección, sobre, comentario)"
+ ],
+ "Alt + O\tFormat menu (H Character, P Paragraph, B Bullets and Numbering, A Page Style, T Title Page, S Sections, C Columns, E Text direction, L Anchor, N Wrap, V Arrange, F Flip, R Rotate, G Group, I Image, C Clear Direct Formatting)": [
+  "Alt + O",
+  "Menú Formato (carácter, párrafo, viñetas y numeración, estilo de página, portada, secciones, columnas, dirección del texto, anclar, ajustar, organizar, voltear, girar, agrupar, imagen, limpiar formato directo)"
+ ],
+ "Alt + A\tTable menu (Writer) (I Insert Table, I Insert submenu (R Rows, C Columns), D Delete submenu, S Select submenu, A Size, M Merge Cells, S Split Cells, P Properties, N Number Format, B Borders, F Formula, O Sort)": [
+  "Alt + A",
+  "Menú Tabla (insertar tabla, insertar filas o columnas, eliminar, seleccionar, tamaño, combinar celdas, dividir celdas, propiedades, formato numérico, bordes, fórmula, ordenar)"
+ ],
+ "Alt + Y\tStyles menu (E Edit Style, U Update Selected Style, N New Style from Selection, M Manage Styles - F11)": [
+  "Alt + Y",
+  "Menú Estilos (editar estilo, actualizar el estilo seleccionado, estilo nuevo a partir de la selección, gestionar estilos con F11)"
+ ],
+ "Alt + T\tTools menu (S Spelling, A Automatic Spell Checking, L Language submenu, W Word Count, R AutoCorrect submenu, M Mail Merge Wizard, C Chapter Numbering, F Footnotes and Endnotes, B Bibliography Database, M Macros, N Extensions, C Customize, O Options)": [
+  "Alt + T",
+  "Menú Herramientas (ortografía, revisión ortográfica automática, idioma, contar palabras, corrección automática, asistente de combinación de correspondencia, numeración de capítulos, notas al pie y finales, base de datos bibliográfica, macros, extensiones, personalizar, opciones)"
+ ],
+ "Alt + W\tWindow menu (W New Window, C Close Window, list of open documents)": [
+  "Alt + W",
+  "Menú Ventana (ventana nueva, cerrar ventana, lista de documentos abiertos)"
+ ],
+ "Alt + H\tHelp menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, C Check for Updates, A About LibreOffice)": [
+  "Alt + H",
+  "Menú Ayuda (ayuda de LibreOffice con F1, ¿qué es esto?, guías de usuario, ayuda en línea, enviar comentarios, reiniciar en modo seguro, buscar actualizaciones, acerca de LibreOffice)"
+ ],
+ "-- Notebookbar (Optional Tabbed UI / Ribbon-style) --": "-- Barra de pestañas (interfaz opcional de tipo cinta) --",
+ "LibreOffice 7.x and 24.x offer optional tabbed UIs similar to Office ribbons.": "LibreOffice 7.x y 24.x ofrecen interfaces opcionales en pestañas parecidas a la cinta de Office.",
+ "Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).": "Para activarla: Ver > Interfaz de usuario > (En pestañas, En pestañas compacta, Agrupada compacta, Contextual sencilla o Contextual en grupos).",
+ "The Tabbed mode presents File / Home / Insert / Layout / References / Review / View / Table / Image tabs.": "El modo En pestañas muestra las pestañas Archivo, Inicio, Insertar, Disposición, Referencias, Revisión, Ver, Tabla e Imagen.",
+ "Access keys: the classic Alt menu mnemonics above still work in all UI modes. There are no": "Teclas de acceso: las letras de menú clásicas con Alt siguen funcionando en todos los modos. No hay",
+ "per-tab letter badges like Office Key Tips — navigate the Notebookbar with Tab / Shift+Tab": "letras por pestaña como las sugerencias de teclas de Office: recorra la barra de pestañas con Tab / Mayús+Tab",
+ "once a tab is focused (click a tab or use F10 to enter the menu bar, then Ctrl+Tab to cycle).": "cuando una pestaña tenga el foco (haga clic en una pestaña o use F10 para entrar en la barra de menús y después Ctrl+Tab para cambiar).",
+ "Ctrl + Alt + Shift + Home\tToggle main menu bar visibility": [
+  "Ctrl + Alt + Shift + Home",
+  "Mostrar u ocultar la barra de menús principal"
+ ],
+ "Esc\tReturn focus to the document from the menu or toolbar": [
+  "Esc",
+  "Devolver el foco al documento desde el menú o la barra de herramientas"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --"
+}

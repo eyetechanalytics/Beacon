@@ -1,0 +1,345 @@
+[
+"LIBREOFFICE WRITER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: LibreOffice Writer 7.x and 24.x (The Document Foundation, free).",
+"Shortcuts match OpenOffice Writer. Windows defaults shown.",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New document"
+],
+[
+"Ctrl + O",
+"Open document"
+],
+[
+"Ctrl + S",
+"Save document"
+],
+[
+"Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print document"
+],
+[
+"Ctrl + W",
+"Close document"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + P",
+"Superscript"
+],
+[
+"Ctrl + Shift + B",
+"Subscript"
+],
+[
+"Ctrl + L",
+"Align left"
+],
+[
+"Ctrl + E",
+"Center"
+],
+[
+"Ctrl + R",
+"Align right"
+],
+[
+"Ctrl + J",
+"Justify"
+],
+[
+"Ctrl + M",
+"Remove direct formatting"
+],
+[
+"Ctrl + D",
+"Double underline"
+],
+[
+"Ctrl + Shift + Space",
+"Non-breaking space"
+],
+[
+"Ctrl + F10",
+"Nonprinting characters on / off"
+],
+[
+"Ctrl + Shift + X",
+"Strikethrough"
+],
+"-- Paragraph Styles (apply to current paragraph) --",
+[
+"Ctrl + 1",
+"Apply Heading 1 paragraph style"
+],
+[
+"Ctrl + 2",
+"Apply Heading 2 paragraph style"
+],
+[
+"Ctrl + 3",
+"Apply Heading 3 paragraph style"
+],
+[
+"Ctrl + 4",
+"Apply Heading 4 paragraph style"
+],
+[
+"Ctrl + 5",
+"Apply Heading 5 paragraph style"
+],
+[
+"Ctrl + 0",
+"Apply Body Text paragraph style"
+],
+[
+"F11",
+"Open Styles sidebar (all styles)"
+],
+[
+"F12",
+"Toggle numbered list"
+],
+[
+"Shift + F12",
+"Toggle bullet list"
+],
+"-- Navigation --",
+[
+"Ctrl + Home",
+"Go to beginning of document"
+],
+[
+"Ctrl + End",
+"Go to end of document"
+],
+[
+"Ctrl + Left/Right",
+"Move word by word"
+],
+[
+"Ctrl + Up/Down",
+"Move paragraph by paragraph"
+],
+[
+"Ctrl + Shift + F5",
+"Navigator on, go to page number"
+],
+[
+"F5",
+"Navigator on / off"
+],
+[
+"Shift + F5",
+"Return to last editing position"
+],
+[
+"Page Up / Page Down",
+"Scroll by screen"
+],
+[
+"Ctrl + Page Up / Page Down",
+"Switch cursor between text and header / footer (or go to start / end of current page)"
+],
+"-- Find & Replace --",
+[
+"Ctrl + F",
+"Open Find toolbar"
+],
+[
+"Ctrl + H",
+"Open Find & Replace dialog"
+],
+[
+"Ctrl + Shift + F",
+"Search for the last entered search term"
+],
+[
+"Shift + F3",
+"Find previous occurrence"
+],
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open Spellcheck dialog"
+],
+[
+"Ctrl + F7",
+"Open Thesaurus"
+],
+[
+"F9",
+"Update fields"
+],
+"-- Track Changes & Comments --",
+[
+"Ctrl + Shift + C",
+"Toggle Track Changes (Record Changes) on/off"
+],
+[
+"Ctrl + Shift + E",
+"Show/hide tracked changes"
+],
+[
+"Ctrl + Alt + C",
+"Insert comment at cursor"
+],
+[
+"Ctrl + Shift + A",
+"Accept all tracked changes"
+],
+[
+"Ctrl + Alt + Page Down",
+"Jump to next tracked change"
+],
+[
+"Ctrl + Alt + Page Up",
+"Jump to previous tracked change"
+],
+"-- Tables --",
+[
+"Tab",
+"Move to next table cell"
+],
+[
+"Shift + Tab",
+"Move to previous table cell"
+],
+[
+"Ctrl + Tab",
+"Insert a tab character inside a table cell"
+],
+[
+"Alt + Insert",
+"Insert row/column in table (opens submenu)"
+],
+[
+"Alt + Delete",
+"Delete row/column in table"
+],
+[
+"F2 (in table)",
+"Open formula bar for cell calculations"
+],
+"-- Miscellaneous --",
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + X / C / V",
+"Cut / Copy / Paste"
+],
+[
+"Ctrl + Shift + V",
+"Paste Special (choose format)"
+],
+[
+"F3",
+"Insert AutoText expansion"
+],
+[
+"Ctrl + F3",
+"Open AutoText dialog"
+],
+[
+"Ctrl + Enter",
+"Insert manual page break"
+],
+[
+"Ctrl + Shift + Enter",
+"Insert manual column break"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"F8",
+"Toggle Extended Selection mode"
+],
+"-- Menu Mnemonics (Alt Menu Access) --",
+"Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name. Sub-menu items reveal more mnemonics after opening.",
+[
+"Alt + F",
+"File menu (N New, O Open, C Recent, W Close, S Save, A Save As, R Save a Copy, V Versions, L Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, R Redo, T Repeat Last Action, X Cut, C Copy, P Paste, S Paste Special, Alt+E A Select All, M Mode submenu, F Find, H Find & Replace, O Track Changes submenu, C Comment, R References, L Links to External Files, E Object submenu)"
+],
+[
+"Alt + V",
+"View menu (N Normal, W Web, S Full Screen, F Formatting Marks, B Field Shadings, N Field Names, C Comments, H Hidden Paragraphs, R Rulers, A Toolbars, S Status Bar, X Text Boundaries, I Images and Charts, M Media, Z Zoom)"
+],
+[
+"Alt + I",
+"Insert menu (P Page Break, H Header and Footer, F Footnote, T Text Box, I Image, D Media, O Object, H Chart, S Horizontal Line, R Hyperlink, B Bookmark, C Cross-reference, S Special Character, M Formatting Mark, T Table, F Frame, T AutoText, F Field, S Section, E Envelope, C Comment)"
+],
+[
+"Alt + O",
+"Format menu (H Character, P Paragraph, B Bullets and Numbering, A Page Style, T Title Page, S Sections, C Columns, E Text direction, L Anchor, N Wrap, V Arrange, F Flip, R Rotate, G Group, I Image, C Clear Direct Formatting)"
+],
+[
+"Alt + A",
+"Table menu (Writer) (I Insert Table, I Insert submenu (R Rows, C Columns), D Delete submenu, S Select submenu, A Size, M Merge Cells, S Split Cells, P Properties, N Number Format, B Borders, F Formula, O Sort)"
+],
+[
+"Alt + Y",
+"Styles menu (E Edit Style, U Update Selected Style, N New Style from Selection, M Manage Styles - F11)"
+],
+[
+"Alt + T",
+"Tools menu (S Spelling, A Automatic Spell Checking, L Language submenu, W Word Count, R AutoCorrect submenu, M Mail Merge Wizard, C Chapter Numbering, F Footnotes and Endnotes, B Bibliography Database, M Macros, N Extensions, C Customize, O Options)"
+],
+[
+"Alt + W",
+"Window menu (W New Window, C Close Window, list of open documents)"
+],
+[
+"Alt + H",
+"Help menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, C Check for Updates, A About LibreOffice)"
+],
+"-- Notebookbar (Optional Tabbed UI / Ribbon-style) --",
+"LibreOffice 7.x and 24.x offer optional tabbed UIs similar to Office ribbons.",
+"Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).",
+"The Tabbed mode presents File / Home / Insert / Layout / References / Review / View / Table / Image tabs.",
+"Access keys: the classic Alt menu mnemonics above still work in all UI modes. There are no",
+"per-tab letter badges like Office Key Tips — navigate the Notebookbar with Tab / Shift+Tab",
+"once a tab is focused (click a tab or use F10 to enter the menu bar, then Ctrl+Tab to cycle).",
+[
+"Ctrl + Alt + Shift + Home",
+"Toggle main menu bar visibility"
+],
+[
+"Esc",
+"Return focus to the document from the menu or toolbar"
+],
+"-- Verified: 2026 --"
+]

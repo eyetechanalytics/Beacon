@@ -1,0 +1,275 @@
+{
+ "GOOGLE SHEETS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE HOJAS DE CÁLCULO DE GOOGLE",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Sheets (web-based, browser version, 2022–present).": "Se aplica a: Hojas de cálculo de Google (versión web en el navegador, 2022 hasta hoy).",
+ "Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.": "Se muestran los atajos de Windows y Chromebook. En Mac, use Cmd en lugar de Ctrl.",
+ "-- Navigation --": "-- Navegación --",
+ "Arrow keys\tMove to adjacent cell": [
+  "Arrow keys",
+  "Ir a la celda contigua"
+ ],
+ "Tab / Shift + Tab\tMove right/left one cell": [
+  "Tab / Shift + Tab",
+  "Moverse una celda a la derecha / izquierda"
+ ],
+ "Enter / Shift + Enter\tMove down/up one cell": [
+  "Enter / Shift + Enter",
+  "Moverse una celda hacia abajo / arriba"
+ ],
+ "Home\tMove to beginning of row": [
+  "Home",
+  "Ir al principio de la fila"
+ ],
+ "Ctrl + Home\tMove to cell A1": [
+  "Ctrl + Home",
+  "Ir a la celda A1"
+ ],
+ "Ctrl + End\tMove to last cell with content": [
+  "Ctrl + End",
+  "Ir a la última celda con contenido"
+ ],
+ "Page Down / Page Up\tMove one screen down/up": [
+  "Page Down / Page Up",
+  "Moverse una pantalla hacia abajo / arriba"
+ ],
+ "Alt + Page Down / Alt + Page Up\tMove one screen right/left": [
+  "Alt + Page Down / Alt + Page Up",
+  "Moverse una pantalla a la derecha / izquierda"
+ ],
+ "Ctrl + Arrow keys\tMove to edge of data region": [
+  "Ctrl + Arrow keys",
+  "Ir al borde de la región de datos"
+ ],
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tFind and replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Ctrl + Enter\tFill range": [
+  "Ctrl + Enter",
+  "Rellenar el rango"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Arrow keys\tExtend selection": [
+  "Shift + Arrow keys",
+  "Ampliar la selección"
+ ],
+ "Ctrl + Spacebar\tSelect entire column": [
+  "Ctrl + Spacebar",
+  "Seleccionar toda la columna"
+ ],
+ "Shift + Spacebar\tSelect entire row": [
+  "Shift + Spacebar",
+  "Seleccionar toda la fila"
+ ],
+ "Ctrl + A or Ctrl + Shift + Spacebar\tSelect all / current data region": [
+  "Ctrl + A or Ctrl + Shift + Spacebar",
+  "Seleccionar todo / la región de datos actual"
+ ],
+ "-- Editing and Formatting --": "-- Edición y formato --",
+ "F2 or Enter (on cell)\tEdit cell": [
+  "F2 or Enter (on cell)",
+  "Editar la celda"
+ ],
+ "Ctrl + ;\tInsert current date": [
+  "Ctrl + ;",
+  "Insertar la fecha actual"
+ ],
+ "Ctrl + Shift + ;\tInsert current time": [
+  "Ctrl + Shift + ;",
+  "Insertar la hora actual"
+ ],
+ "Ctrl + Alt + Shift + ;\tInsert current date and time": [
+  "Ctrl + Alt + Shift + ;",
+  "Insertar la fecha y la hora actuales"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y or Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Y or Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Shift + V\tPaste values only": [
+  "Ctrl + Shift + V",
+  "Pegar solo los valores"
+ ],
+ "Delete / Backspace\tDelete cell contents": [
+  "Delete / Backspace",
+  "Eliminar el contenido de la celda"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Alt + Shift + 5\tStrikethrough": [
+  "Alt + Shift + 5",
+  "Tachado"
+ ],
+ "Ctrl + \\\\\tClear formatting": [
+  "Ctrl + \\\\",
+  "Borrar el formato"
+ ],
+ "Ctrl + K\tInsert link": [
+  "Ctrl + K",
+  "Insertar un enlace"
+ ],
+ "Ctrl + /\tShow keyboard shortcuts list": [
+  "Ctrl + /",
+  "Mostrar la lista de atajos de teclado"
+ ],
+ "-- Data Operations --": "-- Operaciones con datos --",
+ "Ctrl + D\tFill down (copy from above cell)": [
+  "Ctrl + D",
+  "Rellenar hacia abajo (copiar de la celda de arriba)"
+ ],
+ "Ctrl + R\tFill right (copy from left cell)": [
+  "Ctrl + R",
+  "Rellenar hacia la derecha (copiar de la celda de la izquierda)"
+ ],
+ "Ctrl + ~\tShow all formulas (toggle displaying values and formulas)": [
+  "Ctrl + ~",
+  "Mostrar todas las fórmulas (alternar entre valores y fórmulas)"
+ ],
+ "Ctrl + Alt + R\tOpen drop-down menu on filtered cell": [
+  "Ctrl + Alt + R",
+  "Abrir el menú desplegable de una celda filtrada"
+ ],
+ "(Export / Download: no direct shortcut — use File menu > Download > choose format)": "(Exportar o descargar: no tiene atajo directo; use el menú Archivo > Descargar y elija el formato)",
+ "-- Formulas and Functions --": "-- Fórmulas y funciones --",
+ "= (equals sign): Start a formula": "= (signo igual): Iniciar una fórmula",
+ "F4 (editing cell ref)\tToggle absolute/relative references": [
+  "F4 (editing cell ref)",
+  "Alternar entre referencias absolutas y relativas"
+ ],
+ "Ctrl + Shift + Enter\tArray formula": [
+  "Ctrl + Shift + Enter",
+  "Fórmula de matriz"
+ ],
+ "Alt + = (equals sign)\tInsert SUM function for selected cells": [
+  "Alt + = (equals sign)",
+  "Insertar la función SUMA para las celdas seleccionadas"
+ ],
+ "Ctrl + E\tCollapse an expanded array formula": [
+  "Ctrl + E",
+  "Contraer una fórmula de matriz expandida"
+ ],
+ "-- Sheet and Workbook Management --": "-- Hojas y libro --",
+ "Shift + F11\tAdd / insert a new sheet": [
+  "Shift + F11",
+  "Insertar una hoja nueva"
+ ],
+ "Alt + Shift + K\tDisplay sheet list": [
+  "Alt + Shift + K",
+  "Mostrar la lista de hojas"
+ ],
+ "Alt + Down Arrow\tMove to next sheet": [
+  "Alt + Down Arrow",
+  "Ir a la hoja siguiente"
+ ],
+ "Alt + Up Arrow\tMove to previous sheet": [
+  "Alt + Up Arrow",
+  "Ir a la hoja anterior"
+ ],
+ "Note: The Alt + <letter> sequences below are menu-driven. In Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. The suffix letters are the same.": "Nota: las secuencias Alt + letra de abajo recorren los menús. En Google Chrome use Alt + letra; en otros navegadores (Edge, Firefox) use Alt + Mayús + letra; en Mac use Ctrl + Opción + letra. Las letras son las de la interfaz en inglés y no se han comprobado con la interfaz en español.",
+ "Alt + O, H, R\tRename sheet (via menus)": [
+  "Alt + O, H, R",
+  "Cambiar el nombre de la hoja (por los menús)"
+ ],
+ "Alt + Shift + S\tOpen sheet menu (copy, delete, and other sheet actions)": [
+  "Alt + Shift + S",
+  "Abrir el menú de la hoja (copiar, eliminar y otras acciones)"
+ ],
+ "Alt + I, R, R\tInsert row above": [
+  "Alt + I, R, R",
+  "Insertar una fila encima"
+ ],
+ "Alt + I, R, B\tInsert row below": [
+  "Alt + I, R, B",
+  "Insertar una fila debajo"
+ ],
+ "Alt + I, C, C\tInsert column left": [
+  "Alt + I, C, C",
+  "Insertar una columna a la izquierda"
+ ],
+ "Alt + I, C, O\tInsert column right": [
+  "Alt + I, C, O",
+  "Insertar una columna a la derecha"
+ ],
+ "Alt + E, D, D\tDelete rows": [
+  "Alt + E, D, D",
+  "Eliminar filas"
+ ],
+ "Ctrl + Alt + - (minus)\tOpen delete menu (with cells selected)": [
+  "Ctrl + Alt + - (minus)",
+  "Abrir el menú de eliminación (con celdas seleccionadas)"
+ ],
+ "Alt + E, D, E\tDelete columns": [
+  "Alt + E, D, E",
+  "Eliminar columnas"
+ ],
+ "-- Menu Access Keys (Google Sheets Menu Bar) --": "-- Teclas de acceso a los menús (barra de menús de Hojas de cálculo de Google) --",
+ "Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)": "Teclas de acceso a los menús: en Google Chrome use Alt + letra; en otros navegadores (Edge, Firefox) use Alt + Mayús + letra; en Mac use Ctrl + Opción + letra. Las letras de abajo son las de la interfaz en inglés y no se han comprobado con la interfaz en español, donde cada menú puede tener otra letra.",
+ "Alt + F (Chrome) / Alt + Shift + F (other browsers)\tFile menu (New, Open, Import, Make a copy, Share, Email, Download, Version history, Rename, Move, Add shortcut, Move to trash, Details, Spreadsheet settings, Page setup, Print)": [
+  "Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+  "Menú Archivo (nuevo, abrir, importar, hacer una copia, compartir, enviar por correo, descargar, historial de versiones, cambiar nombre, mover, añadir acceso directo, mover a la papelera, detalles, configuración de la hoja de cálculo, configuración de página, imprimir)"
+ ],
+ "Alt + E (Chrome) / Alt + Shift + E (other browsers)\tEdit menu (Undo, Redo, Cut, Copy, Paste, Paste special submenu, Find and replace, Delete values, Delete row, Delete column)": [
+  "Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+  "Menú Editar (deshacer, rehacer, cortar, copiar, pegar, pegado especial, buscar y reemplazar, eliminar valores, eliminar fila, eliminar columna)"
+ ],
+ "Alt + V (Chrome) / Alt + Shift + V (other browsers)\tView menu (Show - gridlines/formulas/protected ranges, Freeze submenu, Group submenu, Hidden sheets, Zoom, Full screen)": [
+  "Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+  "Menú Ver (mostrar líneas de cuadrícula, fórmulas o intervalos protegidos; inmovilizar, agrupar, hojas ocultas, zoom, pantalla completa)"
+ ],
+ "Alt + I (Chrome) / Alt + Shift + I (other browsers)\tInsert menu (Cells submenu, Rows, Columns, Sheet, Chart, Image, Drawing, Form, Function submenu, Link, Checkbox, Dropdown, Emoji, Smart chip, People chip, Comment, Note)": [
+  "Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+  "Menú Insertar (celdas, filas, columnas, hoja, gráfico, imagen, dibujo, formulario, función, enlace, casilla de verificación, desplegable, emoji, chip inteligente, chip de persona, comentario, nota)"
+ ],
+ "Alt + O (Chrome) / Alt + Shift + O (other browsers)\tFormat menu (Theme, Number submenu, Text, Alignment, Wrapping, Rotation, Conditional formatting, Alternating colors, Clear formatting)": [
+  "Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+  "Menú Formato (tema, número, texto, alineación, ajuste, rotación, formato condicional, colores alternos, borrar formato)"
+ ],
+ "Alt + D (Chrome) / Alt + Shift + D (other browsers)\tData menu (Sort sheet, Sort range, Create a filter, Create filter view, Add slicer, Protect sheets and ranges, Named ranges, Randomize range, Column stats, Data validation, Data cleanup submenu, Split text to columns, Named functions, Query)": [
+  "Alt + D (Chrome) / Alt + Shift + D (other browsers)",
+  "Menú Datos (ordenar hoja, ordenar intervalo, crear un filtro, crear vista de filtro, añadir control de filtros, proteger hojas e intervalos, intervalos con nombre, aleatorizar intervalo, estadísticas de columna, validación de datos, limpieza de datos, dividir texto en columnas, funciones con nombre, consulta)"
+ ],
+ "Alt + T (Chrome) / Alt + Shift + T (other browsers)\tTools menu (Create a form, Script editor/Apps Script, Macros submenu, Notification settings, Accessibility, Autocomplete, Enable suggestion controls, Spelling submenu)": [
+  "Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+  "Menú Herramientas (crear un formulario, Apps Script, macros, notificaciones, accesibilidad, autocompletar, controles de sugerencias, ortografía)"
+ ],
+ "Alt + N (Chrome) / Alt + Shift + N (other browsers)\tExtensions menu (Add-ons, Apps Script, AppSheet, Macros)": [
+  "Alt + N (Chrome) / Alt + Shift + N (other browsers)",
+  "Menú Extensiones (complementos, Apps Script, AppSheet, macros)"
+ ],
+ "Alt + H (Chrome) / Alt + Shift + H (other browsers)\tHelp menu (Help, Function list, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)": [
+  "Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+  "Menú Ayuda (ayuda, lista de funciones, formación, novedades, denunciar uso inadecuado, privacidad, condiciones, combinaciones de teclas con Ctrl+/)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Google Sheets adds 'Help me organize' AI, enhanced Smart Fill, timeline view, and improved Connected Sheets. Tables (Alt+O, B) let you structure ranges with header styling and filters.": "Hojas de cálculo de Google añade la IA Ayúdame a organizar, un Relleno inteligente mejorado, la vista de cronología y mejoras en Hojas conectadas. Las tablas (Alt+O, B en la interfaz en inglés) permiten estructurar rangos con encabezados con estilo y filtros."
+}

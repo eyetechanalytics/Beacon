@@ -1,0 +1,43 @@
+{
+ "-- Overview --": "-- Descripción general --",
+ "MAGic is a screen magnification tool from Freedom Scientific (the": "MAGic es una herramienta de ampliación de pantalla de Freedom Scientific (los",
+ "makers of JAWS). When JAWS and MAGic are both licensed, they can": "creadores de JAWS). Con licencia de JAWS y de MAGic, pueden",
+ "operate simultaneously as 'Freedom Scientific FUSION'. MAGic alone": "funcionar a la vez como FUSION de Freedom Scientific. MAGic por sí solo",
+ "provides optional limited speech but is primarily a magnifier.": "ofrece una voz limitada opcional, pero es sobre todo un magnificador.",
+ "-- Core Magnification Shortcuts --": "-- Atajos principales de ampliación --",
+ "MAGic Key + Num Pad Plus\tIncrease magnification (also Ctrl + = )": [
+  "MAGic Key + Num Pad Plus",
+  "Aumentar la ampliación (también Ctrl + =)"
+ ],
+ "MAGic Key + Num Pad Minus\tDecrease magnification (also Ctrl + - )": [
+  "MAGic Key + Num Pad Minus",
+  "Reducir la ampliación (también Ctrl + -)"
+ ],
+ "MAGic Key + Delete\tToggle magnification on/off": [
+  "MAGic Key + Delete",
+  "Activar o desactivar la ampliación"
+ ],
+ "-- Running MAGic with JAWS --": "-- Usar MAGic con JAWS --",
+ "Both sets of keyboard shortcuts remain active. JAWS handles all": "Los dos conjuntos de atajos siguen activos. JAWS se ocupa de toda la",
+ "screen reading; MAGic handles all magnification. There are no": "lectura de pantalla y MAGic de toda la ampliación. De forma predeterminada no hay",
+ "command conflicts by default.": "conflictos entre comandos.",
+ "If using FUSION, check the JAWS guide for reading shortcuts.": "Si usa FUSION, consulte la guía de JAWS para los atajos de lectura.",
+ "-- Running MAGic with NVDA --": "-- Usar MAGic con NVDA --",
+ "MAGic and NVDA can run simultaneously. NVDA handles screen reading;": "MAGic y NVDA pueden ejecutarse a la vez. NVDA se ocupa de la lectura de pantalla;",
+ "MAGic handles magnification. Both products are independent.": "MAGic se ocupa de la ampliación. Son productos independientes.",
+ "The MAGic Key modifier should not conflict with NVDA's Insert key.": "La tecla modificadora MAGic no debería chocar con la tecla Insert de NVDA.",
+ "-- MAGic Speech (limited) --": "-- Voz de MAGic (limitada) --",
+ "MAGic Key + F3\tToggle full speech or speech on demand": [
+  "MAGic Key + F3",
+  "Alternar entre voz completa y voz a petición"
+ ],
+ "MAGic Key + S\tSay current sentence": [
+  "MAGic Key + S",
+  "Leer la oración actual"
+ ],
+ "MAGic Key + Alt\tSay current word": [
+  "MAGic Key + Alt",
+  "Decir la palabra actual"
+ ],
+ "Disable MAGic speech if a dedicated screen reader is also running.": "Desactive la voz de MAGic si también está en ejecución un lector de pantalla."
+}

@@ -1,0 +1,66 @@
+{
+ "-- Reading Messages --": "-- Lectura de mensajes --",
+ "NVDA + Down Arrow\tRead selected message from top": [
+  "NVDA + Down Arrow",
+  "Leer el mensaje seleccionado desde el principio"
+ ],
+ "NVDA + Space\tToggle Browse/Focus Mode in message body": [
+  "NVDA + Space",
+  "Alternar entre el modo exploración y el modo foco en el cuerpo del mensaje"
+ ],
+ "NVDA + Ctrl + F\tFind text in message (NVDA find)": [
+  "NVDA + Ctrl + F",
+  "Buscar texto en el mensaje (Buscar de NVDA)"
+ ],
+ "NVDA + F7\tElements List — headings and links in message": [
+  "NVDA + F7",
+  "Lista de Elementos: encabezados y enlaces del mensaje"
+ ],
+ "-- Browse Mode in Message Body --": "-- Modo exploración en el cuerpo del mensaje --",
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "K / Shift + K\tNext/Previous link": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "Enter\tActivate link (enter Focus Mode locally)": [
+  "Enter",
+  "Activar el enlace (entra en el modo foco)"
+ ],
+ "Escape\tReturn to Browse Mode": [
+  "Escape",
+  "Volver al modo exploración"
+ ],
+ "-- Message Pane Navigation --": "-- Navegación por los paneles --",
+ "F6\tCycle between Folder List, Message List, Reading Pane": [
+  "F6",
+  "Recorrer la lista de carpetas, la lista de mensajes y el panel de lectura"
+ ],
+ "Tab\tMove between message header fields": [
+  "Tab",
+  "Moverse entre los campos del encabezado del mensaje"
+ ],
+ "NVDA + Up Arrow\tRead current line in reading pane": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual en el panel de lectura"
+ ],
+ "-- Compose --": "-- Redacción --",
+ "NVDA + Space\tSwitch to Focus Mode to type in compose fields": [
+  "NVDA + Space",
+  "Pasar al modo foco para escribir en los campos de redacción"
+ ],
+ "NVDA + F\tRead font/formatting of composed text at caret": [
+  "NVDA + F",
+  "Leer la fuente y el formato del texto redactado en el cursor"
+ ]
+}

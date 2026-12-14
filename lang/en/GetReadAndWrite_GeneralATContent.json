@@ -1,0 +1,60 @@
+[
+"-- Overview --",
+"Read&Write is a literacy support toolbar from Texthelp. It can run",
+"alongside JAWS, NVDA, or Narrator. Each product uses its own",
+"speech engine, so some configuration is needed to avoid conflicts.",
+"-- Using Read&Write Alongside a Screen Reader --",
+[
+"Ctrl + Alt + Z",
+"Speak current (read aloud)"
+],
+[
+"Ctrl + Alt + X",
+"Pause speech"
+],
+[
+"Ctrl + Alt + C",
+"Stop speech"
+],
+[
+"Ctrl + Alt + Q",
+"Rewind speech"
+],
+[
+"Ctrl + Alt + W",
+"Fast forward speech"
+],
+"Screen reader speech will interrupt or overlap if both read aloud",
+"simultaneously. Options to resolve:",
+"1. Mute screen reader speech temporarily while R&W reads",
+"2. Assign R&W and the screen reader to different voice synthesizers",
+"3. Use Read&Write for targeted TTS and screen reader for navigation",
+"-- Word Prediction with Screen Readers --",
+[
+"Ctrl + Alt + P",
+"Open Prediction (word prediction)"
+],
+"NVDA and JAWS announce word prediction suggestions as they appear.",
+"Use arrow keys to navigate suggestions; Tab or number key to accept.",
+"-- Screenshot Reader Accessibility --",
+[
+"Ctrl + Alt + S",
+"Scan Text"
+],
+"After drawing the OCR region, results are pasted to a text box",
+"that screen readers can read normally.",
+"-- Toolbar Accessibility --",
+[
+"Ctrl + Alt + K",
+"Keyboard access to Read&Write (move keyboard focus to the toolbar)"
+],
+[
+"Tab / Shift+Tab",
+"Move between toolbar buttons"
+],
+[
+"Enter or Space",
+"Activate focused toolbar button"
+],
+"JAWS and NVDA read toolbar button names as focus moves."
+]

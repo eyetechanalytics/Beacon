@@ -1,0 +1,125 @@
+[
+"7-ZIP KEYBOARD SHORTCUTS",
+"-- Navigation --",
+[
+"Enter",
+"Open folder or archive"
+],
+[
+"Backspace",
+"Go up one folder level"
+],
+[
+"Alt + Left",
+"Navigate back"
+],
+[
+"Alt + Right",
+"Navigate forward"
+],
+[
+"Tab",
+"Switch between panes (dual pane view)"
+],
+[
+"Alt + F1",
+"Open left panel drive/path selection"
+],
+[
+"Alt + F2",
+"Open right panel drive/path selection"
+],
+"-- File Operations --",
+[
+"F5",
+"Copy selected files"
+],
+[
+"F6",
+"Move selected files"
+],
+[
+"F7",
+"Create new folder"
+],
+[
+"F8 / Delete",
+"Delete to Recycle Bin"
+],
+[
+"Shift + Delete",
+"Delete permanently"
+],
+[
+"F2",
+"Rename file or archive"
+],
+[
+"Alt + Enter",
+"Open file Properties dialog"
+],
+[
+"Ctrl + C",
+"Copy file path to clipboard"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"F9",
+"Toggle flat view (show all files in subfolders)"
+],
+"-- Selection --",
+[
+"Space / Insert",
+"Select item and move down"
+],
+[
+"+ (Plus key)",
+"Select files by mask (wildcard)"
+],
+"- (Minus key):              Deselect files by mask",
+[
+"* (Asterisk)",
+"Invert current selection"
+],
+[
+"Ctrl + I",
+"Invert selection"
+],
+"-- Archive Operations --",
+[
+"Alt + Enter",
+"Open archive properties / info"
+],
+[
+"Ctrl + F",
+"Find file within archive"
+],
+[
+"Ctrl + P",
+"Open archive test / properties"
+],
+[
+"F12",
+"Open Options / Settings"
+],
+"-- Sorting (click column headers or use View menu) --",
+[
+"Ctrl + F3",
+"Sort by name"
+],
+[
+"Ctrl + F4",
+"Sort by type"
+],
+[
+"Ctrl + F5",
+"Sort by date modified"
+],
+[
+"Ctrl + F6",
+"Sort by size"
+]
+]

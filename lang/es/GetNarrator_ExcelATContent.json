@@ -1,0 +1,130 @@
+{
+ "-- Cell Reading --": "-- Lectura de celdas --",
+ "CapsLock + Tab\tRead item (the current cell)": [
+  "CapsLock + Tab",
+  "Leer el elemento (la celda actual)"
+ ],
+ "CapsLock + I\tRead current line": [
+  "CapsLock + I",
+  "Leer la línea actual"
+ ],
+ "Ctrl + Shift + Alt + Left Arrow\tRead current row header": [
+  "Ctrl + Shift + Alt + Left Arrow",
+  "Leer el encabezado de la fila actual"
+ ],
+ "Ctrl + Shift + Alt + Up Arrow\tRead current column header": [
+  "Ctrl + Shift + Alt + Up Arrow",
+  "Leer el encabezado de la columna actual"
+ ],
+ "CapsLock + K\tRead current word": [
+  "CapsLock + K",
+  "Leer la palabra actual"
+ ],
+ "CapsLock + Down Arrow\tStart reading from the current cell": [
+  "CapsLock + Down Arrow",
+  "Empezar a leer desde la celda actual"
+ ],
+ "Narrator automatically announces cell address and value when": "El Narrador anuncia automáticamente la dirección y el valor de la celda al",
+ "navigating with arrow keys.": "moverse con las teclas de flecha.",
+ "-- Formula Reading --": "-- Lectura de fórmulas --",
+ "F2\tEnter cell edit mode; Narrator reads formula bar": [
+  "F2",
+  "Entrar en el modo de edición de la celda; el Narrador lee la barra de fórmulas"
+ ],
+ "CapsLock + I\tWhile in edit mode: read formula bar contents": [
+  "CapsLock + I",
+  "En el modo de edición: leer el contenido de la barra de fórmulas"
+ ],
+ "CapsLock + Comma\tRead current character in the formula bar": [
+  "CapsLock + Comma",
+  "Leer el carácter actual de la barra de fórmulas"
+ ],
+ "Escape\tExit edit mode; Narrator announces result": [
+  "Escape",
+  "Salir del modo de edición; el Narrador anuncia el resultado"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "CapsLock + Space\tToggle Scan Mode (for formula bar and ribbon areas)": [
+  "CapsLock + Space",
+  "Activar o desactivar el modo de examen (para la barra de fórmulas y la cinta de opciones)"
+ ],
+ "Ctrl + Page Down\tMove to next worksheet; Narrator announces sheet name": [
+  "Ctrl + Page Down",
+  "Ir a la hoja siguiente; el Narrador anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Page Up\tMove to previous worksheet; Narrator announces sheet name": [
+  "Ctrl + Page Up",
+  "Ir a la hoja anterior; el Narrador anuncia el nombre de la hoja"
+ ],
+ "Ctrl + G / F5\tGo To dialog; Narrator reads destination": [
+  "=F5 (en Excel en español, también Ctrl + I)",
+  "Cuadro Ir a; el Narrador lee el destino"
+ ],
+ "Ctrl + Home\tGo to cell A1; Narrator announces position": [
+  "Ctrl + Home",
+  "Ir a la celda A1; el Narrador anuncia la posición"
+ ],
+ "Ctrl + End\tGo to last used cell; Narrator announces position": [
+  "Ctrl + End",
+  "Ir a la última celda usada; el Narrador anuncia la posición"
+ ],
+ "-- Row/Column & Table Structure --": "-- Filas, columnas y estructura de tablas --",
+ "Ctrl + Shift + Alt + Right Arrow\tRead current row": [
+  "Ctrl + Shift + Alt + Right Arrow",
+  "Leer la fila actual"
+ ],
+ "Ctrl + Shift + Alt + Down Arrow\tRead current column": [
+  "Ctrl + Shift + Alt + Down Arrow",
+  "Leer la columna actual"
+ ],
+ "Ctrl + Alt + Arrow\tNavigate table cells; Narrator reads headers": [
+  "Ctrl + Alt + Arrow",
+  "Moverse por las celdas de la tabla; el Narrador lee los encabezados"
+ ],
+ "Narrator announces structured table headers when cursor is inside a": "El Narrador anuncia los encabezados de las tablas estructuradas cuando el cursor está dentro de una",
+ "formatted Excel table (Insert > Table).": "tabla de Excel con formato (Insertar > Tabla).",
+ "-- AutoFilter & Dropdowns --": "-- Autofiltro y listas desplegables --",
+ "Alt + Down Arrow\tOpen AutoFilter dropdown; Narrator reads options": [
+  "Alt + Down Arrow",
+  "Abrir la lista desplegable del autofiltro; el Narrador lee las opciones"
+ ],
+ "Arrow Keys\tNavigate filter items; Narrator reads each": [
+  "Arrow Keys",
+  "Moverse por los elementos del filtro; el Narrador lee cada uno"
+ ],
+ "Space\tCheck/uncheck filter item": [
+  "Space",
+  "Marcar o desmarcar un elemento del filtro"
+ ],
+ "Enter\tApply filter": [
+  "Enter",
+  "Aplicar el filtro"
+ ],
+ "Ctrl + Shift + L\tToggle AutoFilter; Narrator announces state": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar el autofiltro; el Narrador anuncia el estado"
+ ],
+ "-- Comments & Notes --": "-- Comentarios y notas --",
+ "Narrator announces 'Contains note' when navigating to a commented cell": "El Narrador anuncia que la celda contiene una nota al llegar a una celda con comentario",
+ "Shift + F2\tInsert or edit cell note": [
+  "Shift + F2",
+  "Insertar o editar la nota de la celda"
+ ],
+ "CapsLock + Tab\tRead item when a cell with a note is selected": [
+  "CapsLock + Tab",
+  "Leer el elemento cuando está seleccionada una celda con nota"
+ ],
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "CapsLock + V\tIncrease verbosity (Shift + CapsLock + V decreases)": [
+  "CapsLock + V",
+  "Aumentar el nivel de detalle (Mayús + Bloq Mayús + V lo disminuye)"
+ ],
+ "CapsLock + F2\tShow available Narrator commands for current control": [
+  "CapsLock + F2",
+  "Mostrar los comandos del Narrador disponibles para el control actual"
+ ],
+ "Windows + Ctrl + N\tOpen Narrator settings": [
+  "Windows + Ctrl + N",
+  "Abrir la configuración del Narrador"
+ ]
+}

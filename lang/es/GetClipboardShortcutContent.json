@@ -1,0 +1,81 @@
+{
+ "CLIPBOARD KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL PORTAPAPELES",
+ "-- Standard Clipboard Operations --": "-- Operaciones básicas del Portapapeles --",
+ "Ctrl + C\tCopy the selected item(s) to the clipboard.": [
+  "Ctrl + C",
+  "Copiar los elementos seleccionados al Portapapeles."
+ ],
+ "Ctrl + Insert\tCopy the selected item(s) to the clipboard (same as Ctrl + C).": [
+  "Ctrl + Insert",
+  "Copiar los elementos seleccionados al Portapapeles (igual que Ctrl + C)."
+ ],
+ "Ctrl + Shift + V\tPaste as plain text (may not work in all applications).": [
+  "Ctrl + Shift + V",
+  "Pegar como texto sin formato (puede no funcionar en todas las aplicaciones)."
+ ],
+ "Ctrl + X or Shift + Delete\tCut the selected item(s) to the clipboard.": [
+  "Ctrl + X or Shift + Delete",
+  "Cortar los elementos seleccionados al Portapapeles."
+ ],
+ "Ctrl + V or Shift + Insert\tPaste the most recent item from the clipboard.": [
+  "Ctrl + V or Shift + Insert",
+  "Pegar el elemento más reciente del Portapapeles."
+ ],
+ "Ctrl + Z\tUndo the last action (often includes paste).": [
+  "Ctrl + Z",
+  "Deshacer la última acción (a menudo incluye pegar)."
+ ],
+ "Print Screen (PrtScn)\tSelect a region of the screen to capture to the clipboard (default; can be turned off in Settings > Accessibility > Keyboard)": [
+  "Print Screen (PrtScn)",
+  "Seleccionar una zona de la pantalla para capturarla al Portapapeles (valor predeterminado; se puede desactivar en Configuración > Accesibilidad > Teclado)"
+ ],
+ "Alt + Print Screen\tCopy a screenshot of the active window to the clipboard.": [
+  "Alt + Print Screen",
+  "Copiar al Portapapeles una captura de la ventana activa."
+ ],
+ "-- Windows Clipboard History (Windows 10 October 2018 Update and later) --": "-- Historial del Portapapeles de Windows (Windows 10, actualización de octubre de 2018 y posteriores) --",
+ "Note: Clipboard history must be enabled in Windows Settings (Settings > System > Clipboard).": "Nota: el historial del Portapapeles debe estar activado en la configuración de Windows (Configuración > Sistema > Portapapeles).",
+ "Windows key + V\tOpen Clipboard History panel. You can then select an item to paste.": [
+  "Windows key + V",
+  "Abrir el panel del historial del Portapapeles. Después puede seleccionar un elemento para pegarlo."
+ ],
+ "- In Clipboard History panel:": "- En el panel del historial del Portapapeles:",
+ "- Arrow keys\tNavigate through clipboard items.": [
+  "- Arrow keys",
+  "Moverse por los elementos del Portapapeles."
+ ],
+ "- Enter\tPaste the selected item.": [
+  "- Enter",
+  "Pegar el elemento seleccionado."
+ ],
+ "- Delete\tDelete the selected item from history.": [
+  "- Delete",
+  "Eliminar del historial el elemento seleccionado."
+ ],
+ "- Tab / Shift + Tab\tNavigate between items and options (e.g., Pin, Clear all).": [
+  "- Tab / Shift + Tab",
+  "Moverse entre los elementos y las opciones (por ejemplo, Anclar o Borrar todo)."
+ ],
+ "- P (when item selected)\tPin the selected item so it's not removed when history clears or PC restarts.": [
+  "=- P (con un elemento seleccionado)",
+  "Anclar el elemento seleccionado para que no se quite al borrar el historial ni al reiniciar el equipo."
+ ],
+ "- C (when item selected, if 'Clear all' is focused)\tClear all unpinned items from history.": [
+  "=- C (con un elemento seleccionado, si el foco está en «Borrar todo»)",
+  "Borrar del historial todos los elementos no anclados."
+ ],
+ "-- Snipping Tool / Snip & Sketch --": "-- Recortes / Recorte y anotación --",
+ "Windows key + Shift + S\tOpen the Snipping Tool overlay to capture a region of your screen to the clipboard.": [
+  "Windows key + Shift + S",
+  "Abrir la superposición de Recortes para capturar una zona de la pantalla al Portapapeles."
+ ],
+ "Options typically include Rectangular Snip, Freeform Snip, Window Snip, and Fullscreen Snip.": "Las opciones suelen incluir recorte rectangular, recorte de forma libre, recorte de ventana y recorte de pantalla completa.",
+ "-- Office Clipboard (Microsoft Office Applications) --": "-- Portapapeles de Office (aplicaciones de Microsoft Office) --",
+ "Office applications have their own clipboard pane that can store multiple items.": "Las aplicaciones de Office tienen su propio panel del Portapapeles, que puede guardar varios elementos.",
+ "Ctrl + C (twice quickly)\tMay open the Office Clipboard pane in some versions/configurations.": [
+  "Ctrl + C (twice quickly)",
+  "Puede abrir el panel del Portapapeles de Office en algunas versiones o configuraciones."
+ ],
+ "Access via Home tab > Clipboard group (click the dialog launcher arrow).": "Acceso desde la pestaña Inicio > grupo Portapapeles (haga clic en la flecha del iniciador del cuadro de diálogo).",
+ "Tip: Many applications allow you to right-click to access Cut, Copy, and Paste commands via a context menu.": "Sugerencia: muchas aplicaciones permiten hacer clic con el botón derecho para acceder a Cortar, Copiar y Pegar desde un menú contextual."
+}

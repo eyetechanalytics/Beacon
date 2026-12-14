@@ -1,0 +1,60 @@
+{
+ "-- Overview --": "-- Descripción general --",
+ "Read&Write is a literacy support toolbar from Texthelp. It can run": "Read&Write es una barra de ayuda a la lectoescritura de Texthelp. Puede ejecutarse",
+ "alongside JAWS, NVDA, or Narrator. Each product uses its own": "junto con JAWS, NVDA o Narrador. Cada producto usa su propio",
+ "speech engine, so some configuration is needed to avoid conflicts.": "motor de voz, así que hace falta algo de configuración para evitar conflictos.",
+ "-- Using Read&Write Alongside a Screen Reader --": "-- Usar Read&Write junto con un lector de pantalla --",
+ "Ctrl + Alt + Z\tSpeak current (read aloud)": [
+  "Ctrl + Alt + Z",
+  "Leer en voz alta"
+ ],
+ "Ctrl + Alt + X\tPause speech": [
+  "Ctrl + Alt + X",
+  "Pausar la voz"
+ ],
+ "Ctrl + Alt + C\tStop speech": [
+  "Ctrl + Alt + C",
+  "Detener la voz"
+ ],
+ "Ctrl + Alt + Q\tRewind speech": [
+  "Ctrl + Alt + Q",
+  "Retroceder en la lectura"
+ ],
+ "Ctrl + Alt + W\tFast forward speech": [
+  "Ctrl + Alt + W",
+  "Avanzar en la lectura"
+ ],
+ "Screen reader speech will interrupt or overlap if both read aloud": "La voz del lector de pantalla interrumpe o se superpone si los dos leen",
+ "simultaneously. Options to resolve:": "a la vez. Opciones para resolverlo:",
+ "1. Mute screen reader speech temporarily while R&W reads": "1. Silenciar temporalmente la voz del lector de pantalla mientras lee Read&Write",
+ "2. Assign R&W and the screen reader to different voice synthesizers": "2. Asignar a Read&Write y al lector de pantalla sintetizadores distintos",
+ "3. Use Read&Write for targeted TTS and screen reader for navigation": "3. Usar Read&Write para la lectura puntual y el lector de pantalla para navegar",
+ "-- Word Prediction with Screen Readers --": "-- Predicción de palabras con lectores de pantalla --",
+ "Ctrl + Alt + P\tOpen Prediction (word prediction)": [
+  "Ctrl + Alt + P",
+  "Abrir la Predicción (predicción de palabras)"
+ ],
+ "NVDA and JAWS announce word prediction suggestions as they appear.": "NVDA y JAWS anuncian las sugerencias de la predicción de palabras cuando aparecen.",
+ "Use arrow keys to navigate suggestions; Tab or number key to accept.": "Use las flechas para recorrer las sugerencias y Tab o una tecla de número para aceptar.",
+ "-- Screenshot Reader Accessibility --": "-- Accesibilidad del lector de capturas --",
+ "Ctrl + Alt + S\tScan Text": [
+  "Ctrl + Alt + S",
+  "Escanear texto"
+ ],
+ "After drawing the OCR region, results are pasted to a text box": "Después de dibujar la zona de OCR, el resultado se pega en un cuadro de texto",
+ "that screen readers can read normally.": "que los lectores de pantalla leen con normalidad.",
+ "-- Toolbar Accessibility --": "-- Accesibilidad de la barra de herramientas --",
+ "Ctrl + Alt + K\tKeyboard access to Read&Write (move keyboard focus to the toolbar)": [
+  "Ctrl + Alt + K",
+  "Acceso por teclado a Read&Write (lleva el foco del teclado a la barra)"
+ ],
+ "Tab / Shift+Tab\tMove between toolbar buttons": [
+  "Tab / Shift+Tab",
+  "Moverse entre los botones de la barra"
+ ],
+ "Enter or Space\tActivate focused toolbar button": [
+  "Enter or Space",
+  "Activar el botón de la barra que tiene el foco"
+ ],
+ "JAWS and NVDA read toolbar button names as focus moves.": "JAWS y NVDA leen los nombres de los botones de la barra al mover el foco."
+}

@@ -1,0 +1,39 @@
+[
+"DROPBOX WEBSITE KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: dropbox.com Files tab. Dropbox documents that these shortcuts only work while you are in the Files tab.",
+"Tip: In the Files tab, press ? to open the full Dropbox keyboard shortcut menu.",
+"-- Files Navigation --",
+[
+"Up Arrow",
+"Move to previous file or folder"
+],
+[
+"Down Arrow",
+"Move to next file or folder"
+],
+[
+"Enter",
+"Open selected file or folder"
+],
+[
+"/",
+"Search files and folders"
+],
+[
+"?",
+"Open Dropbox keyboard shortcut menu"
+],
+"-- Selection --",
+[
+"Shift + Click",
+"Select multiple consecutive files or folders"
+],
+[
+"Ctrl + Click",
+"Select multiple nonconsecutive files or folders on Windows"
+],
+"Command + Click:       Select multiple nonconsecutive files or folders on Mac",
+"-- Notes --",
+"Dropbox's official web shortcut list is intentionally small. If a shortcut does not work, first verify that focus is inside the dropbox.com Files tab, then press ? there for the current in-app list."
+]

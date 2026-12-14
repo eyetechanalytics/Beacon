@@ -1,0 +1,82 @@
+[
+"-- Reading Messages --",
+[
+"Insert + Down Arrow",
+"Read entire message (in reading pane)"
+],
+[
+"Insert + Up Arrow",
+"Read current line of message"
+],
+[
+"Insert + Numpad 5",
+"Read current word in message"
+],
+[
+"Insert + Shift + Down Arrow",
+"Read selected text"
+],
+[
+"Insert + Tab",
+"Read sender/subject of selected message"
+],
+[
+"Alt + 1",
+"Read the From field of the open message"
+],
+[
+"Alt + 2",
+"Read the Date field of the open message"
+],
+[
+"Alt + 3 through Alt + 0",
+"Read the other message header fields"
+],
+[
+"Alt + Insert + Grave Accent",
+"Move to the message body"
+],
+[
+"Ctrl + Insert + I",
+"Announce the Outlook information bar"
+],
+"-- Message List Navigation --",
+[
+"F6",
+"Cycle between panes (folders, message list, reading pane)"
+],
+[
+"Insert + F5",
+"List form fields in compose window"
+],
+[
+"Insert + F7",
+"List links in current message"
+],
+[
+"Insert + F6",
+"List headings in current message"
+],
+"-- Attachments --",
+[
+"Insert + F3",
+"Open Elements List (finds attachments among other items)"
+],
+[
+"Tab (in message)",
+"Cycle through message header fields and attachments"
+],
+"-- Compose Window --",
+[
+"Insert + A",
+"List attachments in the open message"
+],
+[
+"Insert + F",
+"Read current font/formatting in compose body"
+],
+[
+"Insert + V",
+"Adjust verbosity for typing echo and punctuation"
+]
+]

@@ -1,7 +1,7 @@
 BeaconLanguagePack	1
 code	es
 name	Español (Spanish)
-version	2
+version	4
 beacon	4.7
 
 #ui
@@ -29,7 +29,7 @@ Beacon could not download the language. Please check your internet connection an
 SettingsConfiguración
 FilterFiltro
 Beacon {1} is available. You are using version {2}.Beacon {1} está disponible. Usted está usando la versión {2}.
-Beacon has downloaded the update and will now close, replace:\n{1}\n\nand restart Beacon using the stable file name Beacon.exe.Beacon ha descargado la actualización. Ahora se cerrará, reemplazará:\n{1}\n\ny se reiniciará con el nombre de archivo estable Beacon.exe.
+Beacon {1} has been downloaded. Beacon will now close, install the update and start again. Your settings are kept.Se ha descargado Beacon {1}. Beacon se cerrará ahora, instalará la actualización y volverá a iniciarse. Su configuración se conserva.
 Beacon Update ReadyActualización de Beacon lista
 Beacon could not install the update automatically:\n{1}\n\nDownload URL:\n{2}Beacon no pudo instalar la actualización automáticamente:\n{1}\n\nDirección de descarga:\n{2}
 Beacon Update FailedError al actualizar Beacon
@@ -66,7 +66,9 @@ Match Windows display languageUsar el idioma de Windows
 &Get more languages...&Obtener más idiomas...
 Beacon's menus, guides and messages use this language. Guides not yet translated stay in English.Los menús, las guías y los mensajes de Beacon usan este idioma. Las guías que aún no están traducidas se muestran en inglés.
 Windows StartupInicio de Windows
-Start Beacon automatically with WindowsIniciar Beacon automáticamente con Windows
+Start Beacon automatically with Windows (moves Beacon to your Documents folder)Iniciar Beacon automáticamente con Windows (mueve Beacon a su carpeta Documentos)
+When this is on, Beacon and your settings live in the Beacon folder in Documents, and updates are installed there. When it is off, Beacon stays portable: it runs and updates wherever you keep it.Cuando está activada, Beacon y su configuración están en la carpeta Beacon de Documentos, y las actualizaciones se instalan allí. Cuando está desactivada, Beacon sigue siendo portátil: se ejecuta y se actualiza donde usted lo tenga.
+Beacon is running from: {1}Beacon se está ejecutando desde: {1}
 Custom Keyboard Shortcuts  (optional)Atajos de teclado personalizados  (opcional)
 Built-in hotkeys: Windows + Shift + H for menu, Windows + Shift + K for current app.Atajos integrados: Windows + Mayús + H para el menú, Windows + Mayús + K para la aplicación actual.
 Legacy hotkeys: Backtick + 1 for menu, Backtick + 2 for current app.Atajos anteriores: acento grave + 1 para el menú, acento grave + 2 para la aplicación actual.
@@ -110,6 +112,7 @@ Application ShortcutsAtajos de la aplicación
 [{1} detected][{1} detectado]
 Shortcuts for {1} — {2} overlay commands shown below.Atajos de {1}. Los comandos adicionales de {2} se muestran debajo.
 {1} accessibility commands for the current application.Comandos de accesibilidad de {1} para la aplicación actual.
+Beacon could not install the update, so the version you had is still running. Nothing was changed. If Beacon is in a protected folder, move it somewhere like Documents and use Check for updates in Settings to try again.Beacon no pudo instalar la actualización, así que sigue en ejecución la versión que tenía. No se cambió nada. Si Beacon está en una carpeta protegida, muévalo a un lugar como Documentos y use Buscar actualizaciones en Configuración para intentarlo de nuevo.
 IntroductionIntroducción
 Modifier Keys ReferenceReferencia de teclas modificadoras
 Windows Shortcut commandsAtajos de Windows

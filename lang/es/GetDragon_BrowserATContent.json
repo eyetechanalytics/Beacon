@@ -1,0 +1,48 @@
+{
+ "-- Web Navigation by Voice --": "-- Navegación web con la voz (comandos de Dragon en inglés) --",
+ "[Go to <URL>]\tNavigate to a website address": [
+  "[Go to <URL>]",
+  "Ir a una dirección web"
+ ],
+ "[Click <link text>]\tClick a specific link on the page": [
+  "[Click <link text>]",
+  "Hacer clic en un enlace concreto de la página"
+ ],
+ "[Scroll down / up]\tScroll the current page": [
+  "[Scroll down / up]",
+  "Desplazar la página actual"
+ ],
+ "[Scroll to bottom / top]\tJump to page end or beginning": [
+  "[Scroll to bottom / top]",
+  "Ir al final o al principio de la página"
+ ],
+ "[Go back / Go forward]\tBrowser navigation history": [
+  "[Go back / Go forward]",
+  "Historial de navegación del navegador"
+ ],
+ "[Refresh page]\tReload the current page": [
+  "[Refresh page]",
+  "Volver a cargar la página actual"
+ ],
+ "[Open new tab]\tOpen a new browser tab": [
+  "[Open new tab]",
+  "Abrir una pestaña nueva del navegador"
+ ],
+ "[Close tab]\tClose the current tab": [
+  "[Close tab]",
+  "Cerrar la pestaña actual"
+ ],
+ "-- Forms & Input --": "-- Formularios y entrada --",
+ "[Click <button/field>]\tActivate a control by its visible label": [
+  "[Click <button/field>]",
+  "Activar un control por su etiqueta visible"
+ ],
+ "[Press Enter / Tab]\tSend keyboard navigation commands by voice": [
+  "[Press Enter / Tab]",
+  "Enviar teclas de navegación con la voz"
+ ],
+ "[Search for <terms>]\tType into the active search box": [
+  "[Search for <terms>]",
+  "Escribir en el cuadro de búsqueda activo"
+ ]
+}

@@ -1,0 +1,236 @@
+[
+"GMAIL KEYBOARD SHORTCUTS",
+"-- Note: Gmail shortcuts must be enabled in Gmail Settings first (Settings > See all settings > General > Keyboard shortcuts > Keyboard shortcuts on). --",
+"-- Navigation --",
+[
+"J / K",
+"Next/previous conversation (older/newer in list)"
+],
+[
+"N / P",
+"Next/previous message in an open conversation"
+],
+[
+"O or Enter",
+"Open conversation / Expand or collapse message"
+],
+[
+"U",
+"Return to conversation list"
+],
+"G then I: Go to Inbox",
+"G then S: Go to Starred",
+"G then T: Go to Sent mail",
+"G then D: Go to Drafts",
+"G then A: Go to All mail",
+"G then B: Go to Snoozed",
+"G then K: Go to Tasks",
+"G then L: Go to Label... (type label name)",
+[
+"/",
+"Focus on search bar"
+],
+[
+"?",
+"Open keyboard shortcut help"
+],
+"-- Actions --",
+[
+"C",
+"Compose new message"
+],
+[
+"D",
+"Compose in a new tab"
+],
+[
+"R",
+"Reply"
+],
+[
+"A",
+"Reply all"
+],
+[
+"F",
+"Forward"
+],
+[
+"Shift + R / A / F",
+"Reply / Reply all / Forward in a new window"
+],
+[
+"E",
+"Archive conversation"
+],
+[
+"# (Shift + 3)",
+"Delete conversation"
+],
+[
+"L",
+"Label conversation..."
+],
+[
+"V",
+"Move conversation to..."
+],
+[
+"! (Shift + 1)",
+"Report as spam"
+],
+[
+"S",
+"Star/unstar a message or conversation"
+],
+[
+"Z",
+"Undo last action (if available)"
+],
+[
+"M",
+"Mute conversation"
+],
+[
+"X",
+"Select conversation"
+],
+[
+"+ or =",
+"Mark as important"
+],
+"- (hyphen): Mark as not important",
+[
+"Shift + I",
+"Mark as read"
+],
+[
+"Shift + U",
+"Mark as unread"
+],
+[
+"B",
+"Snooze"
+],
+[
+"Shift + T",
+"Add conversation to Tasks"
+],
+"_ (underscore): Mark as unread from selected message",
+"-- Selection (in conversation list) --",
+[
+"* then A",
+"Select all conversations"
+],
+[
+"* then N",
+"Deselect all conversations"
+],
+[
+"* then R",
+"Select read conversations"
+],
+[
+"* then U",
+"Select unread conversations"
+],
+[
+"* then S",
+"Select starred conversations"
+],
+[
+"* then T",
+"Select unstarred conversations"
+],
+"-- Composing --",
+[
+"Ctrl + Enter or Tab then Enter",
+"Send message"
+],
+[
+"Ctrl + Shift + C",
+"Add Cc recipients"
+],
+[
+"Ctrl + Shift + B",
+"Add Bcc recipients"
+],
+[
+"Ctrl + Shift + F",
+"Access custom From"
+],
+[
+"Ctrl + K",
+"Insert link"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + 7",
+"Numbered list"
+],
+[
+"Ctrl + Shift + 8",
+"Bulleted list"
+],
+[
+"Ctrl + Shift + 9",
+"Quote"
+],
+[
+"Ctrl + [",
+"Decrease indent"
+],
+[
+"Ctrl + ]",
+"Increase indent"
+],
+[
+"Ctrl + Shift + L",
+"Align left"
+],
+[
+"Ctrl + Shift + E",
+"Align center"
+],
+[
+"Ctrl + Shift + R",
+"Align right"
+],
+[
+"Ctrl + \\\\",
+"Remove formatting"
+],
+[
+"Esc (in compose)",
+"Save draft and close compose window"
+],
+[
+"Ctrl + Shift + D or Ctrl + Backspace (on empty To field)",
+"Discard draft"
+],
+"-- Gemini / Help Me Write (2024+) --",
+"Help me write: Open via the pencil/sparkle icon in the compose toolbar (no default keyboard shortcut; Gmail does not assign one because Ctrl+H is reserved by the browser for History). Requires Workspace Gemini entitlement.",
+[
+"Tab (with Help me write popup focused)",
+"Accept or insert the suggested text"
+],
+[
+"Esc",
+"Dismiss the Help me write popup"
+],
+"-- Keyboard Profiles --",
+"Gmail supports a limited 'Default keyboard shortcuts' set (always on) and a full 'Custom keyboard shortcuts' set (opt-in at Settings > Advanced > Custom keyboard shortcuts). Both require the general 'Keyboard shortcuts on' setting.",
+"-- Verified: 2026 --",
+"Gmail's web redesign (2022+) uses a sidebar with integrated Chat, Spaces, and Meet. Shortcuts above apply to mail view; switching to Chat/Spaces/Meet changes the available shortcuts."
+]

@@ -277,12 +277,107 @@ def build_language(code, funcs_units, ui):
 
     with open(os.path.join(ROOT, "lang_%s.ahk" % code), "w", encoding="utf-8-sig", newline="\r\n") as f:
         f.write("\n".join(L) + "\n")
+    write_pack(code, ui_map, keys, common, per_guide, value)
     with open(os.path.join(folder, "coverage.txt"), "w", encoding="utf-8", newline="\r\n") as f:
         f.write("Translation coverage for '%s' (translated units / total units)\n\n" % code)
         f.write("\n".join(report) + "\n")
     done = sum(1 for k, occ in occurrences.items() if any(t is not None for _, t, _ in occ))
     print("%s: interface %d/%d, guide units %d/%d, common %d, guide-specific maps %d"
           % (code, len(ui_map), len(ui), done, len(occurrences), len(common), len(per_guide)))
+
+# Display names for the language list.  The pack carries its own name, so a
+# language added later needs no change to Beacon itself.
+PACK_NAMES = {
+    "es": "Español (Spanish)", "fr": "Français (French)", "de": "Deutsch (German)",
+    "pt": "Português (Portuguese)", "it": "Italiano (Italian)",
+}
+PACK_FORMAT = 1
+PACK_DIR = os.path.join(ROOT, "lang-packs")
+PACK_URL = "https://raw.githubusercontent.com/eyetechanalytics/Beacon/main/languages/%s.beaconlang"
+
+def pack_escape(s):
+    return s.replace("\\", "\\\\").replace("\r", "\\r").replace("\n", "\\n")
+
+def write_pack(code, ui_map, keys, common, per_guide, value):
+    """lang-packs/<code>.beaconlang: the same data as lang_<code>.ahk, as a data
+    file Beacon can download and load without being rebuilt.
+
+    Line 1 is the format marker, then "name<TAB>value" header lines, then
+    sections.  A section starts with a line "\x1e<section name>"; each entry is
+    "english\x1ftranslation" with backslash, CR and LF escaped."""
+    import hashlib, datetime
+    version_file = os.path.join(LANG, code, "_pack_version.txt")
+    body = []
+    def section(name, pairs):
+        body.append("\x1e" + name)
+        for k, v in pairs:
+            body.append(pack_escape(k) + "\x1f" + pack_escape(v))
+    section("#ui", ui_map.items())
+    section("#keys", keys)
+    section("#common", ((k, value(t)) for k, t in common.items()))
+    for name, mapping in per_guide.items():
+        section(name, ((k, value(t)) for k, t in mapping.items()))
+    body_text = "\n".join(body) + "\n"
+    digest = hashlib.sha256(body_text.encode("utf-8")).hexdigest()
+    # The pack version only goes up when the content changes.
+    version, last = 1, ""
+    if os.path.exists(version_file):
+        parts = open(version_file, encoding="utf-8").read().split()
+        if len(parts) == 2:
+            version, last = int(parts[0]), parts[1]
+            if last != digest:
+                version += 1
+    if last != digest:
+        with open(version_file, "w", encoding="utf-8") as f:
+            f.write("%d %s\n" % (version, digest))
+    head = ["BeaconLanguagePack\t%d" % PACK_FORMAT, "code\t" + code,
+            "name\t" + PACK_NAMES.get(code, code), "version\t%d" % version,
+            "beacon\t" + beacon_version(), ""]
+    os.makedirs(PACK_DIR, exist_ok=True)
+    path = os.path.join(PACK_DIR, code + ".beaconlang")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(head) + "\n" + body_text)
+
+def beacon_version():
+    m = re.search(r'Global Beacon_Version := "([^"]+)"', read("Beacon.ahk"))
+    return m.group(1) if m else "0"
+
+def write_pack_index():
+    """lang-packs/index.txt: one line per pack, read by Beacon's "Get more languages" window.
+    code <TAB> name <TAB> pack version <TAB> minimum Beacon version <TAB> size <TAB> sha256 <TAB> url"""
+    import hashlib
+    if not os.path.isdir(PACK_DIR):
+        return
+    lines = ["BeaconLanguageIndex\t%d" % PACK_FORMAT]
+    for fn in sorted(os.listdir(PACK_DIR)):
+        if not fn.endswith(".beaconlang"):
+            continue
+        raw = open(os.path.join(PACK_DIR, fn), "rb").read()
+        head = dict(l.split("\t", 1) for l in raw.decode("utf-8").split("\n\n", 1)[0].split("\n")[1:])
+        lines.append("\t".join([head["code"], head["name"], head["version"], head["beacon"],
+                                str(len(raw)), hashlib.sha256(raw).hexdigest(), PACK_URL % head["code"]]))
+    with open(os.path.join(PACK_DIR, "index.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print("language packs: %d in lang-packs" % (len(lines) - 1))
+    write_selftest_pack()
+
+def write_selftest_pack():
+    """test-builds/selftest-pack: the Spanish pack under the made-up code "zz", so
+    "Beacon.exe /testlang" can install a pack and compare it with built-in Spanish."""
+    import hashlib
+    src = os.path.join(PACK_DIR, "es.beaconlang")
+    if not os.path.exists(src):
+        return
+    out_dir = os.path.join(ROOT, "test-builds", "selftest-pack")
+    os.makedirs(out_dir, exist_ok=True)
+    raw = open(src, "rb").read().replace(b"code\tes\n", b"code\tzz\n", 1)
+    raw = raw.replace("name\tEspañol (Spanish)\n".encode("utf-8"), b"name\tSelf-test copy of Spanish\n", 1)
+    with open(os.path.join(out_dir, "zz.beaconlang"), "wb") as f:
+        f.write(raw)
+    with open(os.path.join(out_dir, "index.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("BeaconLanguageIndex\t%d\n" % PACK_FORMAT)
+        f.write("\t".join(["zz", "Self-test copy of Spanish", "1", beacon_version(), str(len(raw)),
+                            hashlib.sha256(raw).hexdigest(), PACK_URL % "zz"]) + "\n")
 
 def build():
     funcs = extract()
@@ -292,6 +387,7 @@ def build():
         if code == "en" or not os.path.isdir(os.path.join(LANG, code)):
             continue
         build_language(code, funcs_units, ui)
+    write_pack_index()
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""

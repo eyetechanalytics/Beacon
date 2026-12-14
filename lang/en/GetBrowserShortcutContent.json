@@ -1,0 +1,315 @@
+[
+"COMMON WEB BROWSER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Chrome 100+, Microsoft Edge 100+ (Chromium-based),",
+"and Mozilla Firefox 100+. Most shortcuts are consistent across all three browsers.",
+"Browser-specific shortcuts are noted where they differ.",
+"-- Tab and Window Management --",
+[
+"Ctrl + T",
+"Open a new tab"
+],
+[
+"Ctrl + N",
+"Open a new window"
+],
+[
+"Ctrl + Shift + N",
+"Open a new window in Incognito/Private mode"
+],
+[
+"Ctrl + W or Ctrl + F4",
+"Close the current tab"
+],
+[
+"Ctrl + Shift + W",
+"Close the current window"
+],
+[
+"Ctrl + Shift + T",
+"Reopen the last closed tab"
+],
+[
+"Ctrl + Tab or Ctrl + Page Down",
+"Switch to the next tab"
+],
+[
+"Ctrl + Shift + Tab or Ctrl + Page Up",
+"Switch to the previous tab"
+],
+[
+"Ctrl + [1-8]",
+"Switch to a specific tab (1st to 8th tab)"
+],
+[
+"Ctrl + 9",
+"Switch to the last tab"
+],
+[
+"Alt + F4",
+"Close browser window (or active application)"
+],
+"-- Navigation --",
+[
+"Alt + Left Arrow",
+"Go back one page"
+],
+[
+"Alt + Right Arrow",
+"Go forward one page"
+],
+[
+"F5 or Ctrl + R",
+"Refresh the current page"
+],
+[
+"Ctrl + F5 or Ctrl + Shift + R",
+"Hard refresh (reload bypassing cache)"
+],
+[
+"Esc",
+"Stop loading the page"
+],
+[
+"Alt + Home",
+"Open your home page"
+],
+[
+"Ctrl + L or Alt + D or F6",
+"Focus the address bar (select URL)"
+],
+"-- Zooming and Page Display --",
+[
+"Ctrl + + (plus)",
+"Zoom in"
+],
+[
+"Ctrl + - (minus)",
+"Zoom out"
+],
+[
+"Ctrl + 0 (zero)",
+"Reset zoom to 100%"
+],
+[
+"F11",
+"Toggle full-screen mode"
+],
+[
+"Spacebar or Page Down",
+"Scroll down one screen"
+],
+[
+"Shift + Spacebar or Page Up",
+"Scroll up one screen"
+],
+[
+"Home",
+"Go to the top of the page"
+],
+[
+"End",
+"Go to the bottom of the page"
+],
+"-- Search and Find --",
+[
+"Ctrl + F",
+"Find text on the current page"
+],
+[
+"Ctrl + G or F3",
+"Find the next match for your search on the page"
+],
+[
+"Ctrl + Shift + G or Shift + F3",
+"Find the previous match for your search on the page"
+],
+[
+"Ctrl + K or Ctrl + E",
+"Focus the search bar (if browser has one separate from address bar) or address bar for search"
+],
+"-- Bookmarks, History, and Downloads --",
+[
+"Ctrl + D",
+"Bookmark the current page"
+],
+[
+"Ctrl + Shift + D",
+"Bookmark all open tabs in a new folder"
+],
+[
+"Ctrl + H",
+"Open the History page"
+],
+[
+"Ctrl + J",
+"Open the Downloads page"
+],
+[
+"Ctrl + Shift + B",
+"Show or hide the bookmarks bar"
+],
+[
+"Ctrl + Shift + O",
+"Open the Bookmark Manager"
+],
+"-- Developer Tools --",
+[
+"Ctrl + Shift + I or F12",
+"Open Developer Tools"
+],
+[
+"Ctrl + Shift + J",
+"Open the Developer Tools Console tab (Chrome, Edge); Browser Console (Firefox)"
+],
+[
+"Ctrl + U",
+"View page source"
+],
+[
+"Ctrl + Shift + C",
+"Inspect Element (opens dev tools with element inspector)"
+],
+"-- Other --",
+[
+"Ctrl + P",
+"Print the current page"
+],
+[
+"Ctrl + S",
+"Save the current page"
+],
+[
+"Ctrl + O",
+"Open a file from your computer"
+],
+[
+"Ctrl + Click link",
+"Open link in a new background tab"
+],
+[
+"Ctrl + Shift + Click link",
+"Open link in a new foreground tab"
+],
+[
+"Shift + Click link",
+"Open link in a new window"
+],
+[
+"Middle-click link (mouse wheel)",
+"Open link in new background tab"
+],
+[
+"Ctrl + Shift + Delete",
+"Open the Clear Browse Data dialog"
+],
+[
+"F7",
+"Turn caret browsing on or off"
+],
+[
+"Shift + Esc",
+"Open the Task Manager (Chrome, Firefox)"
+],
+[
+"Ctrl + Shift + K",
+"Duplicate current tab (Edge)"
+],
+[
+"Alt + Shift + N",
+"Open split view in the active tab (Chrome)"
+],
+[
+"Ctrl + Shift + V",
+"Paste without formatting"
+],
+"-- Tab Groups & Organization (Chrome, Edge 2024+) --",
+"Right-click a tab > Add tab to group (no default shortcut, but supports menu-key access)",
+[
+"Ctrl + Shift + A",
+"Search all open tabs (Chrome, Edge)"
+],
+[
+"Ctrl + M",
+"Mute/unmute current tab (Firefox, Edge)"
+],
+[
+"Ctrl + Shift + M",
+"Manage profiles (Chrome, Edge)"
+],
+"-- Browser-Specific Shortcuts --",
+"Microsoft Edge:",
+[
+"Ctrl + Shift + \\\\",
+"Split-screen view (toggle)"
+],
+[
+"Ctrl + Shift + .",
+"Toggle vertical tabs"
+],
+[
+"Ctrl + Shift + O",
+"Favorites pane"
+],
+[
+"Ctrl + Shift + Y",
+"Collections pane"
+],
+[
+"Ctrl + Shift + /",
+"Toggle Copilot sidebar (where available)"
+],
+[
+"Ctrl + Shift + U",
+"Read aloud current page"
+],
+[
+"F9",
+"Immersive Reader (on supported pages)"
+],
+[
+"Ctrl + Shift + E",
+"Open sidebar search"
+],
+[
+"Alt + Shift + B",
+"Focus first item on the favorites bar"
+],
+[
+"Ctrl + Shift + X",
+"Web Capture (screenshot)"
+],
+"Google Chrome:",
+[
+"Alt + Shift + T",
+"Focus the first item on the browser toolbar (helpful for keyboard users)"
+],
+"Mozilla Firefox:",
+[
+"F6 / Shift + F6",
+"Rotate focus between main frames (content / toolbar / find bar)"
+],
+[
+"Ctrl + Shift + P",
+"Open a new Private Window (same as Ctrl+Shift+N in Chrome/Edge)"
+],
+[
+"Ctrl + Shift + K",
+"Open Web Console (DevTools)"
+],
+[
+"Ctrl + Shift + M",
+"Toggle Responsive Design Mode (DevTools)"
+],
+[
+"Ctrl + Shift + Y",
+"Toggle Downloads library"
+],
+"-- Reader Mode / Reading View --",
+"Edge: F9 (Immersive Reader where eligible)",
+"Firefox: Ctrl + Alt + R (when the reader icon appears in the URL bar)",
+"-- Page Actions and Sharing (2024+) --",
+"Firefox:   Ctrl + Shift + S  Screenshot tool (Firefox Screenshot)",
+"-- Verified: 2026 --",
+"Chrome 120+ added tab organizer AI, Chrome for Windows supports native PWA installation (Alt+File menu > Install <site> as app). Edge 120+ added the Copilot sidebar, workspaces (collaborative tab groups), and drop-zone file sharing. Firefox 120+ added built-in AI Chatbot sidebar (Ctrl+Shift+;, in Labs)."
+]

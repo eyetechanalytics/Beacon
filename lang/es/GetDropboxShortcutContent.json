@@ -1,0 +1,39 @@
+{
+ "DROPBOX WEBSITE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL SITIO WEB DE DROPBOX",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: dropbox.com Files tab. Dropbox documents that these shortcuts only work while you are in the Files tab.": "Se aplica a: pestaña Archivos de dropbox.com. Según Dropbox, estos atajos solo funcionan dentro de la pestaña Archivos.",
+ "Tip: In the Files tab, press ? to open the full Dropbox keyboard shortcut menu.": "Sugerencia: en la pestaña Archivos, pulse ? para abrir el menú completo de atajos de Dropbox.",
+ "-- Files Navigation --": "-- Navegación por los archivos --",
+ "Up Arrow\tMove to previous file or folder": [
+  "Up Arrow",
+  "Ir al archivo o carpeta anterior"
+ ],
+ "Down Arrow\tMove to next file or folder": [
+  "Down Arrow",
+  "Ir al archivo o carpeta siguiente"
+ ],
+ "Enter\tOpen selected file or folder": [
+  "Enter",
+  "Abrir el archivo o la carpeta seleccionados"
+ ],
+ "/\tSearch files and folders": [
+  "/",
+  "Buscar archivos y carpetas"
+ ],
+ "?\tOpen Dropbox keyboard shortcut menu": [
+  "?",
+  "Abrir el menú de atajos de teclado de Dropbox"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Click\tSelect multiple consecutive files or folders": [
+  "Shift + Click",
+  "Seleccionar varios archivos o carpetas consecutivos"
+ ],
+ "Ctrl + Click\tSelect multiple nonconsecutive files or folders on Windows": [
+  "Ctrl + Click",
+  "Seleccionar varios archivos o carpetas no consecutivos en Windows"
+ ],
+ "Command + Click:       Select multiple nonconsecutive files or folders on Mac": "Comando + Clic:        Seleccionar varios archivos o carpetas no consecutivos en Mac",
+ "-- Notes --": "-- Notas --",
+ "Dropbox's official web shortcut list is intentionally small. If a shortcut does not work, first verify that focus is inside the dropbox.com Files tab, then press ? there for the current in-app list.": "La lista oficial de atajos web de Dropbox es corta a propósito. Si un atajo no funciona, compruebe primero que el foco está en la pestaña Archivos de dropbox.com y pulse ? allí para ver la lista actual."
+}

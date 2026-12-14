@@ -1,0 +1,62 @@
+{
+ "-- AppReader (All Applications) --": "-- AppReader (todas las aplicaciones) --",
+ "Caps Lock + Alt + R\tLaunch AppReader for the current application": [
+  "Caps Lock + Alt + R",
+  "Iniciar AppReader en la aplicación actual"
+ ],
+ "Caps Lock + Alt + A\tLaunch AppReader in App View": [
+  "Caps Lock + Alt + A",
+  "Iniciar AppReader en la vista de aplicación"
+ ],
+ "Caps Lock + Alt + T\tLaunch AppReader in Text View": [
+  "Caps Lock + Alt + T",
+  "Iniciar AppReader en la vista de texto"
+ ],
+ "Caps Lock + Alt + Left Mouse Click\tLaunch AppReader and read from the pointer": [
+  "Caps Lock + Alt + Left Mouse Click",
+  "Iniciar AppReader y leer desde el puntero"
+ ],
+ "Escape\tStop AppReader": [
+  "Escape",
+  "Detener AppReader"
+ ],
+ "-- Magnification Controls --": "-- Controles de ampliación --",
+ "Caps Lock + Up Arrow\tIncrease zoom level": [
+  "Caps Lock + Up Arrow",
+  "Aumentar el nivel de zoom"
+ ],
+ "Caps Lock + Down Arrow\tDecrease zoom level": [
+  "Caps Lock + Down Arrow",
+  "Disminuir el nivel de zoom"
+ ],
+ "Caps Lock + Ctrl + Enter\tTurn ZoomText on or off": [
+  "Caps Lock + Ctrl + Enter",
+  "Activar o desactivar ZoomText"
+ ],
+ "Caps Lock + Z\tChange zoom window type": [
+  "Caps Lock + Z",
+  "Cambiar el tipo de ventana de zoom"
+ ],
+ "Caps Lock + Enter\tToggle between the current zoom level and 1x": [
+  "Caps Lock + Enter",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "-- Text-to-Speech --": "-- Texto a voz --",
+ "Caps Lock + Alt + Enter\tVoice on or off": [
+  "Caps Lock + Alt + Enter",
+  "Activar o desactivar la voz"
+ ],
+ "Caps Lock + Alt + S\tLaunch the SpeakIt tool (click or drag to read)": [
+  "Caps Lock + Alt + S",
+  "Iniciar la herramienta SpeakIt (haga clic o arrastre para leer)"
+ ],
+ "Caps Lock + Alt + Right Arrow / Left Arrow\tSay next / previous sentence": [
+  "Caps Lock + Alt + Right Arrow / Left Arrow",
+  "Leer la oración siguiente / anterior"
+ ],
+ "-- Find & Navigation Assist --": "-- Ayuda para buscar y navegar --",
+ "Caps Lock + Ctrl + F\tLaunch Finder (search, skim and navigate documents and web pages)": [
+  "Caps Lock + Ctrl + F",
+  "Iniciar el Buscador (Finder): buscar, hojear y navegar por documentos y páginas web"
+ ]
+}

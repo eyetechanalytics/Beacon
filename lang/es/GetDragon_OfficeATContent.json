@@ -1,0 +1,35 @@
+{
+ "-- General Dragon in Office Applications --": "-- Dragon en las aplicaciones de Office (comandos en inglés) --",
+ "[New line] / [New paragraph]\tInsert line/paragraph breaks": [
+  "[New line] / [New paragraph]",
+  "Insertar saltos de línea o de párrafo"
+ ],
+ "[Scratch that]\tDelete last utterance": [
+  "[Scratch that]",
+  "Eliminar lo último que se dijo"
+ ],
+ "[Correct that]\tCorrect the last dictated phrase": [
+  "[Correct that]",
+  "Corregir la última frase dictada"
+ ],
+ "[Select <phrase>]\tSelect text to edit or format": [
+  "[Select <phrase>]",
+  "Seleccionar texto para editarlo o darle formato"
+ ],
+ "[Bold/Italicize/Underline] that\tFormat selected text": [
+  "[Bold/Italicize/Underline] that",
+  "Dar formato al texto seleccionado"
+ ],
+ "[Undo that]\tUndo last action": [
+  "[Undo that]",
+  "Deshacer la última acción"
+ ],
+ "[Click <menu/button>]\tActivate UI elements by name": [
+  "[Click <menu/button>]",
+  "Activar elementos de la interfaz por su nombre"
+ ],
+ "[What can I say]\tOpen Dragon command reference": [
+  "[What can I say]",
+  "Abrir la referencia de comandos de Dragon"
+ ]
+}

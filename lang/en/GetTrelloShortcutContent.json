@@ -1,0 +1,128 @@
+[
+"TRELLO KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Trello web. Atlassian documents Shift + ? as the in-app shortcut list; Beacon includes the official common commands plus common Trello board/card commands that are shown in Trello's shortcut overlay.",
+"Tip: Press Shift + ? in Trello to open the current full shortcut list. Keyboard shortcuts can be disabled under Account, Settings, Accessibility.",
+"-- Shortcut Help and Search --",
+[
+"Shift + ?",
+"Open Trello keyboard shortcuts list"
+],
+[
+"B",
+"Open a different board / board search"
+],
+[
+"/",
+"Focus search"
+],
+[
+"F",
+"Open card filter"
+],
+[
+"X",
+"Clear active filters"
+],
+[
+"W",
+"Toggle board menu"
+],
+"-- Card Navigation --",
+[
+"J or Down Arrow",
+"Select the card below"
+],
+[
+"K or Up Arrow",
+"Select the card above"
+],
+[
+"Left Arrow",
+"Select card in the list to the left"
+],
+[
+"Right Arrow",
+"Select card in the list to the right"
+],
+[
+"Enter",
+"Open selected card"
+],
+[
+"Esc",
+"Close card, dialog, composer, or menu"
+],
+"-- Card Creation and Editing --",
+[
+"N",
+"Create a new card below the selected or hovered card"
+],
+[
+"T",
+"Edit card title"
+],
+[
+"E",
+"Quick edit selected or hovered card"
+],
+[
+"C",
+"Archive selected or hovered card"
+],
+[
+"D",
+"Open due date picker for card"
+],
+[
+"L",
+"Open labels menu for card"
+],
+[
+"M",
+"Open members menu for card"
+],
+[
+"Space",
+"Assign or unassign yourself on the card"
+],
+[
+"S",
+"Subscribe or unsubscribe from card"
+],
+[
+"V",
+"Vote on card when the Voting Power-Up is available"
+],
+"-- Board Actions --",
+[
+"Q",
+"Filter cards assigned to you"
+],
+[
+"Z",
+"Undo last supported action"
+],
+[
+"Shift + Z",
+"Redo an undone action"
+],
+[
+"R",
+"Repeat the last supported action"
+],
+[
+"Ctrl + C",
+"Copy selected card"
+],
+[
+"Ctrl + V",
+"Paste copied card"
+],
+[
+"Shift + Mouse Wheel",
+"Scroll board horizontally"
+],
+"-- Notes --",
+"Trello warns that deleting is permanent and undo does not reverse deletion of cards, lists, labels, and similar content. Use Shift + ? in Trello to verify account-specific or Power-Up-specific shortcuts."
+]

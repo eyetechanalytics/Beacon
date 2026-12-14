@@ -1,0 +1,379 @@
+[
+"MICROSOFT OUTLOOK ONLINE SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Outlook on the web (outlook.office.com) and the 'new Outlook'",
+"for Windows app (both use the same Outlook on the Web code base).",
+"Verified as current for 2026. Note that Outlook on the Web has two keyboard",
+"shortcut profiles: Outlook (default), Gmail, Yahoo Mail, or Off. Change in",
+"Settings > General > Accessibility > Keyboard shortcuts. Shortcuts below assume",
+"the 'Outlook' profile. New Outlook for Windows differs where noted. Press ?",
+"(Shift + /) to show the built-in shortcut list.",
+"-- Navigation --",
+"G then I:               Go to Inbox",
+"G then D:               Go to Drafts",
+"G then S:               Go to Sent Items",
+[
+"Ctrl + Alt + 2",
+"Go to Calendar (Ctrl + 2 in new Outlook for Windows)"
+],
+[
+"Ctrl + Alt + 1",
+"Go to Mail (Ctrl + 1 in new Outlook for Windows)"
+],
+[
+"Ctrl + Alt + 4",
+"Go to People (Ctrl + 4 in new Outlook for Windows)"
+],
+[
+"Ctrl + Alt + 3",
+"Go to Copilot (Ctrl + 3 in new Outlook for Windows)"
+],
+[
+"Alt + Q",
+"Search"
+],
+[
+"?",
+"Show keyboard shortcuts"
+],
+"-- Reading Email --",
+[
+"J/K",
+"Next/Previous message"
+],
+[
+"Enter",
+"Open message"
+],
+[
+"Shift + Enter",
+"Open selected message in a new window"
+],
+[
+"Esc",
+"Close message or go back"
+],
+[
+"Spacebar",
+"Scroll down in message"
+],
+[
+"Shift + Spacebar",
+"Scroll up in message"
+],
+"-- Message Actions --",
+[
+"N",
+"New message"
+],
+[
+"R",
+"Reply"
+],
+[
+"Shift + R",
+"Reply all"
+],
+[
+"Shift + F / Ctrl + Shift + F",
+"Forward selected message (Outlook on the web)"
+],
+[
+"Ctrl + F",
+"Forward selected message (new Outlook for Windows)"
+],
+[
+"Ctrl + Enter",
+"Send"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Tab",
+"Move to next field"
+],
+[
+"Shift + Tab",
+"Move to previous field"
+],
+"-- Email Management --",
+[
+"Delete",
+"Delete message"
+],
+[
+"Shift + Delete",
+"Permanently delete"
+],
+[
+"E",
+"Archive message (Outlook on the web)"
+],
+[
+"Q",
+"Mark as read (Ctrl + Q in new Outlook for Windows)"
+],
+[
+"U",
+"Mark as unread (Ctrl + U in new Outlook for Windows)"
+],
+[
+"Insert",
+"Flag a message or mark a flagged message as complete"
+],
+[
+"C",
+"Categorize"
+],
+[
+"V",
+"Move to folder"
+],
+[
+"S",
+"Mark as spam"
+],
+"-- Selection --",
+[
+"Shift + Up/Down",
+"Select multiple items"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Space",
+"Select/deselect item"
+],
+"-- Calendar (when in Calendar view) --",
+[
+"N",
+"New event"
+],
+[
+"Alt + Shift + Y",
+"Go to today"
+],
+[
+"Shift + Alt + 1",
+"Day view (Ctrl + Alt + 1 in new Outlook for Windows)"
+],
+[
+"Shift + Alt + 2",
+"Work week view (Ctrl + Alt + 2 in new Outlook for Windows)"
+],
+[
+"Shift + Alt + 3",
+"Full week view"
+],
+[
+"Shift + Alt + 4",
+"Month view (Ctrl + Alt + 4 in new Outlook for Windows)"
+],
+[
+"Shift + Left/Right Arrow",
+"Previous/next time period (Ctrl + Alt + Left/Right Arrow in new Outlook for Windows)"
+],
+[
+"Ctrl + G",
+"Go to date"
+],
+"-- People/Contacts --",
+[
+"Shift + N",
+"New contact (in People view)"
+],
+[
+"Delete",
+"Delete contact"
+],
+[
+"Enter",
+"Open contact"
+],
+[
+"Shift + E",
+"Edit contact"
+],
+"-- General --",
+[
+"F5",
+"Refresh"
+],
+[
+"Ctrl + .",
+"Open settings"
+],
+[
+"Alt + .",
+"Move focus to the ribbon"
+],
+[
+"Shift + F10",
+"Show context menu"
+],
+"-- Ribbon Key Tips (Outlook on the Web / new Outlook) --",
+"Press Alt + Windows key (or F10) to display Key Tips on the simplified ribbon.",
+"Press Esc to cancel Key Tips. Most commands in Outlook on the web are accessed by",
+"single-letter shortcuts (see above) rather than the ribbon. The ribbon provides the",
+"same commands in a discoverable form.",
+"-- Top-Level Tabs (Mail view) --",
+[
+"Alt + WinKey, H",
+"Home"
+],
+[
+"Alt + WinKey, V",
+"View"
+],
+[
+"Alt + WinKey, Y",
+"Help"
+],
+[
+"Alt + WinKey, F",
+"File (if present)"
+],
+"-- Home Tab (Mail) (Alt + WinKey, H, then) --",
+[
+"N",
+"New mail"
+],
+[
+"D",
+"Delete"
+],
+[
+"A",
+"Archive"
+],
+[
+"RP",
+"Reply"
+],
+[
+"RA",
+"Reply All"
+],
+[
+"FW",
+"Forward"
+],
+[
+"M",
+"Move"
+],
+[
+"J",
+"Junk / Report"
+],
+[
+"F",
+"Flag / Follow up"
+],
+[
+"R",
+"Rules (if available)"
+],
+[
+"U",
+"Mark as unread"
+],
+[
+"S",
+"Sweep"
+],
+[
+"P",
+"Pin"
+],
+[
+"T",
+"Translate"
+],
+[
+"AL",
+"Read Aloud"
+],
+"-- View Tab (Alt + WinKey, V, then) --",
+[
+"D",
+"Density (Compact / Comfortable / Spacious)"
+],
+[
+"MS",
+"Message layout (reading pane position)"
+],
+[
+"CN",
+"Conversation view (on/off)"
+],
+[
+"F",
+"Focused Inbox (on/off)"
+],
+[
+"I",
+"Immersive Reader (when open in a message)"
+],
+[
+"ZI",
+"Zoom in / out"
+],
+"-- Compose Window (message open for editing) --",
+"The Format menu of the compose window exposes font, alignment, lists, tables, and",
+"insert actions; when toolbar has focus, arrow keys navigate, Enter activates.",
+"-- Calendar View Ribbon (Home: Alt + WinKey, H, then) --",
+[
+"TM",
+"Today"
+],
+[
+"D",
+"Day"
+],
+[
+"KW",
+"Work week"
+],
+[
+"WW",
+"Week"
+],
+[
+"MO",
+"Month"
+],
+[
+"A",
+"Add calendar"
+],
+[
+"SH",
+"Share"
+],
+[
+"PR",
+"Print"
+],
+"-- Verified: 2026 --",
+"Note: Outlook on the web uses a simplified (single-line) ribbon. Many commands are",
+"also reachable via the single-letter shortcuts above. Custom-assigned keyboard",
+"profile (Outlook / Gmail / Yahoo) affects the single-letter commands but not the",
+"Alt + WinKey ribbon Key Tips."
+]

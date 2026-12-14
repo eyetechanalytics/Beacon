@@ -1,0 +1,338 @@
+{
+ "ADOBE PHOTOSHOP KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE ADOBE PHOTOSHOP (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Adobe Photoshop CC 2020, 2021, 2022, 2023, and 2024.": "Se aplica a: Adobe Photoshop CC 2020, 2021, 2022, 2023 y 2024.",
+ "Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.": "Se muestran los valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.": "Nota: valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "-- Tools --": "-- Herramientas --",
+ "V\tMove tool": [
+  "V",
+  "Herramienta Mover"
+ ],
+ "M\tMarquee selection tool": [
+  "M",
+  "Herramienta Marco"
+ ],
+ "L\tLasso tool": [
+  "L",
+  "Herramienta Lazo"
+ ],
+ "W\tQuick Selection / Magic Wand": [
+  "W",
+  "Selección rápida / Varita mágica"
+ ],
+ "C\tCrop tool": [
+  "C",
+  "Herramienta Recortar"
+ ],
+ "I\tEyedropper / Color sampler": [
+  "I",
+  "Cuentagotas / Muestra de color"
+ ],
+ "J\tHealing Brush / Spot Healing": [
+  "J",
+  "Pincel corrector / Pincel corrector puntual"
+ ],
+ "B\tBrush tool": [
+  "B",
+  "Herramienta Pincel"
+ ],
+ "S\tClone Stamp tool": [
+  "S",
+  "Herramienta Tampón de clonar"
+ ],
+ "Y\tHistory Brush": [
+  "Y",
+  "Pincel de historia"
+ ],
+ "E\tEraser tool": [
+  "E",
+  "Herramienta Borrador"
+ ],
+ "G\tGradient / Paint Bucket": [
+  "G",
+  "Degradado / Bote de pintura"
+ ],
+ "O\tDodge / Burn / Sponge": [
+  "O",
+  "Sobreexponer / Subexponer / Esponja"
+ ],
+ "P\tPen tool": [
+  "P",
+  "Herramienta Pluma"
+ ],
+ "T\tType tool": [
+  "T",
+  "Herramienta Texto"
+ ],
+ "A\tPath / Direct Selection tool": [
+  "A",
+  "Selección de trazado / Selección directa"
+ ],
+ "U\tShape tools": [
+  "U",
+  "Herramientas de forma"
+ ],
+ "H\tHand tool": [
+  "H",
+  "Herramienta Mano"
+ ],
+ "Z\tZoom tool": [
+  "Z",
+  "Herramienta Zoom"
+ ],
+ "D\tReset to default foreground/background colors": [
+  "D",
+  "Restaurar los colores frontal y de fondo predeterminados"
+ ],
+ "X\tSwap foreground and background colors": [
+  "X",
+  "Intercambiar los colores frontal y de fondo"
+ ],
+ "Q\tToggle Quick Mask mode": [
+  "Q",
+  "Activar o desactivar el modo Máscara rápida"
+ ],
+ "[ / ]\tDecrease / increase brush size": [
+  "[ / ]",
+  "Reducir / aumentar el tamaño del pincel"
+ ],
+ "Shift + [ / ]\tDecrease / increase brush hardness": [
+  "Shift + [ / ]",
+  "Reducir / aumentar la dureza del pincel"
+ ],
+ "-- File --": "-- Archivo --",
+ "Ctrl + N\tNew document": [
+  "Ctrl + N",
+  "Documento nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Shift + S\tSave as": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + Alt + Shift + S\tSave for web / export": [
+  "Ctrl + Alt + Shift + S",
+  "Guardar para Web / exportar"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + W\tClose document": [
+  "Ctrl + W",
+  "Cerrar el documento"
+ ],
+ "Ctrl + Q\tQuit Photoshop": [
+  "Ctrl + Q",
+  "Salir de Photoshop"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo (toggle)": [
+  "Ctrl + Z",
+  "Deshacer (alternar)"
+ ],
+ "Ctrl + Alt + Z\tStep backward through history": [
+  "Ctrl + Alt + Z",
+  "Retroceder un paso en el historial"
+ ],
+ "Ctrl + Shift + Z\tStep forward through history": [
+  "Ctrl + Shift + Z",
+  "Avanzar un paso en el historial"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + Shift + C\tCopy merged (all visible layers)": [
+  "Ctrl + Shift + C",
+  "Copiar combinado (todas las capas visibles)"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Shift + V\tPaste in place": [
+  "Ctrl + Shift + V",
+  "Pegar en su sitio"
+ ],
+ "Ctrl + T\tFree Transform": [
+  "Ctrl + T",
+  "Transformación libre"
+ ],
+ "Ctrl + Shift + T\tRepeat last transform": [
+  "Ctrl + Shift + T",
+  "Repetir la última transformación"
+ ],
+ "Ctrl + F\tRepeat last filter": [
+  "Ctrl + F",
+  "Repetir el último filtro"
+ ],
+ "Ctrl + Shift + F\tFade last filter / adjustment": [
+  "Ctrl + Shift + F",
+  "Atenuar el último filtro o ajuste"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + D\tDeselect": [
+  "Ctrl + D",
+  "Deseleccionar"
+ ],
+ "Ctrl + Shift + D\tReselect": [
+  "Ctrl + Shift + D",
+  "Volver a seleccionar"
+ ],
+ "Ctrl + Shift + I\tInverse selection": [
+  "Ctrl + Shift + I",
+  "Invertir la selección"
+ ],
+ "Ctrl + Alt + R\tRefine edge / Select and mask": [
+  "Ctrl + Alt + R",
+  "Perfeccionar borde / Seleccionar y aplicar máscara"
+ ],
+ "Shift + F6\tFeather selection": [
+  "Shift + F6",
+  "Desvanecer la selección"
+ ],
+ "-- Layers --": "-- Capas --",
+ "Ctrl + Shift + N\tNew layer": [
+  "Ctrl + Shift + N",
+  "Capa nueva"
+ ],
+ "Ctrl + J\tDuplicate layer": [
+  "Ctrl + J",
+  "Duplicar la capa"
+ ],
+ "Ctrl + Shift + J\tCut selection to new layer": [
+  "Ctrl + Shift + J",
+  "Cortar la selección a una capa nueva"
+ ],
+ "Ctrl + E\tMerge down": [
+  "Ctrl + E",
+  "Combinar hacia abajo"
+ ],
+ "Ctrl + Shift + E\tMerge all visible layers": [
+  "Ctrl + Shift + E",
+  "Combinar todas las capas visibles"
+ ],
+ "Ctrl + Alt + Shift + E\tStamp visible (merge to new layer)": [
+  "Ctrl + Alt + Shift + E",
+  "Estampar visibles (combinar en una capa nueva)"
+ ],
+ "Ctrl + G\tGroup selected layers": [
+  "Ctrl + G",
+  "Agrupar las capas seleccionadas"
+ ],
+ "Ctrl + Shift + G\tUngroup layers": [
+  "Ctrl + Shift + G",
+  "Desagrupar las capas"
+ ],
+ "Ctrl + ]\tMove layer up": [
+  "Ctrl + ]",
+  "Subir la capa"
+ ],
+ "Ctrl + [\tMove layer down": [
+  "Ctrl + [",
+  "Bajar la capa"
+ ],
+ "Ctrl + Shift + ]\tMove layer to top": [
+  "Ctrl + Shift + ]",
+  "Llevar la capa arriba del todo"
+ ],
+ "Ctrl + Shift + [\tMove layer to bottom": [
+  "Ctrl + Shift + [",
+  "Llevar la capa abajo del todo"
+ ],
+ "Alt + [ / ]\tSelect next / previous layer": [
+  "Alt + [ / ]",
+  "Seleccionar la capa siguiente / anterior"
+ ],
+ "Ctrl + Shift + H\tHide / show layer": [
+  "Ctrl + Shift + H",
+  "Ocultar o mostrar la capa"
+ ],
+ "-- Image Adjustments --": "-- Ajustes de imagen --",
+ "Ctrl + L\tLevels": [
+  "Ctrl + L",
+  "Niveles"
+ ],
+ "Ctrl + M\tCurves": [
+  "Ctrl + M",
+  "Curvas"
+ ],
+ "Ctrl + B\tColor Balance": [
+  "Ctrl + B",
+  "Equilibrio de color"
+ ],
+ "Ctrl + U\tHue / Saturation": [
+  "Ctrl + U",
+  "Tono / Saturación"
+ ],
+ "Ctrl + Shift + U\tDesaturate": [
+  "Ctrl + Shift + U",
+  "Desaturar"
+ ],
+ "Ctrl + I\tInvert": [
+  "Ctrl + I",
+  "Invertir"
+ ],
+ "Ctrl + Alt + I\tImage Size dialog": [
+  "Ctrl + Alt + I",
+  "Cuadro Tamaño de imagen"
+ ],
+ "Ctrl + Alt + C\tCanvas Size dialog": [
+  "Ctrl + Alt + C",
+  "Cuadro Tamaño de lienzo"
+ ],
+ "-- View --": "-- Vista --",
+ "Ctrl + = / +\tZoom in": [
+  "Ctrl + = / +",
+  "Acercar"
+ ],
+ "Ctrl + -\tZoom out": [
+  "Ctrl + -",
+  "Alejar"
+ ],
+ "Ctrl + 0\tFit on screen": [
+  "Ctrl + 0",
+  "Encajar en pantalla"
+ ],
+ "Ctrl + Alt + 0\tActual pixels (100%)": [
+  "Ctrl + Alt + 0",
+  "Píxeles reales (100 %)"
+ ],
+ "Ctrl + R\tShow / hide rulers": [
+  "Ctrl + R",
+  "Mostrar u ocultar las reglas"
+ ],
+ "Ctrl + ' (apostrophe)\tShow / hide grid": [
+  "Ctrl + ' (apostrophe)",
+  "Mostrar u ocultar la cuadrícula"
+ ],
+ "Ctrl + ; (semicolon)\tShow / hide guides": [
+  "Ctrl + ; (semicolon)",
+  "Mostrar u ocultar las guías"
+ ],
+ "Tab\tHide / show all panels": [
+  "Tab",
+  "Ocultar o mostrar todos los paneles"
+ ],
+ "F\tCycle through screen modes": [
+  "F",
+  "Recorrer los modos de pantalla"
+ ]
+}

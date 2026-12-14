@@ -1,0 +1,447 @@
+[
+"MICROSOFT POWERPOINT ONLINE SHORTCUTS",
+"-- Version Note --",
+"Applicable to: PowerPoint for the Web (Microsoft 365), verified as current 2026.",
+"Tip: Press Ctrl + / (or Ctrl + ?) at any time for the in-app shortcut cheat sheet.",
+"-- General --",
+[
+"Ctrl + N",
+"New presentation"
+],
+[
+"Ctrl + O",
+"Open presentation"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Alt + Q",
+"Go to the Search / Tell Me field"
+],
+[
+"Ctrl + F6",
+"Move between slide pane, notes pane, status bar, title bar, ribbon and thumbnail pane"
+],
+[
+"Ctrl + F5",
+"Start slideshow from beginning"
+],
+[
+"Ctrl + Shift + F5",
+"Start slideshow from current slide"
+],
+[
+"Esc",
+"End slideshow"
+],
+"-- Slide Management --",
+[
+"Ctrl + M",
+"New slide"
+],
+[
+"Ctrl + D",
+"Duplicate selected objects"
+],
+[
+"Delete",
+"Delete selected slide or object"
+],
+[
+"Page Up/Page Down",
+"Navigate between slides"
+],
+[
+"Home/End",
+"First/last slide"
+],
+[
+"Ctrl + Up/Down Arrow",
+"Move selected slide up/down in thumbnail pane"
+],
+[
+"Ctrl + Shift + Up/Down Arrow",
+"Move selected slide to beginning/end"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + E",
+"Center align"
+],
+[
+"Ctrl + L",
+"Left align"
+],
+[
+"Ctrl + R",
+"Right align"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Shift + F3",
+"Change case"
+],
+"-- Editing --",
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Tab",
+"Indent (in text)"
+],
+[
+"Shift + Tab",
+"Outdent (in text)"
+],
+"-- Object Manipulation --",
+[
+"Ctrl + G",
+"Group objects"
+],
+[
+"Ctrl + Shift + G",
+"Ungroup objects"
+],
+[
+"Ctrl + Shift + C",
+"Copy formatting"
+],
+[
+"Ctrl + Shift + V",
+"Paste text, unformatted"
+],
+[
+"Arrow Keys",
+"Move selected object"
+],
+[
+"Shift + Arrow Keys",
+"Resize object"
+],
+[
+"Ctrl + Arrow Keys",
+"Small movements"
+],
+"-- Slideshow Controls --",
+[
+"Spacebar/Enter",
+"Next slide or animation"
+],
+[
+"Backspace/Page Up",
+"Previous slide"
+],
+[
+"J",
+"Turn captions or subtitles on or off (in slideshow)"
+],
+[
+"B",
+"Black screen"
+],
+[
+"W",
+"White screen"
+],
+[
+"G, then Left/Right Arrow, then Enter",
+"Go to specific slide"
+],
+[
+"Ctrl + P",
+"Pen tool (in slideshow)"
+],
+[
+"Ctrl + A",
+"Arrow pointer (in slideshow)"
+],
+"-- Comments --",
+[
+"Ctrl + Alt + M",
+"Insert comment"
+],
+[
+"Ctrl + Shift + X",
+"Reply to comment"
+],
+"-- Ribbon Key Tips (PowerPoint for the Web) --",
+"Press Alt + Windows key (or F10) to display Key Tips. Press Esc to cancel.",
+"-- Top-Level Tabs --",
+[
+"Alt + WinKey, F",
+"File"
+],
+[
+"Alt + WinKey, H",
+"Home"
+],
+[
+"Alt + WinKey, N",
+"Insert"
+],
+[
+"Alt + WinKey, G",
+"Design"
+],
+[
+"Alt + WinKey, K",
+"Transitions"
+],
+[
+"Alt + WinKey, A",
+"Animations"
+],
+[
+"Alt + WinKey, S",
+"Slide Show"
+],
+[
+"Alt + WinKey, R",
+"Review"
+],
+[
+"Alt + WinKey, W",
+"View"
+],
+[
+"Alt + WinKey, Y",
+"Help"
+],
+[
+"Alt + WinKey, Q",
+"Search / Tell Me"
+],
+"-- Home Tab (Alt + WinKey, H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"I",
+"New Slide"
+],
+[
+"L",
+"Layout"
+],
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"A",
+"Arrange"
+],
+[
+"D",
+"Designer"
+],
+"-- Insert Tab (Alt + WinKey, N, then) --",
+[
+"NS",
+"New Slide"
+],
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures"
+],
+[
+"M",
+"SmartArt"
+],
+[
+"I",
+"Link"
+],
+[
+"L",
+"Comment"
+],
+[
+"X",
+"Text Box"
+],
+[
+"V",
+"Video (online)"
+],
+"-- Design Tab (Alt + WinKey, G, then) --",
+[
+"H",
+"Themes gallery"
+],
+[
+"V",
+"Variants"
+],
+[
+"S",
+"Slide Size"
+],
+[
+"F",
+"Format Background"
+],
+[
+"D",
+"Designer (Design Ideas)"
+],
+"-- Slide Show (Alt + WinKey, S, then) --",
+[
+"B",
+"From Beginning (Ctrl+F5)"
+],
+[
+"C",
+"From Current Slide (Ctrl+Shift+F5)"
+],
+[
+"N",
+"Present Online / Live Presentation"
+],
+"-- Review (Alt + WinKey, R, then) --",
+[
+"NC",
+"New Comment"
+],
+[
+"SC",
+"Show Comments"
+],
+[
+"A",
+"Check Accessibility"
+],
+[
+"LO",
+"Read Aloud"
+],
+"-- View (Alt + WinKey, W, then) --",
+[
+"L",
+"Editing view"
+],
+[
+"I",
+"Reading view"
+],
+[
+"R",
+"Slide Sorter"
+],
+[
+"P",
+"Notes"
+],
+[
+"J",
+"Zoom"
+],
+"Note: Some features may be limited compared to PowerPoint desktop version."
+]

@@ -1,0 +1,203 @@
+{
+ "COMMON CTRL KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO HABITUALES CON CTRL",
+ "-- General Application / Document Control --": "-- Control general de aplicaciones y documentos --",
+ "Ctrl + A\tSelect all content": [
+  "Ctrl + A",
+  "Seleccionar todo el contenido"
+ ],
+ "Ctrl + C\tCopy selected item(s)": [
+  "Ctrl + C",
+  "Copiar los elementos seleccionados"
+ ],
+ "Ctrl + X\tCut selected item(s)": [
+  "Ctrl + X",
+  "Cortar los elementos seleccionados"
+ ],
+ "Ctrl + V\tPaste item(s) from clipboard": [
+  "Ctrl + V",
+  "Pegar elementos del Portapapeles"
+ ],
+ "Ctrl + Shift + V\tPaste as plain text (may not work in all applications)": [
+  "Ctrl + Shift + V",
+  "Pegar como texto sin formato (puede no funcionar en todas las aplicaciones)"
+ ],
+ "Ctrl + Insert\tCopy the selected item(s) (same as Ctrl + C)": [
+  "Ctrl + Insert",
+  "Copiar los elementos seleccionados (igual que Ctrl + C)"
+ ],
+ "Ctrl + Esc\tOpen the Start menu": [
+  "Ctrl + Esc",
+  "Abrir el menú Inicio"
+ ],
+ "Ctrl + Alt + Tab\tView thumbnails of all open apps; use the arrow keys to switch": [
+  "Ctrl + Alt + Tab",
+  "Ver miniaturas de todas las aplicaciones abiertas; use las teclas de flecha para cambiar"
+ ],
+ "Ctrl + Shift + Esc\tOpen Task Manager": [
+  "Ctrl + Shift + Esc",
+  "Abrir el Administrador de tareas"
+ ],
+ "Ctrl + Z\tUndo an action": [
+  "Ctrl + Z",
+  "Deshacer una acción"
+ ],
+ "Ctrl + Y\tRedo an action": [
+  "Ctrl + Y",
+  "Rehacer una acción"
+ ],
+ "Ctrl + S\tSave the current file": [
+  "Ctrl + S",
+  "Guardar el archivo actual"
+ ],
+ "Ctrl + O\tOpen a file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + N\tOpen a new document, window, or file": [
+  "Ctrl + N",
+  "Abrir un documento, una ventana o un archivo nuevos"
+ ],
+ "Ctrl + P\tPrint the current document": [
+  "Ctrl + P",
+  "Imprimir el documento actual"
+ ],
+ "Ctrl + F\tOpen a Find dialog (search within document/page)": [
+  "Ctrl + F",
+  "Abrir el cuadro Buscar (buscar en el documento o la página)"
+ ],
+ "Ctrl + H\tOpen Find and Replace dialog": [
+  "Ctrl + H",
+  "Abrir el cuadro Buscar y reemplazar"
+ ],
+ "Ctrl + W\tClose the current window or tab": [
+  "Ctrl + W",
+  "Cerrar la ventana o pestaña actual"
+ ],
+ "Ctrl + F4\tClose the active document (in apps that allow multiple documents to be open simultaneously)": [
+  "Ctrl + F4",
+  "Cerrar el documento activo (en aplicaciones que permiten tener varios documentos abiertos a la vez)"
+ ],
+ "-- Text Editing & Navigation --": "-- Edición y navegación por el texto --",
+ "Ctrl + Right Arrow\tMove the cursor to the beginning of the next word": [
+  "Ctrl + Right Arrow",
+  "Mover el cursor al principio de la palabra siguiente"
+ ],
+ "Ctrl + Left Arrow\tMove the cursor to the beginning of the previous word": [
+  "Ctrl + Left Arrow",
+  "Mover el cursor al principio de la palabra anterior"
+ ],
+ "Ctrl + Down Arrow\tMove the cursor to the beginning of the next paragraph": [
+  "Ctrl + Down Arrow",
+  "Mover el cursor al principio del párrafo siguiente"
+ ],
+ "Ctrl + Up Arrow\tMove the cursor to the beginning of the previous paragraph": [
+  "Ctrl + Up Arrow",
+  "Mover el cursor al principio del párrafo anterior"
+ ],
+ "Ctrl + Home\tMove the cursor to the beginning of a document": [
+  "Ctrl + Home",
+  "Mover el cursor al principio del documento"
+ ],
+ "Ctrl + End\tMove the cursor to the end of a document": [
+  "Ctrl + End",
+  "Mover el cursor al final del documento"
+ ],
+ "Ctrl + Backspace\tDelete the previous word": [
+  "Ctrl + Backspace",
+  "Eliminar la palabra anterior"
+ ],
+ "Ctrl + Delete\tDelete the next word": [
+  "Ctrl + Delete",
+  "Eliminar la palabra siguiente"
+ ],
+ "Ctrl + Shift + Arrow key\tSelect a block of text": [
+  "Ctrl + Shift + Arrow key",
+  "Seleccionar un bloque de texto"
+ ],
+ "Ctrl + B\tBold selected text (common in rich text editors)": [
+  "Ctrl + B",
+  "Poner en negrita el texto seleccionado (habitual en editores de texto con formato)"
+ ],
+ "Ctrl + I\tItalicize selected text (common in rich text editors)": [
+  "Ctrl + I",
+  "Poner en cursiva el texto seleccionado (habitual en editores de texto con formato)"
+ ],
+ "Ctrl + U\tUnderline selected text (common in rich text editors)": [
+  "Ctrl + U",
+  "Subrayar el texto seleccionado (habitual en editores de texto con formato)"
+ ],
+ "-- Web Browser Specific --": "-- Específicos del navegador web --",
+ "Ctrl + T\tOpen a new tab": [
+  "Ctrl + T",
+  "Abrir una pestaña nueva"
+ ],
+ "Ctrl + Shift + T\tReopen the last closed tab": [
+  "Ctrl + Shift + T",
+  "Volver a abrir la última pestaña cerrada"
+ ],
+ "Ctrl + Tab\tSwitch to the next tab": [
+  "Ctrl + Tab",
+  "Cambiar a la pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tSwitch to the previous tab": [
+  "Ctrl + Shift + Tab",
+  "Cambiar a la pestaña anterior"
+ ],
+ "Ctrl + [Number (1-8)]\tSwitch to a specific tab number": [
+  "Ctrl + [Number (1-8)]",
+  "Cambiar a la pestaña con ese número"
+ ],
+ "Ctrl + 9\tSwitch to the last tab": [
+  "Ctrl + 9",
+  "Cambiar a la última pestaña"
+ ],
+ "Ctrl + L or Alt + D\tFocus the address bar": [
+  "Ctrl + L or Alt + D",
+  "Llevar el foco a la barra de direcciones"
+ ],
+ "Ctrl + R or F5\tRefresh the current page": [
+  "Ctrl + R or F5",
+  "Actualizar la página actual"
+ ],
+ "Ctrl + Shift + R or Ctrl + F5\tHard refresh (bypass cache)": [
+  "Ctrl + Shift + R or Ctrl + F5",
+  "Actualización forzada (sin usar la caché)"
+ ],
+ "Ctrl + D\tBookmark the current page": [
+  "Ctrl + D",
+  "Agregar la página actual a favoritos"
+ ],
+ "Ctrl + J\tOpen Downloads page/panel": [
+  "Ctrl + J",
+  "Abrir la página o el panel de descargas"
+ ],
+ "Ctrl + H\tOpen History page/panel": [
+  "Ctrl + H",
+  "Abrir la página o el panel del historial"
+ ],
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0 (zero)\tReset zoom to default": [
+  "Ctrl + 0 (zero)",
+  "Restablecer el zoom predeterminado"
+ ],
+ "Ctrl + Shift + Delete\tOpen Clear Browse Data dialog": [
+  "Ctrl + Shift + Delete",
+  "Abrir el cuadro para borrar los datos de navegación"
+ ],
+ "-- File Explorer --": "-- Explorador de archivos --",
+ "Ctrl + Shift + N\tCreate a new folder": [
+  "Ctrl + Shift + N",
+  "Crear una carpeta nueva"
+ ],
+ "Ctrl + Mouse scroll wheel\tChange the size and appearance of file and folder icons": [
+  "Ctrl + Mouse scroll wheel",
+  "Cambiar el tamaño y el aspecto de los iconos de archivos y carpetas"
+ ]
+}

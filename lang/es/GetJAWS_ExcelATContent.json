@@ -1,0 +1,355 @@
+{
+ "-- Cell Reading --": "-- Lectura de celdas --",
+ "Insert + Numpad 5\tRead current cell contents": [
+  "Insert + Numpad 5",
+  "Leer el contenido de la celda actual"
+ ],
+ "Insert + C\tSay the coordinates of the current cell": [
+  "Insert + C",
+  "Decir las coordenadas de la celda actual"
+ ],
+ "Insert + Shift + Up Arrow\tRead current row": [
+  "Insert + Shift + Up Arrow",
+  "Leer la fila actual"
+ ],
+ "Insert + Ctrl + Up Arrow\tRead current column": [
+  "Insert + Ctrl + Up Arrow",
+  "Leer la columna actual"
+ ],
+ "Insert + Tab\tRead cell address and coordinates": [
+  "Insert + Tab",
+  "Leer la dirección y las coordenadas de la celda"
+ ],
+ "Insert + Shift + Page Up\tRead to end of row from current cell": [
+  "Insert + Shift + Page Up",
+  "Leer desde la celda actual hasta el final de la fila"
+ ],
+ "Insert + Shift + Home\tRead from start of row to current cell": [
+  "Insert + Shift + Home",
+  "Leer desde el principio de la fila hasta la celda actual"
+ ],
+ "Insert + Ctrl + Home\tRead from top of column to current cell": [
+  "Insert + Ctrl + Home",
+  "Leer desde el principio de la columna hasta la celda actual"
+ ],
+ "Insert + Ctrl + Page Up\tRead to bottom of column from current cell": [
+  "Insert + Ctrl + Page Up",
+  "Leer desde la celda actual hasta el final de la columna"
+ ],
+ "Insert + W\tSay a list of common Excel shortcuts": [
+  "Insert + W",
+  "Decir una lista de atajos habituales de Excel"
+ ],
+ "Numpad 5\tRead character at cursor in edit mode": [
+  "Numpad 5",
+  "Leer el carácter en el cursor en el modo de edición"
+ ],
+ "JAWS automatically announces cell address and content when": "JAWS anuncia automáticamente la dirección y el contenido de la celda al",
+ "navigating with arrow keys (column header + row number + value).": "moverse con las teclas de flecha (encabezado de columna, número de fila y valor).",
+ "-- Formula Reading --": "-- Lectura de fórmulas --",
+ "F2\tEnter cell edit mode; JAWS reads formula in formula bar": [
+  "F2",
+  "Entrar en el modo de edición de la celda; JAWS lee la fórmula de la barra de fórmulas"
+ ],
+ "Insert + Ctrl + F2\tSay a cell's formula": [
+  "Insert + Ctrl + F2",
+  "Decir la fórmula de una celda"
+ ],
+ "Insert + Ctrl + F2 (x2)\tPut the cell's formula in the Virtual Viewer": [
+  "Insert + Ctrl + F2 (x2)",
+  "Mostrar la fórmula de la celda en el Visualizador Virtual"
+ ],
+ "Insert + Numpad 5\tWhile in edit mode: read the full formula": [
+  "Insert + Numpad 5",
+  "En el modo de edición: leer la fórmula completa"
+ ],
+ "Insert + F\tReport cell formatting (number format, font, borders)": [
+  "Insert + F",
+  "Decir el formato de la celda (formato de número, fuente, bordes)"
+ ],
+ "Escape\tExit edit mode; JAWS announces calculated result": [
+  "Escape",
+  "Salir del modo de edición; JAWS anuncia el resultado calculado"
+ ],
+ "-- Row/Column Title Reading --": "-- Lectura de títulos de fila y columna --",
+ "Insert + Alt + Shift + R\tSay the row title for the current cell": [
+  "Insert + Alt + Shift + R",
+  "Decir el título de la fila de la celda actual"
+ ],
+ "Insert + Alt + Shift + C\tSay the column title for the current cell": [
+  "Insert + Alt + Shift + C",
+  "Decir el título de la columna de la celda actual"
+ ],
+ "Insert + Delete\tSay the row total": [
+  "Insert + Delete",
+  "Decir el total de la fila"
+ ],
+ "Insert + NumPad Enter\tSay the column total": [
+  "Insert + NumPad Enter",
+  "Decir el total de la columna"
+ ],
+ "-- Setting Row/Column Title Ranges --": "-- Establecer los rangos de títulos de fila y columna --",
+ "Insert + Ctrl + Alt + R\tSet the Row Titles Range": [
+  "Insert + Ctrl + Alt + R",
+  "Establecer el rango de títulos de fila"
+ ],
+ "Defines selected columns as containing row titles for the current region.": "Define las columnas seleccionadas como las que contienen los títulos de fila de la región actual.",
+ "Insert + Ctrl + Alt + C\tSet the Column Titles Range": [
+  "Insert + Ctrl + Alt + C",
+  "Establecer el rango de títulos de columna"
+ ],
+ "Defines selected rows as containing column titles for the current region.": "Define las filas seleccionadas como las que contienen los títulos de columna de la región actual.",
+ "-- Range & Sheet Navigation --": "-- Navegación por rangos y hojas --",
+ "Ctrl + G / F5\tGo To dialog; JAWS announces destination cell": [
+  "=F5 (en Excel en español, también Ctrl + I)",
+  "Cuadro Ir a; JAWS anuncia la celda de destino"
+ ],
+ "Insert + F3\tJAWS Find within spreadsheet": [
+  "Insert + F3",
+  "Buscar de JAWS en la hoja de cálculo"
+ ],
+ "Ctrl + Page Down\tMove to next worksheet; JAWS announces sheet name": [
+  "Ctrl + Page Down",
+  "Ir a la hoja siguiente; JAWS anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Page Up\tMove to previous worksheet; JAWS announces sheet name": [
+  "Ctrl + Page Up",
+  "Ir a la hoja anterior; JAWS anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Shift + S\tMove to a particular worksheet by name": [
+  "Ctrl + Shift + S",
+  "Ir a una hoja concreta por su nombre"
+ ],
+ "Ctrl + Shift + Page Down\tSelect next worksheet (extends sheet selection)": [
+  "Ctrl + Shift + Page Down",
+  "Seleccionar la hoja siguiente (amplía la selección de hojas)"
+ ],
+ "Ctrl + Shift + Page Up\tSelect prior worksheet": [
+  "Ctrl + Shift + Page Up",
+  "Seleccionar la hoja anterior"
+ ],
+ "Ctrl + Home\tMove to cell A1; JAWS announces position": [
+  "Ctrl + Home",
+  "Ir a la celda A1; JAWS anuncia la posición"
+ ],
+ "Ctrl + End\tMove to last used cell; JAWS announces position": [
+  "Ctrl + End",
+  "Ir a la última celda usada; JAWS anuncia la posición"
+ ],
+ "Ctrl + Arrow Key\tJump to edge of data region; JAWS announces cell": [
+  "Ctrl + Arrow Key",
+  "Ir al borde de la región de datos; JAWS anuncia la celda"
+ ],
+ "-- Worksheet Management --": "-- Administración de hojas --",
+ "Insert + Shift + S\tManage worksheets (rename, add, delete, reorder)": [
+  "Insert + Shift + S",
+  "Administrar las hojas (cambiar el nombre, agregar, eliminar, reordenar)"
+ ],
+ "-- AutoFilter & Dropdowns --": "-- Autofiltro y listas desplegables --",
+ "Alt + Down Arrow\tOpen AutoFilter dropdown or data validation list": [
+  "Alt + Down Arrow",
+  "Abrir la lista desplegable del autofiltro o de la validación de datos"
+ ],
+ "Arrow Keys\tNavigate filter options (JAWS reads each item)": [
+  "Arrow Keys",
+  "Moverse por las opciones del filtro (JAWS lee cada elemento)"
+ ],
+ "Space\tCheck/uncheck item in AutoFilter list": [
+  "Space",
+  "Marcar o desmarcar un elemento de la lista del autofiltro"
+ ],
+ "Enter\tApply filter selection": [
+  "Enter",
+  "Aplicar la selección del filtro"
+ ],
+ "Alt + Up Arrow\tClose filter dropdown without changing": [
+  "Alt + Up Arrow",
+  "Cerrar la lista desplegable del filtro sin cambios"
+ ],
+ "Ctrl + Shift + L\tToggle AutoFilter on/off; JAWS announces state": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar el autofiltro; JAWS anuncia el estado"
+ ],
+ "-- Comments & Notes --": "-- Comentarios y notas --",
+ "JAWS announces 'Contains note' when navigating to a cell with a note": "JAWS anuncia que la celda contiene una nota al llegar a una celda con nota",
+ "Shift + F2\tInsert or edit cell note; JAWS reads note text": [
+  "Shift + F2",
+  "Insertar o editar la nota de la celda; JAWS lee el texto de la nota"
+ ],
+ "Ctrl + Shift + Apostrophe\tList all cells with notes on the current worksheet": [
+  "Ctrl + Shift + Apostrophe",
+  "Lista de todas las celdas con notas de la hoja actual"
+ ],
+ "Alt + Shift + Apostrophe\tSay a cell's note or comment if visible": [
+  "Alt + Shift + Apostrophe",
+  "Decir la nota o el comentario de una celda si está visible"
+ ],
+ "Insert + Numpad 5\tRead note content when note cell is selected": [
+  "Insert + Numpad 5",
+  "Leer el contenido de la nota cuando está seleccionada la celda con nota"
+ ],
+ "-- List Dialogs --": "-- Cuadros de lista --",
+ "Insert + Shift + F\tList cells with formulas in the worksheet": [
+  "Insert + Shift + F",
+  "Lista de celdas con fórmulas de la hoja"
+ ],
+ "Ctrl + Shift + D\tList cells with data visible in the active window": [
+  "Ctrl + Shift + D",
+  "Lista de celdas con datos visibles en la ventana activa"
+ ],
+ "Insert + Shift + R\tList cells with data in the current row": [
+  "Insert + Shift + R",
+  "Lista de celdas con datos de la fila actual"
+ ],
+ "Insert + Shift + C\tList cells with data in the current column": [
+  "Insert + Shift + C",
+  "Lista de celdas con datos de la columna actual"
+ ],
+ "Ctrl + Shift + B\tList cells at horizontal and vertical page breaks": [
+  "Ctrl + Shift + B",
+  "Lista de celdas en los saltos de página horizontales y verticales"
+ ],
+ "Ctrl + Shift + O\tSelect an object on the worksheet": [
+  "Ctrl + Shift + O",
+  "Seleccionar un objeto de la hoja"
+ ],
+ "Ctrl + Shift + T\tShow the content of a text box on the worksheet": [
+  "Ctrl + Shift + T",
+  "Mostrar el contenido de un cuadro de texto de la hoja"
+ ],
+ "-- Charts & Objects --": "-- Gráficos y objetos --",
+ "Insert + Alt + C\tSelect the active chart on the current worksheet": [
+  "Insert + Alt + C",
+  "Seleccionar el gráfico activo de la hoja actual"
+ ],
+ "Ctrl + Insert + C\tDisplay the active selected chart in the Virtual Viewer": [
+  "Ctrl + Insert + C",
+  "Mostrar en el Visualizador Virtual el gráfico activo seleccionado"
+ ],
+ "F6 (when chart selected)\tEnter chart; JAWS announces chart title and type": [
+  "=F6 (con un gráfico seleccionado)",
+  "Entrar en el gráfico; JAWS anuncia el título y el tipo del gráfico"
+ ],
+ "Arrow Keys (in chart)\tNavigate chart elements; JAWS reads series and values": [
+  "=Teclas de flecha (en el gráfico)",
+  "Moverse por los elementos del gráfico; JAWS lee las series y los valores"
+ ],
+ "Enter (on chart element)\tGet detailed reading of selected element": [
+  "=Intro (en un elemento del gráfico)",
+  "Obtener una lectura detallada del elemento seleccionado"
+ ],
+ "Escape\tExit chart navigation": [
+  "Escape",
+  "Salir de la navegación por el gráfico"
+ ],
+ "-- Hyperlinks & Cell Info --": "-- Hipervínculos e información de la celda --",
+ "Insert + F7\tSpell check": [
+  "Insert + F7",
+  "Revisión ortográfica"
+ ],
+ "Alt + Shift + H\tSay the hyperlink address for a cell containing a hyperlink": [
+  "Alt + Shift + H",
+  "Decir la dirección del hipervínculo de una celda que contiene uno"
+ ],
+ "Alt + Shift + B\tDescribe the border of the active cell": [
+  "Alt + Shift + B",
+  "Describir el borde de la celda activa"
+ ],
+ "Alt + Shift + V\tAnnounce coordinates of the range of cells visible in the active window": [
+  "Alt + Shift + V",
+  "Anunciar las coordenadas del rango de celdas visible en la ventana activa"
+ ],
+ "Alt + Shift + G\tSay the status of gridlines in the active window": [
+  "Alt + Shift + G",
+  "Decir el estado de las líneas de cuadrícula de la ventana activa"
+ ],
+ "-- Monitor Cells --": "-- Celdas de supervisión --",
+ "Insert + Shift + 1 through 0\tSet up to 10 monitor cells for the current worksheet": [
+  "=Insert + Mayús + 1 a 0",
+  "Establecer hasta 10 celdas de supervisión en la hoja actual"
+ ],
+ "(Number row keys 1-0, not numpad)": "(Teclas 1 a 0 de la fila de números, no del teclado numérico)",
+ "Alt + Shift + 1 through 0\tSay any of the 10 monitor cells for this sheet": [
+  "=Alt + Mayús + 1 a 0",
+  "Decir cualquiera de las 10 celdas de supervisión de esta hoja"
+ ],
+ "Ctrl + Shift + M\tMove to a monitor cell": [
+  "Ctrl + Shift + M",
+  "Ir a una celda de supervisión"
+ ],
+ "Ctrl + Shift + Grave Accent\tReturn to the last cell with focus before moving to a monitor cell": [
+  "Ctrl + Shift + Grave Accent",
+  "Volver a la última celda que tenía el foco antes de ir a una celda de supervisión"
+ ],
+ "-- Cell Markers / Place Markers --": "-- Marcadores de celda --",
+ "Ctrl + Windows + K\tSet a Cell Marker / Place Marker": [
+  "Ctrl + Windows + K",
+  "Establecer un marcador de celda"
+ ],
+ "Insert + Space, M\tSelect cells between existing Cell Marker and current cell": [
+  "Insert + Space, M",
+  "Seleccionar las celdas entre el marcador de celda existente y la celda actual"
+ ],
+ "Shift + Insert + Down Arrow\tReview selected cells": [
+  "Shift + Insert + Down Arrow",
+  "Revisar las celdas seleccionadas"
+ ],
+ "Shift + Alt + Windows + K\tMove to Cell Marker location in current sheet": [
+  "Shift + Alt + Windows + K",
+  "Ir al marcador de celda de la hoja actual"
+ ],
+ "Alt + Shift + K\tMove to next available Cell Marker in a subsequent sheet": [
+  "Alt + Shift + K",
+  "Ir al siguiente marcador de celda disponible en una hoja posterior"
+ ],
+ "Ctrl + Windows + Shift + K\tMove to previous available Cell Marker in a prior sheet": [
+  "Ctrl + Windows + Shift + K",
+  "Ir al marcador de celda anterior disponible en una hoja anterior"
+ ],
+ "Ctrl + Alt + Windows + K\tList all Cell Markers in current workbook": [
+  "Ctrl + Alt + Windows + K",
+  "Lista de todos los marcadores de celda del libro actual"
+ ],
+ "-- Status Bar & Selection Reading --": "-- Lectura de la barra de estado y de la selección --",
+ "Insert + Page Down\tRead status bar (Sum, Average, Count of selection)": [
+  "Insert + Page Down",
+  "Leer la barra de estado (suma, promedio y recuento de la selección)"
+ ],
+ "Insert + Shift + Down Arrow\tRead current selection": [
+  "Insert + Shift + Down Arrow",
+  "Leer la selección actual"
+ ],
+ "Ctrl + Shift + End\tExtend selection to last used cell": [
+  "Ctrl + Shift + End",
+  "Ampliar la selección hasta la última celda usada"
+ ],
+ "Ctrl + Shift + Home\tExtend selection to cell A1": [
+  "Ctrl + Shift + Home",
+  "Ampliar la selección hasta la celda A1"
+ ],
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "Insert + V\tOpen JAWS Quick Settings (cell verbosity, headers)": [
+  "Insert + V",
+  "Abrir las opciones rápidas de JAWS (verbosidad de las celdas, encabezados)"
+ ],
+ "Insert + Shift + V\tVirtualize the current control": [
+  "Insert + Shift + V",
+  "Virtualizar el control actual"
+ ],
+ "Ctrl + Shift + V\tSay the data validation input message for the current cell": [
+  "Ctrl + Shift + V",
+  "Decir el mensaje de entrada de la validación de datos de la celda actual"
+ ],
+ "Insert + 2\tCycle typing echo (characters, words, both, none)": [
+  "Insert + 2",
+  "Recorrer el eco de escritura (caracteres, palabras, ambos, ninguno)"
+ ],
+ "Insert + 3\tPass the next key through to the application": [
+  "Insert + 3",
+  "Pasar la siguiente tecla a la aplicación"
+ ],
+ "Insert + Space, F1\tAsk Vispero Companion for help (named FSCompanion before JAWS 2027)": [
+  "Insert + Space, F1",
+  "Pedir ayuda a Vispero Companion (llamado FSCompanion antes de JAWS 2027)"
+ ]
+}

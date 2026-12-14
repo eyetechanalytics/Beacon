@@ -1,0 +1,366 @@
+{
+ "WINDOWS PAINT SHORTCUTS": "ATAJOS DE TECLADO DE PAINT DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew image": [
+  "Ctrl + N",
+  "Imagen nueva"
+ ],
+ "Ctrl + O\tOpen image": [
+  "Ctrl + O",
+  "Abrir una imagen"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "F12 or Ctrl + Shift + S\tSave As": [
+  "F12 or Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Alt + F4\tExit Paint": [
+  "Alt + F4",
+  "Salir de Paint"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut selection": [
+  "Ctrl + X",
+  "Cortar la selección"
+ ],
+ "Ctrl + C\tCopy selection": [
+  "Ctrl + C",
+  "Copiar la selección"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Delete\tDelete selection": [
+  "Delete",
+  "Eliminar la selección"
+ ],
+ "Ctrl + Shift + N\tClear image": [
+  "Ctrl + Shift + N",
+  "Borrar la imagen"
+ ],
+ "-- Selection and Tools --": "-- Selección y herramientas --",
+ "Ctrl + I\tSelect all and invert colors": [
+  "Ctrl + I",
+  "Seleccionar todo e invertir los colores"
+ ],
+ "Ctrl + Shift + X\tCrop to selection": [
+  "Ctrl + Shift + X",
+  "Recortar a la selección"
+ ],
+ "Ctrl + R\tResize and skew": [
+  "Ctrl + R",
+  "Cambiar de tamaño y sesgar"
+ ],
+ "Ctrl + W\tResize canvas": [
+  "Ctrl + W",
+  "Cambiar el tamaño del lienzo"
+ ],
+ "R\tRectangle select tool": [
+  "R",
+  "Herramienta Selección rectangular"
+ ],
+ "S\tFree-form select tool": [
+  "S",
+  "Herramienta Selección de forma libre"
+ ],
+ "E\tEraser tool": [
+  "E",
+  "Herramienta Borrador"
+ ],
+ "I\tColor picker (eyedropper)": [
+  "I",
+  "Selector de color (cuentagotas)"
+ ],
+ "A\tText tool": [
+  "A",
+  "Herramienta Texto"
+ ],
+ "B\tBrush tool": [
+  "B",
+  "Herramienta Pincel"
+ ],
+ "P\tPencil tool": [
+  "P",
+  "Herramienta Lápiz"
+ ],
+ "O\tOval/Circle tool": [
+  "O",
+  "Herramienta Óvalo / Círculo"
+ ],
+ "U\tRectangle tool": [
+  "U",
+  "Herramienta Rectángulo"
+ ],
+ "L\tLine tool": [
+  "L",
+  "Herramienta Línea"
+ ],
+ "C\tCurve tool": [
+  "C",
+  "Herramienta Curva"
+ ],
+ "G\tPaint bucket (fill)": [
+  "G",
+  "Bote de pintura (relleno)"
+ ],
+ "-- View --": "-- Vista --",
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0\t100% zoom": [
+  "Ctrl + 0",
+  "Zoom al 100 %"
+ ],
+ "Ctrl + Page Up\tZoom in": [
+  "Ctrl + Page Up",
+  "Acercar"
+ ],
+ "Ctrl + Page Down\tZoom out": [
+  "Ctrl + Page Down",
+  "Alejar"
+ ],
+ "F11\tFull screen": [
+  "F11",
+  "Pantalla completa"
+ ],
+ "Ctrl + E\tShow or hide rulers": [
+  "Ctrl + E",
+  "Mostrar u ocultar las reglas"
+ ],
+ "Ctrl + G\tShow or hide gridlines": [
+  "Ctrl + G",
+  "Mostrar u ocultar las líneas de cuadrícula"
+ ],
+ "-- Image Manipulation --": "-- Manipulación de la imagen --",
+ "Ctrl + Shift + I\tInvert colors": [
+  "Ctrl + Shift + I",
+  "Invertir los colores"
+ ],
+ "Ctrl + Shift + A\tSelect all and copy": [
+  "Ctrl + Shift + A",
+  "Seleccionar todo y copiar"
+ ],
+ "Ctrl + PageUp\tRotate left 90°": [
+  "Ctrl + PageUp",
+  "Girar 90° a la izquierda"
+ ],
+ "Ctrl + PageDown\tRotate right 90°": [
+  "Ctrl + PageDown",
+  "Girar 90° a la derecha"
+ ],
+ "-- Colors --": "-- Colores --",
+ "X\tSwitch foreground/background colors": [
+  "X",
+  "Intercambiar los colores de primer plano y de fondo"
+ ],
+ "D\tDefault colors (black/white)": [
+  "D",
+  "Colores predeterminados (negro y blanco)"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Arrow keys\tMove selection or shape": [
+  "Arrow keys",
+  "Mover la selección o la forma"
+ ],
+ "Shift + Arrow keys\tMove selection 10 pixels": [
+  "Shift + Arrow keys",
+  "Mover la selección 10 píxeles"
+ ],
+ "Home\tMove to top-left corner": [
+  "Home",
+  "Ir a la esquina superior izquierda"
+ ],
+ "End\tMove to bottom-right corner": [
+  "End",
+  "Ir a la esquina inferior derecha"
+ ],
+ "Page Up/Page Down\tScroll up/down": [
+  "Page Up/Page Down",
+  "Desplazarse hacia arriba / abajo"
+ ],
+ "Ctrl + Home\tGo to top-left of image": [
+  "Ctrl + Home",
+  "Ir a la esquina superior izquierda de la imagen"
+ ],
+ "Ctrl + End\tGo to bottom-right of image": [
+  "Ctrl + End",
+  "Ir a la esquina inferior derecha de la imagen"
+ ],
+ "-- Windows 11 Paint (2024+) New Features --": "-- Novedades de Paint de Windows 11 (2024 y posteriores) --",
+ "Ctrl + Shift + N\tNew layer (layers panel)": [
+  "Ctrl + Shift + N",
+  "Capa nueva (panel de capas)"
+ ],
+ "Ctrl + Shift + L\tToggle Layers panel": [
+  "Ctrl + Shift + L",
+  "Mostrar u ocultar el panel Capas"
+ ],
+ "Delete\tDelete selected layer": [
+  "Delete",
+  "Eliminar la capa seleccionada"
+ ],
+ "Ctrl + T\tTransparent canvas toggle (new images)": [
+  "Ctrl + T",
+  "Activar o desactivar el lienzo transparente (imágenes nuevas)"
+ ],
+ "Ctrl + Shift + B\tRemove background (subject on transparent)": [
+  "Ctrl + Shift + B",
+  "Quitar el fondo (deja el sujeto sobre transparente)"
+ ],
+ "(No default hotkey):   Generative Erase / Generative Fill — use toolbar buttons (requires Copilot+ PC or region availability)": "(Sin tecla predeterminada): Borrado generativo y Relleno generativo; use los botones de la barra (requiere un PC Copilot+ o disponibilidad en su región)",
+ "(No default hotkey):   Cocreator — use toolbar button (text-to-image, requires Microsoft account and availability)": "(Sin tecla predeterminada): Cocreator; use el botón de la barra (texto a imagen, requiere cuenta de Microsoft y disponibilidad)",
+ "-- Ribbon Key Tips (Classic Paint, Windows 7/8/10 — Alt Key Access) --": "-- Sugerencias de teclas de la cinta (Paint clásico, Windows 7, 8 y 10; letras de Windows en inglés) --",
+ "Press and release Alt (or F10) to show Key Tips, then press the displayed letter.": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas y después pulse la letra que aparece.",
+ "Alt + F\tFile tab (Backstage)": [
+  "Alt + F",
+  "Pestaña Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + V\tView tab": [
+  "Alt + V",
+  "Pestaña Vista"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "1\tPaste (1 paste, then P paste from)": [
+  "1",
+  "Pegar (1 pega; después P pega desde un archivo)"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "SE\tRectangular select": [
+  "SE",
+  "Selección rectangular"
+ ],
+ "SF\tFree-form select": [
+  "SF",
+  "Selección de forma libre"
+ ],
+ "CR\tCrop": [
+  "CR",
+  "Recortar"
+ ],
+ "RS\tResize and skew": [
+  "RS",
+  "Cambiar de tamaño y sesgar"
+ ],
+ "RO\tRotate submenu": [
+  "RO",
+  "Submenú Girar"
+ ],
+ "PN\tPencil": [
+  "PN",
+  "Lápiz"
+ ],
+ "K\tFill with color": [
+  "K",
+  "Relleno con color"
+ ],
+ "T\tText tool": [
+  "T",
+  "Herramienta Texto"
+ ],
+ "E\tEraser": [
+  "E",
+  "Borrador (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "N\tColor picker": [
+  "N",
+  "Selector de color"
+ ],
+ "M\tMagnifier": [
+  "M",
+  "Lupa"
+ ],
+ "B\tBrushes submenu": [
+  "B",
+  "Submenú Pinceles"
+ ],
+ "SH\tShapes submenu": [
+  "SH",
+  "Submenú Formas"
+ ],
+ "SZ\tSize submenu (line thickness)": [
+  "SZ",
+  "Submenú Tamaño (grosor de la línea)"
+ ],
+ "1C\tColor 1 (foreground)": [
+  "1C",
+  "Color 1 (primer plano)"
+ ],
+ "2C\tColor 2 (background)": [
+  "2C",
+  "Color 2 (fondo)"
+ ],
+ "EC\tEdit colors dialog": [
+  "EC",
+  "Cuadro Editar colores"
+ ],
+ "-- View Tab (Alt + V, then) --": "-- Pestaña Vista (la letra de la pestaña y después; letras de Outlook en inglés) --",
+ "I\tZoom In": [
+  "I",
+  "Acercar"
+ ],
+ "O\tZoom Out": [
+  "O",
+  "Alejar"
+ ],
+ "J\t100%": [
+  "J",
+  "100 %"
+ ],
+ "R\tRulers": [
+  "R",
+  "Reglas"
+ ],
+ "G\tGridlines": [
+  "G",
+  "Líneas de cuadrícula"
+ ],
+ "S\tStatus bar": [
+  "S",
+  "Barra de estado"
+ ],
+ "T\tThumbnail": [
+  "T",
+  "Miniatura"
+ ],
+ "F\tFull screen": [
+  "F",
+  "Pantalla completa"
+ ],
+ "Note: Windows 11 Paint (2024+) replaced the classic ribbon with a modern toolbar; Alt Key Tips are limited to File menu and toolbar tooltips. Layers, transparency, Remove Background, Cocreator, and Generative Fill are Windows 11 Paint features. Paint 3D was discontinued in November 2024.": "Nota: Paint de Windows 11 (2024 y posteriores) sustituyó la cinta clásica por una barra de herramientas moderna; las sugerencias de teclas con Alt se limitan al menú Archivo. Las capas, la transparencia, Quitar fondo, Cocreator y el Relleno generativo son funciones de Paint de Windows 11. Paint 3D se retiró en noviembre de 2024."
+}

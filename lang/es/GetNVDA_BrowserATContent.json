@@ -1,0 +1,114 @@
+{
+ "-- Browse Mode Quick Navigation --": "-- Navegación rápida en modo exploración --",
+ "NVDA + Space\tToggle Browse Mode / Focus Mode": [
+  "NVDA + Space",
+  "Alternar entre el modo exploración y el modo foco"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading at level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "K / Shift + K\tNext/Previous link": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior"
+ ],
+ "L / Shift + L\tNext/Previous list": [
+  "L / Shift + L",
+  "Lista siguiente/anterior"
+ ],
+ "I / Shift + I\tNext/Previous list item": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form control": [
+  "F / Shift + F",
+  "Control de formulario siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "E / Shift + E\tNext/Previous edit field": [
+  "E / Shift + E",
+  "Campo de edición siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "X / Shift + X\tNext/Previous checkbox": [
+  "X / Shift + X",
+  "Casilla de verificación siguiente/anterior"
+ ],
+ "C / Shift + C\tNext/Previous combo box": [
+  "C / Shift + C",
+  "Cuadro combinado siguiente/anterior"
+ ],
+ "Q / Shift + Q\tNext/Previous block quote": [
+  "Q / Shift + Q",
+  "Cita siguiente/anterior"
+ ],
+ "R / Shift + R\tNext/Previous radio button": [
+  "R / Shift + R",
+  "Botón de opción siguiente/anterior"
+ ],
+ "D / Shift + D\tNext/Previous landmark": [
+  "D / Shift + D",
+  "Punto de referencia siguiente/anterior"
+ ],
+ "A / Shift + A\tNext/Previous annotation (comment, editor revision)": [
+  "A / Shift + A",
+  "Anotación siguiente/anterior (comentario, revisión del editor)"
+ ],
+ "-- Element Lists & Search --": "-- Listas de elementos y búsqueda --",
+ "NVDA + F7\tElements List (links, headings, form fields, buttons)": [
+  "NVDA + F7",
+  "Lista de Elementos (enlaces, encabezados, campos de formulario, botones)"
+ ],
+ "NVDA + Ctrl + F\tNVDA Find on page": [
+  "NVDA + Ctrl + F",
+  "Buscar de NVDA en la página"
+ ],
+ "NVDA + F3\tFind next (after NVDA Find)": [
+  "NVDA + F3",
+  "Buscar siguiente (después de Buscar de NVDA)"
+ ],
+ "-- Forms Interaction --": "-- Interacción con formularios --",
+ "Enter\tActivate link / enter form field (enters Focus Mode)": [
+  "Enter",
+  "Activar el enlace o entrar en el campo de formulario (pasa al modo foco)"
+ ],
+ "Escape\tExit Focus Mode (return to Browse Mode)": [
+  "Escape",
+  "Salir del modo foco (volver al modo exploración)"
+ ],
+ "NVDA + Shift + Space\tToggle single letter navigation on or off for this page": [
+  "NVDA + Shift + Space",
+  "Activar o desactivar la navegación con una sola letra en esta página"
+ ],
+ "NVDA + F2\tPass the next key straight through to the page": [
+  "NVDA + F2",
+  "Dejar pasar la siguiente tecla directamente a la página"
+ ],
+ "-- Reading --": "-- Lectura --",
+ "NVDA + Down Arrow\tRead page from current position": [
+  "NVDA + Down Arrow",
+  "Leer la página desde la posición actual"
+ ],
+ "Ctrl\tStop reading": [
+  "Ctrl",
+  "Detener la lectura"
+ ],
+ "NVDA + Up Arrow\tRead current line": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual"
+ ]
+}

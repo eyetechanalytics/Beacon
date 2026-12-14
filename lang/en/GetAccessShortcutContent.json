@@ -1,0 +1,565 @@
+[
+"MICROSOFT ACCESS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Access 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).",
+"Verified against Microsoft 365 documentation current as of 2026.",
+"Most shortcuts also apply to Access 2013.",
+"-- Navigation --",
+[
+"F6",
+"Cycle through window panes"
+],
+[
+"Tab",
+"Move to next field"
+],
+[
+"Shift + Tab",
+"Move to previous field"
+],
+[
+"Ctrl + Tab",
+"Switch to the next tab in a dialog box; exit a subdatasheet or subform to the next field or record"
+],
+[
+"Ctrl + Home",
+"Go to first record"
+],
+[
+"Ctrl + End",
+"Go to last record"
+],
+[
+"Page Up / Down",
+"Move one screen of records"
+],
+[
+"Alt + F5",
+"Move to the Record Number box, type the number, press Enter"
+],
+[
+"Ctrl + F6",
+"Next database window"
+],
+[
+"F11",
+"Show/hide Navigation Pane"
+],
+"-- Records --",
+[
+"Ctrl + Plus (+)",
+"Add new record"
+],
+[
+"Ctrl + Minus (-)",
+"Delete current record"
+],
+[
+"Shift + Enter",
+"Save current record"
+],
+[
+"Ctrl + Z",
+"Undo changes to current field"
+],
+[
+"Escape",
+"Undo changes to current field / record"
+],
+[
+"F9",
+"Refresh the contents of a Lookup field list or combo box"
+],
+[
+"Ctrl + ' (apostrophe)",
+"Insert the value from the same field in the previous record"
+],
+[
+"Ctrl + ; (semicolon)",
+"Insert the current date"
+],
+[
+"Ctrl + Shift + :",
+"Insert the current time"
+],
+[
+"Ctrl + Alt + Spacebar",
+"Insert the default value for a field"
+],
+"-- Editing --",
+[
+"F2",
+"Toggle between navigation and editing mode"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + A",
+"Select all records (in datasheet)"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and replace"
+],
+[
+"Shift + F2",
+"Open Zoom box (expand current field)"
+],
+[
+"Alt + F8",
+"Show or hide the Field List pane (Design or Layout view)"
+],
+[
+"Shift + F4",
+"Find the next occurrence when the Find dialog box is closed"
+],
+[
+"Shift + F9",
+"Requery the underlying tables"
+],
+[
+"Ctrl + G",
+"Display the Immediate window in the Visual Basic Editor"
+],
+[
+"F4",
+"Open dropdown list for current field"
+],
+"-- Objects & Design --",
+[
+"Ctrl + Enter",
+"Open selected object in Design view"
+],
+[
+"Alt + Enter",
+"Open properties sheet for selected object"
+],
+[
+"Ctrl + S",
+"Save current object"
+],
+[
+"F12",
+"Save as"
+],
+[
+"Ctrl + W",
+"Close current object"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + N",
+"New database"
+],
+[
+"Ctrl + O",
+"Open database"
+],
+[
+"Alt + F4",
+"Exit Access"
+],
+"-- Query Design --",
+[
+"F5",
+"Run query"
+],
+[
+"Ctrl + F4",
+"Close query"
+],
+"-- Ribbon Key Tips (Alt Key Access) --",
+"Press and release Alt (or F10) to display Key Tips. Access's ribbon is heavily contextual:",
+"tabs change depending on the object type being viewed (Table, Query, Form, Report).",
+"-- Top-Level Tabs (main window) --",
+[
+"Alt + F",
+"File (Backstage)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + C",
+"Create tab"
+],
+[
+"Alt + X",
+"External Data tab"
+],
+[
+"Alt + Y, 1",
+"Database Tools tab"
+],
+[
+"Alt + Y2",
+"Help tab"
+],
+[
+"Alt + Q",
+"Search / Tell Me"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"V",
+"View menu (S=Datasheet, D=Design, L=Layout, O=Form)"
+],
+[
+"VP",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"AZ",
+"Sort Ascending (A-Z)"
+],
+[
+"ZA",
+"Sort Descending (Z-A)"
+],
+[
+"SR",
+"Remove Sort"
+],
+[
+"T",
+"Filter"
+],
+[
+"T2",
+"Toggle Filter"
+],
+[
+"AV",
+"Advanced Filter/Sort"
+],
+[
+"RF",
+"Refresh All"
+],
+[
+"NW",
+"New Record"
+],
+[
+"SA",
+"Save Record"
+],
+[
+"DR",
+"Delete Record"
+],
+[
+"TS",
+"Totals"
+],
+[
+"SP",
+"Spelling (F7)"
+],
+[
+"M",
+"More (Row Height, Column Width, etc.)"
+],
+[
+"FD",
+"Find"
+],
+[
+"R",
+"Replace"
+],
+[
+"G",
+"Go To (F=First, E=End, N=Next, P=Previous, W=New)"
+],
+[
+"SL",
+"Select"
+],
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Align Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"H",
+"Background Color"
+],
+[
+"GL",
+"Gridlines"
+],
+[
+"AF",
+"Alternate Row Color"
+],
+"-- Create Tab (Alt + C, then) --",
+[
+"PT",
+"Application Parts / Table Templates"
+],
+[
+"TN",
+"Table"
+],
+[
+"TD",
+"Table Design"
+],
+[
+"SL",
+"SharePoint Lists"
+],
+[
+"QW",
+"Query Wizard"
+],
+[
+"QD",
+"Query Design"
+],
+[
+"FN",
+"Form"
+],
+[
+"FR",
+"Form Design"
+],
+[
+"BF",
+"Blank Form"
+],
+[
+"FW",
+"Form Wizard"
+],
+[
+"NV",
+"Navigation Form"
+],
+[
+"MF",
+"More Forms (Split, Multiple Items, Datasheet, etc.)"
+],
+[
+"RN",
+"Report"
+],
+[
+"RD",
+"Report Design"
+],
+[
+"BR",
+"Blank Report"
+],
+[
+"RW",
+"Report Wizard"
+],
+[
+"LA",
+"Labels"
+],
+[
+"M1",
+"Macro"
+],
+[
+"M2",
+"Module (VBA)"
+],
+[
+"CM",
+"Class Module"
+],
+"-- External Data Tab (Alt + X, then) --",
+[
+"SM",
+"Saved Imports"
+],
+[
+"SE",
+"Saved Exports"
+],
+[
+"LL",
+"Linked Table Manager"
+],
+[
+"NS",
+"New Data Source (import menu: Access, Excel, SharePoint, ODBC, Text, XML, etc.)"
+],
+[
+"XC",
+"Excel (Export)"
+],
+[
+"XT",
+"Text File (Export)"
+],
+[
+"XX",
+"XML File (Export)"
+],
+[
+"XP",
+"PDF or XPS (Export)"
+],
+[
+"XW",
+"Word (Export - Merge or RTF)"
+],
+[
+"EM",
+"Email"
+],
+"-- Database Tools Tab (Alt + Y, 1, then) --",
+[
+"CD",
+"Compact and Repair Database"
+],
+[
+"V",
+"Visual Basic Editor"
+],
+[
+"RM",
+"Relationships"
+],
+[
+"DA",
+"Database Documenter"
+],
+[
+"AN",
+"Analyze Performance"
+],
+[
+"AT",
+"Analyze Table"
+],
+[
+"DT",
+"Access Database (split)"
+],
+[
+"PS",
+"SharePoint (move data)"
+],
+[
+"DP",
+"Linked Table Manager"
+],
+[
+"AS",
+"Add-ins"
+],
+[
+"RA",
+"Run Macro"
+],
+[
+"CM",
+"Convert Macros to Visual Basic"
+],
+[
+"ER",
+"Encrypt with Password"
+],
+"-- Contextual Tabs (when editing an object) --",
+[
+"Alt + JD (Table Design)",
+"Primary Key, Indexes, Relationships, Property Sheet"
+],
+[
+"Alt + JT (Table Fields)",
+"Data Type, Validation, Default Value (Datasheet view)"
+],
+[
+"Alt + JD (Query Design)",
+"Run, Select/Update/Delete/Crosstab, Totals, Parameters"
+],
+[
+"Alt + J1 (Form Design)",
+"Controls, Themes, Group & Sort, Add Fields"
+],
+[
+"Alt + JA (Form Arrange)",
+"Layout, Anchoring, Margins, Padding"
+],
+[
+"Alt + JF (Form Format)",
+"Font, Background Image, Conditional Formatting"
+],
+[
+"Alt + JO (Report Design)",
+"Themes, Group & Sort, Totals, Page Numbers"
+],
+[
+"Alt + JP (Report Page Setup)",
+"Size, Margins, Orientation, Columns"
+]
+]

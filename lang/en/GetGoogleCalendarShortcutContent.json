@@ -1,0 +1,79 @@
+[
+"GOOGLE CALENDAR KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Calendar on the web. Keyboard shortcuts must be enabled in Calendar Settings before most single-letter commands work.",
+"Tip: After enabling shortcuts, press ? in Google Calendar to open Google's in-app shortcut list.",
+"-- Move Around the Calendar --",
+[
+"J or N",
+"Move to next date range"
+],
+[
+"K or P",
+"Move to previous date range"
+],
+[
+"T",
+"Move to today"
+],
+[
+"R",
+"Refresh calendar"
+],
+[
+"G",
+"Go to a specific date"
+],
+[
+"/",
+"Put cursor in search box"
+],
+[
+"+",
+"Move to Add a calendar section"
+],
+[
+"S",
+"Go to Settings page"
+],
+"-- Change Calendar View --",
+"1 or D:                Day view",
+"2 or W:                Week view",
+"3 or M:                Month view",
+"4 or X:                Custom view",
+"5 or A:                Agenda view",
+"-- Events --",
+[
+"C",
+"Create a new event"
+],
+[
+"E",
+"Open selected event details"
+],
+[
+"Backspace or Delete",
+"Delete selected event"
+],
+[
+"Z",
+"Undo last action, when available"
+],
+[
+"Ctrl + S",
+"Save event from event details page"
+],
+[
+"Esc",
+"Return to calendar grid from event details"
+],
+"-- Side Panel --",
+[
+"Ctrl + Alt + .",
+"Move focus forward among Calendar, side panel, and related apps"
+],
+[
+"Ctrl + Alt + ,",
+"Move focus backward among Calendar, side panel, and related apps"
+]
+]

@@ -1,0 +1,168 @@
+{
+ "-- Virtual PC Cursor & Browse Mode --": "-- Cursor del PC Virtual --",
+ "Insert + Z\tToggle Virtual PC Cursor on/off": [
+  "Insert + Z",
+  "Activar o desactivar el Cursor del PC Virtual"
+ ],
+ "Virtual cursor ON:  use quick-nav keys (H, K, T, etc.) for structure": "Cursor virtual activado:  use las teclas de navegación rápida (H, K, T, etc.) para la estructura",
+ "Virtual cursor OFF: type normally in document": "Cursor virtual desactivado: escriba con normalidad en el documento",
+ "Note: JAWS 2020+ has improved LibreOffice Writer support.": "Nota: JAWS 2020 y posteriores han mejorado la compatibilidad con LibreOffice Writer.",
+ "-- Document Structure Navigation (Virtual Cursor on) --": "-- Navegación por la estructura del documento (con el Cursor virtual activado) --",
+ "Insert + F6\tOpen Headings List dialog": [
+  "Insert + F6",
+  "Abrir la lista de encabezados"
+ ],
+ "Insert + F7\tOpen Links List dialog": [
+  "Insert + F7",
+  "Abrir la lista de enlaces"
+ ],
+ "Insert + F5\tOpen Form Fields list": [
+  "Insert + F5",
+  "Abrir la lista de campos de formulario"
+ ],
+ "Insert + F3\tOpen Elements List (all content types)": [
+  "Insert + F3",
+  "Abrir la lista de elementos (todos los tipos de contenido)"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading at level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "K / Shift + K\tNext/Previous PlaceMarker": [
+  "K / Shift + K",
+  "Marcador siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "Insert + Down Arrow\tSay All (read from cursor to end)": [
+  "Insert + Down Arrow",
+  "Leer todo (desde el cursor hasta el final)"
+ ],
+ "Insert + Up Arrow\tRead current line": [
+  "Insert + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "Insert + Left Arrow\tRead previous word": [
+  "Insert + Left Arrow",
+  "Leer la palabra anterior"
+ ],
+ "Insert + Right Arrow\tRead next word": [
+  "Insert + Right Arrow",
+  "Leer la palabra siguiente"
+ ],
+ "Insert + Numpad 5\tRead current word": [
+  "Insert + Numpad 5",
+  "Leer la palabra actual"
+ ],
+ "Alt + Numpad 5\tRead current sentence": [
+  "Alt + Numpad 5",
+  "Leer la oración actual"
+ ],
+ "Ctrl + Numpad 5\tRead current paragraph": [
+  "Ctrl + Numpad 5",
+  "Leer el párrafo actual"
+ ],
+ "Insert + Home\tRead from start of line to cursor": [
+  "Insert + Home",
+  "Leer desde el principio de la línea hasta el cursor"
+ ],
+ "Insert + Page Up\tRead from cursor to end of line": [
+  "Insert + Page Up",
+  "Leer desde el cursor hasta el final de la línea"
+ ],
+ "Numpad 5\tRead current character": [
+  "Numpad 5",
+  "Leer el carácter actual"
+ ],
+ "Left Arrow / Right Arrow\tRead previous/next character": [
+  "Left Arrow / Right Arrow",
+  "Leer el carácter anterior/siguiente"
+ ],
+ "Insert + Shift + Down Arrow\tRead selected text": [
+  "Insert + Shift + Down Arrow",
+  "Leer el texto seleccionado"
+ ],
+ "-- Formatting & Style Commands --": "-- Comandos de formato y estilo --",
+ "Insert + F\tReport font name, size, and attributes at cursor": [
+  "Insert + F",
+  "Decir el nombre, el tamaño y los atributos de la fuente en el cursor"
+ ],
+ "Insert + Tab\tRead label/prompt of current field or control": [
+  "Insert + Tab",
+  "Leer la etiqueta o el indicador del campo o control actual"
+ ],
+ "Insert + Space, P, C\tPicture Smart - describe the selected picture": [
+  "Insert + Space, P, C",
+  "Picture Smart: describir la imagen seleccionada"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Tab / Shift + Tab\tMove to next/previous cell": [
+  "Tab / Shift + Tab",
+  "Ir a la celda siguiente/anterior"
+ ],
+ "Alt + Ctrl + Home\tJump to first cell in table": [
+  "Alt + Ctrl + Home",
+  "Ir a la primera celda de la tabla"
+ ],
+ "Alt + Ctrl + End\tJump to last cell in table": [
+  "Alt + Ctrl + End",
+  "Ir a la última celda de la tabla"
+ ],
+ "-- Spell Check & Grammar --": "-- Ortografía y gramática --",
+ "F7\tOpen spellcheck; JAWS reads misspelled word and suggestions": [
+  "F7",
+  "Abrir la revisión ortográfica; JAWS lee la palabra mal escrita y las sugerencias"
+ ],
+ "Alt + F7\tJump to next spelling or grammar error": [
+  "Alt + F7",
+  "Ir al siguiente error de ortografía o gramática"
+ ],
+ "JAWS reads 'Spelling Error' when cursor is on a flagged word": "JAWS anuncia el error de ortografía cuando el cursor está sobre una palabra marcada",
+ "In Spellcheck dialog: JAWS reads suggestions; arrow keys to select": "En el cuadro de ortografía: JAWS lee las sugerencias; use las teclas de flecha para elegir",
+ "-- Track Changes & Comments --": "-- Control de cambios y comentarios --",
+ "Ctrl + Shift + C\tToggle Track Changes; JAWS announces state": [
+  "Ctrl + Shift + C",
+  "Activar o desactivar el control de cambios; JAWS anuncia el estado"
+ ],
+ "Ctrl + Alt + Page Down\tJump to next tracked change; JAWS reads change": [
+  "Ctrl + Alt + Page Down",
+  "Ir al siguiente cambio registrado; JAWS lee el cambio"
+ ],
+ "Ctrl + Alt + Page Up\tJump to previous tracked change": [
+  "Ctrl + Alt + Page Up",
+  "Ir al cambio registrado anterior"
+ ],
+ "JAWS reads comment markers and content when cursor passes them": "JAWS lee las marcas de comentario y su contenido cuando el cursor pasa por ellas",
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "Insert + V\tOpen JAWS Quick Settings (verbosity, punctuation)": [
+  "Insert + V",
+  "Abrir las opciones rápidas de JAWS (verbosidad, puntuación)"
+ ],
+ "Insert + 2\tCycle typing echo (characters, words, both, none)": [
+  "Insert + 2",
+  "Recorrer el eco de escritura (caracteres, palabras, ambos, ninguno)"
+ ],
+ "Insert + 3\tPass the next key through to the application": [
+  "Insert + 3",
+  "Pasar la siguiente tecla a la aplicación"
+ ],
+ "Insert + S\tCycle screen echo": [
+  "Insert + S",
+  "Recorrer el eco de pantalla"
+ ]
+}

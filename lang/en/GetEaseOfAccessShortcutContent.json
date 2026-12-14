@@ -1,0 +1,151 @@
+[
+"WINDOWS EASE OF ACCESS FEATURES",
+"-- Version Note --",
+"Applicable to: Windows 10 and Windows 11 (through 25H2) Ease of Access features.",
+"Settings path: Start > Settings > Accessibility (Win 11) or",
+"Start > Settings > Ease of Access (Win 10).",
+"Verified as current 2026. Microsoft renamed the category to 'Accessibility'",
+"in Windows 11 21H2+ and has been expanding it each year.",
+"-- Opening Ease of Access Center --",
+[
+"Windows + U",
+"Open Accessibility / Ease of Access settings"
+],
+[
+"Windows key, type 'Ease of Access'",
+"Search for specific features"
+],
+"-- Sticky Keys --",
+[
+"Shift (x5)",
+"Enable/disable Sticky Keys (press 5 times)"
+],
+"When active: press modifier keys (Ctrl, Alt, Shift, Windows) one",
+"at a time instead of simultaneously. Press twice to lock a modifier.",
+"Press modifier once more to release.",
+"Settings > Accessibility > Keyboard > Sticky Keys",
+"-- Filter Keys --",
+[
+"Right Shift (hold 8 sec)",
+"Enable/disable Filter Keys"
+],
+"When active: Windows ignores brief or repeated keystrokes,",
+"reducing accidental input for users with tremors or motor control",
+"difficulties. Repeat delay and rate are configurable.",
+"Settings > Accessibility > Keyboard > Filter Keys",
+"-- Toggle Keys --",
+[
+"Num Lock (hold 5 sec)",
+"Enable/disable Toggle Keys"
+],
+"When active: a tone plays when Caps Lock, Num Lock, or Scroll Lock",
+"keys are pressed, providing audio confirmation of lock-key state.",
+"Settings > Accessibility > Keyboard > Toggle Keys",
+"-- Mouse Keys --",
+[
+"Alt + Left Shift + Num Lock",
+"Enable/disable Mouse Keys"
+],
+"When active: control the mouse pointer with the numeric keypad.",
+[
+"Num 8 / 2 / 4 / 6",
+"Move pointer up/down/left/right"
+],
+[
+"Num 7 / 1 / 9 / 3",
+"Move pointer diagonally"
+],
+[
+"Num 5",
+"Click (left button)"
+],
+[
+"Num +",
+"Double-click"
+],
+[
+"Num 0",
+"Hold mouse button down (drag)"
+],
+[
+"Num .",
+"Release held mouse button"
+],
+[
+"Num -  then Num 5",
+"Right-click (Num / selects the left button, Num * both)"
+],
+"Settings > Accessibility > Mouse > Mouse Keys",
+"-- High Contrast --",
+[
+"Alt + Left Shift + Print Screen",
+"Toggle High Contrast mode"
+],
+[
+"Windows + Ctrl + C",
+"Toggle color filters (grayscale, etc.)"
+],
+"Settings > Accessibility > Color filters for filter options",
+"-- Quick AT Shortcuts --",
+[
+"Windows + Plus (+)",
+"Open Windows Magnifier and zoom in"
+],
+[
+"Windows + Ctrl + Enter",
+"Start / stop Windows Narrator"
+],
+[
+"Windows + Ctrl + N",
+"Open Narrator settings"
+],
+[
+"Windows + Ctrl + S",
+"Turn on Windows Speech Recognition (older versions)"
+],
+[
+"Windows + Ctrl + O",
+"Open On-Screen Keyboard"
+],
+[
+"Windows + H",
+"Open voice typing / dictation"
+],
+"-- Caret Browsing --",
+[
+"F7 (in browsers)",
+"Enable caret browsing (text cursor in webpages)"
+],
+"When active: use arrow keys and Shift+arrows to navigate and",
+"select text on webpages without a mouse.",
+"-- Text Size & Display --",
+[
+"Ctrl + Scroll wheel",
+"Zoom in/out in most applications"
+],
+"Settings > Accessibility > Text size: Scale UI text system-wide",
+"Settings > System > Display > Scale: Change DPI scaling",
+"-- Windows 11 24H2 / 25H2 Accessibility Additions --",
+[
+"Windows + Ctrl + L",
+"Turn Live Captions on / off (system-wide)"
+],
+[
+"Alt + Shift + C",
+"Turn the Voice Access microphone off or on"
+],
+[
+"Alt + Shift + B",
+"Wake Voice Access up or put it to sleep"
+],
+[
+"Windows + Alt + H",
+"Move keyboard focus to the voice typing dialog"
+],
+[
+"Windows + C",
+"Open Copilot (voice enabled on Copilot+ PCs)"
+],
+"-- Verified: 2026 --",
+"Covers Windows 10 (1903+) through Windows 11 25H2 accessibility features."
+]

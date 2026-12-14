@@ -1,0 +1,366 @@
+[
+"WINDOWS PAINT SHORTCUTS",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New image"
+],
+[
+"Ctrl + O",
+"Open image"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"F12 or Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Alt + F4",
+"Exit Paint"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut selection"
+],
+[
+"Ctrl + C",
+"Copy selection"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Delete",
+"Delete selection"
+],
+[
+"Ctrl + Shift + N",
+"Clear image"
+],
+"-- Selection and Tools --",
+[
+"Ctrl + I",
+"Select all and invert colors"
+],
+[
+"Ctrl + Shift + X",
+"Crop to selection"
+],
+[
+"Ctrl + R",
+"Resize and skew"
+],
+[
+"Ctrl + W",
+"Resize canvas"
+],
+[
+"R",
+"Rectangle select tool"
+],
+[
+"S",
+"Free-form select tool"
+],
+[
+"E",
+"Eraser tool"
+],
+[
+"I",
+"Color picker (eyedropper)"
+],
+[
+"A",
+"Text tool"
+],
+[
+"B",
+"Brush tool"
+],
+[
+"P",
+"Pencil tool"
+],
+[
+"O",
+"Oval/Circle tool"
+],
+[
+"U",
+"Rectangle tool"
+],
+[
+"L",
+"Line tool"
+],
+[
+"C",
+"Curve tool"
+],
+[
+"G",
+"Paint bucket (fill)"
+],
+"-- View --",
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"100% zoom"
+],
+[
+"Ctrl + Page Up",
+"Zoom in"
+],
+[
+"Ctrl + Page Down",
+"Zoom out"
+],
+[
+"F11",
+"Full screen"
+],
+[
+"Ctrl + E",
+"Show or hide rulers"
+],
+[
+"Ctrl + G",
+"Show or hide gridlines"
+],
+"-- Image Manipulation --",
+[
+"Ctrl + Shift + I",
+"Invert colors"
+],
+[
+"Ctrl + Shift + A",
+"Select all and copy"
+],
+[
+"Ctrl + PageUp",
+"Rotate left 90°"
+],
+[
+"Ctrl + PageDown",
+"Rotate right 90°"
+],
+"-- Colors --",
+[
+"X",
+"Switch foreground/background colors"
+],
+[
+"D",
+"Default colors (black/white)"
+],
+"-- Navigation --",
+[
+"Arrow keys",
+"Move selection or shape"
+],
+[
+"Shift + Arrow keys",
+"Move selection 10 pixels"
+],
+[
+"Home",
+"Move to top-left corner"
+],
+[
+"End",
+"Move to bottom-right corner"
+],
+[
+"Page Up/Page Down",
+"Scroll up/down"
+],
+[
+"Ctrl + Home",
+"Go to top-left of image"
+],
+[
+"Ctrl + End",
+"Go to bottom-right of image"
+],
+"-- Windows 11 Paint (2024+) New Features --",
+[
+"Ctrl + Shift + N",
+"New layer (layers panel)"
+],
+[
+"Ctrl + Shift + L",
+"Toggle Layers panel"
+],
+[
+"Delete",
+"Delete selected layer"
+],
+[
+"Ctrl + T",
+"Transparent canvas toggle (new images)"
+],
+[
+"Ctrl + Shift + B",
+"Remove background (subject on transparent)"
+],
+"(No default hotkey):   Generative Erase / Generative Fill — use toolbar buttons (requires Copilot+ PC or region availability)",
+"(No default hotkey):   Cocreator — use toolbar button (text-to-image, requires Microsoft account and availability)",
+"-- Ribbon Key Tips (Classic Paint, Windows 7/8/10 — Alt Key Access) --",
+"Press and release Alt (or F10) to show Key Tips, then press the displayed letter.",
+[
+"Alt + F",
+"File tab (Backstage)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + V",
+"View tab"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"1",
+"Paste (1 paste, then P paste from)"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"SE",
+"Rectangular select"
+],
+[
+"SF",
+"Free-form select"
+],
+[
+"CR",
+"Crop"
+],
+[
+"RS",
+"Resize and skew"
+],
+[
+"RO",
+"Rotate submenu"
+],
+[
+"PN",
+"Pencil"
+],
+[
+"K",
+"Fill with color"
+],
+[
+"T",
+"Text tool"
+],
+[
+"E",
+"Eraser"
+],
+[
+"N",
+"Color picker"
+],
+[
+"M",
+"Magnifier"
+],
+[
+"B",
+"Brushes submenu"
+],
+[
+"SH",
+"Shapes submenu"
+],
+[
+"SZ",
+"Size submenu (line thickness)"
+],
+[
+"1C",
+"Color 1 (foreground)"
+],
+[
+"2C",
+"Color 2 (background)"
+],
+[
+"EC",
+"Edit colors dialog"
+],
+"-- View Tab (Alt + V, then) --",
+[
+"I",
+"Zoom In"
+],
+[
+"O",
+"Zoom Out"
+],
+[
+"J",
+"100%"
+],
+[
+"R",
+"Rulers"
+],
+[
+"G",
+"Gridlines"
+],
+[
+"S",
+"Status bar"
+],
+[
+"T",
+"Thumbnail"
+],
+[
+"F",
+"Full screen"
+],
+"Note: Windows 11 Paint (2024+) replaced the classic ribbon with a modern toolbar; Alt Key Tips are limited to File menu and toolbar tooltips. Layers, transparency, Remove Background, Cocreator, and Generative Fill are Windows 11 Paint features. Paint 3D was discontinued in November 2024."
+]

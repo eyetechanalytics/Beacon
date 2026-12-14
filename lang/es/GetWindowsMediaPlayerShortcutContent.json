@@ -1,0 +1,172 @@
+{
+ "WINDOWS MEDIA PLAYER SHORTCUTS": "ATAJOS DE TECLADO DEL REPRODUCTOR DE WINDOWS MEDIA",
+ "-- Note: Shortcuts might vary slightly between WMP versions. --": "-- Nota: los atajos pueden variar un poco entre versiones; las teclas de letras no se han comprobado con Windows en español. --",
+ "-- Playback Controls --": "-- Controles de reproducción --",
+ "Ctrl + P\tPlay or pause": [
+  "Ctrl + P",
+  "Reproducir o pausar"
+ ],
+ "Ctrl + S\tStop playback": [
+  "Ctrl + S",
+  "Detener la reproducción"
+ ],
+ "Ctrl + F\tNext track": [
+  "Ctrl + F",
+  "Pista siguiente"
+ ],
+ "Ctrl + B\tPrevious track": [
+  "Ctrl + B",
+  "Pista anterior"
+ ],
+ "Ctrl + Shift + F\tFast forward": [
+  "Ctrl + Shift + F",
+  "Avance rápido"
+ ],
+ "Ctrl + Shift + B\tRewind": [
+  "Ctrl + Shift + B",
+  "Rebobinar"
+ ],
+ "F8\tDecrease volume": [
+  "F8",
+  "Bajar el volumen"
+ ],
+ "F9\tIncrease volume": [
+  "F9",
+  "Subir el volumen"
+ ],
+ "F10\tShow the Library menu bar": [
+  "F10",
+  "Mostrar la barra de menús de la Biblioteca"
+ ],
+ "F7\tMute/unmute volume": [
+  "F7",
+  "Silenciar o reactivar el sonido"
+ ],
+ "-- Window and Display --": "-- Ventana y pantalla --",
+ "Alt + 1\tVideo size 50%": [
+  "Alt + 1",
+  "Tamaño del vídeo al 50 %"
+ ],
+ "Alt + 2\tVideo size 100%": [
+  "Alt + 2",
+  "Tamaño del vídeo al 100 %"
+ ],
+ "Alt + 3\tVideo size 200%": [
+  "Alt + 3",
+  "Tamaño del vídeo al 200 %"
+ ],
+ "Alt + Enter\tToggle full-screen mode": [
+  "Alt + Enter",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + 1\tSwitch to Library view": [
+  "Ctrl + 1",
+  "Cambiar a la vista Biblioteca"
+ ],
+ "Ctrl + 2\tSwitch to Skin mode": [
+  "Ctrl + 2",
+  "Cambiar al modo Máscara"
+ ],
+ "Ctrl + 3\tSwitch to Player mode (Now Playing)": [
+  "Ctrl + 3",
+  "Cambiar al modo Reproducción en curso"
+ ],
+ "Ctrl + M\tShow/hide menu bar (in Library mode)": [
+  "Ctrl + M",
+  "Mostrar u ocultar la barra de menús (en el modo Biblioteca)"
+ ],
+ "-- DVD Playback (if applicable) --": "-- Reproducción de DVD (si procede) --",
+ "Ctrl + Shift + M\tDVD menu": [
+  "Ctrl + Shift + M",
+  "Menú del DVD"
+ ],
+ "Ctrl + Shift + C\tToggle captions/subtitles": [
+  "Ctrl + Shift + C",
+  "Activar o desactivar los subtítulos"
+ ],
+ "-- Other --": "-- Otros --",
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + J\tEject CD or DVD (if applicable); Ctrl + E focuses the Search box": [
+  "Ctrl + J",
+  "Expulsar el CD o DVD (si procede); Ctrl + E lleva el foco al cuadro de búsqueda"
+ ],
+ "Ctrl + H\tTurn shuffle on/off": [
+  "Ctrl + H",
+  "Activar o desactivar el orden aleatorio"
+ ],
+ "Ctrl + T\tTurn repeat on/off": [
+  "Ctrl + T",
+  "Activar o desactivar la repetición"
+ ],
+ "F1\tOpen Help": [
+  "F1",
+  "Abrir la Ayuda"
+ ],
+ "-- Windows 11 Media Player (2022+, modern replacement) --": "-- Reproductor multimedia de Windows 11 (2022 y posteriores, el sustituto moderno) --",
+ "Note: The classic Windows Media Player (WMP 12) shortcuts above apply to Windows 10 and earlier. Windows 11 ships a new modern 'Media Player' app that replaces both WMP 12 and Groove Music.": "Nota: los atajos anteriores del Reproductor de Windows Media clásico (WMP 12) valen para Windows 10 y anteriores. Windows 11 incluye una aplicación nueva, Reproductor multimedia, que sustituye a WMP 12 y a Groove Música.",
+ "Spacebar\tPlay / Pause": [
+  "Spacebar",
+  "Reproducir / Pausar"
+ ],
+ "Left / Right Arrow\tSeek back / forward 10 seconds (video) or previous/next track (audio)": [
+  "Left / Right Arrow",
+  "Retroceder / avanzar 10 segundos (vídeo) o pista anterior / siguiente (audio)"
+ ],
+ "Ctrl + Left / Right\tPrevious / Next track": [
+  "Ctrl + Left / Right",
+  "Pista anterior / siguiente"
+ ],
+ "Up / Down Arrow\tVolume up / down": [
+  "Up / Down Arrow",
+  "Subir / bajar el volumen"
+ ],
+ "F\tToggle full screen (video)": [
+  "F",
+  "Activar o desactivar la pantalla completa (vídeo)"
+ ],
+ "Esc\tExit full screen": [
+  "Esc",
+  "Salir de la pantalla completa"
+ ],
+ "M\tMute / unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "Ctrl + L\tOpen URL / stream": [
+  "Ctrl + L",
+  "Abrir una URL o transmisión"
+ ],
+ "Ctrl + H\tToggle shuffle": [
+  "Ctrl + H",
+  "Activar o desactivar el modo aleatorio"
+ ],
+ "Ctrl + R\tToggle repeat mode (Off / All / One)": [
+  "Ctrl + R",
+  "Cambiar el modo de repetición (desactivado, todo, una)"
+ ],
+ "Ctrl + P\tCreate new playlist": [
+  "Ctrl + P",
+  "Crear una lista de reproducción nueva"
+ ],
+ "Ctrl + F\tSearch library": [
+  "Ctrl + F",
+  "Buscar en la biblioteca"
+ ],
+ "F5\tRefresh library": [
+  "F5",
+  "Actualizar la biblioteca"
+ ],
+ "Ctrl + ,\tOpen Settings": [
+  "Ctrl + ,",
+  "Abrir Configuración"
+ ],
+ "Alt + Left Arrow\tBack (navigation)": [
+  "Alt + Left Arrow",
+  "Atrás (navegación)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "The Windows 11 Media Player app also supports video playback (.mp4/.mkv/.mov), CD audio ripping, and basic video trimming. It replaced Groove Music. Windows Media Player Legacy (WMP 12) can still be installed as an optional feature under Settings > Apps > Optional features.": "El Reproductor multimedia de Windows 11 también reproduce vídeo (.mp4, .mkv, .mov), copia CD de audio y recorta vídeos de forma básica. Sustituyó a Groove Música. El Reproductor de Windows Media heredado (WMP 12) se puede instalar todavía como característica opcional en Configuración > Aplicaciones > Características opcionales."
+}

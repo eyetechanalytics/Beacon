@@ -1,0 +1,878 @@
+{
+ "MICROSOFT OUTLOOK KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT OUTLOOK (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Outlook 2016, 2019, 2021, 2024 and classic Outlook for Microsoft 365.": "Se aplica a: Microsoft Outlook 2016, 2019, 2021, 2024 y Outlook clásico para Microsoft 365.",
+ "Verified against Microsoft 365 documentation current as of 2026.": "Basado en la documentación de Microsoft 365 vigente en 2026.",
+ "Microsoft is rolling out 'new Outlook for Windows' (based on Outlook on the Web).": "Microsoft está implantando el «nuevo Outlook para Windows» (basado en Outlook en la web).",
+ "Most shortcuts below apply to classic Outlook; new Outlook more closely matches": "La mayoría de los atajos de abajo son del Outlook clásico; el nuevo Outlook se parece más a",
+ "Outlook Online. Outlook on the Web shortcuts may differ (see Outlook Online).": "Outlook en la web, cuyos atajos pueden ser distintos (vea Outlook en la web).",
+ "-- General Navigation --": "-- Navegación general --",
+ "Ctrl + 1\tSwitch to Mail view": [
+  "Ctrl + 1",
+  "Cambiar a la vista Correo"
+ ],
+ "Ctrl + 2\tSwitch to Calendar view": [
+  "Ctrl + 2",
+  "Cambiar a la vista Calendario"
+ ],
+ "Ctrl + 3\tSwitch to the Copilot view (numbered views depend on app configuration)": [
+  "Ctrl + 3",
+  "Cambiar a la vista Copilot (las vistas numeradas dependen de la configuración)"
+ ],
+ "Ctrl + 4\tSwitch to the People view": [
+  "Ctrl + 4",
+  "Cambiar a la vista Contactos"
+ ],
+ "Ctrl + 5\tSwitch to the To Do view": [
+  "Ctrl + 5",
+  "Cambiar a la vista To Do"
+ ],
+ "Ctrl + 6\tSwitch to the Org Explorer pane": [
+  "Ctrl + 6",
+  "Cambiar al panel Explorador de la organización"
+ ],
+ "Ctrl + 7\tSwitch to Loop": [
+  "Ctrl + 7",
+  "Cambiar a Loop"
+ ],
+ "Ctrl + 8\tOpen Tasks": [
+  "Ctrl + 8",
+  "Abrir Tareas"
+ ],
+ "Ctrl + Y\tGo to Folder dialog": [
+  "Ctrl + Y",
+  "Cuadro de diálogo Ir a la carpeta"
+ ],
+ "F6 / Shift + F6\tMove between panes (Navigation Pane, Reading Pane, Message List, To-Do Bar)": [
+  "F6 / Shift + F6",
+  "Moverse entre los paneles (panel de navegación, panel de lectura, lista de mensajes, barra Tareas pendientes)"
+ ],
+ "Tab / Shift + Tab\tMove between items within a pane": [
+  "Tab / Shift + Tab",
+  "Moverse entre los elementos de un panel"
+ ],
+ "Ctrl + Shift + B\tOpen the Address Book": [
+  "Ctrl + Shift + B",
+  "Abrir la Libreta de direcciones"
+ ],
+ "Alt + B or Alt + Left Arrow\tGo back to the previous view": [
+  "Alt + B or Alt + Left Arrow",
+  "Volver a la vista anterior"
+ ],
+ "Alt + Right Arrow\tGo forward to the next view": [
+  "Alt + Right Arrow",
+  "Avanzar a la vista siguiente"
+ ],
+ "Ctrl + E or F3\tGo to the Search box": [
+  "Ctrl + E or F3",
+  "Ir al cuadro de búsqueda"
+ ],
+ "-- Email Management (Mail View) --": "-- Gestión del correo (vista Correo) --",
+ "Ctrl + N\tCreate a new email message (from any Outlook view)": [
+  "Ctrl + N",
+  "Crear un mensaje de correo nuevo (desde cualquier vista de Outlook)"
+ ],
+ "Ctrl + Shift + M\tCreate a new email message (specifically from Mail view)": [
+  "Ctrl + Shift + M",
+  "Crear un mensaje de correo nuevo (desde la vista Correo)"
+ ],
+ "Ctrl + O\tOpen a selected message": [
+  "Ctrl + O",
+  "Abrir el mensaje seleccionado"
+ ],
+ "Ctrl + R\tReply to a message": [
+  "Ctrl + R",
+  "Responder a un mensaje"
+ ],
+ "Ctrl + Shift + R\tReply All to a message": [
+  "Ctrl + Shift + R",
+  "Responder a todos"
+ ],
+ "Ctrl + F\tForward a message": [
+  "Ctrl + F",
+  "Reenviar un mensaje"
+ ],
+ "Alt + S or Ctrl + Enter\tSend a message": [
+  "Alt + S or Ctrl + Enter",
+  "Enviar un mensaje"
+ ],
+ "Ctrl + Q\tMark selected message as read": [
+  "Ctrl + Q",
+  "Marcar como leído el mensaje seleccionado"
+ ],
+ "Ctrl + U\tMark selected message as unread": [
+  "Ctrl + U",
+  "Marcar como no leído el mensaje seleccionado"
+ ],
+ "Delete\tDelete selected message": [
+  "Delete",
+  "Eliminar el mensaje seleccionado"
+ ],
+ "Ctrl + Shift + D\tDelete and Ignore Conversation": [
+  "Ctrl + Shift + D",
+  "Eliminar e ignorar la conversación"
+ ],
+ "Insert\tFlag message for follow-up or mark complete": [
+  "Insert",
+  "Marcar el mensaje para seguimiento o marcarlo como completado"
+ ],
+ "Ctrl + Shift + G\tOpen Flag for Follow Up dialog": [
+  "Ctrl + Shift + G",
+  "Abrir el cuadro Marcar para seguimiento"
+ ],
+ "Ctrl + Shift + V\tMove item to folder": [
+  "Ctrl + Shift + V",
+  "Mover el elemento a una carpeta"
+ ],
+ "Ctrl + Alt + F\tForward a message as an attachment": [
+  "Ctrl + Alt + F",
+  "Reenviar un mensaje como datos adjuntos"
+ ],
+ "Ctrl + Alt + R\tReply with a meeting request": [
+  "Ctrl + Alt + R",
+  "Responder con una convocatoria de reunión"
+ ],
+ "Ctrl + Alt + J\tMark a message as not junk": [
+  "Ctrl + Alt + J",
+  "Marcar un mensaje como correo deseado"
+ ],
+ "Ctrl + Shift + F\tUse Advanced Find": [
+  "Ctrl + Shift + F",
+  "Usar la Búsqueda avanzada"
+ ],
+ "Ctrl + Alt + A\tExpand search to all mail, calendar or contact items": [
+  "Ctrl + Alt + A",
+  "Ampliar la búsqueda a todos los elementos de correo, calendario o contactos"
+ ],
+ "Shift + F10\tOpen the context menu for the selected item": [
+  "Shift + F10",
+  "Abrir el menú contextual del elemento seleccionado"
+ ],
+ "-- Calendar Shortcuts (Calendar View) --": "-- Atajos del calendario (vista Calendario) --",
+ "Ctrl + N (in Calendar)\tCreate a new appointment": [
+  "Ctrl + N (in Calendar)",
+  "Crear una cita nueva"
+ ],
+ "Ctrl + Shift + A\tCreate a new appointment (from any Outlook view)": [
+  "Ctrl + Shift + A",
+  "Crear una cita nueva (desde cualquier vista de Outlook)"
+ ],
+ "Ctrl + Shift + Q\tCreate a new meeting request": [
+  "Ctrl + Shift + Q",
+  "Crear una convocatoria de reunión nueva"
+ ],
+ "Ctrl + G\tGo to a date": [
+  "Ctrl + G",
+  "Ir a una fecha"
+ ],
+ "Alt + Down Arrow\tGo to next week": [
+  "Alt + Down Arrow",
+  "Ir a la semana siguiente"
+ ],
+ "Alt + Up Arrow\tGo to previous week": [
+  "Alt + Up Arrow",
+  "Ir a la semana anterior"
+ ],
+ "Alt + Page Down\tGo to next month": [
+  "Alt + Page Down",
+  "Ir al mes siguiente"
+ ],
+ "Alt + Page Up\tGo to previous month": [
+  "Alt + Page Up",
+  "Ir al mes anterior"
+ ],
+ "Alt + Home\tGo to the start of the week": [
+  "Alt + Home",
+  "Ir al principio de la semana"
+ ],
+ "Alt + End\tGo to the end of the week": [
+  "Alt + End",
+  "Ir al final de la semana"
+ ],
+ "Alt + H, O, D\tShow today in the calendar": [
+  "Alt + H, O, D",
+  "Mostrar el día de hoy en el calendario"
+ ],
+ "Ctrl + Alt + 1\tSwitch to Day view": [
+  "Ctrl + Alt + 1",
+  "Cambiar a la vista Día"
+ ],
+ "Ctrl + Alt + 2\tSwitch to Work Week view": [
+  "Ctrl + Alt + 2",
+  "Cambiar a la vista Semana laboral"
+ ],
+ "Ctrl + Alt + 3\tSwitch to Week view": [
+  "Ctrl + Alt + 3",
+  "Cambiar a la vista Semana"
+ ],
+ "Ctrl + Alt + 4\tSwitch to Month view": [
+  "Ctrl + Alt + 4",
+  "Cambiar a la vista Mes"
+ ],
+ "Ctrl + Right Arrow\tGo to next day/week/month (depends on view)": [
+  "Ctrl + Right Arrow",
+  "Ir al día, la semana o el mes siguiente (según la vista)"
+ ],
+ "Ctrl + Left Arrow\tGo to previous day/week/month (depends on view)": [
+  "Ctrl + Left Arrow",
+  "Ir al día, la semana o el mes anterior (según la vista)"
+ ],
+ "-- Contact Management (People/Contacts View) --": "-- Contactos (vista Contactos) --",
+ "Ctrl + N (in Contacts)\tCreate a new contact": [
+  "Ctrl + N (in Contacts)",
+  "Crear un contacto nuevo"
+ ],
+ "Ctrl + Shift + C\tCreate a new contact (from any Outlook view)": [
+  "Ctrl + Shift + C",
+  "Crear un contacto nuevo (desde cualquier vista de Outlook)"
+ ],
+ "Ctrl + Shift + L\tCreate a new contact group (distribution list)": [
+  "Ctrl + Shift + L",
+  "Crear un grupo de contactos nuevo (lista de distribución)"
+ ],
+ "F11\tEnter a name in the Search Address Books box (F3 or Ctrl + E finds a contact)": [
+  "F11",
+  "Escribir un nombre en el cuadro Buscar en libretas de direcciones (F3 o Ctrl + E busca un contacto)"
+ ],
+ "-- Task Management (Tasks View) --": "-- Tareas (vista Tareas) --",
+ "Ctrl + N (in Tasks)\tCreate a new task": [
+  "Ctrl + N (in Tasks)",
+  "Crear una tarea nueva"
+ ],
+ "Ctrl + Shift + K\tCreate a new task (from any Outlook view)": [
+  "Ctrl + Shift + K",
+  "Crear una tarea nueva (desde cualquier vista de Outlook)"
+ ],
+ "Ctrl + D\tDelete a task": [
+  "Ctrl + D",
+  "Eliminar una tarea"
+ ],
+ "Insert\tMark task as complete": [
+  "Insert",
+  "Marcar la tarea como completada"
+ ],
+ "-- Other Useful Shortcuts --": "-- Otros atajos útiles --",
+ "F9\tSend and Receive all": [
+  "F9",
+  "Enviar y recibir todo"
+ ],
+ "Ctrl + Shift + I\tGo to Inbox": [
+  "Ctrl + Shift + I",
+  "Ir a la Bandeja de entrada"
+ ],
+ "Ctrl + Shift + O\tGo to Outbox": [
+  "Ctrl + Shift + O",
+  "Ir a la Bandeja de salida"
+ ],
+ "Esc\tClose current item or dialog / Cancel": [
+  "Esc",
+  "Cerrar el elemento o el cuadro actual / Cancelar"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access - Classic Outlook) --": "-- Sugerencias de teclas de la cinta (acceso con Alt, Outlook clásico) --",
+ "Press and release Alt (or F10) to display Key Tips. Outlook's ribbon changes by view": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas. La cinta de Outlook cambia según la vista",
+ "(Mail, Calendar, People, Tasks) and by context (reading a message vs. composing).": "(Correo, Calendario, Contactos, Tareas) y el contexto (leer o redactar un mensaje). Las letras de abajo son las de Outlook en inglés y no se han comprobado en español.",
+ "Press Esc or Alt again to cancel Key Tips.": "Pulse Esc o Alt otra vez para cancelar las sugerencias de teclas.",
+ "-- Main Window Tabs (Mail view) --": "-- Pestañas de la ventana principal (vista Correo) --",
+ "Alt + F\tFile (Backstage)": [
+  "Alt + F",
+  "Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + J, S\tSend/Receive tab": [
+  "Alt + J, S",
+  "Pestaña Enviar y recibir"
+ ],
+ "Alt + O\tFolder tab": [
+  "Alt + O",
+  "Pestaña Carpeta"
+ ],
+ "Alt + V\tView tab": [
+  "Alt + V",
+  "Pestaña Vista"
+ ],
+ "Alt + Y\tHelp tab": [
+  "=Alt + N",
+  "Pestaña Ayuda"
+ ],
+ "Alt + Q\tSearch / Tell Me what you want to do": [
+  "Alt + Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- Home Tab (Mail) (Alt + H, then) --": "-- Pestaña Inicio (Correo) (la letra de la pestaña y después) --",
+ "N\tNew Email": [
+  "N",
+  "Nuevo correo electrónico"
+ ],
+ "I\tNew Items menu (I=Email, A=Appointment, M=Meeting, C=Contact, T=Task, G=Contact Group)": [
+  "I",
+  "Menú Nuevos elementos (correo, cita, reunión, contacto, tarea, grupo de contactos)"
+ ],
+ "D\tDelete": [
+  "D",
+  "Eliminar"
+ ],
+ "DA\tArchive": [
+  "DA",
+  "Archivar"
+ ],
+ "J\tJunk (B=Block Sender, S=Safe Senders, E=Not Junk, R=Mark as Junk)": [
+  "J",
+  "Correo no deseado (bloquear remitente, remitentes seguros, no es correo no deseado)"
+ ],
+ "X\tIgnore conversation": [
+  "X",
+  "Ignorar la conversación"
+ ],
+ "C1\tClean Up": [
+  "C1",
+  "Limpiar"
+ ],
+ "RP\tReply": [
+  "RP",
+  "Responder"
+ ],
+ "RA\tReply All": [
+  "RA",
+  "Responder a todos"
+ ],
+ "FW\tForward": [
+  "FW",
+  "Reenviar"
+ ],
+ "MM\tMeeting": [
+  "MM",
+  "Reunión"
+ ],
+ "MV\tMove to folder": [
+  "MV",
+  "Mover a una carpeta"
+ ],
+ "OC\tOne-click Move options": [
+  "OC",
+  "Opciones de mover con un clic"
+ ],
+ "R\tRules (E=Edit, M=Manage, R=Create)": [
+  "R",
+  "Reglas (editar, administrar, crear)"
+ ],
+ "OA\tActions menu (Forward as Attachment, Resend, Recall)": [
+  "OA",
+  "Menú Acciones (reenviar como datos adjuntos, reenviar de nuevo, recuperar)"
+ ],
+ "U\tUnread/Read toggle": [
+  "U",
+  "Alternar leído / no leído"
+ ],
+ "MC\tCategorize": [
+  "MC",
+  "Categorizar"
+ ],
+ "MF\tFollow Up flag menu": [
+  "MF",
+  "Menú de la marca de seguimiento"
+ ],
+ "AH\tAddress Book": [
+  "AH",
+  "Libreta de direcciones"
+ ],
+ "FL\tFilter Email": [
+  "FL",
+  "Filtrar correo electrónico"
+ ],
+ "VF\tSend to OneNote (M365)": [
+  "VF",
+  "Enviar a OneNote (Microsoft 365)"
+ ],
+ "-- Send/Receive Tab (Alt + J, S, then) --": "-- Pestaña Enviar y recibir (la letra de la pestaña y después) --",
+ "AA\tSend/Receive All Folders": [
+  "AA",
+  "Enviar y recibir todas las carpetas"
+ ],
+ "G\tUpdate Folder": [
+  "G",
+  "Actualizar carpeta"
+ ],
+ "SG\tSend/Receive Groups": [
+  "SG",
+  "Grupos de envío y recepción"
+ ],
+ "P\tShow Progress": [
+  "P",
+  "Mostrar progreso"
+ ],
+ "C\tCancel All": [
+  "C",
+  "Cancelar todo"
+ ],
+ "W\tWork Offline (toggle)": [
+  "W",
+  "Trabajar sin conexión (activar o desactivar)"
+ ],
+ "-- Folder Tab (Alt + O, then) --": "-- Pestaña Carpeta (la letra de la pestaña y después) --",
+ "N\tNew Folder": [
+  "N",
+  "Nueva carpeta"
+ ],
+ "NS\tNew Search Folder": [
+  "NS",
+  "Nueva carpeta de búsqueda"
+ ],
+ "R\tRename Folder": [
+  "R",
+  "Cambiar el nombre de la carpeta"
+ ],
+ "M\tMove Folder": [
+  "M",
+  "Mover la carpeta"
+ ],
+ "PC\tCopy Folder": [
+  "PC",
+  "Copiar la carpeta"
+ ],
+ "DL\tDelete Folder": [
+  "DL",
+  "Eliminar la carpeta"
+ ],
+ "AF\tMark All as Read": [
+  "AF",
+  "Marcar todos como leídos"
+ ],
+ "RQ\tRun Rules Now": [
+  "RQ",
+  "Ejecutar reglas ahora"
+ ],
+ "CA\tClean Up Folder": [
+  "CA",
+  "Limpiar la carpeta"
+ ],
+ "DP\tAutoArchive Settings": [
+  "DP",
+  "Configuración de Autoarchivar"
+ ],
+ "FP\tFolder Properties": [
+  "FP",
+  "Propiedades de la carpeta"
+ ],
+ "-- View Tab (Alt + V, then) --": "-- Pestaña Vista (la letra de la pestaña y después; letras de Outlook en inglés) --",
+ "V\tChange View": [
+  "V",
+  "Cambiar vista"
+ ],
+ "VS\tView Settings": [
+  "VS",
+  "Configuración de vista"
+ ],
+ "RV\tReset View": [
+  "RV",
+  "Restablecer vista"
+ ],
+ "CM\tMessage Preview (None/1/2/3 lines)": [
+  "CM",
+  "Vista previa del mensaje (ninguna, 1, 2 o 3 líneas)"
+ ],
+ "AB\tArrange By": [
+  "AB",
+  "Organizar por"
+ ],
+ "LC\tConversations settings": [
+  "LC",
+  "Configuración de conversaciones"
+ ],
+ "AE\tExpand/Collapse All": [
+  "AE",
+  "Expandir o contraer todo"
+ ],
+ "XF\tFolder Pane (F=Normal, M=Minimized, O=Off)": [
+  "XF",
+  "Panel de carpetas (normal, minimizado, desactivado)"
+ ],
+ "PR\tReading Pane (R=Right, B=Bottom, O=Off)": [
+  "PR",
+  "Panel de lectura (derecha, inferior, desactivado)"
+ ],
+ "PT\tTo-Do Bar": [
+  "PT",
+  "Barra Tareas pendientes"
+ ],
+ "PP\tPeople Pane": [
+  "PP",
+  "Panel de personas"
+ ],
+ "PS\tReminders Window": [
+  "PS",
+  "Ventana de avisos"
+ ],
+ "W1\tOpen in New Window": [
+  "W1",
+  "Abrir en ventana nueva"
+ ],
+ "WC\tClose All Items": [
+  "WC",
+  "Cerrar todos los elementos"
+ ],
+ "-- Compose (Message window) tabs --": "-- Pestañas de la ventana de redacción --",
+ "Alt + F\tFile": [
+  "Alt + F",
+  "Archivo"
+ ],
+ "Alt + H\tMessage tab": [
+  "Alt + H",
+  "Pestaña Mensaje"
+ ],
+ "Alt + N\tInsert tab": [
+  "=Alt + B, 2",
+  "Pestaña Insertar"
+ ],
+ "Alt + G\tDraw tab (when enabled)": [
+  "Alt + G",
+  "Pestaña Dibujar (si está activada)"
+ ],
+ "Alt + O\tFormat Text tab": [
+  "Alt + O",
+  "Pestaña Formato de texto"
+ ],
+ "Alt + R\tReview tab": [
+  "Alt + R",
+  "Pestaña Revisar"
+ ],
+ "-- Message Tab in Compose (Alt + H, then) --": "-- Pestaña Mensaje al redactar (la letra de la pestaña y después) --",
+ "S\tSend (also Ctrl+Enter)": [
+  "S",
+  "Enviar (también Ctrl + Intro)"
+ ],
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "AB\tAddress Book / Check Names": [
+  "AB",
+  "Libreta de direcciones / Comprobar nombres"
+ ],
+ "CN\tCheck Names (Ctrl + K)": [
+  "CN",
+  "Comprobar nombres"
+ ],
+ "AF\tAttach File": [
+  "AF",
+  "Adjuntar archivo"
+ ],
+ "AI\tAttach Item": [
+  "AI",
+  "Adjuntar elemento"
+ ],
+ "SG\tSignature": [
+  "SG",
+  "Firma"
+ ],
+ "MF\tFollow Up": [
+  "MF",
+  "Seguimiento"
+ ],
+ "HI\tHigh Importance": [
+  "HI",
+  "Importancia alta"
+ ],
+ "LI\tLow Importance": [
+  "LI",
+  "Importancia baja"
+ ],
+ "-- Options Tab in Compose (Alt + O, then) --": "-- Pestaña Opciones al redactar (la letra de la pestaña y después) --",
+ "TC\tTheme/Page Colors": [
+  "TC",
+  "Tema / colores de página"
+ ],
+ "H\tShow Bcc": [
+  "H",
+  "Mostrar CCO"
+ ],
+ "F\tShow From": [
+  "F",
+  "Mostrar De"
+ ],
+ "PF\tPlain Text": [
+  "PF",
+  "Texto sin formato"
+ ],
+ "PH\tHTML": [
+  "PH",
+  "HTML"
+ ],
+ "PR\tRich Text": [
+  "PR",
+  "Texto enriquecido"
+ ],
+ "UV\tUse Voting Buttons": [
+  "UV",
+  "Usar botones de voto"
+ ],
+ "RR\tRequest Delivery Receipt": [
+  "RR",
+  "Solicitar confirmación de entrega"
+ ],
+ "RA\tRequest Read Receipt": [
+  "RA",
+  "Solicitar confirmación de lectura"
+ ],
+ "BM\tDirect Replies To": [
+  "BM",
+  "Enviar respuestas a"
+ ],
+ "DL\tDelay Delivery": [
+  "DL",
+  "Retrasar la entrega"
+ ],
+ "PM\tPermission (encrypt / rights management)": [
+  "PM",
+  "Permiso (cifrado / administración de derechos)"
+ ],
+ "-- Format Text Tab in Compose (Alt + O, then) --": "-- Pestaña Formato de texto al redactar (la letra de la pestaña y después) --",
+ "FF\tFont": [
+  "FF",
+  "Fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "U\tBullets": [
+  "=ÑV",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=IN",
+  "Numeración"
+ ],
+ "FY\tStyles": [
+  "FY",
+  "Estilos"
+ ],
+ "-- Calendar View Ribbon (Home: Alt + H, then) --": "-- Cinta de la vista Calendario (Inicio: la letra de la pestaña y después; letras de Outlook en inglés) --",
+ "N\tNew Appointment": [
+  "N",
+  "Nueva cita"
+ ],
+ "Q\tNew Meeting": [
+  "Q",
+  "Nueva reunión"
+ ],
+ "I\tNew Items (Teams/Skype meeting, etc.)": [
+  "I",
+  "Nuevos elementos (reunión de Teams, etc.)"
+ ],
+ "TM\tToday": [
+  "TM",
+  "Hoy"
+ ],
+ "X7\tNext 7 Days": [
+  "X7",
+  "Próximos 7 días"
+ ],
+ "DD\tDay view": [
+  "DD",
+  "Vista Día"
+ ],
+ "KW\tWork Week view": [
+  "KW",
+  "Vista Semana laboral"
+ ],
+ "WW\tWeek view": [
+  "WW",
+  "Vista Semana"
+ ],
+ "MO\tMonth view": [
+  "MO",
+  "Vista Mes"
+ ],
+ "CM\tSchedule View": [
+  "CM",
+  "Vista Programación"
+ ],
+ "OC\tOpen Calendar": [
+  "OC",
+  "Abrir calendario"
+ ],
+ "NC\tCreate New Calendar": [
+  "NC",
+  "Crear un calendario nuevo"
+ ],
+ "SN\tShare Calendar": [
+  "SN",
+  "Compartir calendario"
+ ],
+ "PC\tPublish Online": [
+  "PC",
+  "Publicar en línea"
+ ],
+ "E\tE-mail Calendar": [
+  "E",
+  "Enviar calendario por correo"
+ ],
+ "-- People View Ribbon (Home: Alt + H, then) --": "-- Cinta de la vista Contactos (Inicio: la letra de la pestaña y después) --",
+ "N\tNew Contact": [
+  "N",
+  "Nuevo contacto"
+ ],
+ "I\tNew Items menu": [
+  "I",
+  "Menú Nuevos elementos"
+ ],
+ "NG\tNew Contact Group": [
+  "NG",
+  "Nuevo grupo de contactos"
+ ],
+ "MV\tMove": [
+  "MV",
+  "Mover"
+ ],
+ "TM\tTeams IM (if integrated)": [
+  "TM",
+  "Mensaje instantáneo de Teams (si está integrado)"
+ ],
+ "E\tE-mail selected contact": [
+  "E",
+  "Enviar un correo al contacto seleccionado"
+ ],
+ "MT\tMeeting": [
+  "MT",
+  "Reunión"
+ ],
+ "MC\tMore communication (Reply/Reply All)": [
+  "MC",
+  "Más formas de comunicación (responder, responder a todos)"
+ ],
+ "A\tAssign Task": [
+  "A",
+  "Asignar tarea"
+ ],
+ "MF\tFollow Up flag": [
+  "MF",
+  "Marca de seguimiento"
+ ],
+ "CZ\tCategorize": [
+  "CZ",
+  "Categorizar"
+ ],
+ "SS\tShare Contacts": [
+  "SS",
+  "Compartir contactos"
+ ],
+ "CV\tChange View (People / Business Card / Card / Phone / List)": [
+  "CV",
+  "Cambiar vista (personas, tarjeta de presentación, tarjeta, teléfono, lista)"
+ ],
+ "-- Tasks View Ribbon (Home: Alt + H, then) --": "-- Cinta de la vista Tareas (Inicio: la letra de la pestaña y después) --",
+ "N\tNew Task": [
+  "N",
+  "Nueva tarea"
+ ],
+ "NE\tNew E-mail": [
+  "NE",
+  "Nuevo correo electrónico"
+ ],
+ "MT\tMark Complete": [
+  "MT",
+  "Marcar como completada"
+ ],
+ "RC\tRemove from List": [
+  "RC",
+  "Quitar de la lista"
+ ],
+ "PT\tPrivate (lock)": [
+  "PT",
+  "Privado (candado)"
+ ],
+ "CV\tChange View (Simple / Detailed / To-Do / Active / Completed)": [
+  "CV",
+  "Cambiar vista (simple, detallada, tareas pendientes, activas, completadas)"
+ ],
+ "-- Drawing / Contextual Tabs --": "-- Pestañas de dibujo y contextuales --",
+ "Alt + JD\tDrawing Format (when shape selected in a message)": [
+  "Alt + JD",
+  "Formato de dibujo (con una forma seleccionada en un mensaje)"
+ ],
+ "Alt + JP\tPicture Format (when picture selected)": [
+  "Alt + JP",
+  "Formato de imagen (con una imagen seleccionada)"
+ ],
+ "Alt + JT\tTable Design (when in table)": [
+  "Alt + JT",
+  "Diseño de tabla (dentro de una tabla)"
+ ],
+ "Alt + JL\tTable Layout (when in table)": [
+  "Alt + JL",
+  "Disposición de tabla (dentro de una tabla)"
+ ],
+ "Alt + JG\tDraw tab in compose window (when enabled)": [
+  "Alt + JG",
+  "Pestaña Dibujar de la ventana de redacción (si está activada)"
+ ],
+ "-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --": "-- Pestaña Programador (se activa en Archivo > Opciones > Personalizar cinta de opciones; letras de Office en inglés, sin comprobar en español) --",
+ "V\tVisual Basic Editor": [
+  "V",
+  "Editor de Visual Basic"
+ ],
+ "PM\tMacros": [
+  "PM",
+  "Macros"
+ ],
+ "PS\tMacro Security": [
+  "PS",
+  "Seguridad de macros (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "FP\tDesign a Form (custom form layouts)": [
+  "FP",
+  "Diseñar un formulario (formularios personalizados)"
+ ],
+ "FD\tDesign this Form": [
+  "FD",
+  "Diseñar este formulario"
+ ],
+ "-- Quick Access Toolbar --": "-- Barra de herramientas de acceso rápido --",
+ "Alt + 1..9\tActivate QAT button 1-9": [
+  "Alt + 1..9",
+  "Activar el botón 1 a 9 de la barra de acceso rápido"
+ ],
+ "Alt + 01..09\tActivate QAT buttons 10-18": [
+  "Alt + 01..09",
+  "Activar los botones 10 a 18 de la barra de acceso rápido"
+ ]
+}

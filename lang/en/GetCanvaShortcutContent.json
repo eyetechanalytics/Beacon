@@ -1,0 +1,149 @@
+[
+"CANVA KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Canva editor in browser or desktop. Canva publishes a current shortcuts help page and an official shortcuts infographic; some shortcuts can vary by editor type or focused object.",
+"Tip: In Canva, use search if a command is not available from the current focus or design type.",
+"-- Moving Elements --",
+[
+"Arrow Keys",
+"Move selected element 1 pixel"
+],
+[
+"Shift + Arrow Keys",
+"Move selected element 10 pixels"
+],
+[
+"Esc",
+"Deselect selected element"
+],
+[
+"Ctrl + [ or Ctrl + Up",
+"Move element up in layer/order"
+],
+[
+"Ctrl + ] or Ctrl + Down",
+"Move element down in layer/order"
+],
+[
+"Ctrl + Alt + [",
+"Select previous overlapping element"
+],
+[
+"Ctrl + Alt + ]",
+"Select next overlapping element"
+],
+"-- Text --",
+[
+"T",
+"Add text element"
+],
+[
+"Ctrl + Shift + L",
+"Left align text"
+],
+[
+"Ctrl + Shift + C",
+"Center align text"
+],
+[
+"Ctrl + Shift + R",
+"Right align text"
+],
+[
+"Ctrl + Alt + C",
+"Copy style to another text box"
+],
+[
+"Ctrl + Alt + V",
+"Paste style to another text box"
+],
+[
+"Ctrl + Alt + J",
+"Match textbox width in a grouped textbox set"
+],
+[
+"Ctrl + Shift + K",
+"Transform text to uppercase"
+],
+"-- Selection and Objects --",
+"Slash /:                Start searching",
+[
+"Delete",
+"Delete selected element"
+],
+[
+"Ctrl + C",
+"Copy elements"
+],
+[
+"Ctrl + V",
+"Paste elements"
+],
+[
+"Ctrl + G",
+"Group selected elements"
+],
+[
+"Ctrl + Shift + G",
+"Ungroup selected elements"
+],
+[
+"Ctrl + A",
+"Select all elements"
+],
+[
+"Shift + Click",
+"Add or remove elements from selection"
+],
+[
+"Ctrl + Click",
+"Select element behind overlapping elements"
+],
+[
+"Shift + Drag",
+"Resize proportionally"
+],
+[
+"Alt + Drag",
+"Duplicate selected element"
+],
+[
+"Ctrl + D",
+"Duplicate selected element"
+],
+"-- Editing and View --",
+[
+"Ctrl + Z",
+"Undo action"
+],
+[
+"Ctrl + Shift + Z",
+"Redo action"
+],
+[
+"Ctrl + Plus",
+"Zoom in"
+],
+[
+"Ctrl + Minus",
+"Zoom out"
+],
+[
+"Ctrl + Colon twice",
+"Show grid lines"
+],
+[
+"Shift + Alt + Plus",
+"Increase grid padding"
+],
+[
+"Shift + Alt + Minus",
+"Decrease grid padding"
+],
+[
+"Ctrl + Shift + Enter",
+"Start presentation mode"
+],
+"-- Notes --",
+"Canva's visual editor changes available actions based on whether text, images, pages, frames, or grouped elements are selected. If a shortcut is silent, first move focus back to the editor canvas and confirm that a compatible object is selected."
+]

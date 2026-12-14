@@ -1,0 +1,84 @@
+[
+"APPLICATION SWITCHING SHORTCUTS",
+"-- Basic Application Switching --",
+[
+"Alt + Tab",
+"Switch to the next open window. Hold Alt and press Tab repeatedly to cycle through windows. Release Alt to switch to the selected window."
+],
+[
+"Alt + Shift + Tab",
+"Switch to the previous open window in the Alt+Tab switcher."
+],
+[
+"Ctrl + Alt + Tab",
+"Show the Alt+Tab switcher and keep it open after releasing keys. Use arrow keys to navigate and Enter to select."
+],
+[
+"Alt + Esc",
+"Cycle through items in the order they were opened, without showing the switcher UI."
+],
+[
+"Ctrl + Esc",
+"Open the Start Menu (can be used to switch focus)."
+],
+"-- Task View and Virtual Desktops --",
+[
+"Windows key + Tab",
+"Open Task View (shows open windows and virtual desktops)."
+],
+[
+"Windows key + Ctrl + D",
+"Create a new virtual desktop."
+],
+[
+"Windows key + Ctrl + F4",
+"Close the current virtual desktop."
+],
+[
+"Windows key + Ctrl + Left Arrow",
+"Switch to the virtual desktop on the left."
+],
+[
+"Windows key + Ctrl + Right Arrow",
+"Switch to the virtual desktop on the right."
+],
+"-- Taskbar Application Switching --",
+[
+"Windows key + [Number (1-0)]",
+"Open or switch to the application pinned to the taskbar at that position (e.g., Win+1 for the first app)."
+],
+[
+"Windows key + Shift + [Number (1-0)]",
+"Open a new instance of the application pinned to the taskbar at that position."
+],
+[
+"Windows key + Ctrl + [Number (1-0)]",
+"Switch to the last active window of the application pinned to the taskbar at that position."
+],
+[
+"Windows key + T",
+"Cycle through apps on the taskbar (focus, then Enter to open)."
+],
+[
+"Windows key + Shift + T",
+"Move to the previous app in the taskbar (cycles across all monitors)"
+],
+"-- Application Specific Switching (Examples) --",
+[
+"Ctrl + Tab",
+"Switch to the next tab within an application (e.g., web browsers, some MDI apps)."
+],
+[
+"Ctrl + Shift + Tab",
+"Switch to the previous tab within an application."
+],
+[
+"Ctrl + PageUp / PageDown",
+"Often used to switch between tabs or pages in some applications."
+],
+[
+"Alt + F4",
+"Close the active window or application."
+],
+"Note: Some applications might have their own internal window or document switching shortcuts (e.g., Ctrl+F6 in some Office apps to switch between open documents within that app)."
+]

@@ -1,0 +1,199 @@
+{
+ "MICROSOFT ONEDRIVE WEB SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT ONEDRIVE EN LA WEB (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Arrow Keys\tNavigate through files and folders": [
+  "Arrow Keys",
+  "Moverse por los archivos y carpetas"
+ ],
+ "Enter\tOpen selected file or folder": [
+  "Enter",
+  "Abrir el archivo o la carpeta seleccionados"
+ ],
+ "Backspace\tGo back to parent folder": [
+  "Backspace",
+  "Volver a la carpeta principal"
+ ],
+ "Home\tGo to first item": [
+  "Home",
+  "Ir al primer elemento"
+ ],
+ "End\tGo to last item": [
+  "End",
+  "Ir al último elemento"
+ ],
+ "Page Up/Page Down\tScroll through files": [
+  "Page Up/Page Down",
+  "Desplazarse por los archivos"
+ ],
+ "/\tSearch files": [
+  "/",
+  "Buscar archivos"
+ ],
+ "Esc\tClose search or dialogs": [
+  "Esc",
+  "Cerrar la búsqueda o los cuadros de diálogo"
+ ],
+ "?\tDisplay keyboard shortcuts": [
+  "?",
+  "Mostrar los atajos de teclado"
+ ],
+ "I\tToggle details pane": [
+  "I",
+  "Mostrar u ocultar el panel de detalles"
+ ],
+ "V\tSwitch between List and Thumbnails view (Windows app list)": [
+  "V",
+  "Cambiar entre la vista Lista y la de Miniaturas"
+ ],
+ "-- File Management --": "-- Archivos --",
+ "Ctrl + N\tNew folder": [
+  "Ctrl + N",
+  "Carpeta nueva"
+ ],
+ "Ctrl + Shift + U\tUpload files": [
+  "Ctrl + Shift + U",
+  "Subir archivos"
+ ],
+ "F2\tRename": [
+  "F2",
+  "Cambiar el nombre"
+ ],
+ "Delete\tDelete selected items": [
+  "Delete",
+  "Eliminar los elementos seleccionados"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + D\tDeselect all items": [
+  "Ctrl + D",
+  "Anular la selección de todos los elementos"
+ ],
+ "Ctrl + Click\tMulti-select items": [
+  "Ctrl + Click",
+  "Seleccionar varios elementos"
+ ],
+ "Shift + Click\tSelect range of items": [
+  "Shift + Click",
+  "Seleccionar un rango de elementos"
+ ],
+ "-- Sharing --": "-- Uso compartido --",
+ "S\tShare (selected file/folder)": [
+  "S",
+  "Compartir (el archivo o la carpeta seleccionados)"
+ ],
+ "Alt + R, S\tShare via ribbon menu": [
+  "Alt + R, S",
+  "Compartir desde el menú de la cinta"
+ ],
+ "-- View Options --": "-- Opciones de vista --",
+ "Ctrl + 1\tList view": [
+  "Ctrl + 1",
+  "Vista Lista"
+ ],
+ "Ctrl + 2\tTiles view": [
+  "Ctrl + 2",
+  "Vista Mosaicos"
+ ],
+ "Ctrl + 3\tDetails view": [
+  "Ctrl + 3",
+  "Vista Detalles"
+ ],
+ "Ctrl + Shift + 1\tSort by name": [
+  "Ctrl + Shift + 1",
+  "Ordenar por nombre"
+ ],
+ "Ctrl + Shift + 2\tSort by modified date": [
+  "Ctrl + Shift + 2",
+  "Ordenar por fecha de modificación"
+ ],
+ "Ctrl + Shift + 3\tSort by size": [
+  "Ctrl + Shift + 3",
+  "Ordenar por tamaño"
+ ],
+ "Ctrl + Shift + 4\tSort by type": [
+  "Ctrl + Shift + 4",
+  "Ordenar por tipo"
+ ],
+ "-- Quick Access --": "-- Acceso rápido --",
+ "Alt + 1\tFiles (main view)": [
+  "Alt + 1",
+  "Archivos (vista principal)"
+ ],
+ "Alt + 2\tRecent": [
+  "Alt + 2",
+  "Recientes"
+ ],
+ "Alt + 3\tShared": [
+  "Alt + 3",
+  "Compartidos"
+ ],
+ "Alt + 4\tRecycle bin": [
+  "Alt + 4",
+  "Papelera de reciclaje"
+ ],
+ "Ctrl + F5\tRefresh": [
+  "Ctrl + F5",
+  "Actualizar"
+ ],
+ "F5\tRefresh current view": [
+  "F5",
+  "Actualizar la vista actual"
+ ],
+ "-- File Actions --": "-- Acciones con archivos --",
+ "Spacebar\tSelect/deselect item": [
+  "Spacebar",
+  "Seleccionar el elemento o anular su selección"
+ ],
+ "Shift + F10\tShow context menu": [
+  "Shift + F10",
+  "Mostrar el menú contextual"
+ ],
+ "Alt + Enter\tShow file properties": [
+  "Alt + Enter",
+  "Mostrar las propiedades del archivo"
+ ],
+ "Ctrl + Z\tUndo last action": [
+  "Ctrl + Z",
+  "Deshacer la última acción"
+ ],
+ "-- Photo Viewer (when viewing images) --": "-- Visor de fotos (al ver imágenes) --",
+ "Left/Right Arrow\tPrevious/next image": [
+  "Left/Right Arrow",
+  "Imagen anterior / siguiente"
+ ],
+ "Esc\tClose viewer": [
+  "Esc",
+  "Cerrar el visor"
+ ],
+ "Spacebar\tPlay/pause slideshow": [
+  "Spacebar",
+  "Reproducir o pausar la presentación"
+ ],
+ "+/-\tZoom in/out": [
+  "+/-",
+  "Acercar / alejar"
+ ],
+ "Ctrl + 0\tFit to screen": [
+  "Ctrl + 0",
+  "Ajustar a la pantalla"
+ ],
+ "Ctrl + 1\tActual size": [
+  "Ctrl + 1",
+  "Tamaño real"
+ ],
+ "Note: OneDrive web interface continues to evolve, so some shortcuts may change.": "Nota: la interfaz web de OneDrive sigue cambiando, así que algunos atajos pueden variar."
+}

@@ -1,0 +1,239 @@
+{
+ "WINDOWS CALCULATOR SHORTCUTS": "ATAJOS DE TECLADO DE LA CALCULADORA DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Basic Operations --": "-- Operaciones básicas --",
+ "Number keys (0-9):     Enter numbers": "Teclas numéricas (0-9): Escribir números",
+ "+ / - / * / /\tAddition, Subtraction, Multiplication, Division": [
+  "+ / - / * / /",
+  "Suma, resta, multiplicación, división"
+ ],
+ "Enter or =\tCalculate result": [
+  "Enter or =",
+  "Calcular el resultado"
+ ],
+ ". (period):            Decimal point": ". (punto):             Separador decimal",
+ "Backspace\tDelete last entered digit": [
+  "Backspace",
+  "Borrar el último dígito escrito"
+ ],
+ "Delete\tClear current entry (CE)": [
+  "Delete",
+  "Borrar la entrada actual (CE)"
+ ],
+ "Esc\tClear (C)": [
+  "Esc",
+  "Borrar todo (C)"
+ ],
+ "Ctrl + Shift + D\tClear history": [
+  "Ctrl + Shift + D",
+  "Borrar el historial"
+ ],
+ "+/- or F9\tChange sign (positive/negative)": [
+  "+/- or F9",
+  "Cambiar el signo (positivo o negativo)"
+ ],
+ "-- Memory Functions --": "-- Funciones de memoria --",
+ "Ctrl + M or M\tStore in memory": [
+  "Ctrl + M or M",
+  "Guardar en la memoria"
+ ],
+ "Ctrl + P or Ctrl + +\tAdd to memory": [
+  "Ctrl + P or Ctrl + +",
+  "Sumar a la memoria"
+ ],
+ "Ctrl + Q or Ctrl + -\tSubtract from memory": [
+  "Ctrl + Q or Ctrl + -",
+  "Restar de la memoria"
+ ],
+ "Ctrl + R\tRecall from memory": [
+  "Ctrl + R",
+  "Recuperar de la memoria"
+ ],
+ "Ctrl + L\tClear memory": [
+  "Ctrl + L",
+  "Borrar la memoria"
+ ],
+ "Ctrl + Shift + M\tMemory dropdown menu": [
+  "Ctrl + Shift + M",
+  "Menú desplegable de la memoria"
+ ],
+ "-- Advanced Functions --": "-- Funciones avanzadas --",
+ "% (Shift + 5)\tPercentage": [
+  "% (Shift + 5)",
+  "Porcentaje"
+ ],
+ "R\tReciprocal (1/x)": [
+  "R",
+  "Recíproco (1/x)"
+ ],
+ "Sqrt or @:             Square root": "Raíz o @:              Raíz cuadrada",
+ "x^2 or Q:              Square": "x^2 o Q:               Cuadrado",
+ "x^y or ^:              Power (x to the y)": "x^y o ^:               Potencia (x elevado a y)",
+ "F2\tQWORD (Programmer mode)": [
+  "F2",
+  "QWORD (modo Programador)"
+ ],
+ "F3\tGradians (Scientific) / DWORD (Programmer)": [
+  "F3",
+  "Grados centesimales (Científica) / DWORD (Programador)"
+ ],
+ "F4\tDegrees (Scientific) / WORD (Programmer)": [
+  "F4",
+  "Grados (Científica) / WORD (Programador)"
+ ],
+ "F5\tRadians (Scientific) / Hex (Programmer)": [
+  "F5",
+  "Radianes (Científica) / Hexadecimal (Programador)"
+ ],
+ "F6\tDec (Programmer mode)": [
+  "F6",
+  "Decimal (modo Programador)"
+ ],
+ "F7\tOct (Programmer mode)": [
+  "F7",
+  "Octal (modo Programador)"
+ ],
+ "F8\tBin (Programmer mode)": [
+  "F8",
+  "Binario (modo Programador)"
+ ],
+ "F12\tBYTE (Programmer mode)": [
+  "F12",
+  "BYTE (modo Programador)"
+ ],
+ "-- Calculator Modes (Windows 11) --": "-- Modos de la calculadora (Windows 11) --",
+ "Alt + 1\tStandard calculator": [
+  "Alt + 1",
+  "Calculadora estándar"
+ ],
+ "Alt + 2\tScientific calculator": [
+  "Alt + 2",
+  "Calculadora científica"
+ ],
+ "Alt + 3\tGraphing calculator (Windows 10 v1903+ / Windows 11)": [
+  "Alt + 3",
+  "Calculadora gráfica (Windows 10 v1903 o posterior y Windows 11)"
+ ],
+ "Alt + 4\tProgrammer calculator": [
+  "Alt + 4",
+  "Calculadora de programador"
+ ],
+ "Alt + 5\tDate calculation": [
+  "Alt + 5",
+  "Cálculo de fechas"
+ ],
+ "Ctrl + E\tDate calculation (same as Alt + 5)": [
+  "Ctrl + E",
+  "Cálculo de fechas (igual que Alt + 5)"
+ ],
+ "-- History and View --": "-- Historial y vista --",
+ "Ctrl + H\tView calculation history": [
+  "Ctrl + H",
+  "Ver el historial de cálculos"
+ ],
+ "Up/Down arrows\tNavigate through history": [
+  "Up/Down arrows",
+  "Moverse por el historial"
+ ],
+ "Alt + Up Arrow\tEnter keep-on-top (always on top) mode": [
+  "Alt + Up Arrow",
+  "Activar el modo siempre visible"
+ ],
+ "Alt + Down Arrow\tReturn to full view from keep-on-top mode": [
+  "Alt + Down Arrow",
+  "Volver a la vista completa desde el modo siempre visible"
+ ],
+ "-- Scientific Mode (when in scientific mode) --": "-- Modo científico --",
+ "S\tSin": [
+  "S",
+  "Seno"
+ ],
+ "O\tCos": [
+  "O",
+  "Coseno"
+ ],
+ "T\tTan": [
+  "T",
+  "Tangente"
+ ],
+ "P\tPi": [
+  "P",
+  "Pi"
+ ],
+ "Ctrl + D\tToggle Degrees / Radians / Gradians (Deg button)": [
+  "Ctrl + D",
+  "Alternar entre grados, radianes y grados centesimales (botón Deg)"
+ ],
+ "G\t2^x": [
+  "G",
+  "2^x"
+ ],
+ "B\tCube root": [
+  "B",
+  "Raíz cúbica"
+ ],
+ "L\tLog": [
+  "L",
+  "Logaritmo"
+ ],
+ "N\tNatural log (ln)": [
+  "N",
+  "Logaritmo natural (ln)"
+ ],
+ "Ctrl + S\tSinh (hyperbolic sine); Shift + S is inverse sine": [
+  "Ctrl + S",
+  "Seno hiperbólico; Mayús + S es el arcoseno"
+ ],
+ "Ctrl + O\tCosh (hyperbolic cosine); Shift + O is inverse cosine": [
+  "Ctrl + O",
+  "Coseno hiperbólico; Mayús + O es el arcocoseno"
+ ],
+ "Ctrl + T\tTanh (hyperbolic tangent); Shift + T is inverse tangent": [
+  "Ctrl + T",
+  "Tangente hiperbólica; Mayús + T es el arcotangente"
+ ],
+ "Ctrl + Y\ty-th root of x": [
+  "Ctrl + Y",
+  "Raíz y-ésima de x"
+ ],
+ "Y\tx^y (power)": [
+  "Y",
+  "x^y (potencia)"
+ ],
+ "Ctrl + G\t10^x": [
+  "Ctrl + G",
+  "10^x"
+ ],
+ "V\tF-E (toggle between fixed and scientific notation)": [
+  "V",
+  "F-E (alternar entre notación fija y científica)"
+ ],
+ "-- Graphing Mode (Alt + 3) --": "-- Modo de gráficos (Alt + 3) --",
+ "Ctrl + G\tFocus the graphing area": [
+  "Ctrl + G",
+  "Llevar el foco al área del gráfico"
+ ],
+ "Ctrl + T\tTrace points on graph": [
+  "Ctrl + T",
+  "Recorrer los puntos del gráfico"
+ ],
+ "Ctrl + Shift + G\tGraph options": [
+  "Ctrl + Shift + G",
+  "Opciones del gráfico"
+ ],
+ "Tab / Shift + Tab\tMove between equation rows": [
+  "Tab / Shift + Tab",
+  "Moverse entre las filas de ecuaciones"
+ ],
+ "-- Date Calculation Mode (Alt + 5) --": "-- Modo de cálculo de fechas (Alt + 5) --",
+ "Alt + 1 (within)\tDifference between dates": [
+  "Alt + 1 (within)",
+  "Diferencia entre fechas"
+ ],
+ "Alt + 2 (within)\tAdd or subtract days": [
+  "Alt + 2 (within)",
+  "Sumar o restar días"
+ ],
+ "-- Converter Modes (Currency, Volume, Length, etc.) --": "-- Modos de conversión (moneda, volumen, longitud, etc.) --",
+ "Windows 11 Calculator includes Currency, Volume, Length, Weight and Mass, Temperature, Energy, Area, Speed, Time, Power, Data, Pressure and Angle converters. These have no keyboard shortcut; open them from the navigation menu (hamburger button).": "La Calculadora de Windows 11 incluye conversores de moneda, volumen, longitud, peso y masa, temperatura, energía, área, velocidad, tiempo, potencia, datos, presión y ángulo. No tienen atajo de teclado; ábralos desde el menú de navegación (botón de hamburguesa).",
+ "Note: Windows 11 Calculator uses a hamburger-menu navigation; Alt+1 to Alt+5 select Standard, Scientific, Graphing, Programmer and Date calculation. Keep-on-top is Alt+Up Arrow.": "Nota: la Calculadora de Windows 11 usa un menú de navegación de hamburguesa; Alt+1 a Alt+5 eligen Estándar, Científica, Gráfica, Programador y Cálculo de fechas. El modo siempre visible es Alt + Flecha arriba."
+}

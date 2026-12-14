@@ -1,0 +1,105 @@
+{
+ "DOLPHIN SUPERNOVA SHORTCUTS": "ATAJOS DE TECLADO DE DOLPHIN SUPERNOVA (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Dolphin SuperNova Access Suite v22.x - v23.x": "Se aplica a: Dolphin SuperNova Access Suite v22.x a v23.x",
+ "(Dolphin Computer Access). SuperNova modifier key defaults to": "(Dolphin Computer Access). La tecla modificadora de SuperNova es",
+ "Caps Lock (laptop layout) or Num Pad Insert (desktop layout).": "Bloq Mayús (distribución de portátil) o Insert del teclado numérico (distribución de escritorio).",
+ "Abbreviated below as 'SN Key'.": "Abajo se abrevia como «SN Key» (tecla SN).",
+ "Verified as current 2026.": "Comprobado como vigente en 2026.",
+ "-- Starting & Stopping Speech --": "-- Iniciar y detener la voz --",
+ "Left Ctrl + 0\tVoice on/off": [
+  "Left Ctrl + 0",
+  "Activar o desactivar la voz"
+ ],
+ "Left Ctrl\tMute voice (silence current speech)": [
+  "Left Ctrl",
+  "Silenciar la voz (calla lo que se está diciendo)"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "Num Pad Plus: Start Read From Here": "Más del teclado numérico: iniciar Leer desde aquí",
+ "Left Shift + Num Pad 2\tSpeak from cursor": [
+  "Left Shift + Num Pad 2",
+  "Leer desde el cursor"
+ ],
+ "Num Pad 4: Speak character": "4 del teclado numérico: decir el carácter",
+ "Num Pad 5: Speak word": "5 del teclado numérico: decir la palabra",
+ "Num Pad 6: Speak line": "6 del teclado numérico: decir la línea",
+ "-- Document Navigation (Browse Mode) --": "-- Navegación por documentos (modo exploración) --",
+ "H\tMove to next heading": [
+  "H",
+  "Ir al título siguiente"
+ ],
+ "Shift + H\tMove to previous heading": [
+  "Shift + H",
+  "Ir al título anterior"
+ ],
+ "F\tMove to next form field": [
+  "F",
+  "Ir al campo de formulario siguiente"
+ ],
+ "Shift + F\tMove to previous form field": [
+  "Shift + F",
+  "Ir al campo de formulario anterior"
+ ],
+ "L\tMove to next list": [
+  "L",
+  "Ir a la lista siguiente"
+ ],
+ "T\tMove to next table": [
+  "T",
+  "Ir a la tabla siguiente"
+ ],
+ "SN Key + Space\tOpen the Control Panel pop-up menu": [
+  "SN Key + Space",
+  "Abrir el menú emergente del Panel de control"
+ ],
+ "-- Magnification Controls --": "-- Controles de ampliación --",
+ "Left Ctrl + Num Pad Plus\tIncrease magnification": [
+  "Left Ctrl + Num Pad Plus",
+  "Aumentar la ampliación"
+ ],
+ "Left Ctrl + Num Pad Minus\tDecrease magnification": [
+  "Left Ctrl + Num Pad Minus",
+  "Disminuir la magnificación"
+ ],
+ "Left Ctrl + Num Pad Enter\tToggle magnification on/off": [
+  "Left Ctrl + Num Pad Enter",
+  "Activar o desactivar la ampliación"
+ ],
+ "-- View Modes --": "-- Modos de vista --",
+ "Left Ctrl + Num Pad 7\tCycle magnification views": [
+  "Left Ctrl + Num Pad 7",
+  "Recorrer las vistas de ampliación"
+ ],
+ "Left Ctrl + Num Pad 4\tModify the magnification view": [
+  "Left Ctrl + Num Pad 4",
+  "Modificar la vista de ampliación"
+ ],
+ "-- Focus & Tracking --": "-- Foco y seguimiento --",
+ "-- Color & Display --": "-- Color y pantalla --",
+ "Left Ctrl + Num Pad 0\tColour scheme on/off": [
+  "Left Ctrl + Num Pad 0",
+  "Activar o desactivar la combinación de colores"
+ ],
+ "-- Control Panel --": "-- Panel de control --",
+ "Left Ctrl + Space\tOpen the SuperNova Control Panel": [
+  "Left Ctrl + Space",
+  "Abrir el Panel de control de SuperNova"
+ ],
+ "SN Key + F1\tSuperNova Help": [
+  "SN Key + F1",
+  "Ayuda de SuperNova"
+ ],
+ "Left Shift + SN Key + F1\tOpen the Hotkey Helper": [
+  "Left Shift + SN Key + F1",
+  "Abrir el Ayudante de teclas rápidas"
+ ],
+ "SN Key + Tab\tLaunch Item Finder": [
+  "SN Key + Tab",
+  "Abrir el Buscador de elementos"
+ ],
+ "Left Ctrl + Left Shift + Num Pad Slash\tSpeak time and date": [
+  "Left Ctrl + Left Shift + Num Pad Slash",
+  "Decir la hora y la fecha"
+ ]
+}

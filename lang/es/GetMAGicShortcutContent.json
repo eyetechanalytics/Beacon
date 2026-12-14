@@ -1,0 +1,122 @@
+{
+ "MAGIC BY FREEDOM SCIENTIFIC SHORTCUTS": "ATAJOS DE TECLADO DE MAGIC DE FREEDOM SCIENTIFIC (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: MAGic Screen Magnification Software v14.x - v15.x": "Se aplica a: MAGic Screen Magnification Software v14.x a v15.x",
+ "(Freedom Scientific / Vispero). MAGic key defaults to Caps Lock": "(Freedom Scientific / Vispero). La tecla MAGic es Bloq Mayús",
+ "or Insert (configurable in MAGic Settings).": "o Insert de forma predeterminada (se configura en MAGic).",
+ "Verified as current 2026. Note: Vispero has largely consolidated": "Comprobado como vigente en 2026. Nota: Vispero ha pasado a la mayoría de los usuarios",
+ "magnification users onto ZoomText / Fusion; MAGic receives maintenance updates.": "de magnificación a ZoomText / Fusion; MAGic recibe actualizaciones de mantenimiento.",
+ "-- Magnification Controls --": "-- Controles de ampliación --",
+ "MAGic Key + Num Pad Plus\tIncrease magnification level": [
+  "MAGic Key + Num Pad Plus",
+  "Aumentar el nivel de ampliación"
+ ],
+ "MAGic Key + Num Pad Minus\tDecrease magnification level": [
+  "MAGic Key + Num Pad Minus",
+  "Reducir el nivel de ampliación"
+ ],
+ "MAGic Key + Shift + Delete\tToggle between 1x and the current magnification": [
+  "MAGic Key + Shift + Delete",
+  "Alternar entre 1x y la ampliación actual"
+ ],
+ "Ctrl + = (Equals)\tIncrease magnification": [
+  "Ctrl + = (Equals)",
+  "Aumentar la ampliación"
+ ],
+ "Ctrl + - (Dash)\tDecrease magnification": [
+  "Ctrl + - (Dash)",
+  "Disminuir la magnificación"
+ ],
+ "MAGic Key + Delete\tToggle magnification on/off": [
+  "MAGic Key + Delete",
+  "Activar o desactivar la ampliación"
+ ],
+ "-- View Modes --": "-- Modos de vista --",
+ "MAGic Key + Num Pad Slash\tSwitch to the next magnified view": [
+  "MAGic Key + Num Pad Slash",
+  "Cambiar a la siguiente vista ampliada"
+ ],
+ "MAGic Key + Shift + Num Pad Slash\tSwitch to the previous magnified view": [
+  "MAGic Key + Shift + Num Pad Slash",
+  "Cambiar a la vista ampliada anterior"
+ ],
+ "-- Mouse & Cursor Tracking --": "-- Seguimiento del mouse y del cursor --",
+ "MAGic Key + R\tToggle tracking on/off": [
+  "MAGic Key + R",
+  "Activar o desactivar el seguimiento"
+ ],
+ "MAGic Key + F\tToggle focus enhancements on/off": [
+  "MAGic Key + F",
+  "Activar o desactivar las mejoras del foco"
+ ],
+ "-- Speech (MAGic with Speech edition) --": "-- Voz (edición MAGic con voz) --",
+ "MAGic Key + S\tSay current sentence": [
+  "MAGic Key + S",
+  "Leer la oración actual"
+ ],
+ "MAGic Key + Alt\tSay current word": [
+  "MAGic Key + Alt",
+  "Decir la palabra actual"
+ ],
+ "MAGic Key + A\tRead from cursor to end of document": [
+  "MAGic Key + A",
+  "Leer desde el cursor hasta el final del documento"
+ ],
+ "MAGic Key + T\tSay title bar (current window title)": [
+  "MAGic Key + T",
+  "Decir la barra de título (título de la ventana actual)"
+ ],
+ "MAGic Key + F11\tVoice Profiles": [
+  "MAGic Key + F11",
+  "Perfiles de voz"
+ ],
+ "MAGic Key + F3\tToggle full speech or speech on demand": [
+  "MAGic Key + F3",
+  "Alternar entre voz completa y voz a petición"
+ ],
+ "-- Mouse Enhancements --": "-- Mejoras del mouse --",
+ "MAGic Key + F4\tToggle mouse enhancements on/off": [
+  "MAGic Key + F4",
+  "Activar o desactivar las mejoras del mouse"
+ ],
+ "MAGic Key + F8\tToggle cursor enhancements on/off": [
+  "MAGic Key + F8",
+  "Activar o desactivar las mejoras del cursor"
+ ],
+ "-- Color & Display --": "-- Color y pantalla --",
+ "MAGic Key + F12\tToggle color enhancements on/off": [
+  "MAGic Key + F12",
+  "Activar o desactivar las mejoras de color"
+ ],
+ "-- General --": "-- General --",
+ "MAGic Key + U\tMinimize or restore the MAGic user interface": [
+  "MAGic Key + U",
+  "Minimizar o restaurar la interfaz de MAGic"
+ ],
+ "MAGic Key + O\tOpen Quick Settings": [
+  "MAGic Key + O",
+  "Abrir la Configuración rápida"
+ ],
+ "Ctrl + Alt + M\tStart MAGic (default hot key)": [
+  "Ctrl + Alt + M",
+  "Iniciar MAGic (tecla predeterminada)"
+ ],
+ "MAGic Key + Q\tToggle the Quick View frame": [
+  "MAGic Key + Q",
+  "Activar o desactivar el marco de Vista rápida"
+ ],
+ "MAGic Key + F10\tStart Locator": [
+  "MAGic Key + F10",
+  "Iniciar el Localizador"
+ ],
+ "MAGic Key + Esc\tRefresh the screen": [
+  "MAGic Key + Esc",
+  "Actualizar la pantalla"
+ ],
+ "-- Note: MAGic + JAWS (FUSION) --": "-- Nota: MAGic + JAWS (FUSION) --",
+ "When MAGic is used together with JAWS, the combined product is": "Cuando MAGic se usa junto con JAWS, el producto combinado se",
+ "called JAWS & MAGic (or Freedom Scientific Fusion). Both sets of": "llama JAWS y MAGic (o Fusion de Freedom Scientific). Los dos conjuntos de",
+ "shortcuts are active simultaneously. JAWS handles screen reading;": "atajos están activos a la vez. JAWS se ocupa de la lectura de pantalla;",
+ "MAGic handles magnification. See the ZoomText guide for an": "MAGic se ocupa de la ampliación. Vea la guía de ZoomText para una",
+ "alternative combined reader/magnifier solution.": "solución combinada alternativa de lector y magnificador."
+}

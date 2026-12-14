@@ -1,0 +1,26 @@
+{
+ "-- Kurzweil 1000 is running --": "-- Kurzweil 1000 está en ejecución --",
+ "Kurzweil 1000 is designed for standalone document reading.": "Kurzweil 1000 está pensado para leer documentos por sí solo.",
+ "When running alongside another application, use its global controls:": "Cuando se ejecuta junto a otra aplicación, use sus controles globales:",
+ "-- K1000 Global Controls --": "-- Controles globales de K1000 --",
+ "F5\tStart or stop reading at the cursor (toggle)": [
+  "F5",
+  "Iniciar o detener la lectura en el cursor"
+ ],
+ "F6\tGo back one reading unit (line, sentence or paragraph)": [
+  "F6",
+  "Retroceder una unidad de lectura (línea, frase o párrafo)"
+ ],
+ "F11 / F12\tDecrease / Increase reading speed": [
+  "F11 / F12",
+  "Reducir / aumentar la velocidad de lectura"
+ ],
+ "Ctrl + F5\tReturn to the previous cursor position": [
+  "Ctrl + F5",
+  "Volver a la posición anterior del cursor"
+ ],
+ "Ctrl + F6\tMove to the next open document": [
+  "Ctrl + F6",
+  "Ir al siguiente documento abierto"
+ ]
+}

@@ -1,0 +1,81 @@
+[
+"X / TWITTER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: X.com desktop web. Press ? on X to show the current full keyboard menu.",
+"-- Actions --",
+[
+"N",
+"New post"
+],
+[
+"Ctrl + Enter",
+"Send post"
+],
+[
+"L",
+"Like"
+],
+[
+"R",
+"Reply"
+],
+[
+"T",
+"Repost"
+],
+[
+"M",
+"Direct Message"
+],
+[
+"U",
+"Mute account"
+],
+[
+"B",
+"Block account"
+],
+[
+"Enter",
+"Open post details"
+],
+[
+"O",
+"Expand photo"
+],
+[
+"/",
+"Search"
+],
+"-- Navigation --",
+[
+"?",
+"Full keyboard menu"
+],
+[
+"J",
+"Next post"
+],
+[
+"K",
+"Previous post"
+],
+[
+"Space",
+"Page down"
+],
+". (period):            Load new posts",
+"-- Timelines and Pages --",
+"G then H:              Home timeline",
+"G then O:              Moments, where available",
+"G then N:              Notifications",
+"G then R:              Mentions",
+"G then P:              Profile",
+"G then L:              Likes",
+"G then I:              Lists",
+"G then M:              Direct Messages",
+"G then S:              Settings and privacy",
+"G then U:              Go to someone's profile",
+"-- Screen Reader Notes --",
+"X uses many single-letter commands. With a screen reader, use browse/virtual cursor mode for reading structure and focus/application mode when you want X to receive J, K, L, R, T, and related site commands."
+]

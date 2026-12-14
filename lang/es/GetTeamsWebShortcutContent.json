@@ -1,0 +1,170 @@
+{
+ "MICROSOFT TEAMS WEB SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT TEAMS EN LA WEB",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Teams in a web browser (teams.microsoft.com, 2022+).": "Se aplica a: Microsoft Teams en un navegador web (teams.microsoft.com, 2022 y posteriores). Teclas no comprobadas con Teams en español.",
+ "Most shortcuts are the same as the Teams desktop app; differences are noted.": "La mayoría de los atajos coincide con los de la aplicación de escritorio; se indican las diferencias.",
+ "-- Note: Many shortcuts are the same as the desktop version --": "-- Nota: muchos atajos son los mismos que en la versión de escritorio --",
+ "-- General Navigation --": "-- Navegación general --",
+ "Ctrl + Shift + 1\tActivity (app 1 on app bar, default order)": [
+  "Ctrl + Shift + 1",
+  "Actividad (aplicación 1 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + Shift + 2\tChat (app 2 on app bar, default order)": [
+  "Ctrl + Shift + 2",
+  "Chat (aplicación 2 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + Shift + 3\tTeams (app 3 on app bar, default order)": [
+  "Ctrl + Shift + 3",
+  "Equipos (aplicación 3 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + Shift + 4\tCalendar (app 4 on app bar, default order)": [
+  "Ctrl + Shift + 4",
+  "Calendario (aplicación 4 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + Shift + 5\tCalls (app 5 on app bar, default order)": [
+  "Ctrl + Shift + 5",
+  "Llamadas (aplicación 5 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + Shift + 6\tFiles (app 6 on app bar, default order)": [
+  "Ctrl + Shift + 6",
+  "Archivos (aplicación 6 de la barra, en el orden predeterminado)"
+ ],
+ "Ctrl + G\tGo to (team or channel)": [
+  "Ctrl + G",
+  "Ir a (un equipo o un canal)"
+ ],
+ "Ctrl + Alt + E\tGo to search": [
+  "Ctrl + Alt + E",
+  "Ir a la búsqueda"
+ ],
+ "Ctrl + .\tShow keyboard shortcuts (or Alt + /)": [
+  "Ctrl + .",
+  "Mostrar los atajos de teclado (o Alt + /)"
+ ],
+ "-- Messaging --": "-- Mensajes --",
+ "Left Alt + N\tStart new chat": [
+  "Left Alt + N",
+  "Iniciar un chat nuevo"
+ ],
+ "Ctrl + Shift + X\tExpand compose box": [
+  "Ctrl + Shift + X",
+  "Expandir el cuadro de redacción"
+ ],
+ "Ctrl + Enter\tSend message": [
+  "Ctrl + Enter",
+  "Enviar el mensaje"
+ ],
+ "Shift + Enter\tNew line in message": [
+  "Shift + Enter",
+  "Línea nueva en el mensaje"
+ ],
+ "C\tCompose new message (in channels)": [
+  "C",
+  "Redactar un mensaje nuevo (en los canales)"
+ ],
+ "R\tReply to thread": [
+  "R",
+  "Responder al hilo"
+ ],
+ "Ctrl + Shift + I\tMark as important": [
+  "Ctrl + Shift + I",
+  "Marcar como importante"
+ ],
+ "Alt + Shift + O\tAttach file": [
+  "Alt + Shift + O",
+  "Adjuntar un archivo"
+ ],
+ "Ctrl + Alt + R\tReact to the last message": [
+  "Ctrl + Alt + R",
+  "Reaccionar al último mensaje"
+ ],
+ "-- Meetings --": "-- Reuniones --",
+ "Alt + Shift + A\tAccept video call": [
+  "Alt + Shift + A",
+  "Aceptar una videollamada"
+ ],
+ "Ctrl + Shift + D\tDecline call": [
+  "Ctrl + Shift + D",
+  "Rechazar la llamada"
+ ],
+ "Alt + Shift + S\tAccept audio call": [
+  "Alt + Shift + S",
+  "Aceptar una llamada de audio"
+ ],
+ "Ctrl + Shift + M\tToggle mute": [
+  "Ctrl + Shift + M",
+  "Silenciar o reactivar el micrófono"
+ ],
+ "Ctrl + Shift + K\tRaise/lower hand": [
+  "Ctrl + Shift + K",
+  "Levantar o bajar la mano"
+ ],
+ "Ctrl + Shift + U\tToggle speaker": [
+  "Ctrl + Shift + U",
+  "Activar o desactivar el altavoz"
+ ],
+ "Alt + Shift + V\tStart video call": [
+  "Alt + Shift + V",
+  "Iniciar una videollamada"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Spacebar\tTemporarily unmute (push to talk)": [
+  "Ctrl + Spacebar",
+  "Reactivar el micrófono temporalmente (pulsar para hablar)"
+ ],
+ "Ctrl + Shift + Spacebar\tGo to sharing toolbar": [
+  "Ctrl + Shift + Spacebar",
+  "Ir a la barra de herramientas de uso compartido"
+ ],
+ "Ctrl + Shift + H\tEnd call": [
+  "Ctrl + Shift + H",
+  "Finalizar la llamada"
+ ],
+ "Ctrl + Shift + E\tToggle share content tray": [
+  "Ctrl + Shift + E",
+  "Abrir o cerrar la bandeja para compartir contenido"
+ ],
+ "Ctrl + Shift + P\tShow/hide participants pane": [
+  "Ctrl + Shift + P",
+  "Mostrar u ocultar el panel de participantes"
+ ],
+ "-- Files and Sharing --": "-- Archivos y uso compartido --",
+ "-- List Navigation --": "-- Navegación por las listas --",
+ "Up/Down Arrow\tNavigate through items": [
+  "Up/Down Arrow",
+  "Moverse por los elementos"
+ ],
+ "Enter\tOpen selected item": [
+  "Enter",
+  "Abrir el elemento seleccionado"
+ ],
+ "Space\tSelect/deselect item": [
+  "Space",
+  "Seleccionar el elemento o anular su selección"
+ ],
+ "Tab\tMove to next section": [
+  "Tab",
+  "Ir a la sección siguiente"
+ ],
+ "Shift + Tab\tMove to previous section": [
+  "Shift + Tab",
+  "Ir a la sección anterior"
+ ],
+ "-- Settings --": "-- Configuración --",
+ "Ctrl + Shift + ,\tOpen settings": [
+  "Ctrl + Shift + ,",
+  "Abrir la configuración"
+ ],
+ "F5\tRefresh": [
+  "F5",
+  "Actualizar"
+ ],
+ "Ctrl + Shift + F5\tHard refresh": [
+  "Ctrl + Shift + F5",
+  "Actualizar sin usar la caché"
+ ],
+ "Note: Some features may be limited in the web version compared to desktop Teams.": "Nota: algunas funciones pueden estar limitadas en la versión web frente a Teams de escritorio."
+}

@@ -1,0 +1,86 @@
+[
+"LINKEDIN KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: LinkedIn desktop website. LinkedIn says all members should have Feed keyboard shortcuts, and pressing Tab can expose the hotkey toggle menu.",
+"Tip: Press Shift + ? on LinkedIn to open the hotkey cheat sheet.",
+"-- Feed --",
+[
+"N",
+"New post / open share box"
+],
+[
+"J",
+"Next Feed article"
+],
+[
+"K",
+"Previous Feed article"
+],
+[
+"L",
+"Like active Feed post"
+],
+[
+"C",
+"Comment on active Feed post"
+],
+[
+"R",
+"Repost active Feed post"
+],
+[
+"S",
+"Send active Feed post"
+],
+"-- Notifications --",
+[
+"J",
+"Next notification"
+],
+[
+"K",
+"Previous notification"
+],
+"-- Top Navigation --",
+[
+"/",
+"Search LinkedIn"
+],
+"G then H:              Home",
+"G then W:              My Network",
+"G then J:              Jobs",
+"G then M:              Messaging",
+"G then N:              Notifications",
+"G then P:              Me / profile menu",
+[
+"Shift + ?",
+"Hotkey cheat sheet modal"
+],
+"-- LinkedIn Learning Videos --",
+[
+"Space",
+"Play or pause"
+],
+[
+"Left / Right Arrow",
+"Scrub back or forward 10 seconds"
+],
+[
+"M",
+"Mute"
+],
+[
+"F",
+"Enter full screen"
+],
+[
+"Up / Down Arrow",
+"Increase or decrease volume"
+],
+[
+"C",
+"Toggle captions"
+],
+"-- Screen Reader Notes --",
+"LinkedIn hotkeys are desktop-only and depend on visible keyboard focus. If single-letter commands do not work, press Tab to expose focus, confirm hotkeys are enabled, or use your screen reader's focus/application mode for the site command."
+]

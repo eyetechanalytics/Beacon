@@ -1,0 +1,84 @@
+{
+ "APPLICATION SWITCHING SHORTCUTS": "ATAJOS PARA CAMBIAR DE APLICACIÓN",
+ "-- Basic Application Switching --": "-- Cambio básico entre aplicaciones --",
+ "Alt + Tab\tSwitch to the next open window. Hold Alt and press Tab repeatedly to cycle through windows. Release Alt to switch to the selected window.": [
+  "Alt + Tab",
+  "Cambiar a la siguiente ventana abierta. Mantenga pulsada Alt y pulse Tab varias veces para recorrer las ventanas. Suelte Alt para cambiar a la ventana seleccionada."
+ ],
+ "Alt + Shift + Tab\tSwitch to the previous open window in the Alt+Tab switcher.": [
+  "Alt + Shift + Tab",
+  "Cambiar a la ventana abierta anterior en el selector de Alt + Tab."
+ ],
+ "Ctrl + Alt + Tab\tShow the Alt+Tab switcher and keep it open after releasing keys. Use arrow keys to navigate and Enter to select.": [
+  "Ctrl + Alt + Tab",
+  "Mostrar el selector de Alt + Tab y dejarlo abierto al soltar las teclas. Use las teclas de flecha para moverse e Intro para seleccionar."
+ ],
+ "Alt + Esc\tCycle through items in the order they were opened, without showing the switcher UI.": [
+  "Alt + Esc",
+  "Recorrer los elementos en el orden en que se abrieron, sin mostrar el selector."
+ ],
+ "Ctrl + Esc\tOpen the Start Menu (can be used to switch focus).": [
+  "Ctrl + Esc",
+  "Abrir el menú Inicio (sirve para cambiar el foco)."
+ ],
+ "-- Task View and Virtual Desktops --": "-- Vista de tareas y escritorios virtuales --",
+ "Windows key + Tab\tOpen Task View (shows open windows and virtual desktops).": [
+  "Windows key + Tab",
+  "Abrir la Vista de tareas (muestra las ventanas abiertas y los escritorios virtuales)."
+ ],
+ "Windows key + Ctrl + D\tCreate a new virtual desktop.": [
+  "Windows key + Ctrl + D",
+  "Crear un escritorio virtual."
+ ],
+ "Windows key + Ctrl + F4\tClose the current virtual desktop.": [
+  "Windows key + Ctrl + F4",
+  "Cerrar el escritorio virtual actual."
+ ],
+ "Windows key + Ctrl + Left Arrow\tSwitch to the virtual desktop on the left.": [
+  "Windows key + Ctrl + Left Arrow",
+  "Cambiar al escritorio virtual de la izquierda."
+ ],
+ "Windows key + Ctrl + Right Arrow\tSwitch to the virtual desktop on the right.": [
+  "Windows key + Ctrl + Right Arrow",
+  "Cambiar al escritorio virtual de la derecha."
+ ],
+ "-- Taskbar Application Switching --": "-- Cambio de aplicación desde la barra de tareas --",
+ "Windows key + [Number (1-0)]\tOpen or switch to the application pinned to the taskbar at that position (e.g., Win+1 for the first app).": [
+  "Windows key + [Number (1-0)]",
+  "Abrir la aplicación anclada a la barra de tareas en esa posición, o cambiar a ella (por ejemplo, Windows + 1 para la primera aplicación)."
+ ],
+ "Windows key + Shift + [Number (1-0)]\tOpen a new instance of the application pinned to the taskbar at that position.": [
+  "Windows key + Shift + [Number (1-0)]",
+  "Abrir una nueva instancia de la aplicación anclada a la barra de tareas en esa posición."
+ ],
+ "Windows key + Ctrl + [Number (1-0)]\tSwitch to the last active window of the application pinned to the taskbar at that position.": [
+  "Windows key + Ctrl + [Number (1-0)]",
+  "Cambiar a la última ventana activa de la aplicación anclada a la barra de tareas en esa posición."
+ ],
+ "Windows key + T\tCycle through apps on the taskbar (focus, then Enter to open).": [
+  "Windows key + T",
+  "Recorrer las aplicaciones de la barra de tareas (lleve el foco y pulse Intro para abrir)."
+ ],
+ "Windows key + Shift + T\tMove to the previous app in the taskbar (cycles across all monitors)": [
+  "Windows key + Shift + T",
+  "Ir a la aplicación anterior de la barra de tareas (recorre todos los monitores)"
+ ],
+ "-- Application Specific Switching (Examples) --": "-- Cambio dentro de una aplicación (ejemplos) --",
+ "Ctrl + Tab\tSwitch to the next tab within an application (e.g., web browsers, some MDI apps).": [
+  "Ctrl + Tab",
+  "Cambiar a la pestaña siguiente dentro de una aplicación (por ejemplo, en navegadores web)."
+ ],
+ "Ctrl + Shift + Tab\tSwitch to the previous tab within an application.": [
+  "Ctrl + Shift + Tab",
+  "Cambiar a la pestaña anterior dentro de una aplicación."
+ ],
+ "Ctrl + PageUp / PageDown\tOften used to switch between tabs or pages in some applications.": [
+  "Ctrl + PageUp / PageDown",
+  "Se usa a menudo para cambiar de pestaña o de página en algunas aplicaciones."
+ ],
+ "Alt + F4\tClose the active window or application.": [
+  "Alt + F4",
+  "Cerrar la ventana o la aplicación activa."
+ ],
+ "Note: Some applications might have their own internal window or document switching shortcuts (e.g., Ctrl+F6 in some Office apps to switch between open documents within that app).": "Nota: algunas aplicaciones tienen sus propios atajos para cambiar de ventana o de documento (por ejemplo, Ctrl + F6 en algunas aplicaciones de Office para cambiar entre los documentos abiertos en esa aplicación)."
+}

@@ -1,0 +1,241 @@
+{
+ "DAVINCI RESOLVE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE DAVINCI RESOLVE (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: DaVinci Resolve 17, 18, and 19 (Blackmagic Design, free and Studio).": "Se aplica a: DaVinci Resolve 17, 18 y 19 (Blackmagic Design, versiones gratuita y Studio).",
+ "Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.": "Se muestran los valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.": "Nota: valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "-- Playback (JKL Transport) --": "-- Reproducción (transporte JKL) --",
+ "Space\tPlay / Stop": [
+  "Space",
+  "Reproducir / Detener"
+ ],
+ "L\tPlay forward (press again to increase speed)": [
+  "L",
+  "Reproducir hacia delante (pulse otra vez para aumentar la velocidad)"
+ ],
+ "K\tStop": [
+  "K",
+  "Detener"
+ ],
+ "J\tReverse play (press again to increase speed)": [
+  "J",
+  "Reproducir hacia atrás (pulse otra vez para aumentar la velocidad)"
+ ],
+ "K + L\tSlow forward (hold K, tap L)": [
+  "K + L",
+  "Avance lento (mantenga K y pulse L)"
+ ],
+ "K + J\tSlow reverse (hold K, tap J)": [
+  "K + J",
+  "Retroceso lento (mantenga K y pulse J)"
+ ],
+ "Home\tGo to start of timeline": [
+  "Home",
+  "Ir al principio de la línea de tiempo"
+ ],
+ "End\tGo to end of timeline": [
+  "End",
+  "Ir al final de la línea de tiempo"
+ ],
+ "Left / Right Arrow\tStep one frame": [
+  "Left / Right Arrow",
+  "Avanzar o retroceder un fotograma"
+ ],
+ "Shift + Left / Right\tStep one second": [
+  "Shift + Left / Right",
+  "Avanzar o retroceder un segundo"
+ ],
+ "Up / Down Arrow\tGo to previous / next edit point": [
+  "Up / Down Arrow",
+  "Ir al punto de edición anterior / siguiente"
+ ],
+ "Ctrl + Home / End\tGo to beginning / end of project": [
+  "Ctrl + Home / End",
+  "Ir al principio / final del proyecto"
+ ],
+ "-- In/Out Points & Marking --": "-- Puntos de entrada y salida y marcas --",
+ "I\tMark In point": [
+  "I",
+  "Marcar el punto de entrada"
+ ],
+ "O\tMark Out point": [
+  "O",
+  "Marcar el punto de salida"
+ ],
+ "Alt + I\tClear In point": [
+  "Alt + I",
+  "Borrar el punto de entrada"
+ ],
+ "Alt + O\tClear Out point": [
+  "Alt + O",
+  "Borrar el punto de salida"
+ ],
+ "X\tMark around selected clip": [
+  "X",
+  "Marcar alrededor del clip seleccionado"
+ ],
+ "D\tEnable / disable selected clip": [
+  "D",
+  "Activar o desactivar el clip seleccionado"
+ ],
+ "M\tAdd marker at playhead": [
+  "M",
+  "Añadir un marcador en el cabezal de reproducción"
+ ],
+ "Ctrl + M\tAdd marker with notes": [
+  "Ctrl + M",
+  "Añadir un marcador con notas"
+ ],
+ "Shift + Up / Down\tGo to previous / next marker": [
+  "Shift + Up / Down",
+  "Ir al marcador anterior / siguiente"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + S\tSave project": [
+  "Ctrl + S",
+  "Guardar el proyecto"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + X\tCut (to clipboard)": [
+  "Ctrl + X",
+  "Cortar (al portapapeles)"
+ ],
+ "Delete\tRipple delete (close gap)": [
+  "Delete",
+  "Eliminar con desplazamiento (cierra el hueco)"
+ ],
+ "Backspace\tDelete (leave gap)": [
+  "Backspace",
+  "Eliminar (deja el hueco)"
+ ],
+ "Ctrl + A\tSelect all clips": [
+  "Ctrl + A",
+  "Seleccionar todos los clips"
+ ],
+ "Ctrl + D\tChange clip duration": [
+  "Ctrl + D",
+  "Cambiar la duración del clip"
+ ],
+ "Ctrl + T\tAdd the standard transition (default cross dissolve) at the selected edit": [
+  "Ctrl + T",
+  "Añadir la transición estándar (fundido encadenado predeterminado) en la edición seleccionada"
+ ],
+ "Ctrl + B\tSplit clip (blade at playhead)": [
+  "Ctrl + B",
+  "Dividir el clip (cuchilla en el cabezal de reproducción)"
+ ],
+ "Ctrl + \\\tSplit clip (add an edit at the playhead)": [
+  "Ctrl + \\",
+  "Dividir el clip (añadir una edición en el cabezal de reproducción)"
+ ],
+ "Ctrl + Shift + L\tToggle linked selection on / off": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar la selección vinculada"
+ ],
+ "Shift + Z\tFit timeline to window": [
+  "Shift + Z",
+  "Ajustar la línea de tiempo a la ventana"
+ ],
+ "N\tToggle snapping on / off": [
+  "N",
+  "Activar o desactivar el ajuste magnético"
+ ],
+ "Q\tToggle between Source and Timeline viewers": [
+  "Q",
+  "Alternar entre los visores de origen y de línea de tiempo"
+ ],
+ "E\tExtend edit to playhead": [
+  "E",
+  "Extender la edición hasta el cabezal de reproducción"
+ ],
+ "F\tMatch frame": [
+  "F",
+  "Igualar fotograma"
+ ],
+ "-- Tools (Edit Page) --": "-- Herramientas (página Edición) --",
+ "A\tSelection / Arrow tool": [
+  "A",
+  "Herramienta de selección (flecha)"
+ ],
+ "T\tTrim mode": [
+  "T",
+  "Modo de recorte"
+ ],
+ "B\tBlade tool": [
+  "B",
+  "Herramienta Cuchilla"
+ ],
+ "Ctrl + Shift + A\tDeselect all": [
+  "Ctrl + Shift + A",
+  "Anular toda la selección"
+ ],
+ "-- Page Switching --": "-- Cambio de página --",
+ "Shift + 1\tProject Manager": [
+  "Shift + 1",
+  "Administrador de proyectos"
+ ],
+ "Shift + 2\tEdit page": [
+  "Shift + 2",
+  "Página Edición"
+ ],
+ "Shift + 3\tFusion page": [
+  "Shift + 3",
+  "Página Fusion"
+ ],
+ "Shift + 4\tColor page": [
+  "Shift + 4",
+  "Página Color"
+ ],
+ "Shift + 5\tFairlight page": [
+  "Shift + 5",
+  "Página Fairlight"
+ ],
+ "Shift + 6\tDeliver page": [
+  "Shift + 6",
+  "Página Entrega"
+ ],
+ "Shift + 8\tMedia page": [
+  "Shift + 8",
+  "Página Medios"
+ ],
+ "-- Color Page --": "-- Página Color --",
+ "Alt + S\tAdd color version": [
+  "Alt + S",
+  "Añadir una versión de color"
+ ],
+ "Ctrl + G\tReset all grades (node graph)": [
+  "Ctrl + G",
+  "Restablecer todas las correcciones (gráfico de nodos)"
+ ],
+ "Shift + H\tHighlight mode": [
+  "Shift + H",
+  "Modo de resaltado"
+ ],
+ "Ctrl + D\tToggle bypass for current node": [
+  "Ctrl + D",
+  "Activar o desactivar la omisión del nodo actual"
+ ],
+ "Ctrl + Alt + G\tGrab still (create gallery still)": [
+  "Ctrl + Alt + G",
+  "Capturar una imagen fija (para la galería)"
+ ],
+ "Ctrl + Left / Right\tGo to previous / next clip": [
+  "Ctrl + Left / Right",
+  "Ir al clip anterior / siguiente"
+ ]
+}

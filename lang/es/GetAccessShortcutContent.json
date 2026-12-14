@@ -1,0 +1,565 @@
+{
+ "MICROSOFT ACCESS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT ACCESS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Access 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).": "Se aplica a: Microsoft Access 2016, 2019, 2021, 2024 y Microsoft 365 (escritorio).",
+ "Verified against Microsoft 365 documentation current as of 2026.": "Basado en la documentación de Microsoft 365 vigente en 2026.",
+ "Most shortcuts also apply to Access 2013.": "La mayoría de los atajos también sirven en Access 2013.",
+ "-- Navigation --": "-- Navegación --",
+ "F6\tCycle through window panes": [
+  "F6",
+  "Recorrer los paneles de la ventana"
+ ],
+ "Tab\tMove to next field": [
+  "Tab",
+  "Ir al campo siguiente"
+ ],
+ "Shift + Tab\tMove to previous field": [
+  "Shift + Tab",
+  "Ir al campo anterior"
+ ],
+ "Ctrl + Tab\tSwitch to the next tab in a dialog box; exit a subdatasheet or subform to the next field or record": [
+  "Ctrl + Tab",
+  "Ir a la pestaña siguiente de un cuadro de diálogo; salir de una subhoja de datos o subformulario al campo o registro siguiente"
+ ],
+ "Ctrl + Home\tGo to first record": [
+  "Ctrl + Home",
+  "Ir al primer registro"
+ ],
+ "Ctrl + End\tGo to last record": [
+  "Ctrl + End",
+  "Ir al último registro"
+ ],
+ "Page Up / Down\tMove one screen of records": [
+  "Page Up / Down",
+  "Moverse una pantalla de registros"
+ ],
+ "Alt + F5\tMove to the Record Number box, type the number, press Enter": [
+  "Alt + F5",
+  "Ir al cuadro Número de registro, escribir el número y pulsar Intro"
+ ],
+ "Ctrl + F6\tNext database window": [
+  "Ctrl + F6",
+  "Ventana de base de datos siguiente"
+ ],
+ "F11\tShow/hide Navigation Pane": [
+  "F11",
+  "Mostrar u ocultar el panel de navegación"
+ ],
+ "-- Records --": "-- Registros --",
+ "Ctrl + Plus (+)\tAdd new record": [
+  "Ctrl + Plus (+)",
+  "Añadir un registro nuevo"
+ ],
+ "Ctrl + Minus (-)\tDelete current record": [
+  "Ctrl + Minus (-)",
+  "Eliminar el registro actual"
+ ],
+ "Shift + Enter\tSave current record": [
+  "Shift + Enter",
+  "Guardar el registro actual"
+ ],
+ "Ctrl + Z\tUndo changes to current field": [
+  "Ctrl + Z",
+  "Deshacer los cambios del campo actual"
+ ],
+ "Escape\tUndo changes to current field / record": [
+  "Escape",
+  "Deshacer los cambios del campo o del registro actual"
+ ],
+ "F9\tRefresh the contents of a Lookup field list or combo box": [
+  "F9",
+  "Actualizar el contenido de la lista de un campo de búsqueda o cuadro combinado"
+ ],
+ "Ctrl + ' (apostrophe)\tInsert the value from the same field in the previous record": [
+  "Ctrl + ' (apostrophe)",
+  "Insertar el valor del mismo campo del registro anterior"
+ ],
+ "Ctrl + ; (semicolon)\tInsert the current date": [
+  "Ctrl + ; (semicolon)",
+  "Insertar la fecha actual"
+ ],
+ "Ctrl + Shift + :\tInsert the current time": [
+  "Ctrl + Shift + :",
+  "Insertar la hora actual"
+ ],
+ "Ctrl + Alt + Spacebar\tInsert the default value for a field": [
+  "Ctrl + Alt + Spacebar",
+  "Insertar el valor predeterminado del campo"
+ ],
+ "-- Editing --": "-- Edición --",
+ "F2\tToggle between navigation and editing mode": [
+  "F2",
+  "Alternar entre el modo de navegación y el de edición"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + A\tSelect all records (in datasheet)": [
+  "Ctrl + A",
+  "Seleccionar todos los registros (en la hoja de datos)"
+ ],
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tFind and replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Shift + F2\tOpen Zoom box (expand current field)": [
+  "Shift + F2",
+  "Abrir el cuadro Zoom (ampliar el campo actual)"
+ ],
+ "Alt + F8\tShow or hide the Field List pane (Design or Layout view)": [
+  "Alt + F8",
+  "Mostrar u ocultar el panel Lista de campos (vista Diseño o Presentación)"
+ ],
+ "Shift + F4\tFind the next occurrence when the Find dialog box is closed": [
+  "Shift + F4",
+  "Buscar la aparición siguiente con el cuadro Buscar cerrado"
+ ],
+ "Shift + F9\tRequery the underlying tables": [
+  "Shift + F9",
+  "Volver a consultar las tablas subyacentes"
+ ],
+ "Ctrl + G\tDisplay the Immediate window in the Visual Basic Editor": [
+  "Ctrl + G",
+  "Mostrar la ventana Inmediato en el Editor de Visual Basic"
+ ],
+ "F4\tOpen dropdown list for current field": [
+  "F4",
+  "Abrir la lista desplegable del campo actual"
+ ],
+ "-- Objects & Design --": "-- Objetos y diseño --",
+ "Ctrl + Enter\tOpen selected object in Design view": [
+  "Ctrl + Enter",
+  "Abrir el objeto seleccionado en la vista Diseño"
+ ],
+ "Alt + Enter\tOpen properties sheet for selected object": [
+  "Alt + Enter",
+  "Abrir la hoja de propiedades del objeto seleccionado"
+ ],
+ "Ctrl + S\tSave current object": [
+  "Ctrl + S",
+  "Guardar el objeto actual"
+ ],
+ "F12\tSave as": [
+  "F12",
+  "Guardar como"
+ ],
+ "Ctrl + W\tClose current object": [
+  "Ctrl + W",
+  "Cerrar el objeto actual"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + N\tNew database": [
+  "Ctrl + N",
+  "Base de datos nueva"
+ ],
+ "Ctrl + O\tOpen database": [
+  "Ctrl + O",
+  "Abrir una base de datos"
+ ],
+ "Alt + F4\tExit Access": [
+  "Alt + F4",
+  "Salir de Access"
+ ],
+ "-- Query Design --": "-- Diseño de consultas --",
+ "F5\tRun query": [
+  "F5",
+  "Ejecutar la consulta"
+ ],
+ "Ctrl + F4\tClose query": [
+  "Ctrl + F4",
+  "Cerrar la consulta"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access) --": "-- Sugerencias de teclas de la cinta de opciones (acceso con Alt) --",
+ "Press and release Alt (or F10) to display Key Tips. Access's ribbon is heavily contextual:": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas. La cinta de Access es muy contextual:",
+ "tabs change depending on the object type being viewed (Table, Query, Form, Report).": "las pestañas cambian según el tipo de objeto que se esté viendo (tabla, consulta, formulario, informe). Las letras son las de Access en inglés.",
+ "-- Top-Level Tabs (main window) --": "-- Pestañas principales (ventana principal) --",
+ "Alt + F\tFile (Backstage)": [
+  "Alt + F",
+  "Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + C\tCreate tab": [
+  "Alt + C",
+  "Pestaña Crear"
+ ],
+ "Alt + X\tExternal Data tab": [
+  "Alt + X",
+  "Pestaña Datos externos"
+ ],
+ "Alt + Y, 1\tDatabase Tools tab": [
+  "Alt + Y, 1",
+  "Pestaña Herramientas de base de datos"
+ ],
+ "Alt + Y2\tHelp tab": [
+  "Alt + Y2",
+  "Pestaña Ayuda"
+ ],
+ "Alt + Q\tSearch / Tell Me": [
+  "Alt + Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tView menu (S=Datasheet, D=Design, L=Layout, O=Form)": [
+  "V",
+  "Menú Ver (hoja de datos, diseño, presentación, formulario)"
+ ],
+ "VP\tPaste": [
+  "VP",
+  "Pegar"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "AZ\tSort Ascending (A-Z)": [
+  "AZ",
+  "Orden ascendente (A-Z)"
+ ],
+ "ZA\tSort Descending (Z-A)": [
+  "ZA",
+  "Orden descendente (Z-A)"
+ ],
+ "SR\tRemove Sort": [
+  "SR",
+  "Quitar el orden"
+ ],
+ "T\tFilter": [
+  "T",
+  "Filtro"
+ ],
+ "T2\tToggle Filter": [
+  "T2",
+  "Alternar filtro"
+ ],
+ "AV\tAdvanced Filter/Sort": [
+  "AV",
+  "Filtro u orden avanzado"
+ ],
+ "RF\tRefresh All": [
+  "RF",
+  "Actualizar todo"
+ ],
+ "NW\tNew Record": [
+  "NW",
+  "Registro nuevo"
+ ],
+ "SA\tSave Record": [
+  "SA",
+  "Guardar el registro"
+ ],
+ "DR\tDelete Record": [
+  "DR",
+  "Eliminar el registro"
+ ],
+ "TS\tTotals": [
+  "TS",
+  "Totales"
+ ],
+ "SP\tSpelling (F7)": [
+  "SP",
+  "Ortografía (F7)"
+ ],
+ "M\tMore (Row Height, Column Width, etc.)": [
+  "M",
+  "Más (alto de fila, ancho de columna, etc.)"
+ ],
+ "FD\tFind": [
+  "=BU",
+  "Buscar (Buscar y reemplazar)"
+ ],
+ "R\tReplace": [
+  "=RE",
+  "Reemplazar"
+ ],
+ "G\tGo To (F=First, E=End, N=Next, P=Previous, W=New)": [
+  "G",
+  "Ir a (primero, último, siguiente, anterior, nuevo)"
+ ],
+ "SL\tSelect": [
+  "SL",
+  "Seleccionar (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "FF\tFont": [
+  "FF",
+  "Fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tAlign Center": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "H\tBackground Color": [
+  "H",
+  "Color de fondo"
+ ],
+ "GL\tGridlines": [
+  "GL",
+  "Líneas de cuadrícula"
+ ],
+ "AF\tAlternate Row Color": [
+  "AF",
+  "Color de fila alterno"
+ ],
+ "-- Create Tab (Alt + C, then) --": "-- Pestaña Crear (la letra de la pestaña y después) --",
+ "PT\tApplication Parts / Table Templates": [
+  "PT",
+  "Elementos de aplicación / plantillas de tabla"
+ ],
+ "TN\tTable": [
+  "TN",
+  "Tabla"
+ ],
+ "TD\tTable Design": [
+  "TD",
+  "Diseño de tabla"
+ ],
+ "SL\tSharePoint Lists": [
+  "SL",
+  "Listas de SharePoint"
+ ],
+ "QW\tQuery Wizard": [
+  "QW",
+  "Asistente para consultas"
+ ],
+ "QD\tQuery Design": [
+  "QD",
+  "Diseño de consulta"
+ ],
+ "FN\tForm": [
+  "FN",
+  "Formulario"
+ ],
+ "FR\tForm Design": [
+  "FR",
+  "Diseño del formulario"
+ ],
+ "BF\tBlank Form": [
+  "BF",
+  "Formulario en blanco"
+ ],
+ "FW\tForm Wizard": [
+  "FW",
+  "Asistente para formularios"
+ ],
+ "NV\tNavigation Form": [
+  "NV",
+  "Formulario de navegación"
+ ],
+ "MF\tMore Forms (Split, Multiple Items, Datasheet, etc.)": [
+  "MF",
+  "Más formularios (dividido, varios elementos, hoja de datos, etc.)"
+ ],
+ "RN\tReport": [
+  "RN",
+  "Informe"
+ ],
+ "RD\tReport Design": [
+  "RD",
+  "Diseño de informe"
+ ],
+ "BR\tBlank Report": [
+  "BR",
+  "Informe en blanco"
+ ],
+ "RW\tReport Wizard": [
+  "RW",
+  "Asistente para informes"
+ ],
+ "LA\tLabels": [
+  "LA",
+  "Etiquetas"
+ ],
+ "M1\tMacro": [
+  "M1",
+  "Macro"
+ ],
+ "M2\tModule (VBA)": [
+  "M2",
+  "Módulo (VBA)"
+ ],
+ "CM\tClass Module": [
+  "CM",
+  "Módulo de clase"
+ ],
+ "-- External Data Tab (Alt + X, then) --": "-- Pestaña Datos externos (la letra de la pestaña y después) --",
+ "SM\tSaved Imports": [
+  "SM",
+  "Importaciones guardadas"
+ ],
+ "SE\tSaved Exports": [
+  "SE",
+  "Exportaciones guardadas"
+ ],
+ "LL\tLinked Table Manager": [
+  "LL",
+  "Administrador de tablas vinculadas"
+ ],
+ "NS\tNew Data Source (import menu: Access, Excel, SharePoint, ODBC, Text, XML, etc.)": [
+  "NS",
+  "Nuevo origen de datos (menú de importación: Access, Excel, SharePoint, ODBC, texto, XML, etc.)"
+ ],
+ "XC\tExcel (Export)": [
+  "XC",
+  "Excel (exportar)"
+ ],
+ "XT\tText File (Export)": [
+  "XT",
+  "Archivo de texto (exportar)"
+ ],
+ "XX\tXML File (Export)": [
+  "XX",
+  "Archivo XML (exportar)"
+ ],
+ "XP\tPDF or XPS (Export)": [
+  "XP",
+  "PDF o XPS (exportar)"
+ ],
+ "XW\tWord (Export - Merge or RTF)": [
+  "XW",
+  "Word (exportar: combinar o RTF)"
+ ],
+ "EM\tEmail": [
+  "EM",
+  "Correo electrónico"
+ ],
+ "-- Database Tools Tab (Alt + Y, 1, then) --": "-- Pestaña Herramientas de base de datos (la letra de la pestaña y después) --",
+ "CD\tCompact and Repair Database": [
+  "CD",
+  "Compactar y reparar base de datos"
+ ],
+ "V\tVisual Basic Editor": [
+  "V",
+  "Editor de Visual Basic"
+ ],
+ "RM\tRelationships": [
+  "RM",
+  "Relaciones"
+ ],
+ "DA\tDatabase Documenter": [
+  "DA",
+  "Documentador de base de datos"
+ ],
+ "AN\tAnalyze Performance": [
+  "AN",
+  "Analizar rendimiento"
+ ],
+ "AT\tAnalyze Table": [
+  "AT",
+  "Analizar tabla"
+ ],
+ "DT\tAccess Database (split)": [
+  "DT",
+  "Base de datos de Access (dividir)"
+ ],
+ "PS\tSharePoint (move data)": [
+  "PS",
+  "SharePoint (mover datos)"
+ ],
+ "DP\tLinked Table Manager": [
+  "DP",
+  "Administrador de tablas vinculadas"
+ ],
+ "AS\tAdd-ins": [
+  "AS",
+  "Complementos (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "RA\tRun Macro": [
+  "RA",
+  "Ejecutar macro"
+ ],
+ "CM\tConvert Macros to Visual Basic": [
+  "CM",
+  "Convertir macros a Visual Basic"
+ ],
+ "ER\tEncrypt with Password": [
+  "ER",
+  "Cifrar con contraseña"
+ ],
+ "-- Contextual Tabs (when editing an object) --": "-- Pestañas contextuales (al editar un objeto) --",
+ "Alt + JD (Table Design)\tPrimary Key, Indexes, Relationships, Property Sheet": [
+  "Alt + JD (Table Design)",
+  "Clave principal, índices, relaciones, hoja de propiedades"
+ ],
+ "Alt + JT (Table Fields)\tData Type, Validation, Default Value (Datasheet view)": [
+  "Alt + JT (Table Fields)",
+  "Tipo de datos, validación, valor predeterminado (vista Hoja de datos)"
+ ],
+ "Alt + JD (Query Design)\tRun, Select/Update/Delete/Crosstab, Totals, Parameters": [
+  "Alt + JD (Query Design)",
+  "Ejecutar, selección, actualización, eliminación o referencias cruzadas, totales, parámetros"
+ ],
+ "Alt + J1 (Form Design)\tControls, Themes, Group & Sort, Add Fields": [
+  "Alt + J1 (Form Design)",
+  "Controles, temas, agrupar y ordenar, agregar campos"
+ ],
+ "Alt + JA (Form Arrange)\tLayout, Anchoring, Margins, Padding": [
+  "Alt + JA (Form Arrange)",
+  "Diseño, anclaje, márgenes, espaciado interno"
+ ],
+ "Alt + JF (Form Format)\tFont, Background Image, Conditional Formatting": [
+  "Alt + JF (Form Format)",
+  "Fuente, imagen de fondo, formato condicional"
+ ],
+ "Alt + JO (Report Design)\tThemes, Group & Sort, Totals, Page Numbers": [
+  "Alt + JO (Report Design)",
+  "Temas, agrupar y ordenar, totales, números de página"
+ ],
+ "Alt + JP (Report Page Setup)\tSize, Margins, Orientation, Columns": [
+  "Alt + JP (Report Page Setup)",
+  "Tamaño, márgenes, orientación, columnas"
+ ]
+}

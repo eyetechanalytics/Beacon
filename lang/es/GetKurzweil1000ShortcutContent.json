@@ -1,0 +1,135 @@
+{
+ "KURZWEIL 1000 KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE KURZWEIL 1000 (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Kurzweil 1000 v14 through v15 (Kurzweil Education / Cambium Learning).": "Se aplica a: Kurzweil 1000 v14 a v15 (Kurzweil Education / Cambium Learning).",
+ "Designed for blind users; all functions are keyboard-accessible.": "Diseñado para personas ciegas; todas las funciones se usan con el teclado.",
+ "Verified as current 2026.": "Comprobado como vigente en 2026.",
+ "-- Reading Controls --": "-- Controles de lectura --",
+ "F5\tStart or stop reading at the cursor (toggle)": [
+  "F5",
+  "Iniciar o detener la lectura en el cursor"
+ ],
+ "F6\tGo back one reading unit (line, sentence or paragraph)": [
+  "F6",
+  "Retroceder una unidad de lectura (línea, frase o párrafo)"
+ ],
+ "Ctrl + F5\tReturn to the previous cursor position": [
+  "Ctrl + F5",
+  "Volver a la posición anterior del cursor"
+ ],
+ "Ctrl + F6\tMove to the next open document": [
+  "Ctrl + F6",
+  "Ir al siguiente documento abierto"
+ ],
+ "Ctrl + Shift + F6\tMove to the previous open document": [
+  "Ctrl + Shift + F6",
+  "Ir al documento abierto anterior"
+ ],
+ "F7\tRepeat the current reading unit": [
+  "F7",
+  "Repetir la unidad de lectura actual"
+ ],
+ "F8\tGo forward one reading unit": [
+  "F8",
+  "Avanzar una unidad de lectura"
+ ],
+ "F11\tDecrease reading speed": [
+  "F11",
+  "Reducir la velocidad de lectura"
+ ],
+ "F12\tIncrease reading speed": [
+  "F12",
+  "Aumentar la velocidad de lectura"
+ ],
+ "Ctrl + Left/Right\tMove to the previous/next word when editing text": [
+  "Ctrl + Left/Right",
+  "Ir a la palabra anterior / siguiente al editar texto"
+ ],
+ "Ctrl + Up/Down\tSkip backward/forward one paragraph": [
+  "Ctrl + Up/Down",
+  "Saltar un párrafo hacia atrás / delante"
+ ],
+ "Ctrl + Home/End\tGo to beginning/end of document": [
+  "Ctrl + Home/End",
+  "Ir al principio / final del documento"
+ ],
+ "-- Document Navigation --": "-- Navegación por el documento --",
+ "Ctrl + G\tGo to page": [
+  "Ctrl + G",
+  "Ir a una página"
+ ],
+ "Ctrl + F\tFind text": [
+  "Ctrl + F",
+  "Buscar texto"
+ ],
+ "Page Up / Page Down\tGo to previous/next page": [
+  "Page Up / Page Down",
+  "Ir a la página anterior / siguiente"
+ ],
+ "Ctrl + Page Up\tMove up one screen": [
+  "Ctrl + Page Up",
+  "Subir una pantalla"
+ ],
+ "Ctrl + Page Down\tMove down one screen": [
+  "Ctrl + Page Down",
+  "Bajar una pantalla"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + O\tOpen a document": [
+  "Ctrl + O",
+  "Abrir un documento"
+ ],
+ "Ctrl + S\tSave current document": [
+  "Ctrl + S",
+  "Guardar el documento actual"
+ ],
+ "Ctrl + P\tPrint document": [
+  "Ctrl + P",
+  "Imprimir el documento"
+ ],
+ "F4\tClose the current document": [
+  "F4",
+  "Cerrar el documento actual"
+ ],
+ "Ctrl + N\tNew document": [
+  "Ctrl + N",
+  "Documento nuevo"
+ ],
+ "-- Tools & Settings --": "-- Herramientas y configuración --",
+ "Ctrl + T\tHear the time (press twice for the date)": [
+  "Ctrl + T",
+  "Oír la hora (pulse dos veces para la fecha)"
+ ],
+ "F9\tStart a new scan (F9 again cancels)": [
+  "F9",
+  "Iniciar un escaneo nuevo (F9 otra vez lo cancela)"
+ ],
+ "Ctrl + B\tCreate a bookmark at the cursor (press twice for a multi-level bookmark)": [
+  "Ctrl + B",
+  "Crear un marcador en el cursor (pulse dos veces para un marcador de varios niveles)"
+ ],
+ "Ctrl + I\tToggle italic when editing text": [
+  "Ctrl + I",
+  "Activar o desactivar la cursiva al editar texto"
+ ],
+ "F1\tOpen Kurzweil 1000 Help": [
+  "F1",
+  "Abrir la ayuda de Kurzweil 1000"
+ ],
+ "Shift + F1\tHear the current page number, line number and document name": [
+  "Shift + F1",
+  "Oír el número de página, el número de línea y el nombre del documento"
+ ],
+ "F3\tContinue the last search forward (Shift + F3 searches backward)": [
+  "F3",
+  "Continuar la última búsqueda hacia delante (Mayús + F3 busca hacia atrás)"
+ ],
+ "Ctrl + F8\tExpand the selection by word, line, sentence, paragraph, page": [
+  "Ctrl + F8",
+  "Ampliar la selección por palabra, línea, frase, párrafo o página"
+ ],
+ "Alt + F4\tExit Kurzweil 1000": [
+  "Alt + F4",
+  "Salir de Kurzweil 1000"
+ ]
+}

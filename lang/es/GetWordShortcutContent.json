@@ -1,0 +1,1129 @@
+{
+ "MICROSOFT WORD KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT WORD",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Word 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).": "Se aplica a: Microsoft Word 2016, 2019, 2021, 2024 y Microsoft 365 (escritorio).",
+ "Verified against Microsoft 365 documentation current as of 2026.": "Basado en la documentación de Microsoft 365 vigente en 2026.",
+ "Most shortcuts also apply to Word 2013. Word Online shortcuts may differ.": "La mayoría de los atajos también sirven en Word 2013; los de Word para la Web pueden ser distintos. Los atajos con letras y las letras de la cinta se copiaron de Word de Microsoft 365 en español (diciembre de 2026). Las teclas de símbolos se leyeron con un teclado de EE. UU. y pueden estar en otro lugar en un teclado español.",
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold selected text": [
+  "=Ctrl + N",
+  "Poner en negrita el texto seleccionado"
+ ],
+ "Ctrl + I\tItalicize selected text": [
+  "=Ctrl + K",
+  "Poner en cursiva el texto seleccionado"
+ ],
+ "Ctrl + U\tUnderline selected text": [
+  "=Ctrl + S",
+  "Subrayar el texto seleccionado"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "=Ctrl + Mayús + . (punto)",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "=Ctrl + Mayús + , (coma)",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + ]\tIncrease font size by 1 point": [
+  "=Ctrl + Alt + Mayús + . (punto)",
+  "Aumentar el tamaño de fuente 1 punto"
+ ],
+ "Ctrl + [\tDecrease font size by 1 point": [
+  "=Ctrl + Alt + Mayús + , (coma)",
+  "Reducir el tamaño de fuente 1 punto"
+ ],
+ "Ctrl + D or Ctrl + Shift + F\tOpen Font dialog box": [
+  "=Ctrl + M o Ctrl + Mayús + F",
+  "Abrir el cuadro de diálogo Fuente"
+ ],
+ "Ctrl + Shift + W\tUnderline words but not spaces": [
+  "=Ctrl + Mayús + P",
+  "Subrayar las palabras pero no los espacios"
+ ],
+ "Ctrl + Shift + D\tDouble-underline text": [
+  "Ctrl + Shift + D",
+  "Aplicar subrayado doble"
+ ],
+ "Ctrl + Shift + A\tChange selected text to all capitals (toggle)": [
+  "=Ctrl + Mayús + U",
+  "Poner el texto seleccionado en mayúsculas (activar o desactivar)"
+ ],
+ "Shift + F3\tChange case of selected text (cycle: Sentence case, lowercase, UPPERCASE)": [
+  "Shift + F3",
+  "Cambiar mayúsculas y minúsculas del texto seleccionado (va alternando: tipo oración, minúsculas, MAYÚSCULAS)"
+ ],
+ "Ctrl + =\tApply subscript formatting": [
+  "=Ctrl + Mayús + - (guion)",
+  "Aplicar formato de subíndice"
+ ],
+ "Ctrl + Shift + +\tApply superscript formatting": [
+  "=Ctrl + Mayús + = (igual, en teclado de EE. UU.)",
+  "Aplicar formato de superíndice"
+ ],
+ "Ctrl + Spacebar\tRemove character formatting (font, size, style, but not highlight)": [
+  "Ctrl + Spacebar",
+  "Quitar el formato de carácter (fuente, tamaño y estilo, pero no el resaltado)"
+ ],
+ "-- Paragraph Formatting --": "-- Formato de párrafo --",
+ "Ctrl + L\tLeft align paragraph": [
+  "=Ctrl + Q",
+  "Alinear el párrafo a la izquierda"
+ ],
+ "Ctrl + E\tCenter paragraph": [
+  "=Ctrl + T",
+  "Centrar el párrafo"
+ ],
+ "Ctrl + R\tRight align paragraph": [
+  "=Ctrl + D",
+  "Alinear el párrafo a la derecha"
+ ],
+ "Ctrl + J\tJustify paragraph": [
+  "Ctrl + J",
+  "Justificar el párrafo"
+ ],
+ "Ctrl + 1\tSingle-space lines": [
+  "Ctrl + 1",
+  "Interlineado sencillo"
+ ],
+ "Ctrl + 2\tDouble-space lines": [
+  "Ctrl + 2",
+  "Interlineado doble"
+ ],
+ "Ctrl + 5\tSet 1.5-line spacing": [
+  "Ctrl + 5",
+  "Interlineado de 1,5 líneas"
+ ],
+ "Ctrl + 0 (zero)\tAdd or remove one line space preceding a paragraph": [
+  "Ctrl + 0 (zero)",
+  "Agregar o quitar una línea de espacio antes del párrafo"
+ ],
+ "Ctrl + M\tIndent the paragraph from the left": [
+  "=Ctrl + H",
+  "Aplicar sangría izquierda al párrafo"
+ ],
+ "Ctrl + Shift + M\tRemove a paragraph indent from the left": [
+  "=Ctrl + Mayús + R",
+  "Quitar la sangría izquierda del párrafo"
+ ],
+ "Ctrl + T\tCreate a hanging indent": [
+  "=Ctrl + F",
+  "Crear una sangría francesa"
+ ],
+ "Ctrl + Shift + T\tReduce a hanging indent": [
+  "=Ctrl + Mayús + H",
+  "Reducir una sangría francesa"
+ ],
+ "Ctrl + Q\tRemove all paragraph formatting": [
+  "=Ctrl + W",
+  "Quitar todo el formato de párrafo (Word en español muestra Ctrl + W también para cerrar el documento; sin comprobar cuál se aplica)"
+ ],
+ "Ctrl + Shift + S\tOpen Apply Styles task pane": [
+  "=Ctrl + Mayús + W",
+  "Abrir el panel Aplicar estilos"
+ ],
+ "Alt + Ctrl + 1/2/3\tApply Heading 1/2/3 style": [
+  "=Ctrl + Mayús + 1, Ctrl + Alt + 2, Ctrl + Mayús + 3",
+  "Aplicar el estilo Título 1, Título 2 o Título 3"
+ ],
+ "Ctrl + Shift + N\tApply Normal style": [
+  "=Ctrl + Mayús + A",
+  "Aplicar el estilo Normal"
+ ],
+ "Ctrl + Shift + L\tApply List Bullet style": [
+  "=Ctrl + Mayús + I",
+  "Aplicar el estilo Lista con viñetas"
+ ],
+ "-- Document Navigation & Editing --": "-- Navegación y edición del documento --",
+ "Ctrl + Home\tGo to the beginning of the document": [
+  "Ctrl + Home",
+  "Ir al principio del documento"
+ ],
+ "Ctrl + End\tGo to the end of the document": [
+  "Ctrl + End",
+  "Ir al final del documento"
+ ],
+ "F5 or Ctrl + G\tOpen the Go To dialog box": [
+  "=F5 o Ctrl + I",
+  "Abrir el cuadro de diálogo Ir a"
+ ],
+ "Ctrl + H\tOpen the Replace dialog box": [
+  "=Ctrl + L",
+  "Abrir el cuadro de diálogo Reemplazar"
+ ],
+ "F7\tDisplay the Editor task pane (Spelling & Grammar)": [
+  "F7",
+  "Mostrar el panel Editor (Ortografía y gramática)"
+ ],
+ "Shift + F7\tOpen the Thesaurus task pane": [
+  "Shift + F7",
+  "Abrir el panel Sinónimos"
+ ],
+ "Ctrl + Enter\tInsert a page break": [
+  "Ctrl + Enter",
+  "Insertar un salto de página"
+ ],
+ "Ctrl + Shift + Enter\tInsert a column break": [
+  "Ctrl + Shift + Enter",
+  "Insertar un salto de columna"
+ ],
+ "F4\tRepeat the last command or action, if possible": [
+  "F4",
+  "Repetir el último comando o acción, si es posible"
+ ],
+ "Ctrl + Shift + V\tPaste text only": [
+  "Ctrl + Shift + V",
+  "Pegar solo el texto"
+ ],
+ "Ctrl + Alt + M\tInsert a comment": [
+  "=Ctrl + Alt + A",
+  "Insertar un comentario"
+ ],
+ "Ctrl + Shift + E\tTurn change tracking on or off": [
+  "Ctrl + Shift + E",
+  "Activar o desactivar el control de cambios"
+ ],
+ "Ctrl + F\tDisplay the Navigation task pane to search the document": [
+  "=Ctrl + B",
+  "Mostrar el panel Navegación para buscar en el documento"
+ ],
+ "Alt + F7\tFind the next spelling or grammatical error": [
+  "Alt + F7",
+  "Buscar el siguiente error ortográfico o gramatical"
+ ],
+ "-- Working with Tables --": "-- Trabajar con tablas --",
+ "Tab\tMove to the next cell / Add a new row at the end of the table": [
+  "Tab",
+  "Ir a la celda siguiente / Agregar una fila nueva al final de la tabla"
+ ],
+ "Shift + Tab\tMove to the previous cell": [
+  "Shift + Tab",
+  "Ir a la celda anterior"
+ ],
+ "Alt + Home/End\tFirst/last cell in a row": [
+  "Alt + Home/End",
+  "Primera o última celda de la fila"
+ ],
+ "Alt + Page Up/Page Down\tFirst/last cell in a column": [
+  "Alt + Page Up/Page Down",
+  "Primera o última celda de la columna"
+ ],
+ "Alt + Shift + Up/Down Arrow\tMove current row up/down": [
+  "Alt + Shift + Up/Down Arrow",
+  "Mover la fila actual hacia arriba o hacia abajo"
+ ],
+ "-- Other Useful Shortcuts --": "-- Otros atajos útiles --",
+ "Ctrl + K\tInsert a hyperlink": [
+  "=Ctrl + Alt + K",
+  "Insertar un hipervínculo"
+ ],
+ "Alt + Shift + D\tInsert the current date field": [
+  "=Alt + Mayús + F",
+  "Insertar un campo con la fecha actual"
+ ],
+ "Alt + Shift + T\tInsert the current time field": [
+  "=Alt + Mayús + H",
+  "Insertar un campo con la hora actual"
+ ],
+ "Ctrl + F1\tShow or hide the ribbon": [
+  "Ctrl + F1",
+  "Mostrar u ocultar la cinta de opciones"
+ ],
+ "F12\tOpen the Save As dialog box": [
+  "F12",
+  "Abrir el cuadro de diálogo Guardar como"
+ ],
+ "Alt + Ctrl + F\tInsert a footnote": [
+  "=Ctrl + Alt + O",
+  "Insertar una nota al pie"
+ ],
+ "Alt + Ctrl + D\tInsert an endnote": [
+  "=Ctrl + Alt + L",
+  "Insertar una nota al final"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access) --": "-- Sugerencias de teclas de la cinta de opciones (acceso con Alt) --",
+ "Press and release Alt to show Key Tips (letter badges) on each ribbon tab.": "Pulse y suelte Alt para ver las sugerencias de teclas (letras) en cada pestaña de la cinta. Las letras cambian con el idioma y la versión de Office: guíese siempre por las que aparecen en pantalla.",
+ "Then press the letter for the tab, followed by the letter(s) for the command.": "Después pulse la letra de la pestaña y luego la letra o letras del comando.",
+ "Press Esc or Alt again to cancel Key Tips. Press F10 as an alternative to Alt.": "Pulse Esc o Alt otra vez para cancelar las sugerencias de teclas. También puede usar F10 en lugar de Alt.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + F\tFile (Backstage view)": [
+  "=Alt + A",
+  "Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + N\tInsert tab": [
+  "=Alt + B, 2",
+  "Pestaña Insertar"
+ ],
+ "Alt + J, I\tDraw tab (when available)": [
+  "=Alt + J, I",
+  "Pestaña Dibujar, si está disponible"
+ ],
+ "Alt + G\tDesign tab": [
+  "=Alt + S",
+  "Pestaña Diseño"
+ ],
+ "Alt + P\tLayout tab": [
+  "Alt + P",
+  "Pestaña Disposición"
+ ],
+ "Alt + S\tReferences tab": [
+  "=Alt + K",
+  "Pestaña Referencias"
+ ],
+ "Alt + M\tMailings tab": [
+  "=Alt + D",
+  "Pestaña Correspondencia"
+ ],
+ "Alt + R\tReview tab": [
+  "Alt + R",
+  "Pestaña Revisar"
+ ],
+ "Alt + W\tView tab": [
+  "Alt + W",
+  "Pestaña Vista"
+ ],
+ "Alt + Y\tHelp tab": [
+  "=Alt + N",
+  "Pestaña Ayuda"
+ ],
+ "Alt + Q\tSearch / Tell Me what you want to do": [
+  "Alt + Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "Alt + 1..9\tActivate Quick Access Toolbar item 1-9": [
+  "Alt + 1..9",
+  "Activar el elemento 1 a 9 de la barra de herramientas de acceso rápido"
+ ],
+ "-- File (Backstage) Menu (Alt + F, then) --": "-- Menú Archivo (vista Backstage) (la letra de la pestaña y después) --",
+ "H\tHome": [
+  "=I",
+  "Inicio"
+ ],
+ "N\tNew": [
+  "N",
+  "Nuevo"
+ ],
+ "O\tOpen": [
+  "=Q",
+  "Abrir"
+ ],
+ "I\tInfo": [
+  "=F",
+  "Información"
+ ],
+ "S\tSave": [
+  "=D",
+  "Guardar"
+ ],
+ "A\tSave As (or Save a Copy on OneDrive files)": [
+  "=V",
+  "Guardar como (o Guardar una copia en archivos de OneDrive)"
+ ],
+ "P\tPrint": [
+  "=K",
+  "Imprimir"
+ ],
+ "D\tShare": [
+  "=H",
+  "Compartir"
+ ],
+ "E\tExport": [
+  "=X",
+  "Exportar"
+ ],
+ "C\tClose": [
+  "=E",
+  "Cerrar"
+ ],
+ "T\tOptions (Word Options)": [
+  "=O",
+  "Opciones (Opciones de Word)"
+ ],
+ "R\tRecent (within Open)": [
+  "R",
+  "Recientes (dentro de Abrir) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "VS\tPaste Special": [
+  "VS",
+  "Pegado especial (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "VT\tPaste as Text / Keep Text Only": [
+  "VT",
+  "Pegar como texto / Mantener solo texto (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "FF\tFont Name": [
+  "=FU",
+  "Nombre de la fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "FG\tGrow Font (+1 pt)": [
+  "=AA",
+  "Aumentar tamaño de fuente (+1 pt)"
+ ],
+ "FK\tShrink Font (-1 pt)": [
+  "FK",
+  "Disminuir tamaño de fuente (-1 pt)"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline (click arrow for style)": [
+  "3",
+  "Subrayado (la flecha abre los estilos)"
+ ],
+ "4\tStrikethrough": [
+  "4",
+  "Tachado"
+ ],
+ "5\tSubscript": [
+  "5",
+  "Subíndice"
+ ],
+ "6\tSuperscript": [
+  "6",
+  "Superíndice"
+ ],
+ "7\tChange Case menu": [
+  "7",
+  "Menú Cambiar mayúsculas y minúsculas"
+ ],
+ "H\tText Highlight Color": [
+  "=I1",
+  "Color de resaltado del texto"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "FN\tFont dialog (opens Font pane)": [
+  "=NF",
+  "Cuadro de diálogo Fuente"
+ ],
+ "E\tText Effects and Typography": [
+  "=G",
+  "Efectos de texto y tipografía"
+ ],
+ "U\tBullets": [
+  "=ÑV",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=IN",
+  "Numeración"
+ ],
+ "M\tMultilevel List": [
+  "=LI",
+  "Lista multinivel"
+ ],
+ "AO\tDecrease Indent": [
+  "=KI",
+  "Disminuir sangría"
+ ],
+ "AI\tIncrease Indent": [
+  "=QU",
+  "Aumentar sangría"
+ ],
+ "SO\tSort": [
+  "=Ç",
+  "Ordenar"
+ ],
+ "8\tShow/Hide Paragraph Marks (toggles)": [
+  "8",
+  "Mostrar u ocultar las marcas de párrafo"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "AJ\tJustify": [
+  "=UU",
+  "Justificar"
+ ],
+ "K\tLine and Paragraph Spacing": [
+  "=ES",
+  "Espaciado entre líneas y párrafos"
+ ],
+ "I\tShading": [
+  "=MO",
+  "Sombreado"
+ ],
+ "B\tBorders": [
+  "=RB",
+  "Bordes"
+ ],
+ "PG\tParagraph dialog": [
+  "=P",
+  "Cuadro de diálogo Párrafo"
+ ],
+ "L\tApply Styles / Styles gallery": [
+  "=BS",
+  "Aplicar estilos / Galería de estilos"
+ ],
+ "FY\tStyles Pane": [
+  "=TE",
+  "Panel Estilos"
+ ],
+ "FD\tFind (opens Navigation pane)": [
+  "=HU",
+  "Buscar (abre el panel Navegación)"
+ ],
+ "R\tReplace": [
+  "=RE",
+  "Reemplazar"
+ ],
+ "SL\tSelect menu (Select All, Objects, Text with Similar Formatting)": [
+  "=Ó",
+  "Menú Seleccionar (Seleccionar todo, objetos, texto con formato similar)"
+ ],
+ "-- Insert Tab (Alt + N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "NP\tCover Page": [
+  "=OO",
+  "Portada"
+ ],
+ "NB\tBlank Page": [
+  "=PG",
+  "Página en blanco"
+ ],
+ "B\tPage Break": [
+  "=SS",
+  "Salto de página"
+ ],
+ "T\tTable": [
+  "=BA",
+  "Tabla"
+ ],
+ "P\tPictures (then D=This Device, O=Stock Images, F=Online Pictures)": [
+  "=I1",
+  "Imágenes (se abre un menú: Este dispositivo, Imágenes de archivo, Imágenes en línea; siga las letras en pantalla)"
+ ],
+ "SH\tShapes": [
+  "=7",
+  "Formas"
+ ],
+ "M\tSmartArt": [
+  "=RM",
+  "SmartArt"
+ ],
+ "C\tChart": [
+  "=X",
+  "Gráfico"
+ ],
+ "SC\tScreenshot": [
+  "=AA",
+  "Captura de pantalla"
+ ],
+ "S1\tIcons": [
+  "=NS",
+  "Iconos"
+ ],
+ "3D\t3D Models": [
+  "=S3",
+  "Modelos 3D"
+ ],
+ "I\tLink / Hyperlink": [
+  "=I2",
+  "Vínculo / Hipervínculo"
+ ],
+ "RF\tCross-reference": [
+  "=U",
+  "Referencia cruzada"
+ ],
+ "K\tBookmark": [
+  "=C1",
+  "Marcador"
+ ],
+ "CC\tComment (new comment)": [
+  "=G",
+  "Comentario (nuevo comentario)"
+ ],
+ "H\tHeader": [
+  "H",
+  "Encabezado (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "O\tFooter": [
+  "=IP",
+  "Pie de página"
+ ],
+ "NU\tPage Number": [
+  "=L2",
+  "Número de página"
+ ],
+ "X\tText Box": [
+  "=3",
+  "Cuadro de texto"
+ ],
+ "Q\tQuick Parts": [
+  "=EL",
+  "Elementos rápidos"
+ ],
+ "W\tWordArt": [
+  "W",
+  "WordArt"
+ ],
+ "RC\tDrop Cap": [
+  "=VE",
+  "Letra capital"
+ ],
+ "SN\tSignature Line": [
+  "=AL",
+  "Línea de firma"
+ ],
+ "D\tDate & Time": [
+  "=J",
+  "Fecha y hora"
+ ],
+ "J\tObject (embed file)": [
+  "=OB",
+  "Objeto (insertar un archivo)"
+ ],
+ "E\tEquation": [
+  "=C2",
+  "Ecuación"
+ ],
+ "U\tSymbol": [
+  "=SM",
+  "Símbolo"
+ ],
+ "-- Draw Tab (Alt + J, I, then) --": "-- Pestaña Dibujar (la letra de la pestaña y después) --",
+ "SE\tSelect": [
+  "SE",
+  "Seleccionar (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "LE\tLasso Select": [
+  "LE",
+  "Selección de lazo (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "EE\tEraser": [
+  "EE",
+  "Borrador (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "P1..P4:                 Pen tools 1-4": "Lápices y marcadores: se eligen en la galería Herramientas de dibujo (G)",
+ "H1..H2:                 Highlighters": "Las letras de cada lápiz y marcador no se han comprobado en español",
+ "C\tColor": [
+  "C",
+  "Color (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "TK\tThickness": [
+  "TK",
+  "Grosor (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "D\tDraw with Touch (toggle)": [
+  "=R1",
+  "Dibujar con el tacto (activar o desactivar)"
+ ],
+ "K\tInk to Shape": [
+  "=H",
+  "Entrada de lápiz a forma"
+ ],
+ "I\tInk to Math": [
+  "=A2",
+  "Entrada de lápiz a matemáticas"
+ ],
+ "-- Design Tab (Alt + G, then) --": "-- Pestaña Diseño (la letra de la pestaña y después) --",
+ "TH\tDocument Themes gallery": [
+  "=A",
+  "Galería de temas del documento"
+ ],
+ "F\tDocument Formatting gallery": [
+  "=N",
+  "Galería de formato del documento"
+ ],
+ "TC\tColors": [
+  "=C",
+  "Colores"
+ ],
+ "TF\tFonts": [
+  "=U",
+  "Fuentes"
+ ],
+ "PS\tParagraph Spacing": [
+  "=SS",
+  "Espaciado entre párrafos"
+ ],
+ "TE\tEffects": [
+  "=9",
+  "Efectos"
+ ],
+ "SD\tSet as Default": [
+  "=D",
+  "Establecer como predeterminado"
+ ],
+ "PW\tWatermark": [
+  "=M",
+  "Marca de agua"
+ ],
+ "PC\tPage Color": [
+  "PC",
+  "Color de página"
+ ],
+ "PB\tPage Borders": [
+  "=B",
+  "Bordes de página"
+ ],
+ "-- Layout Tab (Alt + P, then) --": "-- Pestaña Disposición (la letra de la pestaña y después) --",
+ "MA\tMargins": [
+  "=M",
+  "Márgenes"
+ ],
+ "O\tOrientation": [
+  "=R",
+  "Orientación"
+ ],
+ "SZ\tSize (Paper Size)": [
+  "=J",
+  "Tamaño (tamaño del papel)"
+ ],
+ "J\tColumns": [
+  "=WC",
+  "Columnas"
+ ],
+ "B\tBreaks": [
+  "=S",
+  "Saltos"
+ ],
+ "LN\tLine Numbers": [
+  "=N",
+  "Números de línea"
+ ],
+ "HY\tHyphenation": [
+  "=G",
+  "Guiones"
+ ],
+ "IL\tIndent Left": [
+  "=Q",
+  "Sangría izquierda"
+ ],
+ "IR\tIndent Right": [
+  "=D",
+  "Sangría derecha"
+ ],
+ "SB\tSpacing Before": [
+  "=A1",
+  "Espaciado anterior"
+ ],
+ "SA\tSpacing After": [
+  "=E",
+  "Espaciado posterior"
+ ],
+ "AP\tPosition (for selected object)": [
+  "=LP",
+  "Posición (del objeto seleccionado)"
+ ],
+ "TW\tWrap Text": [
+  "=KA",
+  "Ajustar texto"
+ ],
+ "AF\tBring Forward": [
+  "=4",
+  "Traer adelante"
+ ],
+ "AE\tSend Backward": [
+  "=IE",
+  "Enviar atrás"
+ ],
+ "APP\tSelection Pane": [
+  "=X",
+  "Panel de selección"
+ ],
+ "AA\tAlign": [
+  "AA",
+  "Alinear"
+ ],
+ "AG\tGroup": [
+  "=NG",
+  "Agrupar (NG o ÑG; estaba atenuada al copiarla)"
+ ],
+ "RR\tRotate": [
+  "=II",
+  "Girar"
+ ],
+ "-- References Tab (Alt + S, then) --": "-- Pestaña Referencias (la letra de la pestaña y después) --",
+ "TC\tTable of Contents": [
+  "=T",
+  "Tabla de contenido"
+ ],
+ "AT\tAdd Text (for TOC)": [
+  "=G",
+  "Agregar texto (para la tabla de contenido)"
+ ],
+ "U\tUpdate Table (TOC)": [
+  "=F",
+  "Actualizar tabla (de contenido)"
+ ],
+ "F\tInsert Footnote": [
+  "=R",
+  "Insertar nota al pie"
+ ],
+ "E\tInsert Endnote": [
+  "=S",
+  "Insertar nota al final"
+ ],
+ "N\tNext Footnote": [
+  "=L",
+  "Siguiente nota al pie"
+ ],
+ "H\tShow Notes": [
+  "H",
+  "Mostrar notas (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "SR\tSearch (Researcher / Search pane)": [
+  "SR",
+  "Buscar (Investigador / panel de búsqueda) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "C\tInsert Citation": [
+  "=D",
+  "Insertar cita"
+ ],
+ "M\tManage Sources": [
+  "=Q",
+  "Administrar fuentes"
+ ],
+ "L\tBibliography Style": [
+  "=P",
+  "Estilo de bibliografía"
+ ],
+ "B\tBibliography": [
+  "B",
+  "Bibliografía"
+ ],
+ "PI\tInsert Caption": [
+  "=V",
+  "Insertar título"
+ ],
+ "G\tInsert Table of Figures": [
+  "=N",
+  "Insertar tabla de ilustraciones"
+ ],
+ "I\tMark Entry (Index)": [
+  "=M",
+  "Marcar entrada (índice)"
+ ],
+ "X\tInsert Index": [
+  "=E",
+  "Insertar índice"
+ ],
+ "-- Mailings Tab (Alt + M, then) --": "-- Pestaña Correspondencia (la letra de la pestaña y después) --",
+ "E\tEnvelopes": [
+  "=W",
+  "Sobres"
+ ],
+ "L\tLabels": [
+  "=Q",
+  "Etiquetas"
+ ],
+ "SM\tStart Mail Merge": [
+  "=Ó",
+  "Iniciar combinación de correspondencia"
+ ],
+ "SR\tSelect Recipients": [
+  "=J",
+  "Seleccionar destinatarios"
+ ],
+ "D\tEdit Recipient List": [
+  "=T",
+  "Editar lista de destinatarios"
+ ],
+ "HF\tHighlight Merge Fields": [
+  "=H",
+  "Resaltar campos de combinación"
+ ],
+ "AB\tAddress Block": [
+  "=B",
+  "Bloque de direcciones"
+ ],
+ "G\tGreeting Line": [
+  "=N",
+  "Línea de saludo"
+ ],
+ "I\tInsert Merge Field": [
+  "=M",
+  "Insertar campo combinado"
+ ],
+ "P\tPreview Results": [
+  "=V",
+  "Vista previa de resultados"
+ ],
+ "FM\tFinish & Merge": [
+  "=F",
+  "Finalizar y combinar"
+ ],
+ "-- Review Tab (Alt + R, then) --": "-- Pestaña Revisar (la letra de la pestaña y después) --",
+ "S\tSpelling & Grammar / Editor": [
+  "=C1",
+  "Editor (Ortografía y gramática es C2)"
+ ],
+ "TH\tThesaurus": [
+  "=Ó",
+  "Sinónimos"
+ ],
+ "W\tWord Count": [
+  "=L1",
+  "Contar palabras"
+ ],
+ "L\tLanguage": [
+  "=ID",
+  "Idioma"
+ ],
+ "C\tNew Comment": [
+  "=NU",
+  "Nuevo comentario"
+ ],
+ "D1\tDelete Comment": [
+  "=Q",
+  "Eliminar comentario"
+ ],
+ "V\tPrevious Comment": [
+  "=NA",
+  "Comentario anterior"
+ ],
+ "N\tNext Comment": [
+  "=IS",
+  "Comentario siguiente"
+ ],
+ "H\tShow Comments": [
+  "=E",
+  "Mostrar comentarios"
+ ],
+ "G\tTrack Changes (toggle)": [
+  "=K",
+  "Control de cambios (activar o desactivar)"
+ ],
+ "TM\tMarkup display menu": [
+  "=OM",
+  "Menú de presentación de las revisiones"
+ ],
+ "RP\tReviewing Pane": [
+  "=V",
+  "Panel de revisiones"
+ ],
+ "A2\tAccept (then A=This, C=All, S=Stop)": [
+  "=AA",
+  "Aceptar (se abre un menú; siga las letras en pantalla)"
+ ],
+ "J\tReject (then J=This, R=All, S=Stop)": [
+  "=NE",
+  "Rechazar (se abre un menú; siga las letras en pantalla)"
+ ],
+ "F\tPrevious Change": [
+  "=DN",
+  "Cambio anterior"
+ ],
+ "H2\tNext Change": [
+  "=F1",
+  "Cambio siguiente"
+ ],
+ "PR\tRestrict Editing / Protect": [
+  "=J",
+  "Restringir edición / Proteger"
+ ],
+ "LO\tRead Aloud (M365)": [
+  "=L2",
+  "Leer en voz alta (Microsoft 365)"
+ ],
+ "T\tTranslate": [
+  "=TR",
+  "Traducir"
+ ],
+ "-- View Tab (Alt + W, then) --": "-- Pestaña Vista (la letra de la pestaña y después) --",
+ "P\tPrint Layout": [
+  "=R",
+  "Diseño de impresión"
+ ],
+ "F\tFocus (M365)": [
+  "=O1",
+  "Concentración (Microsoft 365)"
+ ],
+ "R\tRead Mode": [
+  "=M",
+  "Modo de lectura"
+ ],
+ "L\tWeb Layout": [
+  "=Ñ",
+  "Diseño web"
+ ],
+ "E\tOutline": [
+  "E",
+  "Esquema"
+ ],
+ "U\tDraft": [
+  "=F",
+  "Borrador"
+ ],
+ "R2\tRuler (toggle)": [
+  "=L2",
+  "Regla (mostrar u ocultar)"
+ ],
+ "G\tGridlines (toggle)": [
+  "=W",
+  "Líneas de cuadrícula (mostrar u ocultar)"
+ ],
+ "K\tNavigation Pane (toggle)": [
+  "=P",
+  "Panel de navegación (mostrar u ocultar)"
+ ],
+ "J\tZoom dialog": [
+  "=GO",
+  "Cuadro de diálogo Zoom"
+ ],
+ "1\t100% zoom": [
+  "=0",
+  "Zoom al 100 %"
+ ],
+ "N\tNew Window": [
+  "N",
+  "Nueva ventana"
+ ],
+ "A\tArrange All": [
+  "=O2",
+  "Organizar todo"
+ ],
+ "S\tSplit": [
+  "=D",
+  "Dividir"
+ ],
+ "V\tSwitch Windows": [
+  "=CA",
+  "Cambiar ventanas"
+ ],
+ "M\tMacros": [
+  "=A",
+  "Macros"
+ ],
+ "-- Help Tab (Alt + Y, then) --": "-- Pestaña Ayuda (la letra de la pestaña y después) --",
+ "H\tHelp": [
+  "=A",
+  "Ayuda"
+ ],
+ "T\tContact Support": [
+  "=S",
+  "Ponerse en contacto con el soporte técnico"
+ ],
+ "V\tShow Training": [
+  "=M",
+  "Mostrar aprendizaje"
+ ],
+ "S1\tSend a Smile / Frown (Feedback)": [
+  "=C",
+  "Enviar una sonrisa o un ceño fruncido (comentarios)"
+ ],
+ "N\tWhat's New": [
+  "N",
+  "Novedades"
+ ],
+ "-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --": "-- Pestaña Programador (se activa en Archivo > Opciones > Personalizar cinta de opciones; letras de Office en inglés, sin comprobar en español) --",
+ "V\tVisual Basic Editor (Alt + F11 equivalent)": [
+  "V",
+  "Editor de Visual Basic (igual que Alt + F11) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "PM\tMacros (Alt + F8)": [
+  "PM",
+  "Macros (Alt + F8) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "R\tRecord Macro": [
+  "R",
+  "Grabar macro (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "PS\tMacro Security (Trust Center)": [
+  "PS",
+  "Seguridad de macros (Centro de confianza) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "P\tAdd-ins menu (Office / COM / Word)": [
+  "P",
+  "Menú de complementos (Office, COM, Word) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "O\tCOM Add-ins": [
+  "O",
+  "Complementos COM (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "X\tXML Mapping Pane / Structure": [
+  "X",
+  "Panel de asignación XML / Estructura (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "PP\tProtect / Restrict Editing": [
+  "PP",
+  "Proteger / Restringir edición (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "D\tDocument Template": [
+  "D",
+  "Plantilla del documento (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "Z\tBlock Authors (co-authoring)": [
+  "Z",
+  "Bloquear autores (coautoría) (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "-- Contextual Tabs (appear when an object is selected) --": "-- Pestañas contextuales (aparecen al seleccionar un objeto; letras de Office en inglés, sin comprobar en español) --",
+ "Alt + JT\tTable Layout / Design (when inside a table)": [
+  "Alt + JT",
+  "Disposición y Diseño de tabla (dentro de una tabla)"
+ ],
+ "Alt + JP\tPicture Format (when picture selected)": [
+  "Alt + JP",
+  "Formato de imagen (con una imagen seleccionada)"
+ ],
+ "Alt + JD\tShape Format (when shape/text box selected)": [
+  "Alt + JD",
+  "Formato de forma (con una forma o un cuadro de texto seleccionado)"
+ ],
+ "Alt + JC\tChart Design (when chart selected)": [
+  "Alt + JC",
+  "Diseño de gráfico (con un gráfico seleccionado)"
+ ],
+ "Alt + JN\tSmartArt Design (when SmartArt selected)": [
+  "Alt + JN",
+  "Diseño de SmartArt (con un SmartArt seleccionado)"
+ ],
+ "Alt + JU\t3D Model Format (when 3D model selected)": [
+  "Alt + JU",
+  "Formato de modelo 3D (con un modelo 3D seleccionado)"
+ ],
+ "Alt + JH\tHeader & Footer (when editing header/footer)": [
+  "Alt + JH",
+  "Encabezado y pie de página (al editar el encabezado o el pie)"
+ ],
+ "-- Quick Access Toolbar --": "-- Barra de herramientas de acceso rápido --",
+ "Alt + 1..9\tActivate QAT button 1-9": [
+  "Alt + 1..9",
+  "Activar el botón 1 a 9 de la barra de acceso rápido"
+ ],
+ "Alt + 01..09\tActivate QAT buttons 10-18": [
+  "Alt + 01..09",
+  "Activar los botones 10 a 18 de la barra de acceso rápido"
+ ]
+}

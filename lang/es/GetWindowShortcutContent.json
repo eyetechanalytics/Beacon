@@ -1,0 +1,307 @@
+{
+ "WINDOWS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE WINDOWS",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows 10 21H2+ and Windows 11 (including 24H2 / 25H2).": "Se aplica a: Windows 10 21H2 y posteriores y Windows 11 (incluidas 24H2 y 25H2).",
+ "Shortcuts introduced only in specific releases are noted in parentheses.": "Los atajos introducidos solo en versiones concretas se indican entre paréntesis.",
+ "-- General Navigation --": "-- Navegación general --",
+ "Windows key\tOpen or close Start menu": [
+  "Windows key",
+  "Abrir o cerrar el menú Inicio"
+ ],
+ "Windows key + A\tOpen Quick Settings (Windows 11) / Action Center (Windows 10)": [
+  "Windows key + A",
+  "Abrir Configuración rápida (Windows 11) o el Centro de actividades (Windows 10)"
+ ],
+ "Windows key + N\tOpen Notification Center (Windows 11)": [
+  "Windows key + N",
+  "Abrir el Centro de notificaciones (Windows 11)"
+ ],
+ "Windows key + D\tDisplay and hide the desktop (Peek / Show Desktop)": [
+  "Windows key + D",
+  "Mostrar y ocultar el escritorio"
+ ],
+ "Windows key + E\tOpen File Explorer": [
+  "Windows key + E",
+  "Abrir el Explorador de archivos"
+ ],
+ "Windows key + I\tOpen Settings": [
+  "Windows key + I",
+  "Abrir Configuración"
+ ],
+ "Windows key + L\tLock your PC or switch accounts": [
+  "Windows key + L",
+  "Bloquear el equipo o cambiar de cuenta"
+ ],
+ "Windows key + M\tMinimize all windows": [
+  "Windows key + M",
+  "Minimizar todas las ventanas"
+ ],
+ "Windows key + Shift + M\tRestore minimized windows to the desktop": [
+  "Windows key + Shift + M",
+  "Restaurar en el escritorio las ventanas minimizadas"
+ ],
+ "Windows key + R\tOpen the Run dialog box": [
+  "Windows key + R",
+  "Abrir el cuadro de diálogo Ejecutar"
+ ],
+ "Windows key + S or Q\tOpen Search": [
+  "Windows key + S or Q",
+  "Abrir Búsqueda"
+ ],
+ "Windows key + Tab\tOpen Task View": [
+  "Windows key + Tab",
+  "Abrir la Vista de tareas"
+ ],
+ "Windows key + X\tOpen the Quick Link menu (Power User menu)": [
+  "Windows key + X",
+  "Abrir el menú de vínculos rápidos (menú de usuario avanzado)"
+ ],
+ "Windows key + C\tOpen Microsoft Copilot or Microsoft 365 Copilot (opens Windows search if Copilot is not available)": [
+  "Windows key + C",
+  "Abrir Microsoft Copilot o Microsoft 365 Copilot (abre la búsqueda de Windows si Copilot no está disponible)"
+ ],
+ "Ctrl + Shift + Esc\tOpen Task Manager": [
+  "Ctrl + Shift + Esc",
+  "Abrir el Administrador de tareas"
+ ],
+ "Alt + Tab\tSwitch between open apps": [
+  "Alt + Tab",
+  "Cambiar entre las aplicaciones abiertas"
+ ],
+ "Alt + Esc\tCycle through open apps in the order they were opened": [
+  "Alt + Esc",
+  "Recorrer las aplicaciones abiertas en el orden en que se abrieron"
+ ],
+ "Alt + F4\tClose the active item, or exit the active app": [
+  "Alt + F4",
+  "Cerrar el elemento activo o salir de la aplicación activa"
+ ],
+ "Alt + Space\tOpen the window system menu (move/size/close)": [
+  "Alt + Space",
+  "Abrir el menú del sistema de la ventana (mover, cambiar tamaño, cerrar)"
+ ],
+ "Windows key + F\tOpen Feedback Hub": [
+  "Windows key + F",
+  "Abrir el Centro de opiniones"
+ ],
+ "-- Window Management --": "-- Administración de ventanas --",
+ "Windows key + Left Arrow\tSnap app window to the left": [
+  "Windows key + Left Arrow",
+  "Acoplar la ventana de la aplicación a la izquierda"
+ ],
+ "Windows key + Right Arrow\tSnap app window to the right": [
+  "Windows key + Right Arrow",
+  "Acoplar la ventana de la aplicación a la derecha"
+ ],
+ "Windows key + Up Arrow\tMaximize window / Snap to top half (if already snapped left/right)": [
+  "Windows key + Up Arrow",
+  "Maximizar la ventana o acoplarla a la mitad superior (si ya está acoplada a la izquierda o a la derecha)"
+ ],
+ "Windows key + Down Arrow\tMinimize window / Snap to bottom half / Remove from snap": [
+  "Windows key + Down Arrow",
+  "Minimizar la ventana, acoplarla a la mitad inferior o quitar el acoplamiento"
+ ],
+ "Windows key + Home\tMinimize all except the active desktop window (Aero Shake)": [
+  "Windows key + Home",
+  "Minimizar todas las ventanas del escritorio excepto la activa"
+ ],
+ "Windows key + Shift + Up\tStretch window to top and bottom of screen": [
+  "Windows key + Shift + Up",
+  "Estirar la ventana hasta los bordes superior e inferior de la pantalla"
+ ],
+ "Windows key + Shift + Down\tRestore/minimize active window vertically, maintain width": [
+  "Windows key + Shift + Down",
+  "Restaurar o minimizar verticalmente la ventana activa conservando el ancho"
+ ],
+ "Windows key + Shift + Left/Right Arrow\tMove app or window from one monitor to another": [
+  "Windows key + Shift + Left/Right Arrow",
+  "Mover la aplicación o la ventana de un monitor a otro"
+ ],
+ "Windows key + Z\tOpen Snap Layouts menu (Windows 11)": [
+  "Windows key + Z",
+  "Abrir el menú de diseños de acoplamiento (Windows 11)"
+ ],
+ "Windows key + Alt + Up\tSnap window to upper half (Windows 11 22H2+)": [
+  "Windows key + Alt + Up",
+  "Acoplar la ventana a la mitad superior (Windows 11 22H2 y posteriores)"
+ ],
+ "Windows key + Alt + Down\tSnap window to lower half (Windows 11 22H2+)": [
+  "Windows key + Alt + Down",
+  "Acoplar la ventana a la mitad inferior (Windows 11 22H2 y posteriores)"
+ ],
+ "-- Virtual Desktops --": "-- Escritorios virtuales --",
+ "Windows key + Ctrl + D\tAdd a virtual desktop": [
+  "Windows key + Ctrl + D",
+  "Agregar un escritorio virtual"
+ ],
+ "Windows key + Ctrl + Right Arrow\tSwitch to the virtual desktop on the right": [
+  "Windows key + Ctrl + Right Arrow",
+  "Cambiar al escritorio virtual de la derecha"
+ ],
+ "Windows key + Ctrl + Left Arrow\tSwitch to the virtual desktop on the left": [
+  "Windows key + Ctrl + Left Arrow",
+  "Cambiar al escritorio virtual de la izquierda"
+ ],
+ "Windows key + Ctrl + F4\tClose the active virtual desktop": [
+  "Windows key + Ctrl + F4",
+  "Cerrar el escritorio virtual activo"
+ ],
+ "-- System & Accessibility --": "-- Sistema y accesibilidad --",
+ "Windows key + P\tChoose a presentation display mode": [
+  "Windows key + P",
+  "Elegir un modo de presentación en pantalla"
+ ],
+ "Windows key + U\tOpen Accessibility settings": [
+  "Windows key + U",
+  "Abrir la configuración de Accesibilidad"
+ ],
+ "Windows key + Ctrl + O\tToggle On-Screen Keyboard": [
+  "Windows key + Ctrl + O",
+  "Activar o desactivar el Teclado en pantalla"
+ ],
+ "Windows key + Ctrl + N\tOpen Narrator settings (Windows 11)": [
+  "Windows key + Ctrl + N",
+  "Abrir la configuración del Narrador (Windows 11)"
+ ],
+ "Windows key + Ctrl + Enter\tToggle Narrator on/off (also Ctrl+Windows+Enter)": [
+  "Windows key + Ctrl + Enter",
+  "Activar o desactivar el Narrador (también Ctrl + Windows + Intro)"
+ ],
+ "Windows key + Plus (+)\tTurn on Magnifier / zoom in": [
+  "Windows key + Plus (+)",
+  "Activar la Lupa o acercar"
+ ],
+ "Windows key + Minus (-)\tZoom out (Magnifier)": [
+  "Windows key + Minus (-)",
+  "Alejar (Lupa)"
+ ],
+ "Windows key + Esc\tExit Magnifier": [
+  "Windows key + Esc",
+  "Salir de la Lupa"
+ ],
+ "Windows key + Ctrl + M\tMagnifier Settings": [
+  "Windows key + Ctrl + M",
+  "Configuración de la Lupa"
+ ],
+ "Windows key + Ctrl + L\tToggle Live Captions (Windows 11 22H2+)": [
+  "Windows key + Ctrl + L",
+  "Activar o desactivar los subtítulos en directo (Windows 11 22H2 y posteriores)"
+ ],
+ "Windows key + Alt + H\tWhen voice typing is open, set the focus to the keyboard": [
+  "Windows key + Alt + H",
+  "Con el dictado por voz abierto, llevar el foco al teclado"
+ ],
+ "Windows key + PrtScn\tTake a full-screen screenshot and save to Pictures > Screenshots": [
+  "Windows key + PrtScn",
+  "Hacer una captura de toda la pantalla y guardarla en Imágenes > Capturas de pantalla"
+ ],
+ "Alt + PrtScn\tTake a screenshot of the active window (copy to clipboard)": [
+  "Alt + PrtScn",
+  "Hacer una captura de la ventana activa (se copia al Portapapeles)"
+ ],
+ "Windows key + Shift + S\tTake a screen snippet with Snipping Tool": [
+  "Windows key + Shift + S",
+  "Hacer un recorte de pantalla con Recortes"
+ ],
+ "Windows key + Shift + R\tStart a screen recording (Snipping Tool, Windows 11 23H2+)": [
+  "Windows key + Shift + R",
+  "Iniciar una grabación de pantalla (Recortes, Windows 11 23H2 y posteriores)"
+ ],
+ "Windows key + V\tOpen clipboard history (if enabled)": [
+  "Windows key + V",
+  "Abrir el historial del Portapapeles (si está activado)"
+ ],
+ "Windows key + . (period) or ; (semicolon)\tOpen emoji / symbols / GIF panel": [
+  "Windows key + . (period) or ; (semicolon)",
+  "Abrir el panel de emojis, símbolos y GIF"
+ ],
+ "Windows key + G\tOpen Game Bar": [
+  "Windows key + G",
+  "Abrir Game Bar"
+ ],
+ "Windows key + Alt + G\tRecord last 30 seconds (with Game Bar)": [
+  "Windows key + Alt + G",
+  "Grabar los últimos 30 segundos (con Game Bar)"
+ ],
+ "Windows key + Alt + R\tStart/stop Game Bar screen recording": [
+  "Windows key + Alt + R",
+  "Iniciar o detener la grabación de pantalla de Game Bar"
+ ],
+ "Windows key + H\tStart voice typing (dictation)": [
+  "Windows key + H",
+  "Iniciar el dictado por voz"
+ ],
+ "Windows key + Alt + K\tMute or unmute the microphone in supported apps": [
+  "Windows key + Alt + K",
+  "Silenciar o reactivar el micrófono en las aplicaciones compatibles"
+ ],
+ "Windows key + K\tOpen Cast / Connect menu": [
+  "Windows key + K",
+  "Abrir el menú Transmitir o Conectar"
+ ],
+ "Windows key + W\tOpen Widgets (Windows 11)": [
+  "Windows key + W",
+  "Abrir Widgets (Windows 11)"
+ ],
+ "Windows key + Ctrl + V\tSound output picker (Windows 11 22H2+)": [
+  "Windows key + Ctrl + V",
+  "Selector de salida de sonido (Windows 11 22H2 y posteriores)"
+ ],
+ "Windows key + Ctrl + Q\tOpen Quick Assist": [
+  "Windows key + Ctrl + Q",
+  "Abrir Asistencia rápida"
+ ],
+ "Windows key + Ctrl + Shift + B\tWake the device when the screen is blank or black": [
+  "Windows key + Ctrl + Shift + B",
+  "Reactivar el dispositivo cuando la pantalla está en blanco o en negro"
+ ],
+ "-- Taskbar --": "-- Barra de tareas --",
+ "Windows key + T\tCycle through apps on the taskbar": [
+  "Windows key + T",
+  "Recorrer las aplicaciones de la barra de tareas"
+ ],
+ "Windows key + [Number]\tStart / switch to app pinned in the position indicated by the number.": [
+  "Windows key + [Number]",
+  "Iniciar la aplicación anclada en la posición que indica el número, o cambiar a ella."
+ ],
+ "Windows key + Shift + [Number]\tStart a new instance of the pinned app.": [
+  "Windows key + Shift + [Number]",
+  "Iniciar una nueva instancia de la aplicación anclada."
+ ],
+ "Windows key + Ctrl + [Number]\tSwitch to the last active window of the pinned app.": [
+  "Windows key + Ctrl + [Number]",
+  "Cambiar a la última ventana activa de la aplicación anclada."
+ ],
+ "Windows key + Alt + [Number]\tOpen the Jump List for the pinned app.": [
+  "Windows key + Alt + [Number]",
+  "Abrir la lista de accesos directos de la aplicación anclada."
+ ],
+ "Windows key + B\tSet focus to the notification area / system tray": [
+  "Windows key + B",
+  "Llevar el foco al área de notificación (bandeja del sistema)"
+ ],
+ "Windows key + Alt + D\tShow/hide date and time on the desktop": [
+  "Windows key + Alt + D",
+  "Mostrar u ocultar la fecha y la hora en el escritorio"
+ ],
+ "Windows key + J\tOpen Recall (available on devices that meet the minimum system requirements)": [
+  "Windows key + J",
+  "Abrir Recall (disponible en dispositivos que cumplen los requisitos mínimos del sistema)"
+ ],
+ "Windows key + Alt + B\tTurn high dynamic range (HDR) on or off": [
+  "Windows key + Alt + B",
+  "Activar o desactivar el alto rango dinámico (HDR)"
+ ],
+ "Windows key + Ctrl + C\tIf turned on in settings, enable or disable color filters": [
+  "Windows key + Ctrl + C",
+  "Si está activado en la configuración, activar o desactivar los filtros de color"
+ ],
+ "Windows key + Shift + V\tCycle through notifications": [
+  "Windows key + Shift + V",
+  "Recorrer las notificaciones"
+ ],
+ "Windows key + Pause\tOpen Settings to the System > About page": [
+  "Windows key + Pause",
+  "Abrir Configuración en la página Sistema > Información"
+ ]
+}

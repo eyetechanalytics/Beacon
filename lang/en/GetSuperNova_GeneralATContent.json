@@ -1,0 +1,60 @@
+[
+"-- Overview --",
+"Dolphin SuperNova is an all-in-one screen reader and magnifier.",
+"Unlike JAWS+MAGic or NVDA+ZoomText, SuperNova is a single product",
+"that handles both reading and magnification. It is not typically",
+"run alongside JAWS or NVDA.",
+"-- Reading Shortcuts --",
+[
+"Left Ctrl + 0",
+"Voice on/off"
+],
+"Num Pad Plus: Start Read From Here",
+[
+"Left Ctrl",
+"Mute voice (silence current speech)"
+],
+"-- Magnification Shortcuts --",
+[
+"Left Ctrl + Num Pad Plus",
+"Increase magnification"
+],
+[
+"Left Ctrl + Num Pad Minus",
+"Decrease magnification"
+],
+[
+"Left Ctrl + Num Pad Enter",
+"Toggle magnification on/off"
+],
+"-- Browse Mode Navigation --",
+[
+"SN Key + Space",
+"Open the Control Panel pop-up menu"
+],
+[
+"H",
+"Next heading"
+],
+[
+"F",
+"Next form field"
+],
+[
+"T",
+"Next table"
+],
+[
+"L",
+"Next list"
+],
+"-- Control Panel --",
+[
+"Left Ctrl + Space",
+"Open the SuperNova Control Panel"
+],
+[
+"SN Key + F1",
+"SuperNova Help"
+]
+]

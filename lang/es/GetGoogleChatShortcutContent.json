@@ -1,0 +1,120 @@
+{
+ "GOOGLE CHAT KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE GOOGLE CHAT",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Chat on the web and desktop browser view. Press ? in Chat to open Google's current shortcut dialog.": "Se aplica a: Google Chat en la web y en la vista de navegador de escritorio. Pulse ? en Chat para abrir el cuadro de atajos actual de Google.",
+ "Important: Google says /, H then C, H then R, and Q must be enabled from the ? shortcut dialog before they work.": "Importante: según Google, los atajos /, H luego C, H luego R y Q hay que activarlos desde el cuadro de atajos (?) para que funcionen.",
+ "-- Available Everywhere --": "-- Disponibles en todas partes --",
+ "?\tOpen keyboard shortcut help": [
+  "?",
+  "Abrir la ayuda de atajos de teclado"
+ ],
+ "/\tSearch Chats and Spaces": [
+  "/",
+  "Buscar en chats y espacios"
+ ],
+ "H then C:              Focus Direct message conversation list": "H luego C:             Llevar el foco a la lista de mensajes directos",
+ "H then R:              Focus Spaces list": "H luego R:             Llevar el foco a la lista de Espacios",
+ "H then S:              Focus Shortcuts list (Home)": "H luego S:             Llevar el foco a la lista de Accesos directos (Inicio)",
+ "Ctrl + O\tBrowse Spaces": [
+  "Ctrl + O",
+  "Explorar espacios"
+ ],
+ "Ctrl + I\tCreate a Space": [
+  "Ctrl + I",
+  "Crear un espacio"
+ ],
+ "Q or Ctrl + Shift + K\tStart a new chat": [
+  "Q or Ctrl + Shift + K",
+  "Iniciar un chat nuevo"
+ ],
+ "-- Sidebar Navigation --": "-- Navegación por la barra lateral --",
+ "Up / Down\tFocus previous or next space or direct message": [
+  "Up / Down",
+  "Llevar el foco al espacio o mensaje directo anterior o siguiente"
+ ],
+ "Shift + Up / Down\tFocus previous or next unread space or direct message": [
+  "Shift + Up / Down",
+  "Llevar el foco al espacio o mensaje directo no leído anterior o siguiente"
+ ],
+ "Ctrl + Up / Down\tMove focus between Shortcuts, Spaces, and Direct messages": [
+  "Ctrl + Up / Down",
+  "Mover el foco entre Accesos directos, Espacios y Mensajes directos"
+ ],
+ "Right Arrow or Enter\tSelect focused shortcut, space, or direct message": [
+  "Right Arrow or Enter",
+  "Seleccionar el acceso directo, espacio o mensaje directo que tiene el foco"
+ ],
+ "-- Messages and Threads --": "-- Mensajes e hilos --",
+ "Up / Down\tFocus previous or next message": [
+  "Up / Down",
+  "Llevar el foco al mensaje anterior o siguiente"
+ ],
+ "R or Ctrl + S\tFocus main reply box": [
+  "R or Ctrl + S",
+  "Llevar el foco al cuadro de respuesta principal"
+ ],
+ "Ctrl + G\tOpen Space or Direct message menu": [
+  "Ctrl + G",
+  "Abrir el menú del espacio o del mensaje directo"
+ ],
+ "Ctrl + J\tFocus the last message": [
+  "Ctrl + J",
+  "Llevar el foco al último mensaje"
+ ],
+ "Right Arrow\tOpen thread and focus last message": [
+  "Right Arrow",
+  "Abrir el hilo y llevar el foco al último mensaje"
+ ],
+ "Enter or R\tOpen thread / focus thread reply box": [
+  "Enter or R",
+  "Abrir el hilo / llevar el foco al cuadro de respuesta del hilo"
+ ],
+ "H then T:              Open and focus thread navigation panel": "H luego T:             Abrir el panel de navegación de hilos y llevar el foco a él",
+ "Left Arrow\tGo back to the main conversation": [
+  "Left Arrow",
+  "Volver a la conversación principal"
+ ],
+ "Esc\tReturn focus to sidebar or messages": [
+  "Esc",
+  "Devolver el foco a la barra lateral o a los mensajes"
+ ],
+ "-- Reply Box --": "-- Cuadro de respuesta --",
+ "Enter\tSend reply": [
+  "Enter",
+  "Enviar la respuesta"
+ ],
+ "Shift + Enter\tInsert new line in message": [
+  "Shift + Enter",
+  "Insertar una línea nueva en el mensaje"
+ ],
+ "Up Arrow\tEdit previously posted message": [
+  "Up Arrow",
+  "Editar el mensaje publicado anteriormente"
+ ],
+ ": (colon):             Show emoji picker": ": (dos puntos):        Mostrar el selector de emojis",
+ "Alt + 1 through 9\tRead preceding numbered message with a screen reader": [
+  "Alt + 1 through 9",
+  "Leer con el lector de pantalla el mensaje anterior con ese número"
+ ],
+ "-- Popups and Side Panel --": "-- Ventanas emergentes y panel lateral --",
+ "Shift + Esc\tMove focus between main window and last chat popup": [
+  "Shift + Esc",
+  "Mover el foco entre la ventana principal y la última ventana emergente de chat"
+ ],
+ "Ctrl + .\tGo to next chat popup": [
+  "Ctrl + .",
+  "Ir a la ventana emergente de chat siguiente"
+ ],
+ "Ctrl + ,\tGo to previous chat popup": [
+  "Ctrl + ,",
+  "Ir a la ventana emergente de chat anterior"
+ ],
+ "Ctrl + Alt + .\tMove focus among main window, side panel, and video call": [
+  "Ctrl + Alt + .",
+  "Mover el foco entre la ventana principal, el panel lateral y la videollamada"
+ ],
+ "Ctrl + Alt + ,\tReverse focus among main window, side panel, and video call": [
+  "Ctrl + Alt + ,",
+  "Mover el foco en sentido inverso entre la ventana principal, el panel lateral y la videollamada"
+ ]
+}

@@ -1,0 +1,172 @@
+[
+"APPLE ITUNES / APPLE MUSIC KEYBOARD SHORTCUTS",
+"Note: Windows desktop app.",
+"-- Playback --",
+[
+"Spacebar",
+"Play / Pause"
+],
+[
+"Enter",
+"Play the selected song"
+],
+[
+"Ctrl + Right",
+"Next track"
+],
+[
+"Ctrl + Left",
+"Previous track (or restart)"
+],
+[
+"Ctrl + Alt + Right",
+"Skip ahead within track"
+],
+[
+"Ctrl + Alt + Left",
+"Skip back within track"
+],
+[
+"Ctrl + Up",
+"Volume up"
+],
+[
+"Ctrl + Down",
+"Volume down"
+],
+[
+"Ctrl + Shift + Up",
+"Maximum volume"
+],
+[
+"Ctrl + Alt + Down",
+"Mute / unmute (playback continues)"
+],
+[
+"Ctrl + Shift + R",
+"Toggle repeat mode"
+],
+[
+"Ctrl + Shift + S",
+"Toggle shuffle"
+],
+"-- Navigation --",
+[
+"Ctrl + L",
+"Go to current song in library"
+],
+[
+"Ctrl + F",
+"Search library"
+],
+[
+"Alt + Left",
+"Navigate back"
+],
+[
+"Alt + Right",
+"Navigate forward"
+],
+[
+"Ctrl + 1",
+"Go to Music library"
+],
+[
+"Ctrl + 2",
+"Go to Movies"
+],
+[
+"Ctrl + 3",
+"Go to TV Shows"
+],
+[
+"Ctrl + 4",
+"Go to Podcasts"
+],
+[
+"Ctrl + 5",
+"Go to Audiobooks"
+],
+[
+"Ctrl + 6",
+"Go to iTunes Store"
+],
+[
+"Ctrl + B",
+"Show / hide Column Browser"
+],
+[
+"Ctrl + Shift + F",
+"Enter / exit full-screen view"
+],
+[
+"Ctrl + U",
+"Stream an audio file from a URL"
+],
+[
+"Ctrl + Shift + M",
+"Switch to MiniPlayer"
+],
+"-- Library --",
+[
+"Ctrl + N",
+"New playlist"
+],
+[
+"Ctrl + Shift + N",
+"New playlist from selection"
+],
+[
+"Ctrl + Alt + N",
+"New smart playlist"
+],
+[
+"Ctrl + O",
+"Add files to library"
+],
+[
+"Ctrl + I",
+"Get info (file properties)"
+],
+[
+"Ctrl + R",
+"Show in Windows Explorer"
+],
+[
+"Delete",
+"Remove from playlist (not library)"
+],
+[
+"Ctrl + Delete",
+"Remove from library"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+"-- Window & App --",
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + W",
+"Close the iTunes window"
+],
+[
+"Ctrl + E",
+"Eject CD"
+],
+[
+"Ctrl + ,",
+"Open Preferences"
+],
+[
+"Ctrl + H",
+"Hide window"
+],
+[
+"Ctrl + Q",
+"Quit iTunes"
+]
+]

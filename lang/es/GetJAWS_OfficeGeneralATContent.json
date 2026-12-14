@@ -1,0 +1,39 @@
+{
+ "-- General JAWS + Office Application Commands --": "-- Comandos generales de JAWS en las aplicaciones de Office --",
+ "Insert + Down Arrow\tRead from cursor to end of document": [
+  "Insert + Down Arrow",
+  "Leer desde el cursor hasta el final del documento"
+ ],
+ "Insert + Up Arrow\tRead current line": [
+  "Insert + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "Insert + Numpad 5\tRead current word": [
+  "Insert + Numpad 5",
+  "Leer la palabra actual"
+ ],
+ "Insert + F3\tOpen Elements List": [
+  "Insert + F3",
+  "Abrir la lista de elementos"
+ ],
+ "Insert + F5\tOpen form fields list": [
+  "Insert + F5",
+  "Abrir la lista de campos de formulario"
+ ],
+ "Insert + F\tReport font and formatting at cursor": [
+  "Insert + F",
+  "Decir la fuente y el formato en el cursor"
+ ],
+ "Insert + Tab\tRead label/prompt of current control": [
+  "Insert + Tab",
+  "Leer la etiqueta o el indicador del control actual"
+ ],
+ "Insert + V\tJAWS Quick Settings (adjust verbosity)": [
+  "Insert + V",
+  "Opciones rápidas de JAWS (ajustar la verbosidad)"
+ ],
+ "Insert + Z\tToggle Virtual PC Cursor on/off": [
+  "Insert + Z",
+  "Activar o desactivar el Cursor del PC Virtual"
+ ]
+}

@@ -1,0 +1,237 @@
+[
+"MICROSOFT SHAREPOINT ONLINE SHORTCUTS",
+"-- General Navigation --",
+[
+"Tab",
+"Move to next element"
+],
+[
+"Shift + Tab",
+"Move to previous element"
+],
+[
+"Enter",
+"Activate link or button"
+],
+[
+"Space",
+"Select checkbox or activate button"
+],
+[
+"Arrow Keys",
+"Navigate through lists and menus"
+],
+[
+"Esc",
+"Close dialog or cancel operation"
+],
+[
+"F5",
+"Refresh page"
+],
+"-- Document Libraries --",
+[
+"Ctrl + N",
+"New document/folder"
+],
+[
+"Ctrl + Shift + U",
+"Upload files"
+],
+[
+"F2",
+"Rename selected item"
+],
+[
+"Delete",
+"Delete selected items"
+],
+[
+"Ctrl + A",
+"Select all items"
+],
+[
+"Ctrl + Click",
+"Select multiple items"
+],
+[
+"Shift + Click",
+"Select range of items"
+],
+[
+"Enter",
+"Open selected file or folder"
+],
+[
+"Alt + N",
+"Create a document (classic experience)"
+],
+[
+"Alt + U",
+"Upload a document (classic experience)"
+],
+[
+"I",
+"Open/close the Information/Details pane"
+],
+[
+"Backspace",
+"Go to parent folder"
+],
+"-- File Management --",
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + S",
+"Save (when editing)"
+],
+[
+"Shift + F10",
+"Show context menu"
+],
+[
+"Alt + Enter",
+"Show properties"
+],
+"-- Lists --",
+[
+"Ctrl + N",
+"New list item"
+],
+[
+"Ctrl + E",
+"Edit selected item"
+],
+[
+"F2",
+"Edit in quick edit mode"
+],
+[
+"Enter",
+"Open item form"
+],
+[
+"Space",
+"Select/deselect item"
+],
+[
+"Ctrl + Shift + V",
+"View item"
+],
+"-- Pages --",
+[
+"Ctrl + E",
+"Edit page"
+],
+[
+"Ctrl + S",
+"Save page"
+],
+[
+"Ctrl + Shift + S",
+"Save and close"
+],
+[
+"Ctrl + Shift + C",
+"Cancel editing"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+"-- Search --",
+[
+"Alt + S",
+"Go to search box"
+],
+[
+"Ctrl + K",
+"Insert a link (in a text web part; or type [[ )"
+],
+[
+"/",
+"Quick search"
+],
+[
+"Enter",
+"Execute search"
+],
+[
+"Esc",
+"Clear search"
+],
+"-- Web Parts (when editing pages) --",
+[
+"Ctrl + M",
+"Add web part"
+],
+[
+"Arrow Keys",
+"Navigate between web parts"
+],
+[
+"Enter",
+"Edit selected web part"
+],
+[
+"Delete",
+"Delete selected web part"
+],
+"-- Site Navigation --",
+[
+"Alt + 1",
+"Skip to main content"
+],
+[
+"Alt + 2",
+"Site navigation"
+],
+[
+"Alt + 3",
+"Page content"
+],
+[
+"Shift + F11",
+"Jump to the Toolbox (page editing)"
+],
+[
+"Alt + P",
+"Jump to Properties (page editing)"
+],
+[
+"Ctrl + F6",
+"Navigate between page sections"
+],
+"-- Collaboration --",
+[
+"Ctrl + Shift + S",
+"Share"
+],
+[
+"Ctrl + Shift + C",
+"Copy link"
+],
+[
+"Ctrl + Shift + A",
+"Show activity"
+],
+[
+"Ctrl + Alt + C",
+"Create alert"
+],
+"Note: SharePoint Online shortcuts can vary based on the specific view and features enabled."
+]

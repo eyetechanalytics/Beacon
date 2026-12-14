@@ -1,0 +1,188 @@
+{
+ "WINDOWS CALENDAR APP SHORTCUTS": "ATAJOS DE TECLADO DE LA APLICACIÓN CALENDARIO DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + 1\tDay view": [
+  "Ctrl + 1",
+  "Vista Día"
+ ],
+ "Ctrl + 2\tWork week view": [
+  "Ctrl + 2",
+  "Vista Semana laboral"
+ ],
+ "Ctrl + 3\tWeek view": [
+  "Ctrl + 3",
+  "Vista Semana"
+ ],
+ "Ctrl + 4\tMonth view": [
+  "Ctrl + 4",
+  "Vista Mes"
+ ],
+ "Ctrl + 5\tYear view": [
+  "Ctrl + 5",
+  "Vista Año"
+ ],
+ "Ctrl + T or Alt + Home\tGo to today": [
+  "Ctrl + T or Alt + Home",
+  "Ir a hoy"
+ ],
+ "Ctrl + G\tGo to date": [
+  "Ctrl + G",
+  "Ir a una fecha"
+ ],
+ "Left/Right Arrow\tPrevious/Next time period": [
+  "Left/Right Arrow",
+  "Periodo anterior / siguiente"
+ ],
+ "Up/Down Arrow\tNavigate within view": [
+  "Up/Down Arrow",
+  "Moverse dentro de la vista"
+ ],
+ "Page Up/Page Down\tPrevious/Next month (in month view)": [
+  "Page Up/Page Down",
+  "Mes anterior / siguiente (en la vista Mes)"
+ ],
+ "-- Event Management --": "-- Gestión de eventos --",
+ "Ctrl + N\tNew event": [
+  "Ctrl + N",
+  "Evento nuevo"
+ ],
+ "Ctrl + Shift + Q\tNew quick event": [
+  "Ctrl + Shift + Q",
+  "Evento rápido nuevo"
+ ],
+ "Enter\tOpen selected event": [
+  "Enter",
+  "Abrir el evento seleccionado"
+ ],
+ "Delete\tDelete selected event": [
+  "Delete",
+  "Eliminar el evento seleccionado"
+ ],
+ "F2\tEdit selected event": [
+  "F2",
+  "Editar el evento seleccionado"
+ ],
+ "Ctrl + D\tDelete event": [
+  "Ctrl + D",
+  "Eliminar el evento"
+ ],
+ "Ctrl + E\tEdit event": [
+  "Ctrl + E",
+  "Editar el evento"
+ ],
+ "-- Event Details --": "-- Detalles del evento --",
+ "Ctrl + S\tSave event": [
+  "Ctrl + S",
+  "Guardar el evento"
+ ],
+ "Esc\tCancel editing": [
+  "Esc",
+  "Cancelar la edición"
+ ],
+ "Tab\tMove to next field": [
+  "Tab",
+  "Ir al campo siguiente"
+ ],
+ "Shift + Tab\tMove to previous field": [
+  "Shift + Tab",
+  "Ir al campo anterior"
+ ],
+ "Ctrl + Shift + R\tMark as private": [
+  "Ctrl + Shift + R",
+  "Marcar como privado"
+ ],
+ "Ctrl + Shift + B\tShow as busy": [
+  "Ctrl + Shift + B",
+  "Mostrar como ocupado"
+ ],
+ "Ctrl + Shift + F\tShow as free": [
+  "Ctrl + Shift + F",
+  "Mostrar como disponible"
+ ],
+ "-- Calendar Management --": "-- Gestión de calendarios --",
+ "Ctrl + Shift + A\tAdd calendar account": [
+  "Ctrl + Shift + A",
+  "Añadir una cuenta de calendario"
+ ],
+ "Ctrl + I\tImport calendar": [
+  "Ctrl + I",
+  "Importar un calendario"
+ ],
+ "Ctrl + Shift + E\tExport calendar": [
+  "Ctrl + Shift + E",
+  "Exportar el calendario"
+ ],
+ "F5\tRefresh/sync calendars": [
+  "F5",
+  "Actualizar o sincronizar los calendarios"
+ ],
+ "Ctrl + ,\tOpen settings": [
+  "Ctrl + ,",
+  "Abrir la configuración"
+ ],
+ "-- Search and Filter --": "-- Búsqueda y filtros --",
+ "Ctrl + F or F3\tSearch events": [
+  "Ctrl + F or F3",
+  "Buscar eventos"
+ ],
+ "Esc\tClear search": [
+  "Esc",
+  "Borrar la búsqueda"
+ ],
+ "Ctrl + Shift + C\tShow/hide calendar list": [
+  "Ctrl + Shift + C",
+  "Mostrar u ocultar la lista de calendarios"
+ ],
+ "-- Sharing --": "-- Uso compartido --",
+ "Ctrl + Shift + S\tShare calendar": [
+  "Ctrl + Shift + S",
+  "Compartir el calendario"
+ ],
+ "Ctrl + P\tPrint calendar": [
+  "Ctrl + P",
+  "Imprimir el calendario"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all events (in list view)": [
+  "Ctrl + A",
+  "Seleccionar todos los eventos (en la vista de lista)"
+ ],
+ "Ctrl + Click\tMulti-select events": [
+  "Ctrl + Click",
+  "Seleccionar varios eventos"
+ ],
+ "Shift + Click\tSelect range of events": [
+  "Shift + Click",
+  "Seleccionar un rango de eventos"
+ ],
+ "Spacebar\tSelect/deselect event": [
+  "Spacebar",
+  "Seleccionar el evento o anular su selección"
+ ],
+ "-- Quick Actions --": "-- Acciones rápidas --",
+ "Ctrl + R\tReply to meeting invite": [
+  "Ctrl + R",
+  "Responder a la invitación a la reunión"
+ ],
+ "Ctrl + Shift + R\tReply all to meeting invite": [
+  "Ctrl + Shift + R",
+  "Responder a todos en la invitación a la reunión"
+ ],
+ "Ctrl + F\tForward meeting invite": [
+  "Ctrl + F",
+  "Reenviar la invitación a la reunión"
+ ],
+ "Alt + R, A\tAccept meeting": [
+  "Alt + R, A",
+  "Aceptar la reunión"
+ ],
+ "Alt + R, T\tTentatively accept meeting": [
+  "Alt + R, T",
+  "Aceptar la reunión provisionalmente"
+ ],
+ "Alt + R, D\tDecline meeting": [
+  "Alt + R, D",
+  "Rechazar la reunión"
+ ],
+ "Note: The Windows Calendar app is retired. Microsoft ended support for Windows Mail, Calendar and People on December 31, 2024. Use new Outlook for Windows. The shortcuts above applied to the old app and are not verified.": "Nota: la aplicación Calendario de Windows está retirada. Microsoft dejó de dar soporte a Correo, Calendario y Contactos de Windows el 31 de diciembre de 2024. Use el nuevo Outlook para Windows. Los atajos anteriores eran de la aplicación antigua y no están comprobados."
+}

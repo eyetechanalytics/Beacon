@@ -1,0 +1,244 @@
+[
+"ZOOMTEXT KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: ZoomText and Fusion 2024 through 2027 (Freedom Scientific / Vispero), desktop keyboard layout.",
+"Checked against the ZoomText User Guide and the Freedom Scientific ZoomText and Fusion hotkey pages, November 2026.",
+"Hotkeys can be changed in the ZoomText Command Keys dialog.",
+"-- Program Commands --",
+[
+"Caps Lock + Ctrl + Enter",
+"Turn ZoomText on or off without exiting"
+],
+[
+"Caps Lock + F4",
+"Exit ZoomText"
+],
+[
+"Caps Lock + Ctrl + U",
+"Show the ZoomText user interface"
+],
+[
+"Caps Lock + Right Mouse Click",
+"Open the Quick Access Bar"
+],
+[
+"Caps Lock + Spacebar",
+"Start layered command mode, then press a command key"
+],
+[
+"Caps Lock + M",
+"Open Message Center"
+],
+[
+"Caps Lock + Ctrl + S",
+"Save application settings"
+],
+[
+"Caps Lock + Ctrl + M",
+"Manage application settings"
+],
+"-- Magnification Commands --",
+[
+"Caps Lock + Up Arrow",
+"Zoom in"
+],
+[
+"Caps Lock + Down Arrow",
+"Zoom out"
+],
+[
+"Caps Lock + Enter",
+"Toggle between the current zoom level and 1x"
+],
+[
+"Caps Lock + Shift + Mouse Wheel",
+"Zoom in and out with the mouse wheel"
+],
+[
+"Caps Lock + Z",
+"Change zoom window type"
+],
+[
+"Caps Lock + A",
+"Zoom window adjust tool"
+],
+[
+"Caps Lock + O",
+"Overview mode on or off"
+],
+[
+"Caps Lock + C",
+"Enhance colors on or off"
+],
+[
+"Caps Lock + P",
+"Enhance pointer on or off"
+],
+[
+"Caps Lock + R",
+"Enhance cursor on or off"
+],
+[
+"Caps Lock + F",
+"Enhance focus on or off"
+],
+[
+"Caps Lock + I",
+"Smart Invert on or off"
+],
+[
+"Caps Lock + X",
+"Change smoothing mode"
+],
+[
+"Caps Lock + B",
+"xFont bold on or off"
+],
+[
+"Caps Lock + E",
+"Live Text View on or off"
+],
+"-- Scrolling and Views --",
+[
+"Caps Lock + Shift + Arrow Keys",
+"Scroll the magnified view"
+],
+[
+"Caps Lock + Shift + Enter",
+"Stop scrolling"
+],
+[
+"Caps Lock + Ctrl + Arrow Keys",
+"Jump to the edge of the screen in that direction"
+],
+[
+"Caps Lock + Ctrl + Home",
+"Jump to the center of the screen"
+],
+"-- Speech and Reading (ZoomText Magnifier/Reader) --",
+[
+"Caps Lock + Alt + Enter",
+"Voice on or off"
+],
+[
+"Caps Lock + Alt + Up Arrow",
+"Voice faster"
+],
+[
+"Caps Lock + Alt + Down Arrow",
+"Voice slower"
+],
+[
+"Caps Lock + Alt + V",
+"Select voice"
+],
+[
+"Caps Lock + Alt + K",
+"Cycle keyboard echo mode"
+],
+[
+"Caps Lock + Alt + M",
+"Cycle mouse echo mode"
+],
+[
+"Caps Lock + Alt + B",
+"Cycle verbosity level"
+],
+[
+"Caps Lock + Alt + R",
+"Launch AppReader"
+],
+[
+"Caps Lock + Alt + Left Mouse Click",
+"Launch AppReader and read from the pointer"
+],
+[
+"Caps Lock + Alt + A",
+"Launch AppReader in App View"
+],
+[
+"Caps Lock + Alt + T",
+"Launch AppReader in Text View"
+],
+[
+"Caps Lock + Alt + S",
+"Launch the SpeakIt tool"
+],
+[
+"Caps Lock + Alt + Right Arrow",
+"Say next sentence"
+],
+[
+"Caps Lock + Alt + Left Arrow",
+"Say previous sentence"
+],
+[
+"Caps Lock + Spacebar, Y, then T or D",
+"Say the current time or date"
+],
+[
+"Caps Lock + Spacebar, Y, then W or S",
+"Say the window title or selected text"
+],
+"-- Tools --",
+[
+"Caps Lock + Ctrl + F",
+"Launch Finder"
+],
+[
+"Caps Lock + Ctrl + C",
+"Launch Camera"
+],
+[
+"Caps Lock + Ctrl + B",
+"Launch Background Reader"
+],
+[
+"Caps Lock + Ctrl + D",
+"Launch Recorder"
+],
+[
+"Caps Lock + Ctrl + O",
+"Recognize text with OCR"
+],
+[
+"Caps Lock + Alt + C",
+"Create a reading zone"
+],
+[
+"Caps Lock + Alt + L",
+"List reading zones"
+],
+[
+"Caps Lock + Alt + 1 through 0",
+"Trigger reading zone 1 through 10"
+],
+"-- Fusion (ZoomText with JAWS) --",
+"In Fusion, JAWS provides the speech, so the ZoomText speech hotkeys above are replaced by JAWS commands. See the JAWS guide.",
+[
+"Caps Lock + Ctrl + Enter",
+"All magnification and speech on or off without exiting Fusion"
+],
+[
+"Caps Lock + Alt + Enter",
+"Voice on or off (also Insert + Space, S)"
+],
+[
+"Insert + Space, F1",
+"Vispero Companion AI assistant (named FSCompanion before 2027)"
+],
+[
+"Insert + Space, P",
+"Open the Picture Smart layer"
+],
+[
+"Insert + Space, O, M",
+"OCR Mouse Mode"
+],
+[
+"Insert + Space, P, M",
+"Picture Smart Mouse Mode"
+],
+"-- Verified: November 2026 --",
+"This is a selection of common commands. The ZoomText Command Keys dialog lists every command and lets you reassign them."
+]

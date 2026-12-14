@@ -1,0 +1,62 @@
+[
+"-- Reading Messages --",
+[
+"CapsLock + Down Arrow",
+"Start reading the message in the reading pane"
+],
+[
+"Ctrl + CapsLock + K",
+"Read current paragraph in message"
+],
+[
+"CapsLock + I",
+"Read current line"
+],
+[
+"CapsLock + Space",
+"Toggle Scan Mode (navigate message body structure)"
+],
+"-- Scan Mode in Message Body --",
+[
+"H / Shift + H",
+"Next/Previous heading (Scan Mode)"
+],
+[
+"K / Shift + K",
+"Next/Previous link (Scan Mode)"
+],
+[
+"T / Shift + T",
+"Next/Previous table (Scan Mode)"
+],
+[
+"Enter",
+"Interact with item (activate link, etc.)"
+],
+[
+"Escape",
+"Exit Scan Mode"
+],
+"-- Pane Navigation --",
+[
+"F6",
+"Switch between Folder List, Message List, Reading Pane"
+],
+[
+"Tab",
+"Navigate between message header fields"
+],
+[
+"CapsLock + Tab",
+"Read the current item"
+],
+"-- Compose --",
+[
+"CapsLock + R",
+"Read compose body from cursor"
+],
+[
+"CapsLock + F2",
+"Show Narrator commands for current compose field"
+]
+]

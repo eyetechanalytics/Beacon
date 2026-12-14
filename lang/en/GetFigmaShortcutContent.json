@@ -1,0 +1,169 @@
+[
+"FIGMA KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Figma Design and FigJam in browser or desktop. Figma maps some shortcuts by keyboard layout, so treat the in-app shortcuts panel as the live authority for your layout.",
+"Tip: Press Ctrl + Shift + ? in Figma to open the shortcuts panel. Use the Layout tab there to confirm the shortcuts for your keyboard.",
+"-- Built-in Reference and Accessibility --",
+[
+"Ctrl + Shift + ?",
+"Open the Figma keyboard shortcuts panel"
+],
+[
+"Ctrl + /",
+"Open Quick Actions on US QWERTY / Generic layout"
+],
+[
+"Ctrl + K",
+"Open the Actions menu and search actions"
+],
+[
+"Ctrl + F6",
+"Move focus through the toolbar until tools are focused"
+],
+[
+"Enter",
+"Place the selected tool/object when the crosshair is active"
+],
+"Type 'Screen reader' in Quick Actions, then Enter: Adapt canvas content for screen readers",
+"-- Canvas Navigation --",
+[
+"Arrow Keys",
+"Pan around the canvas when nothing is selected"
+],
+[
+"Shift + Arrow Keys",
+"Pan farther / faster"
+],
+"Plus or Ctrl + Plus:    Zoom in",
+"Minus or Ctrl + Minus:  Zoom out",
+[
+"Shift + 1",
+"Zoom to fit"
+],
+[
+"Shift + 2",
+"Zoom to selection"
+],
+[
+"Ctrl + Shift + Alt + 0",
+"Reset UI scale"
+],
+"-- Keyboard Selection --",
+[
+"Ctrl + Space",
+"Activate Keyboard box selection tool"
+],
+[
+"Arrow Keys",
+"Move the keyboard selection cursor"
+],
+[
+"Enter",
+"Select the object under the keyboard selection cursor"
+],
+[
+"Tab",
+"Move to next child layer when a parent layer is selected"
+],
+[
+"Shift + Tab",
+"Move to previous child layer"
+],
+[
+"Ctrl + Arrow Keys",
+"Resize the keyboard selection box"
+],
+[
+"Shift + Ctrl + Arrow",
+"Resize the keyboard selection box in larger steps"
+],
+[
+"Esc",
+"Close Keyboard box selection tool"
+],
+[
+"Shift + T",
+"Activate the Annotation tool (Design and Dev Mode)"
+],
+"-- View and Layout --",
+[
+"Ctrl + \\",
+"Show or hide the Figma UI"
+],
+[
+"Ctrl + Shift + \\",
+"Show or hide the left sidebar"
+],
+[
+"Ctrl + '",
+"Toggle pixel grid"
+],
+[
+"Ctrl + Shift + '",
+"Toggle snap to pixel grid"
+],
+[
+"Ctrl + Shift + 4",
+"Toggle layout guides"
+],
+[
+"Ctrl + Alt + \\",
+"Toggle multiplayer cursors"
+],
+[
+"Ctrl + Shift + O",
+"Show or hide outlines"
+],
+"-- Layers and Object Order --",
+[
+"Ctrl + ]",
+"Bring layer forward"
+],
+[
+"Ctrl + Shift + ]",
+"Bring layer to front"
+],
+[
+"Ctrl + [",
+"Send layer backward"
+],
+[
+"Ctrl + Shift + [",
+"Send layer to back"
+],
+[
+"Ctrl + Shift + L",
+"Lock or unlock selected layers"
+],
+[
+"Alt + Drag on field",
+"Scrub numeric field values in the right sidebar"
+],
+"-- Fill, Stroke, and Text Values --",
+[
+"Alt + Comma",
+"Remove fill"
+],
+[
+"Shift + Comma",
+"Remove stroke"
+],
+[
+"Ctrl + Shift + < or >",
+"Decrease or increase font size"
+],
+[
+"Ctrl + Alt + < or >",
+"Decrease or increase font weight"
+],
+[
+"Alt + < or >",
+"Decrease or increase letter spacing"
+],
+[
+"Shift + Alt + < or >",
+"Decrease or increase line height"
+],
+"-- Notes --",
+"Figma's shortcuts can vary by product, file type, keyboard layout, and browser. If a command differs, open the shortcuts panel with Ctrl + Shift + ? and check the current Layout tab."
+]

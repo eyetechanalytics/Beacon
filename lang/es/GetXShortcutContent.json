@@ -1,0 +1,81 @@
+{
+ "X / TWITTER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE X / TWITTER (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: X.com desktop web. Press ? on X to show the current full keyboard menu.": "Se aplica a: X.com en la web para ordenador. Pulse ? en X para ver el menú de teclado completo actual.",
+ "-- Actions --": "-- Acciones --",
+ "N\tNew post": [
+  "N",
+  "Publicación nueva"
+ ],
+ "Ctrl + Enter\tSend post": [
+  "Ctrl + Enter",
+  "Enviar la publicación"
+ ],
+ "L\tLike": [
+  "L",
+  "Me gusta"
+ ],
+ "R\tReply": [
+  "R",
+  "Responder"
+ ],
+ "T\tRepost": [
+  "T",
+  "Volver a publicar"
+ ],
+ "M\tDirect Message": [
+  "M",
+  "Mensaje directo"
+ ],
+ "U\tMute account": [
+  "U",
+  "Silenciar la cuenta"
+ ],
+ "B\tBlock account": [
+  "B",
+  "Bloquear la cuenta"
+ ],
+ "Enter\tOpen post details": [
+  "Enter",
+  "Abrir los detalles de la publicación"
+ ],
+ "O\tExpand photo": [
+  "O",
+  "Ampliar la foto"
+ ],
+ "/\tSearch": [
+  "/",
+  "Buscar"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "?\tFull keyboard menu": [
+  "?",
+  "Menú de teclado completo"
+ ],
+ "J\tNext post": [
+  "J",
+  "Publicación siguiente"
+ ],
+ "K\tPrevious post": [
+  "K",
+  "Publicación anterior"
+ ],
+ "Space\tPage down": [
+  "Space",
+  "Avanzar una página"
+ ],
+ ". (period):            Load new posts": ". (punto):             Cargar las publicaciones nuevas",
+ "-- Timelines and Pages --": "-- Cronologías y páginas --",
+ "G then H:              Home timeline": "G luego H:             Cronología de inicio",
+ "G then O:              Moments, where available": "G luego O:             Momentos, donde estén disponibles",
+ "G then N:              Notifications": "G luego N:             Notificaciones",
+ "G then R:              Mentions": "G luego R:             Menciones",
+ "G then P:              Profile": "G luego P:             Perfil",
+ "G then L:              Likes": "G luego L:             Me gusta",
+ "G then I:              Lists": "G luego I:             Listas",
+ "G then M:              Direct Messages": "G luego M:             Mensajes directos",
+ "G then S:              Settings and privacy": "G luego S:             Configuración y privacidad",
+ "G then U:              Go to someone's profile": "G luego U:             Ir al perfil de alguien",
+ "-- Screen Reader Notes --": "-- Notas para lectores de pantalla --",
+ "X uses many single-letter commands. With a screen reader, use browse/virtual cursor mode for reading structure and focus/application mode when you want X to receive J, K, L, R, T, and related site commands.": "X usa muchos comandos de una sola letra. Con un lector de pantalla, use el modo exploración o cursor virtual para leer la estructura y el modo foco o aplicación cuando quiera que X reciba J, K, L, R, T y los demás comandos del sitio."
+}

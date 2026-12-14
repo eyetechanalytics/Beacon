@@ -1,0 +1,66 @@
+[
+"-- Reading Messages --",
+[
+"NVDA + Down Arrow",
+"Read selected message from top"
+],
+[
+"NVDA + Space",
+"Toggle Browse/Focus Mode in message body"
+],
+[
+"NVDA + Ctrl + F",
+"Find text in message (NVDA find)"
+],
+[
+"NVDA + F7",
+"Elements List — headings and links in message"
+],
+"-- Browse Mode in Message Body --",
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"Enter",
+"Activate link (enter Focus Mode locally)"
+],
+[
+"Escape",
+"Return to Browse Mode"
+],
+"-- Message Pane Navigation --",
+[
+"F6",
+"Cycle between Folder List, Message List, Reading Pane"
+],
+[
+"Tab",
+"Move between message header fields"
+],
+[
+"NVDA + Up Arrow",
+"Read current line in reading pane"
+],
+"-- Compose --",
+[
+"NVDA + Space",
+"Switch to Focus Mode to type in compose fields"
+],
+[
+"NVDA + F",
+"Read font/formatting of composed text at caret"
+]
+]

@@ -1,0 +1,79 @@
+{
+ "GOOGLE CALENDAR KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE GOOGLE CALENDAR",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Calendar on the web. Keyboard shortcuts must be enabled in Calendar Settings before most single-letter commands work.": "Se aplica a: Google Calendar en la web. Hay que activar las combinaciones de teclas en la Configuración de Calendar para que funcionen los atajos de una sola letra.",
+ "Tip: After enabling shortcuts, press ? in Google Calendar to open Google's in-app shortcut list.": "Sugerencia: después de activarlos, pulse ? en Google Calendar para abrir la lista de atajos de Google.",
+ "-- Move Around the Calendar --": "-- Moverse por el calendario --",
+ "J or N\tMove to next date range": [
+  "J or N",
+  "Ir al periodo siguiente"
+ ],
+ "K or P\tMove to previous date range": [
+  "K or P",
+  "Ir al periodo anterior"
+ ],
+ "T\tMove to today": [
+  "T",
+  "Ir a hoy"
+ ],
+ "R\tRefresh calendar": [
+  "R",
+  "Actualizar el calendario"
+ ],
+ "G\tGo to a specific date": [
+  "G",
+  "Ir a una fecha concreta"
+ ],
+ "/\tPut cursor in search box": [
+  "/",
+  "Colocar el cursor en el cuadro de búsqueda"
+ ],
+ "+\tMove to Add a calendar section": [
+  "+",
+  "Ir a la sección Añadir un calendario"
+ ],
+ "S\tGo to Settings page": [
+  "S",
+  "Ir a la página de Configuración"
+ ],
+ "-- Change Calendar View --": "-- Cambiar la vista del calendario --",
+ "1 or D:                Day view": "1 o D:                 Vista Día",
+ "2 or W:                Week view": "2 o W:                 Vista Semana",
+ "3 or M:                Month view": "3 o M:                 Vista Mes",
+ "4 or X:                Custom view": "4 o X:                 Vista personalizada",
+ "5 or A:                Agenda view": "5 o A:                 Vista Agenda",
+ "-- Events --": "-- Eventos --",
+ "C\tCreate a new event": [
+  "C",
+  "Crear un evento nuevo"
+ ],
+ "E\tOpen selected event details": [
+  "E",
+  "Abrir los detalles del evento seleccionado"
+ ],
+ "Backspace or Delete\tDelete selected event": [
+  "Backspace or Delete",
+  "Eliminar el evento seleccionado"
+ ],
+ "Z\tUndo last action, when available": [
+  "Z",
+  "Deshacer la última acción, si es posible"
+ ],
+ "Ctrl + S\tSave event from event details page": [
+  "Ctrl + S",
+  "Guardar el evento desde la página de detalles"
+ ],
+ "Esc\tReturn to calendar grid from event details": [
+  "Esc",
+  "Volver a la cuadrícula del calendario desde los detalles del evento"
+ ],
+ "-- Side Panel --": "-- Panel lateral --",
+ "Ctrl + Alt + .\tMove focus forward among Calendar, side panel, and related apps": [
+  "Ctrl + Alt + .",
+  "Llevar el foco hacia delante entre Calendar, el panel lateral y las aplicaciones relacionadas"
+ ],
+ "Ctrl + Alt + ,\tMove focus backward among Calendar, side panel, and related apps": [
+  "Ctrl + Alt + ,",
+  "Llevar el foco hacia atrás entre Calendar, el panel lateral y las aplicaciones relacionadas"
+ ]
+}

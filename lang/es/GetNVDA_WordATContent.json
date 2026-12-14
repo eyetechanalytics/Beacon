@@ -1,0 +1,196 @@
+{
+ "-- Browse / Focus Mode --": "-- Modo exploración y modo foco --",
+ "NVDA + Space\tToggle between Browse Mode and Focus Mode": [
+  "NVDA + Space",
+  "Alternar entre el modo exploración y el modo foco"
+ ],
+ "Browse Mode: use quick-nav keys to navigate document structure": "Modo exploración: use las teclas de navegación rápida para moverse por la estructura del documento",
+ "Focus Mode:  type normally; NVDA reads as you type": "Modo foco:  escriba con normalidad; NVDA lee mientras escribe",
+ "-- Document Structure Quick Navigation (Browse Mode) --": "-- Navegación rápida por la estructura del documento (modo exploración) --",
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading at level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "K / Shift + K\tNext/Previous link": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "A / Shift + A\tNext/Previous annotation (tracked change or comment)": [
+  "A / Shift + A",
+  "Anotación siguiente/anterior (cambio registrado o comentario)"
+ ],
+ "E / Shift + E\tNext/Previous edit field": [
+  "E / Shift + E",
+  "Campo de edición siguiente/anterior"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "NVDA + Down Arrow\tSay All (read from cursor to end of document)": [
+  "NVDA + Down Arrow",
+  "Verbalizar todo (leer desde el cursor hasta el final del documento)"
+ ],
+ "NVDA + Up Arrow\tRead current line": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "NVDA + Shift + Up Arrow\tRead selected text": [
+  "NVDA + Shift + Up Arrow",
+  "Leer el texto seleccionado"
+ ],
+ "Ctrl + Left Arrow\tMove to and read previous word": [
+  "Ctrl + Left Arrow",
+  "Ir a la palabra anterior y leerla"
+ ],
+ "Ctrl + Right Arrow\tMove to and read next word": [
+  "Ctrl + Right Arrow",
+  "Ir a la palabra siguiente y leerla"
+ ],
+ "Numpad 5\tRead current word (review cursor)": [
+  "Numpad 5",
+  "Leer la palabra actual (cursor de revisión)"
+ ],
+ "Numpad 1\tRead previous character (review cursor)": [
+  "Numpad 1",
+  "Leer el carácter anterior (cursor de revisión)"
+ ],
+ "Numpad 3\tRead next character (review cursor)": [
+  "Numpad 3",
+  "Leer el carácter siguiente (cursor de revisión)"
+ ],
+ "Numpad 2\tRead current character (desktop layout)": [
+  "Numpad 2",
+  "Leer el carácter actual (distribución de escritorio)"
+ ],
+ "Ctrl + Up Arrow\tMove to and read previous paragraph": [
+  "Ctrl + Up Arrow",
+  "Ir al párrafo anterior y leerlo"
+ ],
+ "Ctrl + Down Arrow\tMove to and read next paragraph": [
+  "Ctrl + Down Arrow",
+  "Ir al párrafo siguiente y leerlo"
+ ],
+ "Alt + Up Arrow\tMove to and read previous sentence": [
+  "Alt + Up Arrow",
+  "Ir a la oración anterior y leerla"
+ ],
+ "Alt + Down Arrow\tMove to and read next sentence": [
+  "Alt + Down Arrow",
+  "Ir a la oración siguiente y leerla"
+ ],
+ "Ctrl\tInterrupt speech": [
+  "Ctrl",
+  "Interrumpir la voz"
+ ],
+ "-- Formatting & Document Information --": "-- Formato e información del documento --",
+ "NVDA + F\tReport font, size, and attributes at caret": [
+  "NVDA + F",
+  "Anunciar la fuente, el tamaño y los atributos en el cursor"
+ ],
+ "NVDA + T\tReport window title (includes the document name)": [
+  "NVDA + T",
+  "Anunciar el título de la ventana (incluye el nombre del documento)"
+ ],
+ "NVDA + D\tReport summary of annotation details at the caret": [
+  "NVDA + D",
+  "Anunciar un resumen de los detalles de la anotación en el cursor"
+ ],
+ "NVDA + Ctrl + D\tOpen Document Formatting settings (choose which formatting is reported)": [
+  "NVDA + Ctrl + D",
+  "Abrir las opciones de Formateado de Documentos (elegir qué formato se anuncia)"
+ ],
+ "NVDA + Ctrl + F\tNVDA Find dialog (search within document)": [
+  "NVDA + Ctrl + F",
+  "Diálogo Buscar de NVDA (buscar en el documento)"
+ ],
+ "NVDA + F7\tElements List (headings, links, annotations, fields)": [
+  "NVDA + F7",
+  "Lista de Elementos (encabezados, enlaces, anotaciones, campos)"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Ctrl + Alt + Arrow\tNavigate table cells in any direction": [
+  "Ctrl + Alt + Arrow",
+  "Moverse por las celdas de la tabla en cualquier dirección"
+ ],
+ "NVDA + Alt + C\tReport comment at the caret (press twice to show it in a window)": [
+  "NVDA + Alt + C",
+  "Anunciar el comentario en el cursor (púlselo dos veces para mostrarlo en una ventana)"
+ ],
+ "NVDA + Ctrl + Alt + Left Arrow\tRead entire row (Up Arrow reads the entire column)": [
+  "NVDA + Ctrl + Alt + Left Arrow",
+  "Leer toda la fila (con Flecha arriba se lee toda la columna)"
+ ],
+ "NVDA + Shift + C\tSet column header range for current table": [
+  "NVDA + Shift + C",
+  "Establecer el rango de encabezados de columna de la tabla actual"
+ ],
+ "NVDA + Shift + R\tSet row header range for current table": [
+  "NVDA + Shift + R",
+  "Establecer el rango de encabezados de fila de la tabla actual"
+ ],
+ "NVDA announces row and column headers automatically when defined": "NVDA anuncia automáticamente los encabezados de fila y de columna cuando están definidos",
+ "-- Spell Check & Grammar --": "-- Ortografía y gramática --",
+ "F7\tOpen spell check; NVDA reads misspelled word and context": [
+  "F7",
+  "Abrir la revisión ortográfica; NVDA lee la palabra mal escrita y su contexto"
+ ],
+ "Alt + F7\tJump to next spelling or grammar error in document": [
+  "Alt + F7",
+  "Ir al siguiente error de ortografía o gramática del documento"
+ ],
+ "NVDA reads 'Misspelled' or 'Grammar Error' when cursor is on flagged text": "NVDA anuncia el error de ortografía o de gramática cuando el cursor está sobre texto marcado",
+ "W / Shift + W\tNext/Previous spelling error (Browse Mode)": [
+  "W / Shift + W",
+  "Error de ortografía siguiente/anterior (modo exploración)"
+ ],
+ "In Spelling dialog: NVDA reads suggestions; use Up/Down arrows to select": "En el cuadro de ortografía: NVDA lee las sugerencias; use las flechas arriba y abajo para elegir",
+ "-- Track Changes & Comments --": "-- Control de cambios y comentarios --",
+ "Ctrl + ]\tMove to next tracked change": [
+  "Ctrl + ]",
+  "Ir al siguiente cambio registrado (tecla no comprobada en Word en español)"
+ ],
+ "Ctrl + [\tMove to previous tracked change": [
+  "Ctrl + [",
+  "Ir al cambio registrado anterior (tecla no comprobada en Word en español)"
+ ],
+ "NVDA reads comment text automatically when cursor is near a comment": "NVDA lee automáticamente el texto del comentario cuando el cursor está cerca de un comentario",
+ "A / Shift + A\tNext/Previous annotation (in Browse Mode)": [
+  "A / Shift + A",
+  "Anotación siguiente/anterior (en modo exploración)"
+ ],
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "NVDA + P\tCycle punctuation announcement level": [
+  "NVDA + P",
+  "Recorrer los niveles de puntuación"
+ ],
+ "NVDA + 2\tToggle speak typed characters": [
+  "NVDA + 2",
+  "Activar o desactivar verbalizar caracteres al escribir"
+ ],
+ "NVDA + 3\tToggle speak typed words": [
+  "NVDA + 3",
+  "Activar o desactivar verbalizar palabras al escribir"
+ ],
+ "NVDA + S\tCycle speech mode (talk, on-demand, off, beeps)": [
+  "NVDA + S",
+  "Recorrer los modos de voz (hablar, a petición, desactivado, pitidos)"
+ ]
+}

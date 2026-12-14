@@ -1,0 +1,318 @@
+{
+ "NOTEPAD++ KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE NOTEPAD++ (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Notepad++ v8.x (2022–present, Windows only).": "Se aplica a: Notepad++ v8.x (2022 hasta hoy, solo Windows).",
+ "Most shortcuts also apply to Notepad++ v7.x.": "La mayoría de los atajos también sirven en Notepad++ v7.x.",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew file": [
+  "Ctrl + N",
+  "Archivo nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Alt + S\tSave as": [
+  "Ctrl + Alt + S",
+  "Guardar como"
+ ],
+ "Ctrl + Shift + S\tSave all": [
+  "Ctrl + Shift + S",
+  "Guardar todo"
+ ],
+ "Ctrl + W\tClose current tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña actual"
+ ],
+ "Ctrl + Shift + T\tRestore recently closed file": [
+  "Ctrl + Shift + T",
+  "Restaurar el último archivo cerrado"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Alt + F4\tExit": [
+  "Alt + F4",
+  "Salir"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + D\tDuplicate current line": [
+  "Ctrl + D",
+  "Duplicar la línea actual"
+ ],
+ "Ctrl + L\tCut current line": [
+  "Ctrl + L",
+  "Cortar la línea actual"
+ ],
+ "Ctrl + Shift + L\tDelete current line": [
+  "Ctrl + Shift + L",
+  "Eliminar la línea actual"
+ ],
+ "Ctrl + T\tSwap current and previous line": [
+  "Ctrl + T",
+  "Intercambiar la línea actual y la anterior"
+ ],
+ "Ctrl + J\tJoin lines": [
+  "Ctrl + J",
+  "Unir líneas"
+ ],
+ "Ctrl + I\tSplit lines": [
+  "Ctrl + I",
+  "Dividir líneas"
+ ],
+ "Ctrl + Shift + Up\tMove line up": [
+  "Ctrl + Shift + Up",
+  "Subir la línea"
+ ],
+ "Ctrl + Shift + Down\tMove line down": [
+  "Ctrl + Shift + Down",
+  "Bajar la línea"
+ ],
+ "Ctrl + U\tConvert selection to lowercase": [
+  "Ctrl + U",
+  "Convertir la selección a minúsculas"
+ ],
+ "Ctrl + Shift + U\tConvert selection to uppercase": [
+  "Ctrl + Shift + U",
+  "Convertir la selección a mayúsculas"
+ ],
+ "Ctrl + Alt + U\tConvert selection to sentence case": [
+  "Ctrl + Alt + U",
+  "Convertir la selección a tipo oración"
+ ],
+ "Ctrl + Q\tToggle single-line comment": [
+  "Ctrl + Q",
+  "Activar o desactivar el comentario de una línea"
+ ],
+ "Ctrl + Shift + Q\tToggle block comment": [
+  "Ctrl + Shift + Q",
+  "Activar o desactivar el comentario de bloque"
+ ],
+ "Tab\tIndent selection": [
+  "Tab",
+  "Aumentar la sangría de la selección"
+ ],
+ "Shift + Tab\tUnindent selection": [
+  "Shift + Tab",
+  "Reducir la sangría de la selección"
+ ],
+ "Ctrl + Enter\tAuto-complete (when suggestion shown)": [
+  "Ctrl + Enter",
+  "Autocompletar (cuando se muestra una sugerencia)"
+ ],
+ "-- Search & Navigation --": "-- Búsqueda y navegación --",
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tFind and replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Ctrl + Shift + F\tFind in files": [
+  "Ctrl + Shift + F",
+  "Buscar en archivos"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Shift + F3\tFind previous": [
+  "Shift + F3",
+  "Buscar anterior"
+ ],
+ "Ctrl + F3\tFind next (current word)": [
+  "Ctrl + F3",
+  "Buscar siguiente (la palabra actual)"
+ ],
+ "Ctrl + G\tGo to line": [
+  "Ctrl + G",
+  "Ir a la línea"
+ ],
+ "Ctrl + B\tJump to matching bracket": [
+  "Ctrl + B",
+  "Ir al paréntesis o llave correspondiente"
+ ],
+ "Ctrl + Home\tGo to start of file": [
+  "Ctrl + Home",
+  "Ir al principio del archivo"
+ ],
+ "Ctrl + End\tGo to end of file": [
+  "Ctrl + End",
+  "Ir al final del archivo"
+ ],
+ "Ctrl + Alt + B\tSelect to matching bracket": [
+  "Ctrl + Alt + B",
+  "Seleccionar hasta el paréntesis o llave correspondiente"
+ ],
+ "Alt + C\tColumn mode": [
+  "Alt + C",
+  "Modo de columna"
+ ],
+ "-- Tabs & Documents --": "-- Pestañas y documentos --",
+ "Ctrl + Tab\tNext document": [
+  "Ctrl + Tab",
+  "Documento siguiente"
+ ],
+ "Ctrl + Shift + Tab\tPrevious document": [
+  "Ctrl + Shift + Tab",
+  "Documento anterior"
+ ],
+ "Ctrl + PageDown\tNext document": [
+  "Ctrl + PageDown",
+  "Documento siguiente"
+ ],
+ "Ctrl + PageUp\tPrevious document": [
+  "Ctrl + PageUp",
+  "Documento anterior"
+ ],
+ "Ctrl + Shift + PageDown\tMove tab right": [
+  "Ctrl + Shift + PageDown",
+  "Mover la pestaña a la derecha"
+ ],
+ "Ctrl + Shift + PageUp\tMove tab left": [
+  "Ctrl + Shift + PageUp",
+  "Mover la pestaña a la izquierda"
+ ],
+ "-- Bookmarks --": "-- Marcadores --",
+ "Ctrl + F2\tToggle bookmark on current line": [
+  "Ctrl + F2",
+  "Poner o quitar un marcador en la línea actual"
+ ],
+ "F2\tGo to next bookmark": [
+  "F2",
+  "Ir al marcador siguiente"
+ ],
+ "Shift + F2\tGo to previous bookmark": [
+  "Shift + F2",
+  "Ir al marcador anterior"
+ ],
+ "Ctrl + Shift + F2\tClear all bookmarks": [
+  "Ctrl + Shift + F2",
+  "Borrar todos los marcadores"
+ ],
+ "-- Code Folding --": "-- Plegado de código --",
+ "Ctrl + Alt + F\tFold current level": [
+  "Ctrl + Alt + F",
+  "Plegar el nivel actual"
+ ],
+ "Ctrl + Alt + Shift + F\tUnfold current level": [
+  "Ctrl + Alt + Shift + F",
+  "Desplegar el nivel actual"
+ ],
+ "Alt + 0\tFold all": [
+  "Alt + 0",
+  "Plegar todo"
+ ],
+ "Alt + Shift + 0\tUnfold all": [
+  "Alt + Shift + 0",
+  "Desplegar todo"
+ ],
+ "-- View --": "-- Vista --",
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "F12\tPost-it mode (always on top, no chrome)": [
+  "F12",
+  "Modo Post-it (siempre visible, sin bordes)"
+ ],
+ "Ctrl + Alt + R\tSwitch text direction to right-to-left (Word wrap has no default shortcut)": [
+  "Ctrl + Alt + R",
+  "Cambiar la dirección del texto a derecha a izquierda (el ajuste de línea no tiene atajo predeterminado)"
+ ],
+ "-- Macros --": "-- Macros --",
+ "Ctrl + Shift + R\tStart / stop recording macro": [
+  "Ctrl + Shift + R",
+  "Iniciar o detener la grabación de una macro"
+ ],
+ "Ctrl + Shift + P\tPlay back recorded macro": [
+  "Ctrl + Shift + P",
+  "Reproducir la macro grabada"
+ ],
+ "-- Menu Mnemonics (Notepad++ Menu Bar) --": "-- Letras de los menús (barra de menús de Notepad++) --",
+ "Press Alt to activate the menu bar.": "Pulse Alt para activar la barra de menús. Las letras de abajo son las de la interfaz en inglés y no se han comprobado en español.",
+ "Alt + F\tFile menu (N New, O Open, R Open Folder as Workspace, L Reload from Disk, S Save, A Save As, C Save a Copy As, V Save All, M Rename, W Close, L Close All, Close All but Active, E Delete from Disk, Move to Recycle Bin, P Print, T Print Now, X Exit)": [
+  "Alt + F",
+  "Menú Archivo (nuevo, abrir, abrir carpeta como espacio de trabajo, recargar, guardar, guardar como, guardar una copia, guardar todo, renombrar, cerrar, cerrar todo, eliminar del disco, imprimir, salir)"
+ ],
+ "Alt + E\tEdit menu (U Undo, R Redo, T Cut, C Copy, P Paste, D Delete, L Select All, M Copy Binary, O Begin/End Select, D Character Panel, Column Editor, Paste Special, Clipboard History, Set Read-Only, Clear Read-Only, Auto-completion, EOL Conversion, Blank Operations, Paste Special, Indent, Convert Case to, Line Operations, Comment/Uncomment, Auto-Completion, Sort Lines)": [
+  "Alt + E",
+  "Menú Editar (deshacer, rehacer, cortar, copiar, pegar, eliminar, seleccionar todo, editor de columnas, pegado especial, historial del portapapeles, solo lectura, conversión de fin de línea, sangría, cambiar mayúsculas y minúsculas, operaciones de línea, comentar, autocompletar, ordenar líneas)"
+ ],
+ "Alt + S\tSearch menu (F Find - Ctrl+F, R Replace - Ctrl+H, I Find in Files, F Find in Current Document, Find Next/Previous, Select and Find Next, Mark, Jump Up/Down, Go to Line - Ctrl+G, Go to Matching Brace, Select All between Matching Braces, Bookmark, Find characters in range)": [
+  "Alt + S",
+  "Menú Buscar (buscar con Ctrl+F, reemplazar con Ctrl+H, buscar en archivos, buscar siguiente o anterior, marcar, ir a la línea con Ctrl+G, ir a la llave correspondiente, marcadores)"
+ ],
+ "Alt + V\tView menu (F Toggle Fullscreen - F11, P Post-it mode - F12, D Distraction Free Mode, T Always on Top, Tab, Show Symbol, Zoom, Folding, Project, Tab Management, Summary, Switch to document, Line Numbers, Bookmark, Word Wrap, Document Map, Function List, Browsers, Project Panels (no default shortcuts))": [
+  "Alt + V",
+  "Menú Vista (pantalla completa con F11, modo Post-it con F12, modo sin distracciones, siempre visible, mostrar símbolos, zoom, plegado, proyecto, resumen, ajuste de línea, mapa del documento, lista de funciones)"
+ ],
+ "Alt + N\tEncoding menu (Encode in ANSI, UTF-8, UTF-8-BOM, UTF-16 BE BOM, UTF-16 LE BOM, Convert to ANSI, UTF-8, UTF-8-BOM, UTF-16 BE BOM, UTF-16 LE BOM, Character sets)": [
+  "Alt + N",
+  "Menú Codificación (codificar en ANSI, UTF-8, UTF-8-BOM, UTF-16; convertir a esas codificaciones; juegos de caracteres)"
+ ],
+ "Alt + L\tLanguage menu (choose syntax: C, C++, C#, CSS, HTML, Java, JavaScript, PHP, Perl, Python, Ruby, SQL, XML, YAML, etc. plus Define your language)": [
+  "Alt + L",
+  "Menú Lenguaje (elegir la sintaxis: C, C++, C#, CSS, HTML, Java, JavaScript, PHP, Perl, Python, Ruby, SQL, XML, YAML, etc., y definir su propio lenguaje)"
+ ],
+ "Alt + T\tSettings menu (P Preferences - opens dialog, S Style Configurator, Y Shortcut Mapper, I Import plugin, Edit Popup ContextMenu, Toolbar Customization)": [
+  "Alt + T",
+  "Menú Configuración (preferencias, configurador de estilos, asignación de atajos, importar complemento, editar el menú contextual, personalizar la barra de herramientas)"
+ ],
+ "Alt + O\tTools menu (N NppExec, D Debug info, MD5/SHA-256 submenu, SHA-512 submenu, External tools defined here)": [
+  "Alt + O",
+  "Menú Herramientas (NppExec, información de depuración, MD5 y SHA-256, SHA-512, herramientas externas)"
+ ],
+ "Alt + M\tMacro menu (Start/Stop Recording, Play Macro, Run Macro Multiple Times, Save Current Recorded Macro, Modify Shortcut/Delete Macro)": [
+  "Alt + M",
+  "Menú Macro (iniciar o detener la grabación, reproducir la macro, ejecutar la macro varias veces, guardar la macro grabada, modificar el atajo o eliminar la macro)"
+ ],
+ "Alt + R\tRun menu (Run - F5, Modify Shortcut/Delete Command)": [
+  "Alt + R",
+  "Menú Ejecutar (ejecutar con F5, modificar el atajo o eliminar el comando)"
+ ],
+ "Alt + P\tPlugins menu (Plugins Admin, Open Plugins Folder, list of installed plugins)": [
+  "Alt + P",
+  "Menú Complementos (administrador de complementos, abrir la carpeta de complementos, lista de complementos instalados)"
+ ],
+ "Alt + W\tWindow menu (Sort tabs by file name / path / type, Windows dialog, list of open docs)": [
+  "Alt + W",
+  "Menú Ventana (ordenar las pestañas por nombre, ruta o tipo; cuadro Ventanas; lista de documentos abiertos)"
+ ],
+ "Alt + ?\t? (Help) menu (Help contents, About Notepad++, Update Notepad++, Set Updater Proxy, Debug info, Download current language pack, Get more plugins)": [
+  "Alt + ?",
+  "Menú ? (Ayuda) (contenido de la ayuda, acerca de Notepad++, actualizar Notepad++, información de depuración, descargar el paquete de idioma, obtener más complementos)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Notepad++ v8.x added Distraction Free mode (no default shortcut), dark mode polish, Plugins Admin, tab color marks, and mouse wheel zoom. Plugin Manager was replaced by Plugins Admin in v7.6.": "Notepad++ v8.x añadió el modo sin distracciones (sin atajo predeterminado), mejoras del modo oscuro, el administrador de complementos, marcas de color en las pestañas y zoom con la rueda del ratón. El administrador de complementos sustituyó a Plugin Manager en la v7.6."
+}

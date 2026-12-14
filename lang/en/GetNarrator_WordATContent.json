@@ -1,0 +1,165 @@
+[
+"-- Scan Mode (navigate document structure) --",
+[
+"CapsLock + Space",
+"Toggle Scan Mode on/off"
+],
+[
+"H / Shift + H",
+"Next/Previous heading (Scan Mode)"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading level 1-6 (Scan Mode)"
+],
+[
+"K / Shift + K",
+"Next/Previous link (Scan Mode)"
+],
+[
+"T / Shift + T",
+"Next/Previous table (Scan Mode)"
+],
+[
+"B / Shift + B",
+"Next/Previous button (Scan Mode)"
+],
+[
+"F / Shift + F",
+"Next/Previous form field (Scan Mode)"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic (Scan Mode)"
+],
+[
+"Enter",
+"Exit Scan Mode and interact with selected element"
+],
+[
+"Escape",
+"Exit Scan Mode"
+],
+"-- Reading Commands --",
+[
+"CapsLock + Down Arrow",
+"Start reading document"
+],
+[
+"CapsLock + I",
+"Read current line"
+],
+[
+"CapsLock + Ctrl + Comma",
+"Read current sentence"
+],
+[
+"CapsLock + Ctrl + Period",
+"Read next sentence"
+],
+[
+"Ctrl + CapsLock + K",
+"Read current paragraph"
+],
+[
+"CapsLock + K",
+"Read current word"
+],
+[
+"CapsLock + L",
+"Read next word"
+],
+[
+"CapsLock + J",
+"Read previous word"
+],
+[
+"CapsLock + Comma",
+"Read current character"
+],
+[
+"CapsLock + Tab",
+"Read item (press twice to spell it)"
+],
+[
+"CapsLock + R",
+"Read from cursor to end of page/section"
+],
+[
+"CapsLock + 0",
+"Read item extended description / alt text"
+],
+[
+"Ctrl",
+"Stop Narrator reading"
+],
+"-- Formatting & Document Information --",
+[
+"CapsLock + F",
+"Read next group of formatting information"
+],
+[
+"CapsLock + T",
+"Read window title"
+],
+[
+"CapsLock + F2",
+"Show Narrator commands available for current item"
+],
+[
+"CapsLock + Backslash",
+"Read the status bar (Windows 11)"
+],
+[
+"CapsLock + Enter",
+"Do primary action on current item"
+],
+"-- Table Navigation --",
+[
+"Ctrl + Alt + Arrow",
+"Navigate table cells (Narrator reads cell contents)"
+],
+[
+"Ctrl + Shift + Alt + Right Arrow",
+"Read current row"
+],
+[
+"Ctrl + Shift + Alt + Down Arrow",
+"Read current column"
+],
+"Narrator announces table row and column positions when navigating cells",
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open spell check; Narrator reads misspelled word"
+],
+[
+"Alt + F7",
+"Jump to next spelling or grammar error"
+],
+"Narrator reads 'Spelling Error' or 'Grammar Error' on flagged text",
+"In Spelling dialog: Narrator reads suggestions; use arrow keys to select",
+"-- Track Changes & Comments --",
+[
+"Ctrl + ]",
+"Move to next tracked change"
+],
+[
+"Ctrl + [",
+"Move to previous tracked change"
+],
+"Narrator reads comment text automatically when cursor is near a comment",
+"-- Verbosity & Settings --",
+[
+"CapsLock + V",
+"Increase verbosity (Shift + CapsLock + V decreases)"
+],
+[
+"CapsLock + Z",
+"Lock Narrator key (CapsLock stays active for Narrator)"
+],
+[
+"Windows + Ctrl + N",
+"Open Narrator settings"
+]
+]

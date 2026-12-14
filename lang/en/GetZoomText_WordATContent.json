@@ -1,0 +1,82 @@
+[
+"-- AppReader --",
+[
+"Caps Lock + Alt + R",
+"Launch AppReader"
+],
+[
+"Caps Lock + Alt + A",
+"Launch AppReader in App View (reads the Word document with highlighting)"
+],
+[
+"Caps Lock + Alt + T",
+"Launch AppReader in Text View (enlarged, plain reading view)"
+],
+[
+"Caps Lock + Alt + S",
+"Launch the SpeakIt tool (click or drag to read)"
+],
+[
+"Caps Lock + Alt + Left Mouse Click",
+"Launch AppReader and read from the pointer"
+],
+[
+"Left / Right Arrow",
+"While reading: skip to previous/next sentence"
+],
+[
+"Escape",
+"Stop AppReader"
+],
+"-- DocReader --",
+[
+"Caps Lock + Alt + D",
+"Open DocReader (enlarged, plain reading view)"
+],
+[
+"Spacebar / Enter",
+"Start or pause DocReader"
+],
+[
+"Left / Right Arrow",
+"Previous / Next page in DocReader"
+],
+[
+"Up / Down Arrow",
+"Scroll within the current DocReader page"
+],
+[
+"+ / - (numpad)",
+"Increase / Decrease DocReader text size"
+],
+[
+"Escape",
+"Close DocReader"
+],
+"-- Magnification in Word --",
+[
+"Caps Lock + Up Arrow",
+"Increase zoom level"
+],
+[
+"Caps Lock + Down Arrow",
+"Decrease zoom level"
+],
+[
+"Caps Lock + Enter",
+"Toggle between the current zoom level and 1x"
+],
+[
+"Caps Lock + Ctrl + Enter",
+"Turn ZoomText on or off"
+],
+"-- Text-to-Speech --",
+[
+"Caps Lock + Alt + Enter",
+"Voice on or off"
+],
+[
+"Caps Lock + Alt + Right Arrow / Left Arrow",
+"Say next / previous sentence"
+]
+]

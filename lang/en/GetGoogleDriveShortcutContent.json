@@ -1,0 +1,224 @@
+[
+"GOOGLE DRIVE KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Drive on the web, current first-letter shortcut model. Windows and ChromeOS shortcuts shown; Mac generally uses Option or Command where Google lists it.",
+"Tip: Press Ctrl + / to open Google's in-app shortcut list. Some shortcuts may vary by language, keyboard, or whether Drive has updated shortcuts enabled.",
+"-- Navigation and Views --",
+[
+"Alt + G then F",
+"Go to navigation panel (folders list)"
+],
+[
+"Alt + G then I",
+"Go to items view"
+],
+[
+"Alt + G then C",
+"Go to page content"
+],
+[
+"Alt + G then D",
+"Go to details pane"
+],
+[
+"Alt + G then T",
+"Go to top of application / Google bar"
+],
+[
+"Alt + G then A",
+"Go to download status"
+],
+[
+"Alt + G then U",
+"Go to upload status"
+],
+[
+"Alt + V then L",
+"Switch between grid and list view"
+],
+[
+"Alt + V then D",
+"Show or hide details pane"
+],
+[
+"Alt + V then A",
+"Show or hide activity pane"
+],
+[
+"Alt + V then E",
+"Show or hide approvals pane"
+],
+[
+"Alt + Up Arrow",
+"Move up one folder in the path"
+],
+[
+"/",
+"Search your Drive"
+],
+"-- Select and Move Through Items --",
+[
+"Arrow Keys",
+"Move to next item in the indicated direction"
+],
+[
+"Ctrl + Arrow Keys",
+"Move without changing selection"
+],
+[
+"Shift + Space",
+"Select or deselect item"
+],
+[
+"Shift + Arrow Keys",
+"Extend selection in the indicated direction"
+],
+[
+"Ctrl + A",
+"Select all visible items"
+],
+[
+"Esc",
+"Clear all selections / close preview or dialogs"
+],
+"-- File and Folder Actions --",
+[
+"Enter",
+"Open selected item"
+],
+[
+"Ctrl + Enter",
+"Open selected item in a new tab"
+],
+[
+"F2",
+"Rename selected item"
+],
+"Delete or #            Remove selected item",
+[
+"Ctrl + Alt + A",
+"Share selected item"
+],
+[
+"Ctrl + Alt + M",
+"Move selected item to a new folder"
+],
+[
+"Ctrl + Alt + S",
+"Star or unstar selected item"
+],
+[
+"Ctrl + Alt + R",
+"Create shortcut to selected item"
+],
+[
+"Ctrl + Alt + L",
+"Copy selected item URLs to clipboard"
+],
+[
+"Ctrl + Shift + C",
+"Copy selected item titles to clipboard"
+],
+[
+"Ctrl + X",
+"Cut selected item to clipboard"
+],
+[
+"Ctrl + Shift + V",
+"Paste items from clipboard / move items from clipboard"
+],
+[
+"Ctrl + Z",
+"Undo last action"
+],
+[
+"Ctrl + Y",
+"Redo last undone action"
+],
+"-- Create and Upload --",
+[
+"Alt + N",
+"Open Create menu"
+],
+[
+"Alt + C then F",
+"Create folder"
+],
+[
+"Alt + C then T",
+"Create Google Docs document"
+],
+[
+"Alt + C then S",
+"Create Google Sheets spreadsheet"
+],
+[
+"Alt + C then P",
+"Create Google Slides presentation"
+],
+[
+"Alt + C then D",
+"Create drawing"
+],
+[
+"Alt + C then O",
+"Create form"
+],
+[
+"Alt + C then U",
+"Upload file"
+],
+[
+"Alt + C then I",
+"Upload folder"
+],
+"-- Menus and Preview --",
+[
+"Shift + F10 or Alt + A",
+"Open More actions menu"
+],
+[
+"Alt + Shift + A",
+"Open current folder actions menu"
+],
+[
+"Alt + R",
+"Open Sort menu"
+],
+[
+"Ctrl + Shift + S",
+"Open Settings menu"
+],
+[
+"Ctrl + Alt + P",
+"Preview selected item"
+],
+[
+"Space",
+"Play or pause in preview"
+],
+[
+"+ or =",
+"Zoom in preview"
+],
+[
+"-",
+"Zoom out preview"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + F",
+"Find or find next"
+],
+[
+"Alt + T then Q",
+"Choose next visual density (list view)"
+],
+[
+"Alt + G then K",
+"Show last message"
+]
+]

@@ -1,0 +1,382 @@
+[
+"WINDOWS WORDPAD SHORTCUTS",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New document"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"F12",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + W or Alt + F4",
+"Close"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Delete",
+"Delete selected text"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + =",
+"Subscript"
+],
+[
+"Ctrl + Shift + =",
+"Superscript"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + Shift + A",
+"All caps"
+],
+[
+"Shift + F3",
+"Change case"
+],
+"-- Paragraph Formatting --",
+[
+"Ctrl + L",
+"Align left"
+],
+[
+"Ctrl + E",
+"Center"
+],
+[
+"Ctrl + R",
+"Align right"
+],
+[
+"Ctrl + J",
+"Justify"
+],
+[
+"Ctrl + 1",
+"Single line spacing"
+],
+[
+"Ctrl + 2",
+"Double line spacing"
+],
+[
+"Ctrl + 5",
+"1.5 line spacing"
+],
+[
+"Ctrl + Shift + L",
+"Bullet list"
+],
+[
+"Ctrl + M",
+"Increase indent"
+],
+[
+"Ctrl + Shift + M",
+"Decrease indent"
+],
+"-- Find and Replace --",
+[
+"Ctrl + F",
+"Find"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Ctrl + H",
+"Replace"
+],
+"-- Navigation --",
+[
+"Ctrl + Home",
+"Beginning of document"
+],
+[
+"Ctrl + End",
+"End of document"
+],
+[
+"Ctrl + Left/Right",
+"Move by word"
+],
+[
+"Page Up/Page Down",
+"Move by page"
+],
+"-- Selection --",
+[
+"Shift + Arrow keys",
+"Extend selection"
+],
+[
+"Ctrl + Shift + Left/Right",
+"Select by word"
+],
+[
+"Ctrl + Shift + Home/End",
+"Select to beginning/end"
+],
+"-- Insert --",
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"F5",
+"Insert date and time"
+],
+[
+"Ctrl + Enter",
+"Page break"
+],
+"-- View --",
+[
+"Ctrl + 1",
+"100% zoom"
+],
+[
+"Ctrl + 2",
+"75% zoom"
+],
+[
+"F11",
+"Toggle ribbon"
+],
+[
+"Alt",
+"Show keyboard shortcut Key Tips on the ribbon"
+],
+"-- Ribbon Key Tips (Alt Key Access) --",
+"Press and release Alt (or F10) to show Key Tips, then press the displayed letter for the tab, then the letter for the command.",
+"-- Top-Level Tabs --",
+[
+"Alt + F",
+"File menu (Backstage: New, Open, Save, Save As, Print, Send in email, About)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + P",
+"View tab"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"V",
+"Paste"
+],
+[
+"F, F",
+"Font Face"
+],
+[
+"F, S",
+"Font Size"
+],
+[
+"F, G",
+"Grow font"
+],
+[
+"F, K",
+"Shrink font"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"4",
+"Strikethrough"
+],
+[
+"5",
+"Subscript"
+],
+[
+"6",
+"Superscript"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"I",
+"Text Highlight Color"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"AO",
+"Decrease Indent"
+],
+[
+"AI",
+"Increase Indent"
+],
+[
+"K",
+"Line Spacing"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"AJ",
+"Justify"
+],
+[
+"PG",
+"Paragraph dialog"
+],
+[
+"PI",
+"Picture"
+],
+[
+"PD",
+"Paint drawing"
+],
+[
+"D",
+"Date and time"
+],
+[
+"J",
+"Insert object"
+],
+[
+"FD",
+"Find"
+],
+[
+"R",
+"Replace"
+],
+[
+"SA",
+"Select All"
+],
+"-- View Tab (Alt + P, then) --",
+[
+"I",
+"Zoom In"
+],
+[
+"O",
+"Zoom Out"
+],
+[
+"J",
+"100%"
+],
+[
+"R",
+"Ruler"
+],
+[
+"S",
+"Status Bar"
+],
+[
+"W",
+"Word Wrap submenu (N no wrap, W wrap to window, R wrap to ruler)"
+],
+[
+"M",
+"Measurement units submenu"
+],
+"IMPORTANT: WordPad is removed from all editions of Windows starting with Windows 11, version 24H2 and Windows Server 2025, so Windows no longer has a built-in RTF reader. These shortcuts apply to Windows 10 and Windows 11 23H2 or earlier. Microsoft recommends Microsoft Word for .doc and .rtf files and Notepad for plain text files."
+]

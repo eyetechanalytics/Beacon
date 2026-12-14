@@ -1,0 +1,190 @@
+[
+"-- Browse / Focus Mode --",
+[
+"NVDA + Space",
+"Toggle Browse Mode / Focus Mode"
+],
+"Browse Mode: use quick-nav keys (H, K, T, etc.) for structure",
+"Focus Mode:  type normally; NVDA reads as you type",
+"NVDA works natively with LibreOffice Writer via the UNO accessibility API.",
+"-- Document Structure Quick Navigation (Browse Mode) --",
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"A / Shift + A",
+"Next/Previous annotation or comment"
+],
+[
+"E / Shift + E",
+"Next/Previous edit field"
+],
+"-- Reading Commands --",
+[
+"NVDA + Down Arrow",
+"Say All (read from cursor to end of document)"
+],
+[
+"NVDA + Up Arrow",
+"Read current line"
+],
+[
+"NVDA + Shift + Up Arrow",
+"Read selected text"
+],
+[
+"Ctrl + Left Arrow",
+"Move to and read previous word"
+],
+[
+"Ctrl + Right Arrow",
+"Move to and read next word"
+],
+[
+"Numpad 5",
+"Read current word (review cursor)"
+],
+[
+"Numpad 1",
+"Read previous character (review cursor)"
+],
+[
+"Numpad 3",
+"Read next character (review cursor)"
+],
+[
+"Ctrl + Up Arrow",
+"Move to and read previous paragraph"
+],
+[
+"Ctrl + Down Arrow",
+"Move to and read next paragraph"
+],
+[
+"Alt + Up Arrow",
+"Move to and read previous sentence"
+],
+[
+"Alt + Down Arrow",
+"Move to and read next sentence"
+],
+[
+"Ctrl",
+"Interrupt speech"
+],
+"-- Formatting & Document Information --",
+[
+"NVDA + F",
+"Report font, size, and style at caret"
+],
+[
+"NVDA + T",
+"Report window title (includes the document name)"
+],
+[
+"NVDA + D",
+"Report summary of annotation details at the caret"
+],
+[
+"NVDA + Ctrl + D",
+"Open Document Formatting settings (choose which formatting is reported)"
+],
+[
+"NVDA + F7",
+"Elements List (headings, links, annotations, fields)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find dialog"
+],
+"-- Table Navigation --",
+[
+"Ctrl + Alt + Arrow",
+"Navigate table cells; NVDA announces headers"
+],
+[
+"NVDA + Ctrl + Alt + Left Arrow",
+"Read entire row (Up Arrow reads the entire column)"
+],
+[
+"NVDA + Shift + C",
+"Set column header row for current table"
+],
+[
+"NVDA + Shift + R",
+"Set row header column for current table"
+],
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open LibreOffice Spellcheck; NVDA reads suggestions"
+],
+[
+"Alt + F7",
+"Jump to next spelling/grammar error in document"
+],
+"NVDA reads 'Misspelled' or flags grammar errors when cursor is on marked text",
+"In Spellcheck dialog: NVDA reads suggestions; use Up/Down arrows to select",
+"-- Track Changes & Comments --",
+[
+"Ctrl + Shift + C",
+"Toggle Track Changes; NVDA announces state"
+],
+[
+"Ctrl + Alt + Page Down",
+"Jump to next tracked change; NVDA reads change & author"
+],
+[
+"Ctrl + Alt + Page Up",
+"Jump to previous tracked change"
+],
+[
+"A / Shift + A",
+"Next/Previous comment in Browse Mode"
+],
+"NVDA reads comment text when cursor lands near a comment marker",
+"-- Navigator (Document Outline) --",
+[
+"F5 / Ctrl + F5",
+"Open/close Navigator panel (NVDA reads structure)"
+],
+"In Navigator: arrow keys to explore headings, tables, images, etc.",
+"-- Verbosity & Settings --",
+[
+"NVDA + P",
+"Cycle punctuation announcement level"
+],
+[
+"NVDA + 2",
+"Toggle speak typed characters"
+],
+[
+"NVDA + 3",
+"Toggle speak typed words"
+],
+[
+"NVDA + S",
+"Cycle speech mode (talk, on-demand, off, beeps)"
+]
+]

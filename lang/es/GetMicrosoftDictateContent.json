@@ -1,0 +1,73 @@
+{
+ "MICROSOFT DICTATE (VOICE TYPING) SHORTCUTS": "ATAJOS DE MICROSOFT DICTATE (ESCRITURA POR VOZ) (teclas y comandos de voz de la versión en inglés)",
+ "Microsoft Dictate, also known as Windows Voice Typing, allows you to input text using your voice in most text fields.": "Microsoft Dictate, también llamado escritura por voz de Windows, permite escribir con la voz en la mayoría de los campos de texto. Los comandos hablados de abajo son los del dictado en inglés; con el dictado en español se dicen en español.",
+ "-- Starting and Stopping Dictation --": "-- Iniciar y detener el dictado --",
+ "Windows key + H\tStart or stop voice typing. This opens the dictation bar.": [
+  "Windows key + H",
+  "Iniciar o detener la escritura por voz. Abre la barra de dictado."
+ ],
+ "Windows key + Alt + H\tMove keyboard focus to the voice typing menu": [
+  "Windows key + Alt + H",
+  "Llevar el foco del teclado al menú de escritura por voz"
+ ],
+ "Click the Microphone icon\tOn the dictation bar to toggle dictation on/off.": [
+  "Click the Microphone icon",
+  "En la barra de dictado, para activar o desactivar el dictado."
+ ],
+ "-- Basic Commands (while dictation is active) --": "-- Comandos básicos (con el dictado activo) --",
+ "Say 'Delete that' or 'Scratch that'\tDeletes the last dictated phrase.": [
+  "Say 'Delete that' or 'Scratch that'",
+  "Elimina la última frase dictada."
+ ],
+ "Say 'Delete last [number] words'\tDeletes the specified number of words (e.g., 'Delete last 3 words').": [
+  "Say 'Delete last [number] words'",
+  "Elimina el número de palabras indicado (por ejemplo, «Delete last 3 words»)."
+ ],
+ "Say 'Clear selection'\tUnselects any selected text.": [
+  "Say 'Clear selection'",
+  "Anula la selección de texto."
+ ],
+ "Say 'Select [word or phrase]'\tSelects the specified word or phrase.": [
+  "Say 'Select [word or phrase]'",
+  "Selecciona la palabra o frase indicada."
+ ],
+ "Say 'Select last [number] words'\tSelects the last few words.": [
+  "Say 'Select last [number] words'",
+  "Selecciona las últimas palabras."
+ ],
+ "Say 'Stop dictating' or 'Pause dictation'\tPauses dictation (similar to pressing Win + H again).": [
+  "Say 'Stop dictating' or 'Pause dictation'",
+  "Pausa el dictado (como pulsar Win + H otra vez)."
+ ],
+ "-- Punctuation --": "-- Puntuación --",
+ "You can dictate most common punctuation marks by saying their names:": "Puede dictar los signos de puntuación más comunes diciendo su nombre (en inglés con el dictado en inglés):",
+ "'Period' or 'Full stop' -> .": "«Period» o «Full stop» -> .",
+ "'Comma' -> ,": "«Comma» -> ,",
+ "'Question mark' -> ?": "«Question mark» -> ?",
+ "'Exclamation mark' or 'Exclamation point' -> !": "«Exclamation mark» o «Exclamation point» -> !",
+ "'Newline' or 'New paragraph' -> Starts a new line/paragraph": "«Newline» o «New paragraph» -> Empieza una línea o un párrafo nuevos",
+ "'Colon' -> :": "«Colon» -> :",
+ "'Semicolon' -> ;": "«Semicolon» -> ;",
+ "'Open parenthesis' / 'Close parenthesis' -> ( / )": "«Open parenthesis» / «Close parenthesis» -> ( / )",
+ "...and many others.": "...y muchos más.",
+ "-- Formatting and Editing --": "-- Formato y edición --",
+ "Say 'Undo that' or 'Revert'\tUndoes the previous change": [
+  "Say 'Undo that' or 'Revert'",
+  "Deshace el cambio anterior"
+ ],
+ "Say 'Press Enter', 'Press Backspace', 'Press Tab' or 'Press Space'\tPresses that key": [
+  "Say 'Press Enter', 'Press Backspace', 'Press Tab' or 'Press Space'",
+  "Pulsa esa tecla"
+ ],
+ "Say 'Start spelling' / 'Stop spelling'\tTurns spelling mode on and off": [
+  "Say 'Start spelling' / 'Stop spelling'",
+  "Activa y desactiva el modo de deletreo"
+ ],
+ "-- Tips for Better Accuracy --": "-- Consejos para mejorar la precisión --",
+ "- Speak clearly and at a natural pace.": "- Hable con claridad y a un ritmo natural.",
+ "- Use a good quality microphone.": "- Use un micrófono de buena calidad.",
+ "- Minimize background noise.": "- Reduzca el ruido de fondo.",
+ "- Dictate in a quiet environment.": "- Dicte en un lugar silencioso.",
+ "- Ensure your language settings in Windows match the language you are speaking.": "- Compruebe que el idioma configurado en Windows coincide con el idioma en el que habla.",
+ "For a full list of commands, you can often say 'What can I say?' or check Microsoft's official documentation for Windows Voice Typing.": "Para ver la lista completa de comandos, a menudo puede decir «What can I say?» o consultar la documentación oficial de Microsoft sobre la escritura por voz."
+}

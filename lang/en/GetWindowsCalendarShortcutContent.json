@@ -1,0 +1,188 @@
+[
+"WINDOWS CALENDAR APP SHORTCUTS",
+"-- Navigation --",
+[
+"Ctrl + 1",
+"Day view"
+],
+[
+"Ctrl + 2",
+"Work week view"
+],
+[
+"Ctrl + 3",
+"Week view"
+],
+[
+"Ctrl + 4",
+"Month view"
+],
+[
+"Ctrl + 5",
+"Year view"
+],
+[
+"Ctrl + T or Alt + Home",
+"Go to today"
+],
+[
+"Ctrl + G",
+"Go to date"
+],
+[
+"Left/Right Arrow",
+"Previous/Next time period"
+],
+[
+"Up/Down Arrow",
+"Navigate within view"
+],
+[
+"Page Up/Page Down",
+"Previous/Next month (in month view)"
+],
+"-- Event Management --",
+[
+"Ctrl + N",
+"New event"
+],
+[
+"Ctrl + Shift + Q",
+"New quick event"
+],
+[
+"Enter",
+"Open selected event"
+],
+[
+"Delete",
+"Delete selected event"
+],
+[
+"F2",
+"Edit selected event"
+],
+[
+"Ctrl + D",
+"Delete event"
+],
+[
+"Ctrl + E",
+"Edit event"
+],
+"-- Event Details --",
+[
+"Ctrl + S",
+"Save event"
+],
+[
+"Esc",
+"Cancel editing"
+],
+[
+"Tab",
+"Move to next field"
+],
+[
+"Shift + Tab",
+"Move to previous field"
+],
+[
+"Ctrl + Shift + R",
+"Mark as private"
+],
+[
+"Ctrl + Shift + B",
+"Show as busy"
+],
+[
+"Ctrl + Shift + F",
+"Show as free"
+],
+"-- Calendar Management --",
+[
+"Ctrl + Shift + A",
+"Add calendar account"
+],
+[
+"Ctrl + I",
+"Import calendar"
+],
+[
+"Ctrl + Shift + E",
+"Export calendar"
+],
+[
+"F5",
+"Refresh/sync calendars"
+],
+[
+"Ctrl + ,",
+"Open settings"
+],
+"-- Search and Filter --",
+[
+"Ctrl + F or F3",
+"Search events"
+],
+[
+"Esc",
+"Clear search"
+],
+[
+"Ctrl + Shift + C",
+"Show/hide calendar list"
+],
+"-- Sharing --",
+[
+"Ctrl + Shift + S",
+"Share calendar"
+],
+[
+"Ctrl + P",
+"Print calendar"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all events (in list view)"
+],
+[
+"Ctrl + Click",
+"Multi-select events"
+],
+[
+"Shift + Click",
+"Select range of events"
+],
+[
+"Spacebar",
+"Select/deselect event"
+],
+"-- Quick Actions --",
+[
+"Ctrl + R",
+"Reply to meeting invite"
+],
+[
+"Ctrl + Shift + R",
+"Reply all to meeting invite"
+],
+[
+"Ctrl + F",
+"Forward meeting invite"
+],
+[
+"Alt + R, A",
+"Accept meeting"
+],
+[
+"Alt + R, T",
+"Tentatively accept meeting"
+],
+[
+"Alt + R, D",
+"Decline meeting"
+],
+"Note: The Windows Calendar app is retired. Microsoft ended support for Windows Mail, Calendar and People on December 31, 2024. Use new Outlook for Windows. The shortcuts above applied to the old app and are not verified."
+]

@@ -1,0 +1,338 @@
+[
+"ADOBE PHOTOSHOP KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Adobe Photoshop CC 2020, 2021, 2022, 2023, and 2024.",
+"Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.",
+"Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.",
+"-- Tools --",
+[
+"V",
+"Move tool"
+],
+[
+"M",
+"Marquee selection tool"
+],
+[
+"L",
+"Lasso tool"
+],
+[
+"W",
+"Quick Selection / Magic Wand"
+],
+[
+"C",
+"Crop tool"
+],
+[
+"I",
+"Eyedropper / Color sampler"
+],
+[
+"J",
+"Healing Brush / Spot Healing"
+],
+[
+"B",
+"Brush tool"
+],
+[
+"S",
+"Clone Stamp tool"
+],
+[
+"Y",
+"History Brush"
+],
+[
+"E",
+"Eraser tool"
+],
+[
+"G",
+"Gradient / Paint Bucket"
+],
+[
+"O",
+"Dodge / Burn / Sponge"
+],
+[
+"P",
+"Pen tool"
+],
+[
+"T",
+"Type tool"
+],
+[
+"A",
+"Path / Direct Selection tool"
+],
+[
+"U",
+"Shape tools"
+],
+[
+"H",
+"Hand tool"
+],
+[
+"Z",
+"Zoom tool"
+],
+[
+"D",
+"Reset to default foreground/background colors"
+],
+[
+"X",
+"Swap foreground and background colors"
+],
+[
+"Q",
+"Toggle Quick Mask mode"
+],
+[
+"[ / ]",
+"Decrease / increase brush size"
+],
+[
+"Shift + [ / ]",
+"Decrease / increase brush hardness"
+],
+"-- File --",
+[
+"Ctrl + N",
+"New document"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Shift + S",
+"Save as"
+],
+[
+"Ctrl + Alt + Shift + S",
+"Save for web / export"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + W",
+"Close document"
+],
+[
+"Ctrl + Q",
+"Quit Photoshop"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo (toggle)"
+],
+[
+"Ctrl + Alt + Z",
+"Step backward through history"
+],
+[
+"Ctrl + Shift + Z",
+"Step forward through history"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + Shift + C",
+"Copy merged (all visible layers)"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Shift + V",
+"Paste in place"
+],
+[
+"Ctrl + T",
+"Free Transform"
+],
+[
+"Ctrl + Shift + T",
+"Repeat last transform"
+],
+[
+"Ctrl + F",
+"Repeat last filter"
+],
+[
+"Ctrl + Shift + F",
+"Fade last filter / adjustment"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + D",
+"Deselect"
+],
+[
+"Ctrl + Shift + D",
+"Reselect"
+],
+[
+"Ctrl + Shift + I",
+"Inverse selection"
+],
+[
+"Ctrl + Alt + R",
+"Refine edge / Select and mask"
+],
+[
+"Shift + F6",
+"Feather selection"
+],
+"-- Layers --",
+[
+"Ctrl + Shift + N",
+"New layer"
+],
+[
+"Ctrl + J",
+"Duplicate layer"
+],
+[
+"Ctrl + Shift + J",
+"Cut selection to new layer"
+],
+[
+"Ctrl + E",
+"Merge down"
+],
+[
+"Ctrl + Shift + E",
+"Merge all visible layers"
+],
+[
+"Ctrl + Alt + Shift + E",
+"Stamp visible (merge to new layer)"
+],
+[
+"Ctrl + G",
+"Group selected layers"
+],
+[
+"Ctrl + Shift + G",
+"Ungroup layers"
+],
+[
+"Ctrl + ]",
+"Move layer up"
+],
+[
+"Ctrl + [",
+"Move layer down"
+],
+[
+"Ctrl + Shift + ]",
+"Move layer to top"
+],
+[
+"Ctrl + Shift + [",
+"Move layer to bottom"
+],
+[
+"Alt + [ / ]",
+"Select next / previous layer"
+],
+[
+"Ctrl + Shift + H",
+"Hide / show layer"
+],
+"-- Image Adjustments --",
+[
+"Ctrl + L",
+"Levels"
+],
+[
+"Ctrl + M",
+"Curves"
+],
+[
+"Ctrl + B",
+"Color Balance"
+],
+[
+"Ctrl + U",
+"Hue / Saturation"
+],
+[
+"Ctrl + Shift + U",
+"Desaturate"
+],
+[
+"Ctrl + I",
+"Invert"
+],
+[
+"Ctrl + Alt + I",
+"Image Size dialog"
+],
+[
+"Ctrl + Alt + C",
+"Canvas Size dialog"
+],
+"-- View --",
+[
+"Ctrl + = / +",
+"Zoom in"
+],
+[
+"Ctrl + -",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Fit on screen"
+],
+[
+"Ctrl + Alt + 0",
+"Actual pixels (100%)"
+],
+[
+"Ctrl + R",
+"Show / hide rulers"
+],
+[
+"Ctrl + ' (apostrophe)",
+"Show / hide grid"
+],
+[
+"Ctrl + ; (semicolon)",
+"Show / hide guides"
+],
+[
+"Tab",
+"Hide / show all panels"
+],
+[
+"F",
+"Cycle through screen modes"
+]
+]

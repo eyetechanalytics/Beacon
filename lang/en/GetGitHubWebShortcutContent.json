@@ -1,0 +1,243 @@
+[
+"GITHUB WEBSITE KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: GitHub.com. Press ? on GitHub to show shortcuts for the current page. Character-key shortcuts can be disabled in GitHub Accessibility settings while modifier-key shortcuts remain available.",
+"-- Site-Wide --",
+[
+"S or /",
+"Focus the search bar"
+],
+"G then N:              Go to notifications",
+[
+"Alt + Up Arrow",
+"Move focus from an element to its hovercard"
+],
+[
+"Esc",
+"Close a hovercard and return focus"
+],
+"-- Repositories --",
+"G then C:              Go to Code tab",
+"G then I:              Go to Issues tab",
+"G then P:              Go to Pull requests tab",
+"G then A:              Go to Actions tab",
+"G then W:              Go to Wiki tab",
+"G then G:              Go to Discussions tab",
+"G then S:              Go to Security tab",
+"-- Source Code Browsing --",
+". (period):            Open repository or pull request in github.dev editor",
+">:                     Open repository or pull request in github.dev in a new tab",
+[
+"T",
+"Activate file finder"
+],
+[
+"L",
+"Jump to a line in code"
+],
+[
+"W",
+"Switch branch or tag"
+],
+[
+"Y",
+"Expand URL to canonical permanent link"
+],
+[
+"I",
+"Show or hide comments on diffs"
+],
+[
+"A",
+"Show or hide annotations on diffs"
+],
+[
+"B",
+"Open blame view"
+],
+[
+"Shift + J",
+"Highlight selected line in code file"
+],
+[
+"Shift + Alt + C",
+"Open line menu for selected code line"
+],
+[
+"Ctrl + Enter",
+"Highlight selected code symbol and occurrences"
+],
+"-- Markdown Editing and Comments --",
+[
+"Ctrl + B",
+"Bold Markdown"
+],
+[
+"Ctrl + I",
+"Italic Markdown"
+],
+[
+"Ctrl + E",
+"Inline code Markdown"
+],
+[
+"Ctrl + K",
+"Create Markdown link"
+],
+[
+"Ctrl + Shift + V",
+"Paste HTML link as plain text"
+],
+[
+"Ctrl + Shift + 7",
+"Ordered list"
+],
+[
+"Ctrl + Shift + 8",
+"Unordered list"
+],
+[
+"Ctrl + Shift + .",
+"Quote"
+],
+[
+"Ctrl + Shift + P",
+"Toggle Write / Preview tabs"
+],
+[
+"Ctrl + Enter",
+"Submit comment"
+],
+[
+"Ctrl + G",
+"Insert a suggestion in a comment"
+],
+[
+"Ctrl + . then Ctrl + number",
+"Open saved replies and autofill a reply"
+],
+[
+"R",
+"Quote selected text in reply"
+],
+"-- Issues and Pull Requests --",
+[
+"C",
+"Create an issue from issue or pull request list"
+],
+[
+"Ctrl + /",
+"Focus issue or pull request search bar"
+],
+[
+"U",
+"Filter by author"
+],
+[
+"L",
+"Filter by or edit labels / apply label"
+],
+[
+"M",
+"Filter by or edit milestones / set milestone"
+],
+[
+"A",
+"Filter by or edit assignee / set assignee"
+],
+[
+"O or Enter",
+"Open issue"
+],
+[
+"Q",
+"Request a reviewer"
+],
+[
+"X",
+"Link an issue or pull request"
+],
+[
+"Alt + Shift + C",
+"Create a new sub-issue"
+],
+[
+"Alt + Shift + A",
+"Add an existing issue as a sub-issue"
+],
+[
+"Alt + Shift + P",
+"Edit parent issue"
+],
+"-- Pull Request Files Changed --",
+[
+"C",
+"Open commits dropdown"
+],
+[
+"T",
+"Focus Filter changed files field"
+],
+[
+"Ctrl + Shift + Enter",
+"Submit a review comment"
+],
+"-- Projects, Actions, and Notifications --",
+[
+"Ctrl + F",
+"Focus project filter field"
+],
+[
+"Arrow Keys",
+"Move focus in a project"
+],
+[
+"Ctrl + Shift + \\",
+"Open row actions menu in a project"
+],
+[
+"Enter",
+"Toggle edit mode / start or complete moving selected project card"
+],
+[
+"Esc",
+"Cancel edit or card move"
+],
+[
+"Shift + Space",
+"Select project item"
+],
+[
+"Space",
+"Open selected project item"
+],
+[
+"E",
+"Archive selected project items / mark notification done"
+],
+[
+"Ctrl + Space",
+"Get suggestions in workflow editor"
+],
+"G then F:              Go to workflow file",
+[
+"T or Shift + T",
+"Toggle timestamps in Actions logs"
+],
+[
+"F or Shift + F",
+"Toggle full-screen Actions logs"
+],
+[
+"Shift + U",
+"Mark notification unread"
+],
+[
+"Shift + I",
+"Mark notification read"
+],
+[
+"Shift + M",
+"Unsubscribe from notification"
+]
+]

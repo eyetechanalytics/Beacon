@@ -1,0 +1,576 @@
+[
+"NVDA SCREEN READER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: NVDA 2026.3.1 (NV Access, free and open source). Checked against the NVDA 2026.3.1 Commands Quick Reference, November 2026.",
+"The NVDA key is Insert by default. Caps Lock can also be set as the NVDA key. Keys shown are the desktop layout unless noted.",
+"-- Basic Commands --",
+[
+"NVDA + N",
+"Open NVDA menu"
+],
+[
+"NVDA + Q",
+"Exit NVDA"
+],
+[
+"NVDA + 1",
+"Toggle Input Help mode (reports keys as pressed without running them)"
+],
+[
+"NVDA + F2",
+"Pass next key through to application"
+],
+[
+"NVDA + S",
+"Cycle speech mode (talk, on-demand, off, beeps)"
+],
+[
+"NVDA + Shift + S",
+"Toggle sleep mode for the current application (laptop layout: NVDA + Shift + Z)"
+],
+[
+"Ctrl",
+"Stop speech"
+],
+[
+"Shift",
+"Pause or resume speech"
+],
+[
+"NVDA + X",
+"Repeat last spoken information, press twice to show it in a window (NVDA 2026.2+)"
+],
+[
+"NVDA + Ctrl + X",
+"Copy last spoken information to the clipboard (NVDA 2026.3+)"
+],
+[
+"NVDA + F12",
+"Report current time"
+],
+[
+"NVDA + F12 (x2)",
+"Report current date"
+],
+[
+"NVDA + Shift + B",
+"Report battery status"
+],
+[
+"NVDA + C",
+"Report text on clipboard"
+],
+[
+"NVDA + T",
+"Report title of active window"
+],
+[
+"NVDA + B",
+"Read entire active window"
+],
+[
+"NVDA + Tab",
+"Report current focused object"
+],
+[
+"NVDA + End",
+"Report status bar (laptop layout: NVDA + Shift + End)"
+],
+[
+"Shift + Numpad 2",
+"Report shortcut key of the focused object"
+],
+"-- Reading Commands --",
+[
+"NVDA + Down Arrow",
+"Say All from current position (laptop layout: NVDA + A)"
+],
+[
+"NVDA + Up Arrow",
+"Read current line (laptop layout: NVDA + L)"
+],
+[
+"NVDA + Shift + Up Arrow",
+"Read selected text (laptop layout: NVDA + Shift + S)"
+],
+[
+"NVDA + F",
+"Report text formatting at caret"
+],
+[
+"NVDA + K",
+"Report link destination, press twice to show it in a window"
+],
+[
+"NVDA + Numpad Delete",
+"Report caret location"
+],
+[
+"Alt + Down Arrow",
+"Move to next sentence (where supported)"
+],
+[
+"Alt + Up Arrow",
+"Move to previous sentence (where supported)"
+],
+[
+"NVDA + P",
+"Cycle punctuation/symbol speech level"
+],
+"-- Review Cursor (desktop layout, number pad) --",
+[
+"Numpad 7 / 8 / 9",
+"Previous line / current line / next line"
+],
+[
+"Numpad 4 / 5 / 6",
+"Previous word / current word / next word"
+],
+[
+"Numpad 1 / 2 / 3",
+"Previous character / current character / next character"
+],
+[
+"Shift + Numpad 7 / Shift + Numpad 9",
+"Top line / bottom line"
+],
+[
+"Shift + Numpad 1 / Shift + Numpad 3",
+"Start of line / end of line"
+],
+[
+"Numpad Plus",
+"Say All from review cursor"
+],
+[
+"NVDA + Numpad 7 / NVDA + Numpad 1",
+"Next / previous review mode"
+],
+[
+"NVDA + F9",
+"Mark start of text to copy at the review cursor"
+],
+[
+"NVDA + F10",
+"Select from marked start to review cursor, press again to copy"
+],
+[
+"NVDA + Shift + F",
+"Report text formatting at review cursor"
+],
+"-- Object Navigation and Mouse (desktop layout) --",
+[
+"NVDA + Numpad 5",
+"Report current navigator object"
+],
+[
+"NVDA + Numpad 8",
+"Move to containing object"
+],
+[
+"NVDA + Numpad 4 / NVDA + Numpad 6",
+"Move to previous / next object"
+],
+[
+"NVDA + Numpad 2",
+"Move to first contained object"
+],
+[
+"NVDA + Numpad Minus",
+"Move navigator object to the focus"
+],
+[
+"NVDA + Numpad Enter",
+"Activate current navigator object"
+],
+[
+"NVDA + Shift + Numpad Minus",
+"Move focus to the navigator object"
+],
+[
+"Numpad Divide",
+"Left mouse click"
+],
+[
+"Numpad Multiply",
+"Right mouse click"
+],
+[
+"NVDA + Numpad Divide",
+"Move mouse to current navigator object"
+],
+[
+"NVDA + Numpad Multiply",
+"Move navigator object to the item under the mouse"
+],
+"-- Voice / Speech Settings --",
+[
+"NVDA + Ctrl + Left Arrow / Right Arrow",
+"Previous / next synth setting (rate, pitch, volume, voice)"
+],
+[
+"NVDA + Ctrl + Up Arrow",
+"Increase current synth setting (rate by default)"
+],
+[
+"NVDA + Ctrl + Down Arrow",
+"Decrease current synth setting (rate by default)"
+],
+[
+"NVDA + Ctrl + Page Up / Page Down",
+"Change current synth setting in larger steps"
+],
+[
+"NVDA + 2",
+"Toggle speak typed characters"
+],
+[
+"NVDA + 3",
+"Toggle speak typed words"
+],
+[
+"NVDA + 4",
+"Toggle speak command keys"
+],
+[
+"NVDA + 5",
+"Toggle reporting of dynamic content changes"
+],
+[
+"NVDA + U",
+"Cycle progress bar output"
+],
+[
+"NVDA + M",
+"Toggle mouse tracking"
+],
+[
+"NVDA + Shift + D",
+"Cycle audio ducking mode"
+],
+[
+"NVDA + Alt + S",
+"Cycle sound split mode (NVDA and other apps in separate ears)"
+],
+"-- Browse Mode (Web & Documents) --",
+[
+"NVDA + Spacebar",
+"Toggle between Browse Mode and Focus Mode"
+],
+[
+"Escape",
+"Return to Browse Mode after Focus Mode switched on automatically"
+],
+[
+"NVDA + F5",
+"Refresh the browse mode document"
+],
+[
+"NVDA + Shift + Spacebar",
+"Toggle single letter navigation on or off for this document"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-9 / Shift + 1-9",
+"Next/Previous heading at level 1-9"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"U / Shift + U",
+"Next/Previous unvisited link"
+],
+[
+"V / Shift + V",
+"Next/Previous visited link"
+],
+[
+"L / Shift + L",
+"Next/Previous list"
+],
+[
+"I / Shift + I",
+"Next/Previous list item"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"E / Shift + E",
+"Next/Previous edit field"
+],
+[
+"X / Shift + X",
+"Next/Previous checkbox"
+],
+[
+"C / Shift + C",
+"Next/Previous combo box"
+],
+[
+"R / Shift + R",
+"Next/Previous radio button"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"D / Shift + D",
+"Next/Previous landmark"
+],
+[
+"N / Shift + N",
+"Next/Previous non-linked text"
+],
+[
+"Q / Shift + Q",
+"Next/Previous block quote"
+],
+[
+"S / Shift + S",
+"Next/Previous separator"
+],
+[
+"M / Shift + M",
+"Next/Previous frame"
+],
+[
+"O / Shift + O",
+"Next/Previous embedded object"
+],
+[
+"A / Shift + A",
+"Next/Previous annotation (comment, editor revision)"
+],
+[
+"P / Shift + P",
+"Next/Previous text paragraph"
+],
+[
+"W / Shift + W",
+"Next/Previous spelling error"
+],
+"Comma:                  Move past the end of the current container (list, table)",
+[
+"Shift + Comma",
+"Move to the start of the current container"
+],
+[
+"NVDA + F7",
+"Elements List (links, headings, form fields, buttons, landmarks)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find"
+],
+[
+"NVDA + F3",
+"Find next"
+],
+[
+"NVDA + Shift + F3",
+"Find previous"
+],
+[
+"NVDA + Ctrl + Spacebar",
+"Move out of an embedded object to the containing document"
+],
+[
+"NVDA + Shift + F10",
+"Toggle native selection mode"
+],
+[
+"NVDA + Alt + M",
+"Interact with math content"
+],
+"-- Table Navigation --",
+[
+"Ctrl + Alt + Arrow Keys",
+"Move to the next or previous column or row"
+],
+[
+"Ctrl + Alt + Home / End",
+"First / last column in the current row"
+],
+[
+"Ctrl + Alt + Page Up / Page Down",
+"First / last row in the current column"
+],
+[
+"NVDA + Ctrl + Alt + Left Arrow",
+"Read entire row"
+],
+[
+"NVDA + Ctrl + Alt + Up Arrow",
+"Read entire column"
+],
+[
+"NVDA + Ctrl + Alt + Right Arrow",
+"Say All in row from the current cell"
+],
+[
+"NVDA + Ctrl + Alt + Down Arrow",
+"Say All in column from the current cell"
+],
+[
+"NVDA + Shift + C",
+"Set column headers in Word and Excel (press twice to clear)"
+],
+[
+"NVDA + Shift + R",
+"Set row headers in Word and Excel (press twice to clear)"
+],
+[
+"NVDA + Alt + C",
+"Report comment in Word or note in Excel at the cursor"
+],
+"-- Settings and Configuration --",
+[
+"NVDA + Ctrl + G",
+"Open General settings"
+],
+[
+"NVDA + Ctrl + V",
+"Open Speech settings"
+],
+[
+"NVDA + Ctrl + S",
+"Open Select Synthesizer dialog"
+],
+[
+"NVDA + Ctrl + A",
+"Open Select Braille Display dialog"
+],
+[
+"NVDA + Ctrl + U",
+"Open Audio settings"
+],
+[
+"NVDA + Ctrl + K",
+"Open Keyboard settings"
+],
+[
+"NVDA + Ctrl + M",
+"Open Mouse settings"
+],
+[
+"NVDA + Ctrl + O",
+"Open Object Presentation settings"
+],
+[
+"NVDA + Ctrl + B",
+"Open Browse Mode settings"
+],
+[
+"NVDA + Ctrl + D",
+"Open Document Formatting settings"
+],
+[
+"NVDA + Ctrl + W",
+"Open Magnifier settings"
+],
+[
+"NVDA + Ctrl + P",
+"Open Configuration Profiles dialog"
+],
+[
+"NVDA + Ctrl + C",
+"Save current configuration"
+],
+[
+"NVDA + Ctrl + R",
+"Revert to saved configuration (press three times for factory defaults)"
+],
+[
+"NVDA + N, then Tools > Add-on Store",
+"Open the Add-on Store"
+],
+"-- Magnifier, Screen Curtain and OCR --",
+[
+"NVDA + Shift + W",
+"Toggle the built-in Magnifier (NVDA 2026.2+)"
+],
+[
+"NVDA + Shift + Equals",
+"Increase magnification (starts the Magnifier if needed)"
+],
+[
+"NVDA + Shift + Minus",
+"Decrease magnification"
+],
+[
+"NVDA + Shift + I",
+"Cycle Magnifier color filter (normal, grayscale, inverted)"
+],
+[
+"NVDA + Shift + L",
+"Temporarily show an overview of the entire screen"
+],
+[
+"NVDA + Alt + Arrow Keys",
+"Pan the magnified view"
+],
+[
+"NVDA + Shift + Alt + Arrow Keys",
+"Pan the magnified view to a screen edge"
+],
+[
+"NVDA + Ctrl + Escape",
+"Toggle Screen Curtain"
+],
+[
+"NVDA + R",
+"Recognize text in current navigator object (Windows OCR)"
+],
+"-- Remote Access and Braille --",
+[
+"NVDA + Alt + R",
+"Start or disconnect a Remote Access session"
+],
+[
+"NVDA + Alt + Tab",
+"Switch between controlling the remote and local computer"
+],
+[
+"NVDA + Ctrl + T",
+"Cycle braille tether (focus, review, automatic)"
+],
+[
+"NVDA + Alt + T",
+"Cycle braille mode (follow cursors, display speech output)"
+],
+[
+"NVDA + Alt + K",
+"Toggle braille automatic scroll (NVDA 2026.2+)"
+],
+[
+"NVDA + Alt + L / NVDA + Alt + J",
+"Increase / decrease braille automatic scroll rate"
+],
+"-- Tools --",
+[
+"NVDA + F1",
+"Open the log viewer with developer information for the current object"
+],
+[
+"NVDA + Ctrl + F3",
+"Reload plugins"
+],
+"-- Verified: November 2026 --",
+"NVDA 2026.2 added the built-in Magnifier, NVDA + X to repeat the last spoken information, and braille automatic scroll. NVDA 2026.3 added NVDA + Ctrl + X and sentence navigation in more places. Every NVDA command can be changed in the Input Gestures dialog."
+]

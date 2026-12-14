@@ -1,0 +1,170 @@
+[
+"MICROSOFT TEAMS WEB SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Teams in a web browser (teams.microsoft.com, 2022+).",
+"Most shortcuts are the same as the Teams desktop app; differences are noted.",
+"-- Note: Many shortcuts are the same as the desktop version --",
+"-- General Navigation --",
+[
+"Ctrl + Shift + 1",
+"Activity (app 1 on app bar, default order)"
+],
+[
+"Ctrl + Shift + 2",
+"Chat (app 2 on app bar, default order)"
+],
+[
+"Ctrl + Shift + 3",
+"Teams (app 3 on app bar, default order)"
+],
+[
+"Ctrl + Shift + 4",
+"Calendar (app 4 on app bar, default order)"
+],
+[
+"Ctrl + Shift + 5",
+"Calls (app 5 on app bar, default order)"
+],
+[
+"Ctrl + Shift + 6",
+"Files (app 6 on app bar, default order)"
+],
+[
+"Ctrl + G",
+"Go to (team or channel)"
+],
+[
+"Ctrl + Alt + E",
+"Go to search"
+],
+[
+"Ctrl + .",
+"Show keyboard shortcuts (or Alt + /)"
+],
+"-- Messaging --",
+[
+"Left Alt + N",
+"Start new chat"
+],
+[
+"Ctrl + Shift + X",
+"Expand compose box"
+],
+[
+"Ctrl + Enter",
+"Send message"
+],
+[
+"Shift + Enter",
+"New line in message"
+],
+[
+"C",
+"Compose new message (in channels)"
+],
+[
+"R",
+"Reply to thread"
+],
+[
+"Ctrl + Shift + I",
+"Mark as important"
+],
+[
+"Alt + Shift + O",
+"Attach file"
+],
+[
+"Ctrl + Alt + R",
+"React to the last message"
+],
+"-- Meetings --",
+[
+"Alt + Shift + A",
+"Accept video call"
+],
+[
+"Ctrl + Shift + D",
+"Decline call"
+],
+[
+"Alt + Shift + S",
+"Accept audio call"
+],
+[
+"Ctrl + Shift + M",
+"Toggle mute"
+],
+[
+"Ctrl + Shift + K",
+"Raise/lower hand"
+],
+[
+"Ctrl + Shift + U",
+"Toggle speaker"
+],
+[
+"Alt + Shift + V",
+"Start video call"
+],
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + Spacebar",
+"Temporarily unmute (push to talk)"
+],
+[
+"Ctrl + Shift + Spacebar",
+"Go to sharing toolbar"
+],
+[
+"Ctrl + Shift + H",
+"End call"
+],
+[
+"Ctrl + Shift + E",
+"Toggle share content tray"
+],
+[
+"Ctrl + Shift + P",
+"Show/hide participants pane"
+],
+"-- Files and Sharing --",
+"-- List Navigation --",
+[
+"Up/Down Arrow",
+"Navigate through items"
+],
+[
+"Enter",
+"Open selected item"
+],
+[
+"Space",
+"Select/deselect item"
+],
+[
+"Tab",
+"Move to next section"
+],
+[
+"Shift + Tab",
+"Move to previous section"
+],
+"-- Settings --",
+[
+"Ctrl + Shift + ,",
+"Open settings"
+],
+[
+"F5",
+"Refresh"
+],
+[
+"Ctrl + Shift + F5",
+"Hard refresh"
+],
+"Note: Some features may be limited in the web version compared to desktop Teams."
+]

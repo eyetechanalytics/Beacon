@@ -1,0 +1,144 @@
+[
+"YOUTUBE KEYBOARD SHORTCUTS",
+"-- Playback Controls --",
+[
+"K or Spacebar",
+"Toggle Play/Pause"
+],
+[
+"J",
+"Rewind 10 seconds"
+],
+[
+"L",
+"Fast forward 10 seconds"
+],
+[
+"Left Arrow",
+"Rewind 5 seconds"
+],
+[
+"Right Arrow",
+"Fast forward 5 seconds"
+],
+[
+"Ctrl + Right Arrow",
+"Go to next chapter"
+],
+[
+"Ctrl + Left Arrow",
+"Go to previous chapter"
+],
+", (comma):          Go to previous frame (while paused)",
+". (period):         Go to next frame (while paused)",
+[
+"Shift + . (>)",
+"Speed up playback rate"
+],
+[
+"Shift + , (<)",
+"Slow down playback rate"
+],
+[
+"Home",
+"Go to beginning of video"
+],
+[
+"End",
+"Go to end of video"
+],
+"Numbers 1-9:        Seek to 10% - 90% of the video duration",
+[
+"0 (zero)",
+"Seek to the beginning of the video"
+],
+[
+"Shift + P",
+"Go to previous video (in playlist)"
+],
+[
+"Shift + N",
+"Go to next video (in playlist)"
+],
+"-- Volume and Display --",
+[
+"M",
+"Toggle Mute/Unmute"
+],
+[
+"Up Arrow",
+"Increase volume 5%"
+],
+[
+"Down Arrow",
+"Decrease volume 5%"
+],
+[
+"F",
+"Toggle Full Screen"
+],
+[
+"Esc",
+"Exit Full Screen"
+],
+[
+"T",
+"Toggle Theater Mode"
+],
+[
+"I",
+"Toggle Miniplayer"
+],
+[
+"/",
+"Go to search box"
+],
+[
+"Shift + ?",
+"Open this keyboard shortcuts panel on YouTube"
+],
+"-- Captions and Subtitles --",
+[
+"C",
+"Toggle Captions On/Off (if available)"
+],
+[
+"O",
+"Rotate through text opacity levels"
+],
+[
+"W",
+"Rotate through window opacity levels"
+],
+[
+"+ (plus)",
+"Increase caption font size"
+],
+"- (minus):          Decrease caption font size",
+"-- 360° Video --",
+[
+"W",
+"Pan up"
+],
+[
+"A",
+"Pan left"
+],
+[
+"S",
+"Pan down"
+],
+[
+"D",
+"Pan right"
+],
+[
+"] (right bracket)",
+"Zoom in"
+],
+[
+"[ (left bracket)",
+"Zoom out"
+],
+"Note: Focus must be on the video player for most shortcuts to work."
+]

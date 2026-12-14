@@ -1,0 +1,135 @@
+[
+"FOOBAR2000 KEYBOARD SHORTCUTS",
+"Note: Default shortcuts. Foobar2000 allows full customization",
+"via File > Preferences > Keyboard Shortcuts.",
+"-- Playback --",
+[
+"Enter",
+"Play selected track"
+],
+[
+"Space / C",
+"Pause / resume playback"
+],
+[
+"X",
+"Play (restart from beginning)"
+],
+[
+"V",
+"Stop"
+],
+[
+"B",
+"Next track"
+],
+[
+"Z",
+"Previous track"
+],
+[
+"Ctrl + Up",
+"Volume up"
+],
+[
+"Ctrl + Down",
+"Volume down"
+],
+[
+"Ctrl + Shift + Up",
+"Maximum volume"
+],
+[
+"Ctrl + Shift + Down",
+"Mute volume"
+],
+[
+"Left Arrow",
+"Seek backward 5 seconds"
+],
+[
+"Right Arrow",
+"Seek forward 5 seconds"
+],
+[
+"Ctrl + Left",
+"Seek backward 1 minute"
+],
+[
+"Ctrl + Right",
+"Seek forward 1 minute"
+],
+"-- Playlist --",
+[
+"Ctrl + A",
+"Select all tracks"
+],
+[
+"Ctrl + O",
+"Open / add files to playlist"
+],
+[
+"Ctrl + N",
+"Create new playlist tab"
+],
+[
+"Ctrl + W",
+"Close current playlist tab"
+],
+[
+"Ctrl + S",
+"Save playlist"
+],
+[
+"Delete",
+"Remove selected tracks from playlist"
+],
+[
+"Ctrl + Z",
+"Undo playlist change"
+],
+[
+"Ctrl + Y",
+"Redo playlist change"
+],
+[
+"Ctrl + Shift + Up",
+"Move selected tracks up in playlist"
+],
+[
+"Ctrl + Shift + Down",
+"Move selected tracks down in playlist"
+],
+[
+"Ctrl + F",
+"Search / filter playlist"
+],
+[
+"Ctrl + I",
+"Show file properties / metadata"
+],
+[
+"Ctrl + Q",
+"Add to queue"
+],
+[
+"Ctrl + E",
+"Open media library search"
+],
+"-- Playback Order --",
+"Assign in Preferences:      Toggle shuffle / random",
+"Assign in Preferences:      Toggle repeat",
+"-- Application --",
+[
+"Ctrl + P",
+"Open Preferences"
+],
+[
+"Ctrl + K",
+"Stop after current track (toggle)"
+],
+[
+"Alt + F4",
+"Exit foobar2000"
+]
+]

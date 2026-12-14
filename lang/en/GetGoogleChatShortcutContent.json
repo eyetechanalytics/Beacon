@@ -1,0 +1,120 @@
+[
+"GOOGLE CHAT KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Chat on the web and desktop browser view. Press ? in Chat to open Google's current shortcut dialog.",
+"Important: Google says /, H then C, H then R, and Q must be enabled from the ? shortcut dialog before they work.",
+"-- Available Everywhere --",
+[
+"?",
+"Open keyboard shortcut help"
+],
+[
+"/",
+"Search Chats and Spaces"
+],
+"H then C:              Focus Direct message conversation list",
+"H then R:              Focus Spaces list",
+"H then S:              Focus Shortcuts list (Home)",
+[
+"Ctrl + O",
+"Browse Spaces"
+],
+[
+"Ctrl + I",
+"Create a Space"
+],
+[
+"Q or Ctrl + Shift + K",
+"Start a new chat"
+],
+"-- Sidebar Navigation --",
+[
+"Up / Down",
+"Focus previous or next space or direct message"
+],
+[
+"Shift + Up / Down",
+"Focus previous or next unread space or direct message"
+],
+[
+"Ctrl + Up / Down",
+"Move focus between Shortcuts, Spaces, and Direct messages"
+],
+[
+"Right Arrow or Enter",
+"Select focused shortcut, space, or direct message"
+],
+"-- Messages and Threads --",
+[
+"Up / Down",
+"Focus previous or next message"
+],
+[
+"R or Ctrl + S",
+"Focus main reply box"
+],
+[
+"Ctrl + G",
+"Open Space or Direct message menu"
+],
+[
+"Ctrl + J",
+"Focus the last message"
+],
+[
+"Right Arrow",
+"Open thread and focus last message"
+],
+[
+"Enter or R",
+"Open thread / focus thread reply box"
+],
+"H then T:              Open and focus thread navigation panel",
+[
+"Left Arrow",
+"Go back to the main conversation"
+],
+[
+"Esc",
+"Return focus to sidebar or messages"
+],
+"-- Reply Box --",
+[
+"Enter",
+"Send reply"
+],
+[
+"Shift + Enter",
+"Insert new line in message"
+],
+[
+"Up Arrow",
+"Edit previously posted message"
+],
+": (colon):             Show emoji picker",
+[
+"Alt + 1 through 9",
+"Read preceding numbered message with a screen reader"
+],
+"-- Popups and Side Panel --",
+[
+"Shift + Esc",
+"Move focus between main window and last chat popup"
+],
+[
+"Ctrl + .",
+"Go to next chat popup"
+],
+[
+"Ctrl + ,",
+"Go to previous chat popup"
+],
+[
+"Ctrl + Alt + .",
+"Move focus among main window, side panel, and video call"
+],
+[
+"Ctrl + Alt + ,",
+"Reverse focus among main window, side panel, and video call"
+]
+]

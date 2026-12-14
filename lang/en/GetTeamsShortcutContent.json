@@ -1,0 +1,200 @@
+[
+"MICROSOFT TEAMS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Teams desktop app (Windows), version 1.x (Classic) and",
+"Teams 2.0 (new Teams, 2023+). Most shortcuts are consistent between versions.",
+"-- General --",
+[
+"Ctrl + E",
+"Go to Search"
+],
+[
+"Ctrl + Shift + X",
+"Expand compose box"
+],
+[
+"Ctrl + .",
+"Show keyboard shortcuts"
+],
+[
+"Alt + /",
+"Show keyboard shortcuts (alternate)"
+],
+[
+"Ctrl + ,",
+"Open Settings"
+],
+[
+"Ctrl + Shift + P",
+"Toggle background blur (in meeting)"
+],
+"-- Navigation --",
+[
+"Ctrl + 1",
+"Go to Activity"
+],
+[
+"Ctrl + 2",
+"Go to Chat"
+],
+[
+"Ctrl + 3",
+"Go to Teams"
+],
+[
+"Ctrl + 4",
+"Go to Calendar"
+],
+[
+"Ctrl + 5",
+"Go to Calls"
+],
+[
+"Ctrl + 6",
+"Go to Files"
+],
+[
+"Alt + Up Arrow",
+"Go to previous list item"
+],
+[
+"Alt + Down Arrow",
+"Go to next list item"
+],
+[
+"Ctrl + G",
+"Go to... (e.g., a team or channel)"
+],
+"-- Messaging --",
+[
+"C",
+"Compose new message (in Chat or Channel where applicable)"
+],
+[
+"R",
+"Reply to message (focus on message first)"
+],
+[
+"Ctrl + N",
+"Start new chat (from Chat section)"
+],
+[
+"Alt + Shift + O",
+"Attach file"
+],
+[
+"Ctrl + O",
+"Open existing conversation in new window"
+],
+[
+"Shift + Enter",
+"Start new line in compose box"
+],
+[
+"Ctrl + Enter",
+"Send message (when compose box is expanded)"
+],
+"-- Meetings and Calls --",
+[
+"Ctrl + Shift + A",
+"Accept video call / audio call (if video off)"
+],
+[
+"Ctrl + Shift + S",
+"Accept audio call"
+],
+[
+"Ctrl + Shift + E",
+"Toggle share content tray"
+],
+[
+"Ctrl + Shift + D",
+"Decline call"
+],
+[
+"Ctrl + Shift + M",
+"Mute/unmute yourself"
+],
+[
+"Ctrl + Shift + O",
+"Turn camera on/off"
+],
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + Shift + F",
+"Open filter"
+],
+[
+"Ctrl + Shift + K",
+"Raise or lower hand"
+],
+[
+"Ctrl + Shift + Y",
+"Admit people from lobby notification"
+],
+[
+"Ctrl + Shift + L",
+"Announce raised hands (screen reader)"
+],
+[
+"Ctrl + Spacebar",
+"Temporarily unmute (push to talk; enable in Settings > Privacy)"
+],
+[
+"Ctrl + Shift + U",
+"Toggle speaker"
+],
+[
+"Ctrl + Shift + H",
+"End call/meeting"
+],
+"-- Additional 'New Teams' (2.0) Shortcuts --",
+[
+"Ctrl + Shift + I",
+"Mark message as important (read receipts / follow-ups)"
+],
+[
+"Ctrl + F",
+"Search within current chat / channel"
+],
+[
+"Ctrl + Shift + T",
+"Pin a window on top"
+],
+"-- Channel and Team Management --",
+[
+"Ctrl + K",
+"Add a link to your message (compose box)"
+],
+[
+"Ctrl + Shift + B",
+"Insert code block"
+],
+[
+"Ctrl + Shift + X",
+"Expand / collapse rich compose"
+],
+[
+"Alt + Shift + R",
+"Reply to last message in channel"
+],
+[
+"Ctrl + Alt + R",
+"React to the last message"
+],
+[
+"Alt + Shift + V",
+"Start video call"
+],
+[
+"Ctrl + Shift + V",
+"Paste as plain text"
+],
+"-- Copilot in Teams Meetings (2024+) --",
+"(Access Copilot summary, action items, and meeting recap via the on-screen Copilot button during and after meetings. Requires Microsoft 365 Copilot license. No default keyboard shortcut.)",
+"-- Verified: 2026 --",
+"Classic Teams was retired for most customers in July 2024. Shortcuts above apply to 'new Teams' (Teams 2.0) on Windows 10/11. Microsoft Places integration (office location sharing) was added in 2024."
+]

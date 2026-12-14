@@ -1,0 +1,167 @@
+{
+ "WINDOWS ACCESSIBILITY SHORTCUTS OVERVIEW": "RESUMEN DE ATAJOS DE ACCESIBILIDAD DE WINDOWS",
+ "-- General Accessibility --": "-- Accesibilidad general --",
+ "Windows key + U\tOpen Accessibility Settings": [
+  "Windows key + U",
+  "Abrir la configuración de Accesibilidad"
+ ],
+ "Windows key + H\tStart voice typing (dictation)": [
+  "Windows key + H",
+  "Iniciar el dictado por voz"
+ ],
+ "-- Magnifier --": "-- Lupa --",
+ "Windows key + Plus (+)\tTurn on Magnifier and zoom in": [
+  "Windows key + Plus (+)",
+  "Activar la Lupa y acercar"
+ ],
+ "Windows key + Minus (-)\tZoom out (when Magnifier is on)": [
+  "Windows key + Minus (-)",
+  "Alejar (con la Lupa activada)"
+ ],
+ "Windows key + Esc\tTurn off Magnifier": [
+  "Windows key + Esc",
+  "Desactivar la Lupa"
+ ],
+ "Ctrl + Alt + Mouse scroll wheel\tZoom in and out using the mouse scroll wheel": [
+  "Ctrl + Alt + Mouse scroll wheel",
+  "Acercar y alejar con la rueda del ratón"
+ ],
+ "Ctrl + Alt + Arrow keys\tPan in the direction of the arrow keys": [
+  "Ctrl + Alt + Arrow keys",
+  "Desplazar la vista en la dirección de las teclas de flecha"
+ ],
+ "Ctrl + Alt + I\tInvert colors": [
+  "Ctrl + Alt + I",
+  "Invertir los colores"
+ ],
+ "Ctrl + Alt + F\tSwitch to full-screen view": [
+  "Ctrl + Alt + F",
+  "Cambiar a la vista de pantalla completa"
+ ],
+ "Ctrl + Alt + L\tSwitch to lens view": [
+  "Ctrl + Alt + L",
+  "Cambiar a la vista de lente"
+ ],
+ "Ctrl + Alt + D\tSwitch to docked view": [
+  "Ctrl + Alt + D",
+  "Cambiar a la vista acoplada"
+ ],
+ "Ctrl + Alt + M\tCycle through full-screen, lens, and docked views": [
+  "Ctrl + Alt + M",
+  "Recorrer las vistas de pantalla completa, lente y acoplada"
+ ],
+ "Ctrl + Alt + Minus (-)\tToggle between current zoom level and 1x": [
+  "Ctrl + Alt + Minus (-)",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "Ctrl + Alt + Spacebar\tTemporarily show the entire screen when zoomed in": [
+  "Ctrl + Alt + Spacebar",
+  "Mostrar temporalmente toda la pantalla cuando está ampliada"
+ ],
+ "Windows key + M\tOpen Magnifier settings": [
+  "Windows key + M",
+  "Abrir la configuración de la Lupa"
+ ],
+ "Ctrl + Alt + R\tResize the lens with the mouse": [
+  "Ctrl + Alt + R",
+  "Cambiar el tamaño de la lente con el ratón"
+ ],
+ "Shift + Alt + Arrow keys\tResize the lens with the keyboard": [
+  "Shift + Alt + Arrow keys",
+  "Cambiar el tamaño de la lente con el teclado"
+ ],
+ "(See 'Windows Magnifier Shortcuts' section for more details)": "(Consulte la guía «Atajos de la Lupa de Windows» para más detalles)",
+ "-- Narrator --": "-- Narrador --",
+ "Windows key + Ctrl + Enter\tStart or stop Narrator": [
+  "Windows key + Ctrl + Enter",
+  "Iniciar o detener el Narrador"
+ ],
+ "Caps Lock + Esc\tExit Narrator": [
+  "Caps Lock + Esc",
+  "Salir del Narrador"
+ ],
+ "Ctrl\tStop Narrator reading": [
+  "Ctrl",
+  "Detener la lectura del Narrador"
+ ],
+ "Caps Lock (or Insert) + Down Arrow\tStart reading (Say All)": [
+  "=Bloq Mayús (o Insert) + Flecha abajo",
+  "Empezar a leer (lectura continua)"
+ ],
+ "(See 'Windows Narrator Shortcuts' section for more details)": "(Consulte la guía «Atajos del Narrador de Windows» para más detalles)",
+ "-- On-Screen Keyboard --": "-- Teclado en pantalla --",
+ "Windows key + Ctrl + O\tTurn on the On-Screen Keyboard": [
+  "Windows key + Ctrl + O",
+  "Activar el Teclado en pantalla"
+ ],
+ "-- High Contrast & Color Filters --": "-- Contraste alto y filtros de color --",
+ "Left Alt + Left Shift + Print Screen\tTurn High Contrast on or off": [
+  "Left Alt + Left Shift + Print Screen",
+  "Activar o desactivar el contraste alto"
+ ],
+ "Windows key + Ctrl + C\tTurn color filters on or off (must be enabled in Settings first)": [
+  "Windows key + Ctrl + C",
+  "Activar o desactivar los filtros de color (antes hay que habilitarlos en Configuración)"
+ ],
+ "-- Keyboard Helpers --": "-- Ayudas del teclado --",
+ "Press Shift five times\tTurn Sticky Keys on or off": [
+  "=Pulse Mayús cinco veces",
+  "Activar o desactivar Teclas especiales"
+ ],
+ "Hold Right Shift for 8 secs\tTurn Filter Keys on or off": [
+  "=Mantenga pulsada Mayús derecha 8 segundos",
+  "Activar o desactivar Teclas filtro"
+ ],
+ "Hold Num Lock for 5 secs\tTurn Toggle Keys on or off": [
+  "=Mantenga pulsada Bloq Num 5 segundos",
+  "Activar o desactivar Teclas de alternancia"
+ ],
+ "-- Other Useful Settings (via Windows key + U) --": "-- Otras opciones útiles (con Windows + U) --",
+ "- Text size adjustment": "- Ajuste del tamaño del texto",
+ "- Mouse pointer customization (size, color)": "- Personalización del puntero del mouse (tamaño, color)",
+ "- Text cursor indicator and thickness": "- Indicador y grosor del cursor de texto",
+ "- Closed captions customization": "- Personalización de los subtítulos",
+ "- Mono audio": "- Audio mono",
+ "- Visual notifications for audio alerts": "- Notificaciones visuales para las alertas de sonido",
+ "-- Windows 11 24H2 / 25H2 Accessibility Additions --": "-- Novedades de accesibilidad de Windows 11 24H2 y 25H2 --",
+ "Windows key + Ctrl + L\tTurn Live Captions on / off (system-wide captions)": [
+  "Windows key + Ctrl + L",
+  "Activar o desactivar los subtítulos en directo (para todo el sistema)"
+ ],
+ "Windows key + Ctrl + S\tTurn on Windows Speech Recognition (legacy)": [
+  "Windows key + Ctrl + S",
+  "Activar el Reconocimiento de voz de Windows (heredado)"
+ ],
+ "Windows key + Alt + H\tMove keyboard focus to the voice typing dialog": [
+  "Windows key + Alt + H",
+  "Llevar el foco del teclado al cuadro del dictado por voz"
+ ],
+ "Alt + Shift + C\tTurn the Voice Access microphone off or on": [
+  "Alt + Shift + C",
+  "Activar o desactivar el micrófono de Acceso por voz"
+ ],
+ "Alt + Shift + B\tWake Voice Access up or put it to sleep": [
+  "Alt + Shift + B",
+  "Activar Acceso por voz o ponerlo en suspensión"
+ ],
+ "Windows key + Ctrl + N\tOpen Narrator settings (Windows 11 22H2+)": [
+  "Windows key + Ctrl + N",
+  "Abrir la configuración del Narrador (Windows 11 22H2 y posteriores)"
+ ],
+ "Left Alt + Left Shift + Num Lock\tTurn Mouse Keys on or off": [
+  "Left Alt + Left Shift + Num Lock",
+  "Activar o desactivar Teclas del mouse"
+ ],
+ "-- Copilot+ PC Accessibility Features (2024 / 2025 / 2026) --": "-- Funciones de accesibilidad de los equipos Copilot+ (2024, 2025 y 2026) --",
+ "Windows key + C\tOpen Microsoft Copilot (voice-enabled on Copilot+ PCs)": [
+  "Windows key + C",
+  "Abrir Microsoft Copilot (con voz en los equipos Copilot+)"
+ ],
+ "'Describe this image' in Copilot\tOn-device image description (Copilot+)": [
+  "=«Describe esta imagen» en Copilot",
+  "Descripción de imágenes en el dispositivo (Copilot+)"
+ ],
+ "Windows Recall (Copilot+): Searchable timeline of on-screen content": "Windows Recall (Copilot+): línea de tiempo con búsqueda del contenido mostrado en pantalla",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Covers Windows 10 (1903+) through Windows 11 25H2. See individual sections for details.": "Abarca desde Windows 10 (1903 y posteriores) hasta Windows 11 25H2. Consulte cada sección para más detalles."
+}

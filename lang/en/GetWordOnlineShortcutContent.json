@@ -1,0 +1,569 @@
+[
+"MICROSOFT WORD ONLINE SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Word for the Web (Microsoft 365), verified as current 2026.",
+"Tip: Press Alt + Q to go to the Tell Me / Search field and find any command.",
+"In web apps, the browser-level ribbon is reached by pressing Alt + Windows key",
+"(or F10) first, then the tab letter; plain Alt alone may be captured by the browser.",
+"-- General --",
+[
+"Ctrl + N",
+"Create a new document (opens in new tab)"
+],
+[
+"Ctrl + O",
+"Open a document"
+],
+[
+"Ctrl + S",
+"Save document (autosave is typically enabled)"
+],
+[
+"Ctrl + P",
+"Print document"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and replace"
+],
+[
+"F7",
+"Check spelling (Editor pane)"
+],
+[
+"Alt + Windows key",
+"Jump to ribbon Key Tips (or press F10)"
+],
+[
+"Alt + Q",
+"Go to the Tell Me / Search field"
+],
+[
+"Ctrl + F6",
+"Move to the next landmark region (ribbon / document)"
+],
+[
+"Ctrl + F3",
+"Collapse or expand the ribbon"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + [",
+"Shrink font size"
+],
+[
+"Ctrl + ]",
+"Grow font size"
+],
+[
+"Ctrl + Shift + A",
+"Change text to all caps"
+],
+[
+"Shift + F3",
+"Change case of selected text"
+],
+[
+"Ctrl + =",
+"Subscript"
+],
+[
+"Ctrl + Shift + +",
+"Superscript"
+],
+[
+"Ctrl + Spacebar",
+"Clear formatting"
+],
+"-- Paragraph Formatting --",
+[
+"Ctrl + L",
+"Align left"
+],
+[
+"Ctrl + E",
+"Center"
+],
+[
+"Ctrl + R",
+"Align right"
+],
+[
+"Ctrl + J",
+"Justify"
+],
+[
+"Ctrl + 1",
+"Single line spacing"
+],
+[
+"Ctrl + 2",
+"Double line spacing"
+],
+[
+"Ctrl + 5",
+"1.5 line spacing"
+],
+[
+"Ctrl + Shift + L",
+"Add bullet point"
+],
+[
+"Ctrl + .",
+"Create a bulleted list"
+],
+[
+"Ctrl + /",
+"Create a numbered list"
+],
+[
+"Ctrl + Shift + N",
+"Remove list formatting"
+],
+"-- Editing --",
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Shift + V",
+"Paste as plain text"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Ctrl + Enter",
+"Page break"
+],
+[
+"Shift + Enter",
+"Line break"
+],
+[
+"Ctrl + Shift + 8",
+"Show/hide paragraph marks"
+],
+"-- Navigation --",
+[
+"Ctrl + Home",
+"Go to beginning of document"
+],
+[
+"Ctrl + End",
+"Go to end of document"
+],
+[
+"Ctrl + G",
+"Find text (Editing view); go to page number (Reading view)"
+],
+[
+"Page Up/Page Down",
+"Navigate by screen"
+],
+[
+"Ctrl + Page Up/Down",
+"Navigate by page"
+],
+[
+"Ctrl + Left Arrow",
+"Move one word to the left"
+],
+[
+"Ctrl + Right Arrow",
+"Move one word to the right"
+],
+[
+"Alt + F7",
+"Move to next misspelled word"
+],
+"-- Comments and Review --",
+[
+"Ctrl + Alt + M",
+"Insert comment"
+],
+[
+"Ctrl + Shift + E",
+"Toggle Track Changes"
+],
+"Note: Some features may be limited in Word Online compared to desktop version.",
+"-- Ribbon Key Tips (Word for the Web) --",
+"Press Alt + Windows key (or F10) to display Key Tips on each tab. Then press the",
+"letter for a tab, followed by the letter(s) for the command. Press Esc to cancel.",
+"-- Top-Level Tabs --",
+[
+"Alt + WinKey, F",
+"File (Backstage view)"
+],
+[
+"Alt + WinKey, H",
+"Home"
+],
+[
+"Alt + WinKey, N",
+"Insert"
+],
+[
+"Alt + WinKey, G",
+"Draw (when enabled)"
+],
+[
+"Alt + WinKey, A",
+"Page Layout"
+],
+[
+"Alt + WinKey, S",
+"References"
+],
+[
+"Alt + WinKey, R",
+"Review"
+],
+[
+"Alt + WinKey, W",
+"View"
+],
+[
+"Alt + WinKey, Y",
+"Help"
+],
+[
+"Alt + WinKey, Q",
+"Search / Tell Me"
+],
+"-- Home Tab (Alt + WinKey, H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"4",
+"Strikethrough"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"H",
+"Highlight Color"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"AJ",
+"Justify"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"AO",
+"Decrease Indent"
+],
+[
+"AI",
+"Increase Indent"
+],
+[
+"K",
+"Line Spacing"
+],
+[
+"L",
+"Styles gallery"
+],
+[
+"FD",
+"Find"
+],
+[
+"R",
+"Replace"
+],
+[
+"LO",
+"Read Aloud (M365)"
+],
+[
+"D",
+"Dictate"
+],
+"-- Insert Tab (Alt + WinKey, N, then) --",
+[
+"B",
+"Page Break"
+],
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"IK",
+"Icons"
+],
+[
+"M",
+"SmartArt"
+],
+[
+"CC",
+"Comment"
+],
+[
+"I",
+"Link"
+],
+[
+"H",
+"Header & Footer"
+],
+[
+"NU",
+"Page Number"
+],
+[
+"X",
+"Text Box"
+],
+[
+"E",
+"Equation"
+],
+[
+"U",
+"Symbol"
+],
+[
+"PE",
+"Emoji"
+],
+"-- Page Layout Tab (Alt + WinKey, A, then) --",
+[
+"MA",
+"Margins"
+],
+[
+"O",
+"Orientation"
+],
+[
+"SZ",
+"Size"
+],
+[
+"J",
+"Columns"
+],
+[
+"B",
+"Breaks"
+],
+[
+"LN",
+"Line Numbers"
+],
+[
+"IL",
+"Indent Left"
+],
+[
+"IR",
+"Indent Right"
+],
+"-- References Tab (Alt + WinKey, S, then) --",
+[
+"TC",
+"Table of Contents"
+],
+[
+"U",
+"Update Table"
+],
+[
+"F",
+"Insert Footnote"
+],
+[
+"E",
+"Insert Endnote"
+],
+[
+"M",
+"Manage Sources (if available)"
+],
+"-- Review Tab (Alt + WinKey, R, then) --",
+[
+"S",
+"Editor (Spelling/Grammar)"
+],
+[
+"W",
+"Word Count"
+],
+[
+"C",
+"New Comment"
+],
+[
+"V",
+"Previous Comment"
+],
+[
+"N",
+"Next Comment"
+],
+[
+"TN",
+"Track Changes (toggle)"
+],
+[
+"TM",
+"Show Markup"
+],
+[
+"A2",
+"Accept changes"
+],
+[
+"J",
+"Reject changes"
+],
+[
+"T",
+"Translate"
+],
+[
+"LO",
+"Read Aloud"
+],
+"-- View Tab (Alt + WinKey, W, then) --",
+[
+"E",
+"Editing view"
+],
+[
+"R",
+"Reviewing view"
+],
+[
+"D",
+"Reading view"
+],
+[
+"K",
+"Navigation Pane"
+],
+[
+"J",
+"Zoom"
+],
+[
+"F",
+"Focus"
+],
+[
+"I",
+"Immersive Reader"
+]
+]

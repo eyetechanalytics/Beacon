@@ -1,0 +1,212 @@
+{
+ "WINDOWS PHOTOS APP SHORTCUTS": "ATAJOS DE TECLADO DE LA APLICACIÓN FOTOS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Left/Right Arrow\tPrevious/Next photo": [
+  "Left/Right Arrow",
+  "Foto anterior / siguiente"
+ ],
+ "Page Up/Page Down\tPrevious/Next photo": [
+  "Page Up/Page Down",
+  "Foto anterior / siguiente"
+ ],
+ "Home\tFirst photo in collection": [
+  "Home",
+  "Primera foto de la colección"
+ ],
+ "End\tLast photo in collection": [
+  "End",
+  "Última foto de la colección"
+ ],
+ "Backspace\tGo back to previous view": [
+  "Backspace",
+  "Volver a la vista anterior"
+ ],
+ "Esc\tExit full screen or close app": [
+  "Esc",
+  "Salir de la pantalla completa o cerrar la aplicación"
+ ],
+ "-- Viewing --": "-- Visualización --",
+ "Spacebar or Enter\tStart/pause slideshow": [
+  "Spacebar or Enter",
+  "Iniciar o pausar la presentación"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0\tFit to screen": [
+  "Ctrl + 0",
+  "Ajustar a la pantalla"
+ ],
+ "Ctrl + 1\tActual size": [
+  "Ctrl + 1",
+  "Tamaño real"
+ ],
+ "R\tRotate clockwise": [
+  "R",
+  "Girar en el sentido de las agujas del reloj"
+ ],
+ "Shift + R\tRotate counter-clockwise": [
+  "Shift + R",
+  "Girar en sentido contrario a las agujas del reloj"
+ ],
+ "I\tShow/hide info panel": [
+  "I",
+  "Mostrar u ocultar el panel de información"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave (when editing)": [
+  "Ctrl + S",
+  "Guardar (al editar)"
+ ],
+ "Ctrl + Shift + S\tSave As": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Delete\tDelete photo": [
+  "Delete",
+  "Eliminar la foto"
+ ],
+ "Ctrl + D\tDuplicate": [
+  "Ctrl + D",
+  "Duplicar"
+ ],
+ "F2\tRename": [
+  "F2",
+  "Cambiar el nombre"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + E\tEdit photo": [
+  "Ctrl + E",
+  "Editar la foto"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + Shift + C\tCrop": [
+  "Ctrl + Shift + C",
+  "Recortar"
+ ],
+ "Enter\tApply edit": [
+  "Enter",
+  "Aplicar la edición"
+ ],
+ "Esc\tCancel edit": [
+  "Esc",
+  "Cancelar la edición"
+ ],
+ "-- Sharing and Organization --": "-- Uso compartido y organización --",
+ "Ctrl + Shift + E\tShare": [
+  "Ctrl + Shift + E",
+  "Compartir"
+ ],
+ "Ctrl + Alt + A\tAdd to album": [
+  "Ctrl + Alt + A",
+  "Añadir a un álbum"
+ ],
+ "Ctrl + L\tAdd to favorites": [
+  "Ctrl + L",
+  "Añadir a favoritos"
+ ],
+ "Ctrl + T\tSet as background": [
+  "Ctrl + T",
+  "Establecer como fondo"
+ ],
+ "-- Video Playback --": "-- Reproducción de vídeo --",
+ "K or Spacebar\tPlay/pause video": [
+  "K or Spacebar",
+  "Reproducir o pausar el vídeo"
+ ],
+ "J\tRewind 10 seconds": [
+  "J",
+  "Retroceder 10 segundos"
+ ],
+ "L\tFast forward 10 seconds": [
+  "L",
+  "Avanzar 10 segundos"
+ ],
+ "Left/Right Arrow\tFrame by frame (when paused)": [
+  "Left/Right Arrow",
+  "Fotograma a fotograma (en pausa)"
+ ],
+ "M\tMute/unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "F\tFull screen": [
+  "F",
+  "Pantalla completa"
+ ],
+ "-- Collections and Albums --": "-- Colecciones y álbumes --",
+ "Ctrl + N\tNew album": [
+  "Ctrl + N",
+  "Álbum nuevo"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + Click\tMulti-select items": [
+  "Ctrl + Click",
+  "Seleccionar varios elementos"
+ ],
+ "Shift + Click\tSelect range": [
+  "Shift + Click",
+  "Seleccionar un rango"
+ ],
+ "F5\tRefresh collection": [
+  "F5",
+  "Actualizar la colección"
+ ],
+ "-- Search and Filter --": "-- Búsqueda y filtros --",
+ "Ctrl + F\tSearch photos": [
+  "Ctrl + F",
+  "Buscar fotos"
+ ],
+ "Ctrl + 1\tSort by date": [
+  "Ctrl + 1",
+  "Ordenar por fecha"
+ ],
+ "Ctrl + 2\tSort by name": [
+  "Ctrl + 2",
+  "Ordenar por nombre"
+ ],
+ "Ctrl + 3\tGroup by date": [
+  "Ctrl + 3",
+  "Agrupar por fecha"
+ ],
+ "Note: Features may vary based on Windows version and Photos app updates.": "Nota: las funciones pueden variar según la versión de Windows y las actualizaciones de Fotos."
+}

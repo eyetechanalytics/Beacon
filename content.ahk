@@ -1510,7 +1510,7 @@ GetNVDAShortcutContent() {
     content .= "-- Reading Commands --`n"
     content .= "NVDA + Down Arrow:      Say All from current position (laptop layout: NVDA + A)`n"
     content .= "NVDA + Up Arrow:        Read current line (laptop layout: NVDA + L)`n"
-    content .= "NVDA + Shift + Up Arrow: Read selected text (laptop layout: NVDA + Shift + S)`n"
+    content .= "NVDA + Shift + Up Arrow:   Read selected text (laptop layout: NVDA + Shift + S)`n"
     content .= "NVDA + F:               Report text formatting at caret`n"
     content .= "NVDA + K:               Report link destination, press twice to show it in a window`n"
     content .= "NVDA + Numpad Delete:   Report caret location`n"
@@ -2007,7 +2007,7 @@ GetMicrosoftDictateContent() {
 GetContactUsContent() {
     content := FormatHeader("CONTACT US")
     content .= "For support, suggestions, or contributions to this script, please use the following contact details.`n`n"
-    content .= "Phone:      (859)212-3668 `n"
+    content .= "Phone:      (859) 357-2940 `n"
     content .= "Email:      beacon@eyetechanalytics.com `n"
     content .= "Website:    www.eyetechanalytics.com`n"
     content .= "            (pronounced: eye-tech analytics dot com)`n`n"
@@ -3103,7 +3103,7 @@ GetNarratorShortcutContent() {
     content .= "Narrator + Single Quote: Set focus to item`n"
     content .= "Narrator + A:           Jump to linked item`n"
     content .= "Shift + Narrator + A:   Jump to annotated content`n"
-    content .= "Alt + Narrator + Arrow Keys: Structural navigation: Up parent, Down first child, Left and Right siblings`n"
+    content .= "Alt + Narrator + Arrow Keys:   Structural navigation: Up parent, Down first child, Left and Right siblings`n"
     content .= "Narrator + F7:          List of links`n"
     content .= "Narrator + F5:          List of landmarks`n"
     content .= "Narrator + F6:          List of headings`n"

@@ -1,0 +1,43 @@
+[
+"-- General Narrator + Office Application Commands --",
+[
+"CapsLock + Space",
+"Toggle Scan Mode on/off"
+],
+[
+"CapsLock + Down Arrow",
+"Start reading from the current position"
+],
+[
+"CapsLock + I",
+"Read current line"
+],
+[
+"Ctrl + CapsLock + K",
+"Read current paragraph"
+],
+[
+"CapsLock + K",
+"Read current word"
+],
+[
+"CapsLock + Comma",
+"Read current character"
+],
+[
+"CapsLock + F2",
+"Show commands for current element"
+],
+[
+"Ctrl + Shift + Alt + Right Arrow",
+"Read current row (in tables)"
+],
+[
+"Ctrl + Shift + Alt + Down Arrow",
+"Read current column (in tables)"
+],
+[
+"Ctrl",
+"Stop reading"
+]
+]

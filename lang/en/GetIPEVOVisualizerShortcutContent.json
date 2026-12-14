@@ -1,0 +1,75 @@
+[
+"IPEVO VISUALIZER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: IPEVO Visualizer 2.x / 3.x and later (Windows desktop application).",
+"Used with IPEVO document cameras and USB cameras for classroom and presentation use.",
+"Verified as current 2026.",
+"-- Camera & View --",
+[
+"Ctrl + Shift + F",
+"Toggle full-screen mode"
+],
+[
+"Ctrl + R",
+"Rotate image 90 degrees"
+],
+[
+"Ctrl + M",
+"Mirror image horizontally"
+],
+[
+"Ctrl + Shift + A",
+"Toggle auto-focus"
+],
+[
+"Ctrl + Shift + E",
+"Exposure adjustment mode"
+],
+"-- Zoom & Image --",
+[
+"Ctrl + + (Plus)",
+"Zoom in"
+],
+[
+"Ctrl + - (Minus)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Reset zoom to default"
+],
+[
+"Ctrl + Shift + B",
+"Toggle black-and-white / grayscale mode"
+],
+[
+"Ctrl + Shift + N",
+"Toggle negative (invert colors)"
+],
+"-- Capture & Recording --",
+[
+"Ctrl + Shift + S",
+"Take a snapshot (save image)"
+],
+[
+"Ctrl + Shift + R",
+"Start/Stop video recording"
+],
+[
+"Ctrl + Shift + T",
+"Start/Stop time-lapse recording"
+],
+[
+"Ctrl + Shift + C",
+"Open captured images folder"
+],
+"-- Split Screen --",
+[
+"Ctrl + Shift + D",
+"Toggle split-screen (side-by-side comparison)"
+],
+[
+"Ctrl + Tab",
+"Switch active panel in split-screen mode"
+]
+]

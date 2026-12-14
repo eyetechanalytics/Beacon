@@ -1,0 +1,116 @@
+[
+"WINRAR KEYBOARD SHORTCUTS",
+"-- Navigation --",
+[
+"Enter",
+"Open archive or folder"
+],
+[
+"Backspace",
+"Go up one level"
+],
+[
+"F3",
+"Find files within archive"
+],
+[
+"Tab",
+"Toggle between archive and extraction path"
+],
+"-- File Operations --",
+[
+"Alt + A",
+"Add files to archive"
+],
+[
+"Alt + E",
+"Extract files"
+],
+[
+"Alt + T",
+"Test archive integrity"
+],
+[
+"Alt + V",
+"View selected file"
+],
+[
+"Alt + I",
+"Show archive information"
+],
+[
+"Delete",
+"Delete selected files from archive"
+],
+[
+"F2",
+"Rename selected archive"
+],
+[
+"Alt + Enter",
+"Show archive or file properties"
+],
+[
+"Ctrl + P",
+"Print file list"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all files"
+],
+[
+"Space",
+"Select / deselect file (and move down)"
+],
+[
+"Insert",
+"Select / deselect file"
+],
+[
+"+ (Plus key)",
+"Select files by mask"
+],
+"- (Minus key):              Deselect files by mask",
+[
+"* (Asterisk)",
+"Invert selection"
+],
+[
+"Ctrl + I",
+"Invert selection"
+],
+"-- View & Sorting --",
+[
+"Ctrl + F5",
+"Refresh file list"
+],
+[
+"Ctrl + Alt + S",
+"Sort by name"
+],
+[
+"Ctrl + Alt + T",
+"Sort by type"
+],
+[
+"Ctrl + Alt + D",
+"Sort by date"
+],
+[
+"Ctrl + Alt + Z",
+"Sort by size"
+],
+[
+"F5",
+"Refresh"
+],
+[
+"F1",
+"Open help"
+],
+[
+"Alt + O",
+"Open Options dialog"
+]
+]

@@ -1,0 +1,878 @@
+[
+"MICROSOFT OUTLOOK KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Outlook 2016, 2019, 2021, 2024 and classic Outlook for Microsoft 365.",
+"Verified against Microsoft 365 documentation current as of 2026.",
+"Microsoft is rolling out 'new Outlook for Windows' (based on Outlook on the Web).",
+"Most shortcuts below apply to classic Outlook; new Outlook more closely matches",
+"Outlook Online. Outlook on the Web shortcuts may differ (see Outlook Online).",
+"-- General Navigation --",
+[
+"Ctrl + 1",
+"Switch to Mail view"
+],
+[
+"Ctrl + 2",
+"Switch to Calendar view"
+],
+[
+"Ctrl + 3",
+"Switch to the Copilot view (numbered views depend on app configuration)"
+],
+[
+"Ctrl + 4",
+"Switch to the People view"
+],
+[
+"Ctrl + 5",
+"Switch to the To Do view"
+],
+[
+"Ctrl + 6",
+"Switch to the Org Explorer pane"
+],
+[
+"Ctrl + 7",
+"Switch to Loop"
+],
+[
+"Ctrl + 8",
+"Open Tasks"
+],
+[
+"Ctrl + Y",
+"Go to Folder dialog"
+],
+[
+"F6 / Shift + F6",
+"Move between panes (Navigation Pane, Reading Pane, Message List, To-Do Bar)"
+],
+[
+"Tab / Shift + Tab",
+"Move between items within a pane"
+],
+[
+"Ctrl + Shift + B",
+"Open the Address Book"
+],
+[
+"Alt + B or Alt + Left Arrow",
+"Go back to the previous view"
+],
+[
+"Alt + Right Arrow",
+"Go forward to the next view"
+],
+[
+"Ctrl + E or F3",
+"Go to the Search box"
+],
+"-- Email Management (Mail View) --",
+[
+"Ctrl + N",
+"Create a new email message (from any Outlook view)"
+],
+[
+"Ctrl + Shift + M",
+"Create a new email message (specifically from Mail view)"
+],
+[
+"Ctrl + O",
+"Open a selected message"
+],
+[
+"Ctrl + R",
+"Reply to a message"
+],
+[
+"Ctrl + Shift + R",
+"Reply All to a message"
+],
+[
+"Ctrl + F",
+"Forward a message"
+],
+[
+"Alt + S or Ctrl + Enter",
+"Send a message"
+],
+[
+"Ctrl + Q",
+"Mark selected message as read"
+],
+[
+"Ctrl + U",
+"Mark selected message as unread"
+],
+[
+"Delete",
+"Delete selected message"
+],
+[
+"Ctrl + Shift + D",
+"Delete and Ignore Conversation"
+],
+[
+"Insert",
+"Flag message for follow-up or mark complete"
+],
+[
+"Ctrl + Shift + G",
+"Open Flag for Follow Up dialog"
+],
+[
+"Ctrl + Shift + V",
+"Move item to folder"
+],
+[
+"Ctrl + Alt + F",
+"Forward a message as an attachment"
+],
+[
+"Ctrl + Alt + R",
+"Reply with a meeting request"
+],
+[
+"Ctrl + Alt + J",
+"Mark a message as not junk"
+],
+[
+"Ctrl + Shift + F",
+"Use Advanced Find"
+],
+[
+"Ctrl + Alt + A",
+"Expand search to all mail, calendar or contact items"
+],
+[
+"Shift + F10",
+"Open the context menu for the selected item"
+],
+"-- Calendar Shortcuts (Calendar View) --",
+[
+"Ctrl + N (in Calendar)",
+"Create a new appointment"
+],
+[
+"Ctrl + Shift + A",
+"Create a new appointment (from any Outlook view)"
+],
+[
+"Ctrl + Shift + Q",
+"Create a new meeting request"
+],
+[
+"Ctrl + G",
+"Go to a date"
+],
+[
+"Alt + Down Arrow",
+"Go to next week"
+],
+[
+"Alt + Up Arrow",
+"Go to previous week"
+],
+[
+"Alt + Page Down",
+"Go to next month"
+],
+[
+"Alt + Page Up",
+"Go to previous month"
+],
+[
+"Alt + Home",
+"Go to the start of the week"
+],
+[
+"Alt + End",
+"Go to the end of the week"
+],
+[
+"Alt + H, O, D",
+"Show today in the calendar"
+],
+[
+"Ctrl + Alt + 1",
+"Switch to Day view"
+],
+[
+"Ctrl + Alt + 2",
+"Switch to Work Week view"
+],
+[
+"Ctrl + Alt + 3",
+"Switch to Week view"
+],
+[
+"Ctrl + Alt + 4",
+"Switch to Month view"
+],
+[
+"Ctrl + Right Arrow",
+"Go to next day/week/month (depends on view)"
+],
+[
+"Ctrl + Left Arrow",
+"Go to previous day/week/month (depends on view)"
+],
+"-- Contact Management (People/Contacts View) --",
+[
+"Ctrl + N (in Contacts)",
+"Create a new contact"
+],
+[
+"Ctrl + Shift + C",
+"Create a new contact (from any Outlook view)"
+],
+[
+"Ctrl + Shift + L",
+"Create a new contact group (distribution list)"
+],
+[
+"F11",
+"Enter a name in the Search Address Books box (F3 or Ctrl + E finds a contact)"
+],
+"-- Task Management (Tasks View) --",
+[
+"Ctrl + N (in Tasks)",
+"Create a new task"
+],
+[
+"Ctrl + Shift + K",
+"Create a new task (from any Outlook view)"
+],
+[
+"Ctrl + D",
+"Delete a task"
+],
+[
+"Insert",
+"Mark task as complete"
+],
+"-- Other Useful Shortcuts --",
+[
+"F9",
+"Send and Receive all"
+],
+[
+"Ctrl + Shift + I",
+"Go to Inbox"
+],
+[
+"Ctrl + Shift + O",
+"Go to Outbox"
+],
+[
+"Esc",
+"Close current item or dialog / Cancel"
+],
+"-- Ribbon Key Tips (Alt Key Access - Classic Outlook) --",
+"Press and release Alt (or F10) to display Key Tips. Outlook's ribbon changes by view",
+"(Mail, Calendar, People, Tasks) and by context (reading a message vs. composing).",
+"Press Esc or Alt again to cancel Key Tips.",
+"-- Main Window Tabs (Mail view) --",
+[
+"Alt + F",
+"File (Backstage)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + J, S",
+"Send/Receive tab"
+],
+[
+"Alt + O",
+"Folder tab"
+],
+[
+"Alt + V",
+"View tab"
+],
+[
+"Alt + Y",
+"Help tab"
+],
+[
+"Alt + Q",
+"Search / Tell Me what you want to do"
+],
+"-- Home Tab (Mail) (Alt + H, then) --",
+[
+"N",
+"New Email"
+],
+[
+"I",
+"New Items menu (I=Email, A=Appointment, M=Meeting, C=Contact, T=Task, G=Contact Group)"
+],
+[
+"D",
+"Delete"
+],
+[
+"DA",
+"Archive"
+],
+[
+"J",
+"Junk (B=Block Sender, S=Safe Senders, E=Not Junk, R=Mark as Junk)"
+],
+[
+"X",
+"Ignore conversation"
+],
+[
+"C1",
+"Clean Up"
+],
+[
+"RP",
+"Reply"
+],
+[
+"RA",
+"Reply All"
+],
+[
+"FW",
+"Forward"
+],
+[
+"MM",
+"Meeting"
+],
+[
+"MV",
+"Move to folder"
+],
+[
+"OC",
+"One-click Move options"
+],
+[
+"R",
+"Rules (E=Edit, M=Manage, R=Create)"
+],
+[
+"OA",
+"Actions menu (Forward as Attachment, Resend, Recall)"
+],
+[
+"U",
+"Unread/Read toggle"
+],
+[
+"MC",
+"Categorize"
+],
+[
+"MF",
+"Follow Up flag menu"
+],
+[
+"AH",
+"Address Book"
+],
+[
+"FL",
+"Filter Email"
+],
+[
+"VF",
+"Send to OneNote (M365)"
+],
+"-- Send/Receive Tab (Alt + J, S, then) --",
+[
+"AA",
+"Send/Receive All Folders"
+],
+[
+"G",
+"Update Folder"
+],
+[
+"SG",
+"Send/Receive Groups"
+],
+[
+"P",
+"Show Progress"
+],
+[
+"C",
+"Cancel All"
+],
+[
+"W",
+"Work Offline (toggle)"
+],
+"-- Folder Tab (Alt + O, then) --",
+[
+"N",
+"New Folder"
+],
+[
+"NS",
+"New Search Folder"
+],
+[
+"R",
+"Rename Folder"
+],
+[
+"M",
+"Move Folder"
+],
+[
+"PC",
+"Copy Folder"
+],
+[
+"DL",
+"Delete Folder"
+],
+[
+"AF",
+"Mark All as Read"
+],
+[
+"RQ",
+"Run Rules Now"
+],
+[
+"CA",
+"Clean Up Folder"
+],
+[
+"DP",
+"AutoArchive Settings"
+],
+[
+"FP",
+"Folder Properties"
+],
+"-- View Tab (Alt + V, then) --",
+[
+"V",
+"Change View"
+],
+[
+"VS",
+"View Settings"
+],
+[
+"RV",
+"Reset View"
+],
+[
+"CM",
+"Message Preview (None/1/2/3 lines)"
+],
+[
+"AB",
+"Arrange By"
+],
+[
+"LC",
+"Conversations settings"
+],
+[
+"AE",
+"Expand/Collapse All"
+],
+[
+"XF",
+"Folder Pane (F=Normal, M=Minimized, O=Off)"
+],
+[
+"PR",
+"Reading Pane (R=Right, B=Bottom, O=Off)"
+],
+[
+"PT",
+"To-Do Bar"
+],
+[
+"PP",
+"People Pane"
+],
+[
+"PS",
+"Reminders Window"
+],
+[
+"W1",
+"Open in New Window"
+],
+[
+"WC",
+"Close All Items"
+],
+"-- Compose (Message window) tabs --",
+[
+"Alt + F",
+"File"
+],
+[
+"Alt + H",
+"Message tab"
+],
+[
+"Alt + N",
+"Insert tab"
+],
+[
+"Alt + G",
+"Draw tab (when enabled)"
+],
+[
+"Alt + O",
+"Format Text tab"
+],
+[
+"Alt + R",
+"Review tab"
+],
+"-- Message Tab in Compose (Alt + H, then) --",
+[
+"S",
+"Send (also Ctrl+Enter)"
+],
+[
+"V",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"AB",
+"Address Book / Check Names"
+],
+[
+"CN",
+"Check Names (Ctrl + K)"
+],
+[
+"AF",
+"Attach File"
+],
+[
+"AI",
+"Attach Item"
+],
+[
+"SG",
+"Signature"
+],
+[
+"MF",
+"Follow Up"
+],
+[
+"HI",
+"High Importance"
+],
+[
+"LI",
+"Low Importance"
+],
+"-- Options Tab in Compose (Alt + O, then) --",
+[
+"TC",
+"Theme/Page Colors"
+],
+[
+"H",
+"Show Bcc"
+],
+[
+"F",
+"Show From"
+],
+[
+"PF",
+"Plain Text"
+],
+[
+"PH",
+"HTML"
+],
+[
+"PR",
+"Rich Text"
+],
+[
+"UV",
+"Use Voting Buttons"
+],
+[
+"RR",
+"Request Delivery Receipt"
+],
+[
+"RA",
+"Request Read Receipt"
+],
+[
+"BM",
+"Direct Replies To"
+],
+[
+"DL",
+"Delay Delivery"
+],
+[
+"PM",
+"Permission (encrypt / rights management)"
+],
+"-- Format Text Tab in Compose (Alt + O, then) --",
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"FY",
+"Styles"
+],
+"-- Calendar View Ribbon (Home: Alt + H, then) --",
+[
+"N",
+"New Appointment"
+],
+[
+"Q",
+"New Meeting"
+],
+[
+"I",
+"New Items (Teams/Skype meeting, etc.)"
+],
+[
+"TM",
+"Today"
+],
+[
+"X7",
+"Next 7 Days"
+],
+[
+"DD",
+"Day view"
+],
+[
+"KW",
+"Work Week view"
+],
+[
+"WW",
+"Week view"
+],
+[
+"MO",
+"Month view"
+],
+[
+"CM",
+"Schedule View"
+],
+[
+"OC",
+"Open Calendar"
+],
+[
+"NC",
+"Create New Calendar"
+],
+[
+"SN",
+"Share Calendar"
+],
+[
+"PC",
+"Publish Online"
+],
+[
+"E",
+"E-mail Calendar"
+],
+"-- People View Ribbon (Home: Alt + H, then) --",
+[
+"N",
+"New Contact"
+],
+[
+"I",
+"New Items menu"
+],
+[
+"NG",
+"New Contact Group"
+],
+[
+"MV",
+"Move"
+],
+[
+"TM",
+"Teams IM (if integrated)"
+],
+[
+"E",
+"E-mail selected contact"
+],
+[
+"MT",
+"Meeting"
+],
+[
+"MC",
+"More communication (Reply/Reply All)"
+],
+[
+"A",
+"Assign Task"
+],
+[
+"MF",
+"Follow Up flag"
+],
+[
+"CZ",
+"Categorize"
+],
+[
+"SS",
+"Share Contacts"
+],
+[
+"CV",
+"Change View (People / Business Card / Card / Phone / List)"
+],
+"-- Tasks View Ribbon (Home: Alt + H, then) --",
+[
+"N",
+"New Task"
+],
+[
+"NE",
+"New E-mail"
+],
+[
+"MT",
+"Mark Complete"
+],
+[
+"RC",
+"Remove from List"
+],
+[
+"PT",
+"Private (lock)"
+],
+[
+"CV",
+"Change View (Simple / Detailed / To-Do / Active / Completed)"
+],
+"-- Drawing / Contextual Tabs --",
+[
+"Alt + JD",
+"Drawing Format (when shape selected in a message)"
+],
+[
+"Alt + JP",
+"Picture Format (when picture selected)"
+],
+[
+"Alt + JT",
+"Table Design (when in table)"
+],
+[
+"Alt + JL",
+"Table Layout (when in table)"
+],
+[
+"Alt + JG",
+"Draw tab in compose window (when enabled)"
+],
+"-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --",
+[
+"V",
+"Visual Basic Editor"
+],
+[
+"PM",
+"Macros"
+],
+[
+"PS",
+"Macro Security"
+],
+[
+"FP",
+"Design a Form (custom form layouts)"
+],
+[
+"FD",
+"Design this Form"
+],
+"-- Quick Access Toolbar --",
+[
+"Alt + 1..9",
+"Activate QAT button 1-9"
+],
+[
+"Alt + 01..09",
+"Activate QAT buttons 10-18"
+]
+]

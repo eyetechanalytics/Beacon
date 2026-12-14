@@ -1,0 +1,88 @@
+{
+ "NATURALREADER SHORTCUTS": "ATAJOS DE TECLADO DE NATURALREADER (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: NaturalReader Desktop for Windows version 16.x / 17.x": "Se aplica a: NaturalReader Desktop para Windows, versiones 16.x / 17.x",
+ "(Natural Soft). Also available as a web app and browser extension.": "(Natural Soft). También existe como aplicación web y extensión de navegador.",
+ "Keyboard shortcuts may vary between the desktop and web versions.": "Los atajos pueden variar entre la versión de escritorio y la web.",
+ "Verified as current 2026. Recent versions add AI Premium voices and": "Comprobado como vigente en 2026. Las versiones recientes añaden voces AI Premium y",
+ "AI pronunciation editor.": "un editor de pronunciación con IA.",
+ "-- Playback Controls --": "-- Controles de reproducción --",
+ "F4\tPlay / Pause reading": [
+  "F4",
+  "Reproducir o pausar la lectura"
+ ],
+ "F5\tStop reading (resets position to start)": [
+  "F5",
+  "Detener la lectura (vuelve al principio)"
+ ],
+ "F6\tSkip forward one sentence": [
+  "F6",
+  "Avanzar una frase"
+ ],
+ "F7\tGo back one sentence": [
+  "F7",
+  "Retroceder una frase"
+ ],
+ "Ctrl + Right Arrow\tSkip forward": [
+  "Ctrl + Right Arrow",
+  "Avanzar"
+ ],
+ "Ctrl + Left Arrow\tSkip backward": [
+  "Ctrl + Left Arrow",
+  "Retroceder"
+ ],
+ "-- Speed & Voice --": "-- Velocidad y voz --",
+ "Ctrl + Up Arrow\tIncrease reading speed": [
+  "Ctrl + Up Arrow",
+  "Aumentar la velocidad de lectura"
+ ],
+ "Ctrl + Down Arrow\tDecrease reading speed": [
+  "Ctrl + Down Arrow",
+  "Reducir la velocidad de lectura"
+ ],
+ "Speed range: 0.5x to 4.0x. Voice selection is via the dropdown": "Velocidad: de 0,5x a 4,0x. La voz se elige en la lista desplegable",
+ "in the toolbar — 20+ AI voices available in paid tiers.": "de la barra de herramientas; hay más de 20 voces de IA en los planes de pago.",
+ "-- Floating Toolbar (Mini Player) --": "-- Barra flotante (minirreproductor) --",
+ "NaturalReader displays a small floating toolbar you can drag": "NaturalReader muestra una pequeña barra flotante que se puede arrastrar",
+ "anywhere on screen. The toolbar follows the active document window.": "a cualquier lugar de la pantalla. La barra sigue a la ventana del documento activo.",
+ "Play, Pause, Stop, and speed buttons are accessible from the toolbar.": "Los botones Reproducir, Pausar, Detener y de velocidad están en la barra.",
+ "-- Text Import --": "-- Importar texto --",
+ "Ctrl + N\tNew document / text entry panel": [
+  "Ctrl + N",
+  "Documento nuevo / panel de entrada de texto"
+ ],
+ "Ctrl + O\tOpen a file (TXT, DOCX, PDF, EPUB, etc.)": [
+  "Ctrl + O",
+  "Abrir un archivo (TXT, DOCX, PDF, EPUB, etc.)"
+ ],
+ "Ctrl + V then F4\tPaste text into NaturalReader and begin reading": [
+  "Ctrl + V then F4",
+  "Pegar texto en NaturalReader y empezar a leer"
+ ],
+ "-- OCR (Image & Scan Reading) --": "-- OCR (lectura de imágenes y escaneos) --",
+ "Insert > Camera / Screenshot\tTake screenshot and read text via OCR": [
+  "Insert > Camera / Screenshot",
+  "Tomar una captura de pantalla y leer el texto con OCR"
+ ],
+ "Drag & drop an image file onto NaturalReader to read it.": "Arrastre un archivo de imagen a NaturalReader para leerlo.",
+ "-- Browser Extension (Chrome / Edge / Firefox) --": "-- Extensión de navegador (Chrome, Edge, Firefox) --",
+ "Click the NaturalReader extension icon to open the floating mini player": "Haga clic en el icono de la extensión de NaturalReader para abrir el minirreproductor flotante",
+ "on any webpage. Select text and press Play to read selected content.": "en cualquier página web. Seleccione texto y pulse Reproducir para leerlo.",
+ "Alt + N (configurable)\tToggle extension mini player": [
+  "Alt + N (configurable)",
+  "Mostrar u ocultar el minirreproductor de la extensión"
+ ],
+ "-- Workspace Shortcuts --": "-- Atajos del área de trabajo --",
+ "Ctrl + S\tSave current document/text": [
+  "Ctrl + S",
+  "Guardar el documento o el texto actual"
+ ],
+ "Ctrl + Z\tUndo last text edit": [
+  "Ctrl + Z",
+  "Deshacer la última edición de texto"
+ ],
+ "Ctrl + A\tSelect all text in current document": [
+  "Ctrl + A",
+  "Seleccionar todo el texto del documento actual"
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "VLC MEDIA PLAYER SHORTCUTS": "ATAJOS DE TECLADO DE VLC MEDIA PLAYER",
+ "-- Playback --": "-- Reproducción --",
+ "Space\tPlay / Pause": [
+  "Space",
+  "Reproducir / Pausar"
+ ],
+ "S\tStop Playback": [
+  "S",
+  "Detener la reproducción"
+ ],
+ "N\tNext Item in Playlist": [
+  "N",
+  "Elemento siguiente de la lista de reproducción"
+ ],
+ "P\tPrevious Item in Playlist": [
+  "P",
+  "Elemento anterior de la lista de reproducción"
+ ],
+ "+ (plus)\tFaster Playback Speed": [
+  "+ (plus)",
+  "Reproducción más rápida"
+ ],
+ "- (minus):            Slower Playback Speed": "- (menos):            Reproducción más lenta",
+ "=:                    Normal Playback Speed": "=:                    Velocidad de reproducción normal",
+ "] (right bracket)\tFaster Playback Speed (fine)": [
+  "] (right bracket)",
+  "Reproducción más rápida (ajuste fino)"
+ ],
+ "[ (left bracket)\tSlower Playback Speed (fine)": [
+  "[ (left bracket)",
+  "Reproducción más lenta (ajuste fino)"
+ ],
+ "E\tNext Frame": [
+  "E",
+  "Fotograma siguiente"
+ ],
+ "-- Seeking --": "-- Saltos --",
+ "Shift + Left Arrow\tVery Short Jump Back (3 sec)": [
+  "Shift + Left Arrow",
+  "Salto muy corto hacia atrás (3 s)"
+ ],
+ "Shift + Right Arrow\tVery Short Jump Forward (3 sec)": [
+  "Shift + Right Arrow",
+  "Salto muy corto hacia delante (3 s)"
+ ],
+ "Alt + Left Arrow\tShort Jump Back (10 sec)": [
+  "Alt + Left Arrow",
+  "Salto corto hacia atrás (10 s)"
+ ],
+ "Alt + Right Arrow\tShort Jump Forward (10 sec)": [
+  "Alt + Right Arrow",
+  "Salto corto hacia delante (10 s)"
+ ],
+ "Ctrl + Left Arrow\tMedium Jump Back (1 min)": [
+  "Ctrl + Left Arrow",
+  "Salto medio hacia atrás (1 min)"
+ ],
+ "Ctrl + Right Arrow\tMedium Jump Forward (1 min)": [
+  "Ctrl + Right Arrow",
+  "Salto medio hacia delante (1 min)"
+ ],
+ "Ctrl + Alt + Left Arrow\tLong Jump Back (5 min)": [
+  "Ctrl + Alt + Left Arrow",
+  "Salto largo hacia atrás (5 min)"
+ ],
+ "Ctrl + Alt + Right Arrow\tLong Jump Forward (5 min)": [
+  "Ctrl + Alt + Right Arrow",
+  "Salto largo hacia delante (5 min)"
+ ],
+ "Ctrl + T\tGo to Specific Time": [
+  "Ctrl + T",
+  "Ir a un momento concreto"
+ ],
+ "-- Audio --": "-- Audio --",
+ "Ctrl + Up Arrow\tIncrease Volume": [
+  "Ctrl + Up Arrow",
+  "Subir el volumen"
+ ],
+ "Ctrl + Down Arrow\tDecrease Volume": [
+  "Ctrl + Down Arrow",
+  "Bajar el volumen"
+ ],
+ "M\tMute / Unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "B\tCycle Audio Track": [
+  "B",
+  "Cambiar de pista de audio"
+ ],
+ "Ctrl + E\tExtended Settings (Adjustments and Effects)": [
+  "Ctrl + E",
+  "Ajustes extendidos (ajustes y efectos)"
+ ],
+ "-- Video & Display --": "-- Vídeo y pantalla --",
+ "F\tToggle Fullscreen": [
+  "F",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Esc\tExit Fullscreen": [
+  "Esc",
+  "Salir de la pantalla completa"
+ ],
+ "A\tCycle Aspect Ratio": [
+  "A",
+  "Cambiar la relación de aspecto"
+ ],
+ "Z\tCycle Zoom Modes": [
+  "Z",
+  "Cambiar el modo de zoom"
+ ],
+ "T\tShow Time Elapsed / Remaining": [
+  "T",
+  "Mostrar el tiempo transcurrido o restante"
+ ],
+ "Ctrl + H\tHide / Show Menus and Controls (Minimal View)": [
+  "Ctrl + H",
+  "Ocultar o mostrar los menús y controles (vista mínima)"
+ ],
+ "O\tToggle Original Video Size (autoscaling)": [
+  "O",
+  "Activar o desactivar el tamaño original del vídeo (escalado automático)"
+ ],
+ "I\tShow Controller in Fullscreen": [
+  "I",
+  "Mostrar el controlador en pantalla completa"
+ ],
+ "Ctrl + J\tCodec Information": [
+  "Ctrl + J",
+  "Información del códec"
+ ],
+ "-- Subtitles --": "-- Subtítulos --",
+ "V\tCycle Subtitle Track": [
+  "V",
+  "Cambiar de pista de subtítulos"
+ ],
+ "G\tDecrease Subtitle Delay": [
+  "G",
+  "Reducir el retardo de los subtítulos"
+ ],
+ "H\tIncrease Subtitle Delay": [
+  "H",
+  "Aumentar el retardo de los subtítulos"
+ ],
+ "Shift + V\tToggle Subtitle Visibility": [
+  "Shift + V",
+  "Mostrar u ocultar los subtítulos"
+ ],
+ "Shift + S\tTake Snapshot": [
+  "Shift + S",
+  "Tomar una captura"
+ ],
+ "Shift + R\tStart / Stop Recording": [
+  "Shift + R",
+  "Iniciar o detener la grabación"
+ ],
+ "-- File and Interface --": "-- Archivo e interfaz --",
+ "Ctrl + O\tOpen File...": [
+  "Ctrl + O",
+  "Abrir archivo..."
+ ],
+ "Ctrl + D\tOpen Disc...": [
+  "Ctrl + D",
+  "Abrir disco..."
+ ],
+ "Ctrl + N\tOpen Network Stream...": [
+  "Ctrl + N",
+  "Abrir ubicación de red..."
+ ],
+ "Ctrl + L\tOpen Playlist Window": [
+  "Ctrl + L",
+  "Abrir la ventana de la lista de reproducción"
+ ],
+ "Ctrl + I\tMedia Information Window": [
+  "Ctrl + I",
+  "Ventana de información del medio"
+ ],
+ "Ctrl + P\tPreferences Window": [
+  "Ctrl + P",
+  "Ventana de preferencias"
+ ],
+ "Ctrl + Q\tQuit VLC": [
+  "Ctrl + Q",
+  "Salir de VLC"
+ ],
+ "Note: Some shortcuts might be configurable in VLC's preferences.": "Nota: los atajos se pueden cambiar en las preferencias de VLC. Teclas no comprobadas con VLC en español."
+}

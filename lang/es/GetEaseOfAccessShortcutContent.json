@@ -1,0 +1,151 @@
+{
+ "WINDOWS EASE OF ACCESS FEATURES": "FUNCIONES DE ACCESIBILIDAD DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows 10 and Windows 11 (through 25H2) Ease of Access features.": "Se aplica a: funciones de accesibilidad de Windows 10 y Windows 11 (hasta la 25H2).",
+ "Settings path: Start > Settings > Accessibility (Win 11) or": "Ruta de configuración: Inicio > Configuración > Accesibilidad (Windows 11) o",
+ "Start > Settings > Ease of Access (Win 10).": "Inicio > Configuración > Accesibilidad (Windows 10).",
+ "Verified as current 2026. Microsoft renamed the category to 'Accessibility'": "Comprobado como vigente en 2026. Microsoft llama a esta categoría Accesibilidad",
+ "in Windows 11 21H2+ and has been expanding it each year.": "desde Windows 11 21H2 y la amplía cada año.",
+ "-- Opening Ease of Access Center --": "-- Abrir la configuración de accesibilidad --",
+ "Windows + U\tOpen Accessibility / Ease of Access settings": [
+  "Windows + U",
+  "Abrir la configuración de Accesibilidad"
+ ],
+ "Windows key, type 'Ease of Access'\tSearch for specific features": [
+  "Windows key, type 'Ease of Access'",
+  "Buscar funciones concretas"
+ ],
+ "-- Sticky Keys --": "-- Teclas especiales --",
+ "Shift (x5)\tEnable/disable Sticky Keys (press 5 times)": [
+  "Shift (x5)",
+  "Activar o desactivar las Teclas especiales (pulse 5 veces)"
+ ],
+ "When active: press modifier keys (Ctrl, Alt, Shift, Windows) one": "Cuando están activas: pulse las teclas modificadoras (Ctrl, Alt, Mayús, Windows) de una",
+ "at a time instead of simultaneously. Press twice to lock a modifier.": "en una en lugar de a la vez. Pulse dos veces para bloquear una modificadora.",
+ "Press modifier once more to release.": "Pulse la modificadora una vez más para soltarla.",
+ "Settings > Accessibility > Keyboard > Sticky Keys": "Configuración > Accesibilidad > Teclado > Teclas especiales",
+ "-- Filter Keys --": "-- Teclas filtro --",
+ "Right Shift (hold 8 sec)\tEnable/disable Filter Keys": [
+  "Right Shift (hold 8 sec)",
+  "Activar o desactivar las Teclas filtro"
+ ],
+ "When active: Windows ignores brief or repeated keystrokes,": "Cuando están activas: Windows ignora las pulsaciones breves o repetidas,",
+ "reducing accidental input for users with tremors or motor control": "lo que reduce las pulsaciones accidentales de quienes tienen temblores o dificultades de",
+ "difficulties. Repeat delay and rate are configurable.": "control motor. El retraso y la velocidad de repetición se pueden configurar.",
+ "Settings > Accessibility > Keyboard > Filter Keys": "Configuración > Accesibilidad > Teclado > Teclas filtro",
+ "-- Toggle Keys --": "-- Teclas de alternancia --",
+ "Num Lock (hold 5 sec)\tEnable/disable Toggle Keys": [
+  "Num Lock (hold 5 sec)",
+  "Activar o desactivar las Teclas de alternancia"
+ ],
+ "When active: a tone plays when Caps Lock, Num Lock, or Scroll Lock": "Cuando están activas: suena un tono al pulsar Bloq Mayús, Bloq Num o Bloq Despl,",
+ "keys are pressed, providing audio confirmation of lock-key state.": "para confirmar con sonido el estado de esas teclas.",
+ "Settings > Accessibility > Keyboard > Toggle Keys": "Configuración > Accesibilidad > Teclado > Teclas de alternancia",
+ "-- Mouse Keys --": "-- Teclas de mouse --",
+ "Alt + Left Shift + Num Lock\tEnable/disable Mouse Keys": [
+  "Alt + Left Shift + Num Lock",
+  "Activar o desactivar las Teclas de mouse"
+ ],
+ "When active: control the mouse pointer with the numeric keypad.": "Cuando están activas: el puntero del mouse se controla con el teclado numérico.",
+ "Num 8 / 2 / 4 / 6\tMove pointer up/down/left/right": [
+  "Num 8 / 2 / 4 / 6",
+  "Mover el puntero arriba, abajo, a la izquierda o a la derecha"
+ ],
+ "Num 7 / 1 / 9 / 3\tMove pointer diagonally": [
+  "Num 7 / 1 / 9 / 3",
+  "Mover el puntero en diagonal"
+ ],
+ "Num 5\tClick (left button)": [
+  "Num 5",
+  "Clic (botón izquierdo)"
+ ],
+ "Num +\tDouble-click": [
+  "Num +",
+  "Doble clic"
+ ],
+ "Num 0\tHold mouse button down (drag)": [
+  "Num 0",
+  "Mantener pulsado el botón del mouse (arrastrar)"
+ ],
+ "Num .\tRelease held mouse button": [
+  "Num .",
+  "Soltar el botón del mouse"
+ ],
+ "Num -  then Num 5\tRight-click (Num / selects the left button, Num * both)": [
+  "Num -  then Num 5",
+  "Clic derecho (/ del teclado numérico elige el botón izquierdo y * los dos)"
+ ],
+ "Settings > Accessibility > Mouse > Mouse Keys": "Configuración > Accesibilidad > Mouse > Teclas de mouse",
+ "-- High Contrast --": "-- Contraste alto --",
+ "Alt + Left Shift + Print Screen\tToggle High Contrast mode": [
+  "Alt + Left Shift + Print Screen",
+  "Activar o desactivar el contraste alto"
+ ],
+ "Windows + Ctrl + C\tToggle color filters (grayscale, etc.)": [
+  "Windows + Ctrl + C",
+  "Activar o desactivar los filtros de color (escala de grises, etc.)"
+ ],
+ "Settings > Accessibility > Color filters for filter options": "Configuración > Accesibilidad > Filtros de color para ver las opciones",
+ "-- Quick AT Shortcuts --": "-- Atajos rápidos de tecnología de apoyo --",
+ "Windows + Plus (+)\tOpen Windows Magnifier and zoom in": [
+  "Windows + Plus (+)",
+  "Abrir la Lupa de Windows y acercar"
+ ],
+ "Windows + Ctrl + Enter\tStart / stop Windows Narrator": [
+  "Windows + Ctrl + Enter",
+  "Iniciar o detener el Narrador de Windows"
+ ],
+ "Windows + Ctrl + N\tOpen Narrator settings": [
+  "Windows + Ctrl + N",
+  "Abrir la configuración del Narrador"
+ ],
+ "Windows + Ctrl + S\tTurn on Windows Speech Recognition (older versions)": [
+  "Windows + Ctrl + S",
+  "Activar el Reconocimiento de voz de Windows (versiones anteriores)"
+ ],
+ "Windows + Ctrl + O\tOpen On-Screen Keyboard": [
+  "Windows + Ctrl + O",
+  "Abrir el Teclado en pantalla"
+ ],
+ "Windows + H\tOpen voice typing / dictation": [
+  "Windows + H",
+  "Abrir la escritura por voz (dictado)"
+ ],
+ "-- Caret Browsing --": "-- Exploración con cursor --",
+ "F7 (in browsers)\tEnable caret browsing (text cursor in webpages)": [
+  "F7 (in browsers)",
+  "Activar la exploración con cursor (cursor de texto en las páginas web)"
+ ],
+ "When active: use arrow keys and Shift+arrows to navigate and": "Cuando está activa: use las teclas de flecha y Mayús + flechas para moverse y",
+ "select text on webpages without a mouse.": "seleccionar texto en las páginas web sin mouse.",
+ "-- Text Size & Display --": "-- Tamaño del texto y pantalla --",
+ "Ctrl + Scroll wheel\tZoom in/out in most applications": [
+  "Ctrl + Scroll wheel",
+  "Acercar o alejar en la mayoría de las aplicaciones"
+ ],
+ "Settings > Accessibility > Text size: Scale UI text system-wide": "Configuración > Accesibilidad > Tamaño del texto: cambia el tamaño del texto en todo el sistema",
+ "Settings > System > Display > Scale: Change DPI scaling": "Configuración > Sistema > Pantalla > Escala: cambia la escala de la pantalla",
+ "-- Windows 11 24H2 / 25H2 Accessibility Additions --": "-- Novedades de accesibilidad de Windows 11 24H2 y 25H2 --",
+ "Windows + Ctrl + L\tTurn Live Captions on / off (system-wide)": [
+  "Windows + Ctrl + L",
+  "Activar o desactivar los Subtítulos en directo (en todo el sistema)"
+ ],
+ "Alt + Shift + C\tTurn the Voice Access microphone off or on": [
+  "Alt + Shift + C",
+  "Activar o desactivar el micrófono de Acceso por voz"
+ ],
+ "Alt + Shift + B\tWake Voice Access up or put it to sleep": [
+  "Alt + Shift + B",
+  "Activar Acceso por voz o ponerlo en suspensión"
+ ],
+ "Windows + Alt + H\tMove keyboard focus to the voice typing dialog": [
+  "Windows + Alt + H",
+  "Llevar el foco del teclado al cuadro del dictado por voz"
+ ],
+ "Windows + C\tOpen Copilot (voice enabled on Copilot+ PCs)": [
+  "Windows + C",
+  "Abrir Copilot (con voz en los equipos Copilot+)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Covers Windows 10 (1903+) through Windows 11 25H2 accessibility features.": "Cubre las funciones de accesibilidad desde Windows 10 (1903 o posterior) hasta Windows 11 25H2."
+}

@@ -1,0 +1,168 @@
+[
+"-- Virtual PC Cursor & Browse Mode --",
+[
+"Insert + Z",
+"Toggle Virtual PC Cursor on/off"
+],
+"Virtual cursor ON:  use quick-nav keys (H, K, T, etc.) for structure",
+"Virtual cursor OFF: type normally in document",
+"Note: JAWS 2020+ has improved LibreOffice Writer support.",
+"-- Document Structure Navigation (Virtual Cursor on) --",
+[
+"Insert + F6",
+"Open Headings List dialog"
+],
+[
+"Insert + F7",
+"Open Links List dialog"
+],
+[
+"Insert + F5",
+"Open Form Fields list"
+],
+[
+"Insert + F3",
+"Open Elements List (all content types)"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"K / Shift + K",
+"Next/Previous PlaceMarker"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+"-- Reading Commands --",
+[
+"Insert + Down Arrow",
+"Say All (read from cursor to end)"
+],
+[
+"Insert + Up Arrow",
+"Read current line"
+],
+[
+"Insert + Left Arrow",
+"Read previous word"
+],
+[
+"Insert + Right Arrow",
+"Read next word"
+],
+[
+"Insert + Numpad 5",
+"Read current word"
+],
+[
+"Alt + Numpad 5",
+"Read current sentence"
+],
+[
+"Ctrl + Numpad 5",
+"Read current paragraph"
+],
+[
+"Insert + Home",
+"Read from start of line to cursor"
+],
+[
+"Insert + Page Up",
+"Read from cursor to end of line"
+],
+[
+"Numpad 5",
+"Read current character"
+],
+[
+"Left Arrow / Right Arrow",
+"Read previous/next character"
+],
+[
+"Insert + Shift + Down Arrow",
+"Read selected text"
+],
+"-- Formatting & Style Commands --",
+[
+"Insert + F",
+"Report font name, size, and attributes at cursor"
+],
+[
+"Insert + Tab",
+"Read label/prompt of current field or control"
+],
+[
+"Insert + Space, P, C",
+"Picture Smart - describe the selected picture"
+],
+"-- Table Navigation --",
+[
+"Tab / Shift + Tab",
+"Move to next/previous cell"
+],
+[
+"Alt + Ctrl + Home",
+"Jump to first cell in table"
+],
+[
+"Alt + Ctrl + End",
+"Jump to last cell in table"
+],
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open spellcheck; JAWS reads misspelled word and suggestions"
+],
+[
+"Alt + F7",
+"Jump to next spelling or grammar error"
+],
+"JAWS reads 'Spelling Error' when cursor is on a flagged word",
+"In Spellcheck dialog: JAWS reads suggestions; arrow keys to select",
+"-- Track Changes & Comments --",
+[
+"Ctrl + Shift + C",
+"Toggle Track Changes; JAWS announces state"
+],
+[
+"Ctrl + Alt + Page Down",
+"Jump to next tracked change; JAWS reads change"
+],
+[
+"Ctrl + Alt + Page Up",
+"Jump to previous tracked change"
+],
+"JAWS reads comment markers and content when cursor passes them",
+"-- Verbosity & Settings --",
+[
+"Insert + V",
+"Open JAWS Quick Settings (verbosity, punctuation)"
+],
+[
+"Insert + 2",
+"Cycle typing echo (characters, words, both, none)"
+],
+[
+"Insert + 3",
+"Pass the next key through to the application"
+],
+[
+"Insert + S",
+"Cycle screen echo"
+]
+]

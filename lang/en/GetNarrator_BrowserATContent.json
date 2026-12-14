@@ -1,0 +1,97 @@
+[
+"-- Scan Mode (browse the page) --",
+[
+"CapsLock + Space",
+"Toggle Scan Mode on/off"
+],
+[
+"H / Shift + H",
+"Next/Previous heading (Scan Mode)"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading level 1-6 (Scan Mode)"
+],
+[
+"K / Shift + K",
+"Next/Previous link (Scan Mode)"
+],
+[
+"T / Shift + T",
+"Next/Previous table (Scan Mode)"
+],
+[
+"B / Shift + B",
+"Next/Previous button (Scan Mode)"
+],
+[
+"F / Shift + F",
+"Next/Previous form field (Scan Mode)"
+],
+[
+"L / Shift + L",
+"Next/Previous list (Scan Mode)"
+],
+[
+"I / Shift + I",
+"Next/Previous list item (Scan Mode)"
+],
+[
+"D / Shift + D",
+"Next/Previous landmark (Scan Mode)"
+],
+[
+"Enter",
+"Interact with selected element (exit Scan Mode locally)"
+],
+[
+"Escape",
+"Exit Scan Mode"
+],
+"-- Reading --",
+[
+"CapsLock + Down Arrow",
+"Start reading the page from the current position"
+],
+[
+"CapsLock + R",
+"Read from cursor to end of page"
+],
+[
+"CapsLock + I",
+"Read current line"
+],
+[
+"CapsLock + T",
+"Read window title"
+],
+[
+"CapsLock + F5",
+"List of landmarks"
+],
+[
+"Ctrl",
+"Stop Narrator"
+],
+"-- Navigation --",
+[
+"CapsLock + N",
+"Move to main landmark"
+],
+[
+"CapsLock + F6",
+"List of headings"
+],
+[
+"CapsLock + F7",
+"List of links"
+],
+[
+"CapsLock + F2",
+"Show commands available for current item"
+],
+[
+"CapsLock + Ctrl + F",
+"Narrator Find (CapsLock + F3 continues the search)"
+]
+]

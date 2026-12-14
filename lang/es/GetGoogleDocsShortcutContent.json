@@ -1,0 +1,276 @@
+{
+ "GOOGLE DOCS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE DOCUMENTOS DE GOOGLE",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Docs (web-based, browser version, 2022–present).": "Se aplica a: Documentos de Google (versión web en el navegador, 2022 hasta hoy).",
+ "Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.": "Se muestran los atajos de Windows y Chromebook. En Mac, use Cmd en lugar de Ctrl.",
+ "-- Navigation and Search --": "-- Navegación y búsqueda --",
+ "Ctrl + Home\tGo to beginning of document": [
+  "Ctrl + Home",
+  "Ir al principio del documento"
+ ],
+ "Ctrl + End\tGo to end of document": [
+  "Ctrl + End",
+  "Ir al final del documento"
+ ],
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tFind and replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Ctrl + G\tFind again": [
+  "Ctrl + G",
+  "Buscar de nuevo"
+ ],
+ "Ctrl + Shift + G\tFind previous": [
+  "Ctrl + Shift + G",
+  "Buscar anterior"
+ ],
+ "Enter (in Find box)\tFind next": [
+  "Enter (in Find box)",
+  "Buscar siguiente"
+ ],
+ "Shift + Enter (in Find box)\tFind previous": [
+  "Shift + Enter (in Find box)",
+  "Buscar anterior"
+ ],
+ "Alt + Ctrl + N, then H\tMove to next heading": [
+  "Alt + Ctrl + N, then H",
+  "Ir al título siguiente"
+ ],
+ "Alt + Ctrl + P, then H\tMove to previous heading": [
+  "Alt + Ctrl + P, then H",
+  "Ir al título anterior"
+ ],
+ "Alt + Ctrl + N, then [1-6]\tMove to next heading of level [1-6]": [
+  "Alt + Ctrl + N, then [1-6]",
+  "Ir al siguiente título de nivel [1-6]"
+ ],
+ "Ctrl + Enter\tInsert page break": [
+  "Ctrl + Enter",
+  "Insertar un salto de página"
+ ],
+ "Ctrl + Alt + C\tCopy selected text formatting": [
+  "Ctrl + Alt + C",
+  "Copiar el formato del texto seleccionado"
+ ],
+ "Ctrl + Alt + V\tPaste text formatting": [
+  "Ctrl + Alt + V",
+  "Pegar el formato de texto"
+ ],
+ "Ctrl + /\tOpen shortcut help menu": [
+  "Ctrl + /",
+  "Abrir la ayuda de atajos de teclado"
+ ],
+ "Alt + /\tTool finder (formerly Search the menus)": [
+  "Alt + /",
+  "Buscador de herramientas (antes Buscar en los menús)"
+ ],
+ "-- Basic Editing --": "-- Edición básica --",
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + Y\tRepeat last action": [
+  "Ctrl + Y",
+  "Repetir la última acción"
+ ],
+ "Ctrl + K\tInsert or edit link": [
+  "Ctrl + K",
+  "Insertar o editar un enlace"
+ ],
+ "Ctrl + Shift + V\tPaste without formatting": [
+  "Ctrl + Shift + V",
+  "Pegar sin formato"
+ ],
+ "Ctrl + \\\\\tClear formatting": [
+  "Ctrl + \\\\",
+  "Borrar el formato"
+ ],
+ "Ctrl + Backspace\tDelete previous word": [
+  "Ctrl + Backspace",
+  "Eliminar la palabra anterior"
+ ],
+ "Ctrl + Delete\tDelete next word": [
+  "Ctrl + Delete",
+  "Eliminar la palabra siguiente"
+ ],
+ "-- Formatting --": "-- Formato --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Alt + Shift + 5\tStrikethrough": [
+  "Alt + Shift + 5",
+  "Tachado"
+ ],
+ "Ctrl + .\tSuperscript": [
+  "Ctrl + .",
+  "Superíndice"
+ ],
+ "Ctrl + ,\tSubscript": [
+  "Ctrl + ,",
+  "Subíndice"
+ ],
+ "Ctrl + Shift + L\tLeft align": [
+  "Ctrl + Shift + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + Shift + E\tCenter align": [
+  "Ctrl + Shift + E",
+  "Centrar"
+ ],
+ "Ctrl + Shift + R\tRight align": [
+  "Ctrl + Shift + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + Shift + J\tJustify": [
+  "Ctrl + Shift + J",
+  "Justificar"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + Shift + K\tSmall caps": [
+  "Ctrl + Shift + K",
+  "Versalitas"
+ ],
+ "Ctrl + Alt + 0\tApply normal text style": [
+  "Ctrl + Alt + 0",
+  "Aplicar el estilo de texto normal"
+ ],
+ "Ctrl + Alt + [1-6]\tApply heading [1-6]": [
+  "Ctrl + Alt + [1-6]",
+  "Aplicar el título [1-6]"
+ ],
+ "Ctrl + ]\tIncrease indent": [
+  "Ctrl + ]",
+  "Aumentar la sangría"
+ ],
+ "Ctrl + [\tDecrease indent": [
+  "Ctrl + [",
+  "Reducir la sangría"
+ ],
+ "Line spacing: no default keyboard shortcut; use Format menu > Line & paragraph spacing": "Interlineado: no tiene atajo predeterminado; use el menú Formato > Interlineado y espaciado entre párrafos",
+ "-- Comments and Collaboration --": "-- Comentarios y colaboración --",
+ "Ctrl + Alt + M\tInsert comment": [
+  "Ctrl + Alt + M",
+  "Insertar un comentario"
+ ],
+ "Ctrl + Alt + F\tInsert footnote": [
+  "Ctrl + Alt + F",
+  "Insertar una nota al pie"
+ ],
+ "Ctrl + Alt + Shift + A\tOpen comment history": [
+  "Ctrl + Alt + Shift + A",
+  "Abrir el historial de comentarios"
+ ],
+ "Ctrl + Enter (in comment)\tPost comment": [
+  "Ctrl + Enter (in comment)",
+  "Publicar el comentario"
+ ],
+ "J/K (in comment thread)\tNext/Previous comment": [
+  "J/K (in comment thread)",
+  "Comentario siguiente / anterior"
+ ],
+ "-- Lists and Tables --": "-- Listas y tablas --",
+ "Ctrl + Shift + 7\tNumbered list": [
+  "Ctrl + Shift + 7",
+  "Lista numerada"
+ ],
+ "Ctrl + Shift + 8\tBulleted list": [
+  "Ctrl + Shift + 8",
+  "Lista con viñetas"
+ ],
+ "Ctrl + Shift + 9\tChecklist": [
+  "Ctrl + Shift + 9",
+  "Lista de comprobación"
+ ],
+ "Ctrl + Alt + Enter\tToggle a checkbox": [
+  "Ctrl + Alt + Enter",
+  "Marcar o desmarcar una casilla"
+ ],
+ "Tab\tIndent list item / Move to next table cell": [
+  "Tab",
+  "Aumentar la sangría del elemento de lista / ir a la celda siguiente de la tabla"
+ ],
+ "Shift + Tab\tOutdent list item / Move to previous table cell": [
+  "Shift + Tab",
+  "Reducir la sangría del elemento de lista / ir a la celda anterior de la tabla"
+ ],
+ "Ctrl + Shift + Up/Down Arrow\tMove paragraph up/down": [
+  "Ctrl + Shift + Up/Down Arrow",
+  "Mover el párrafo hacia arriba o hacia abajo"
+ ],
+ "-- Menu Access Keys (Google Docs Menu Bar) --": "-- Teclas de acceso a los menús (barra de menús de Documentos de Google) --",
+ "Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)": "Teclas de acceso a los menús: en Google Chrome use Alt + letra; en otros navegadores (Edge, Firefox) use Alt + Mayús + letra; en Mac use Ctrl + Opción + letra. Las letras de abajo son las de la interfaz en inglés y no se han comprobado con la interfaz en español, donde cada menú puede tener otra letra.",
+ "Alt + F (Chrome) / Alt + Shift + F (other browsers)\tFile menu (New, Open, Make a copy, Share, Download, Email, Version history, Rename, Move, Add shortcut, Move to trash, Page setup, Print)": [
+  "Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+  "Menú Archivo (nuevo, abrir, hacer una copia, compartir, descargar, enviar por correo, historial de versiones, cambiar nombre, mover, añadir acceso directo, mover a la papelera, configuración de página, imprimir)"
+ ],
+ "Alt + E (Chrome) / Alt + Shift + E (other browsers)\tEdit menu (Undo, Redo, Cut, Copy, Paste, Paste without formatting, Select all, Find and replace)": [
+  "Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+  "Menú Editar (deshacer, rehacer, cortar, copiar, pegar, pegar sin formato, seleccionar todo, buscar y reemplazar)"
+ ],
+ "Alt + V (Chrome) / Alt + Shift + V (other browsers)\tView menu (Print layout, Mode, Show ruler, Show document outline, Show equation toolbar, Full screen)": [
+  "Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+  "Menú Ver (diseño de impresión, modo, mostrar regla, mostrar esquema del documento, mostrar barra de ecuaciones, pantalla completa)"
+ ],
+ "Alt + I (Chrome) / Alt + Shift + I (other browsers)\tInsert menu (Image, Table, Drawing, Chart, Horizontal line, Footnote, Building blocks, Smart chips, Emoji, Special characters, Equation, Headers & footers, Page numbers, Break, Link, Comment, Bookmark, Table of contents)": [
+  "Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+  "Menú Insertar (imagen, tabla, dibujo, gráfico, línea horizontal, nota al pie, componentes básicos, chips inteligentes, emoji, caracteres especiales, ecuación, encabezados y pies de página, números de página, salto, enlace, comentario, marcador, índice)"
+ ],
+ "Alt + O (Chrome) / Alt + Shift + O (other browsers)\tFormat menu (Text, Paragraph styles, Align & indent, Line & paragraph spacing, Columns, Bullets & numbering, Headers & footers, Page numbers, Page orientation, Table, Image, Clear formatting)": [
+  "Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+  "Menú Formato (texto, estilos de párrafo, alinear y sangrar, interlineado y espaciado, columnas, viñetas y numeración, encabezados y pies de página, números de página, orientación de página, tabla, imagen, borrar formato)"
+ ],
+ "Alt + T (Chrome) / Alt + Shift + T (other browsers)\tTools menu (Spelling and grammar, Word count, Review suggested edits, Compare documents, Citations, Dictionary, Translate, Voice typing - Ctrl+Shift+S, Notifications, Accessibility, Preferences)": [
+  "Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+  "Menú Herramientas (ortografía y gramática, contar palabras, revisar sugerencias, comparar documentos, citas, diccionario, traducir, dictado por voz con Ctrl+Mayús+S, notificaciones, accesibilidad, preferencias)"
+ ],
+ "Alt + A (Chrome) / Alt + Shift + A (other browsers)\tAccessibility menu (present when screen reader support is enabled)": [
+  "Alt + A (Chrome) / Alt + Shift + A (other browsers)",
+  "Menú Accesibilidad (aparece cuando la compatibilidad con lectores de pantalla está activada)"
+ ],
+ "Alt + H (Chrome) / Alt + Shift + H (other browsers)\tHelp menu (Help, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)": [
+  "Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+  "Menú Ayuda (ayuda, formación, novedades, denunciar uso inadecuado, privacidad, condiciones, combinaciones de teclas con Ctrl+/)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Google Docs gained AI-assisted features (Help me write, Smart compose, Grammar suggestions). Ctrl+Alt+Z opens the screen reader toggle. Some shortcuts require 'Screen reader support' enabled via Ctrl+Alt+Z.": "Documentos de Google ha incorporado funciones con IA (Ayúdame a escribir, Redacción inteligente, sugerencias gramaticales). Ctrl+Alt+Z activa o desactiva la compatibilidad con lectores de pantalla, que algunos atajos necesitan."
+}

@@ -1,0 +1,169 @@
+{
+ "FIGMA KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE FIGMA",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Figma Design and FigJam in browser or desktop. Figma maps some shortcuts by keyboard layout, so treat the in-app shortcuts panel as the live authority for your layout.": "Se aplica a: Figma Design y FigJam en el navegador o en el escritorio. Figma adapta algunos atajos a la distribución del teclado, así que el panel de atajos de la aplicación es la referencia válida para su teclado.",
+ "Tip: Press Ctrl + Shift + ? in Figma to open the shortcuts panel. Use the Layout tab there to confirm the shortcuts for your keyboard.": "Sugerencia: pulse Ctrl + Mayús + ? en Figma para abrir el panel de atajos. Use allí la pestaña Layout para confirmar los atajos de su teclado.",
+ "-- Built-in Reference and Accessibility --": "-- Referencia integrada y accesibilidad --",
+ "Ctrl + Shift + ?\tOpen the Figma keyboard shortcuts panel": [
+  "Ctrl + Shift + ?",
+  "Abrir el panel de atajos de teclado de Figma"
+ ],
+ "Ctrl + /\tOpen Quick Actions on US QWERTY / Generic layout": [
+  "Ctrl + /",
+  "Abrir Acciones rápidas (teclado QWERTY de EE. UU. o genérico)"
+ ],
+ "Ctrl + K\tOpen the Actions menu and search actions": [
+  "Ctrl + K",
+  "Abrir el menú Acciones y buscar acciones"
+ ],
+ "Ctrl + F6\tMove focus through the toolbar until tools are focused": [
+  "Ctrl + F6",
+  "Mover el foco por la barra de herramientas hasta llegar a las herramientas"
+ ],
+ "Enter\tPlace the selected tool/object when the crosshair is active": [
+  "Enter",
+  "Colocar la herramienta o el objeto seleccionado cuando el cursor en cruz está activo"
+ ],
+ "Type 'Screen reader' in Quick Actions, then Enter: Adapt canvas content for screen readers": "Escriba «Screen reader» en Acciones rápidas y pulse Intro: adaptar el contenido del lienzo a los lectores de pantalla",
+ "-- Canvas Navigation --": "-- Navegación por el lienzo --",
+ "Arrow Keys\tPan around the canvas when nothing is selected": [
+  "Arrow Keys",
+  "Desplazarse por el lienzo cuando no hay nada seleccionado"
+ ],
+ "Shift + Arrow Keys\tPan farther / faster": [
+  "Shift + Arrow Keys",
+  "Desplazarse más lejos o más rápido"
+ ],
+ "Plus or Ctrl + Plus:    Zoom in": "Más o Ctrl + Más:       Acercar",
+ "Minus or Ctrl + Minus:  Zoom out": "Menos o Ctrl + Menos:   Alejar",
+ "Shift + 1\tZoom to fit": [
+  "Shift + 1",
+  "Ajustar el zoom para ver todo"
+ ],
+ "Shift + 2\tZoom to selection": [
+  "Shift + 2",
+  "Ampliar la selección"
+ ],
+ "Ctrl + Shift + Alt + 0\tReset UI scale": [
+  "Ctrl + Shift + Alt + 0",
+  "Restablecer la escala de la interfaz"
+ ],
+ "-- Keyboard Selection --": "-- Selección con el teclado --",
+ "Ctrl + Space\tActivate Keyboard box selection tool": [
+  "Ctrl + Space",
+  "Activar la herramienta de selección con el teclado"
+ ],
+ "Arrow Keys\tMove the keyboard selection cursor": [
+  "Arrow Keys",
+  "Mover el cursor de selección con el teclado"
+ ],
+ "Enter\tSelect the object under the keyboard selection cursor": [
+  "Enter",
+  "Seleccionar el objeto situado bajo el cursor de selección"
+ ],
+ "Tab\tMove to next child layer when a parent layer is selected": [
+  "Tab",
+  "Ir a la capa secundaria siguiente cuando hay una capa principal seleccionada"
+ ],
+ "Shift + Tab\tMove to previous child layer": [
+  "Shift + Tab",
+  "Ir a la capa secundaria anterior"
+ ],
+ "Ctrl + Arrow Keys\tResize the keyboard selection box": [
+  "Ctrl + Arrow Keys",
+  "Cambiar el tamaño del cuadro de selección"
+ ],
+ "Shift + Ctrl + Arrow\tResize the keyboard selection box in larger steps": [
+  "Shift + Ctrl + Arrow",
+  "Cambiar el tamaño del cuadro de selección en pasos más grandes"
+ ],
+ "Esc\tClose Keyboard box selection tool": [
+  "Esc",
+  "Cerrar la herramienta de selección con el teclado"
+ ],
+ "Shift + T\tActivate the Annotation tool (Design and Dev Mode)": [
+  "Shift + T",
+  "Activar la herramienta de anotación (Design y Dev Mode)"
+ ],
+ "-- View and Layout --": "-- Vista y diseño --",
+ "Ctrl + \\\tShow or hide the Figma UI": [
+  "Ctrl + \\",
+  "Mostrar u ocultar la interfaz de Figma"
+ ],
+ "Ctrl + Shift + \\\tShow or hide the left sidebar": [
+  "Ctrl + Shift + \\",
+  "Mostrar u ocultar la barra lateral izquierda"
+ ],
+ "Ctrl + '\tToggle pixel grid": [
+  "Ctrl + '",
+  "Activar o desactivar la cuadrícula de píxeles"
+ ],
+ "Ctrl + Shift + '\tToggle snap to pixel grid": [
+  "Ctrl + Shift + '",
+  "Activar o desactivar el ajuste a la cuadrícula de píxeles"
+ ],
+ "Ctrl + Shift + 4\tToggle layout guides": [
+  "Ctrl + Shift + 4",
+  "Activar o desactivar las guías de diseño"
+ ],
+ "Ctrl + Alt + \\\tToggle multiplayer cursors": [
+  "Ctrl + Alt + \\",
+  "Activar o desactivar los cursores de otros usuarios"
+ ],
+ "Ctrl + Shift + O\tShow or hide outlines": [
+  "Ctrl + Shift + O",
+  "Mostrar u ocultar los contornos"
+ ],
+ "-- Layers and Object Order --": "-- Capas y orden de los objetos --",
+ "Ctrl + ]\tBring layer forward": [
+  "Ctrl + ]",
+  "Traer la capa adelante"
+ ],
+ "Ctrl + Shift + ]\tBring layer to front": [
+  "Ctrl + Shift + ]",
+  "Traer la capa al frente"
+ ],
+ "Ctrl + [\tSend layer backward": [
+  "Ctrl + [",
+  "Enviar la capa atrás"
+ ],
+ "Ctrl + Shift + [\tSend layer to back": [
+  "Ctrl + Shift + [",
+  "Enviar la capa al fondo"
+ ],
+ "Ctrl + Shift + L\tLock or unlock selected layers": [
+  "Ctrl + Shift + L",
+  "Bloquear o desbloquear las capas seleccionadas"
+ ],
+ "Alt + Drag on field\tScrub numeric field values in the right sidebar": [
+  "Alt + Drag on field",
+  "Cambiar valores numéricos arrastrando en la barra lateral derecha"
+ ],
+ "-- Fill, Stroke, and Text Values --": "-- Relleno, trazo y valores de texto --",
+ "Alt + Comma\tRemove fill": [
+  "Alt + Comma",
+  "Quitar el relleno"
+ ],
+ "Shift + Comma\tRemove stroke": [
+  "Shift + Comma",
+  "Quitar el trazo"
+ ],
+ "Ctrl + Shift + < or >\tDecrease or increase font size": [
+  "Ctrl + Shift + < or >",
+  "Reducir o aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Alt + < or >\tDecrease or increase font weight": [
+  "Ctrl + Alt + < or >",
+  "Reducir o aumentar el grosor de la fuente"
+ ],
+ "Alt + < or >\tDecrease or increase letter spacing": [
+  "Alt + < or >",
+  "Reducir o aumentar el espaciado entre letras"
+ ],
+ "Shift + Alt + < or >\tDecrease or increase line height": [
+  "Shift + Alt + < or >",
+  "Reducir o aumentar la altura de línea"
+ ],
+ "-- Notes --": "-- Notas --",
+ "Figma's shortcuts can vary by product, file type, keyboard layout, and browser. If a command differs, open the shortcuts panel with Ctrl + Shift + ? and check the current Layout tab.": "Los atajos de Figma pueden variar según el producto, el tipo de archivo, la distribución del teclado y el navegador. Si un comando es distinto, abra el panel de atajos con Ctrl + Mayús + ? y consulte la pestaña Layout."
+}

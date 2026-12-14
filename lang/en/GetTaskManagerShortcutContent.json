@@ -1,0 +1,271 @@
+[
+"WINDOWS TASK MANAGER SHORTCUTS",
+"-- Opening Task Manager --",
+[
+"Ctrl + Shift + Esc",
+"Open Task Manager directly"
+],
+[
+"Ctrl + Alt + Delete",
+"Security screen (choose Task Manager)"
+],
+[
+"Windows + X, then T",
+"Open via Quick Link menu"
+],
+"-- Navigation Between Tabs --",
+[
+"Ctrl + Tab",
+"Next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Previous tab"
+],
+[
+"Ctrl + 1",
+"Processes tab"
+],
+[
+"Ctrl + 2",
+"Performance tab"
+],
+[
+"Ctrl + 3",
+"App history tab"
+],
+[
+"Ctrl + 4",
+"Startup tab"
+],
+[
+"Ctrl + 5",
+"Users tab"
+],
+[
+"Ctrl + 6",
+"Details tab"
+],
+[
+"Ctrl + 7",
+"Services tab"
+],
+"-- Process Management --",
+[
+"Delete or End",
+"End selected task/process"
+],
+[
+"Shift + Delete",
+"Force end process tree"
+],
+[
+"Alt + E",
+"End task (via menu)"
+],
+[
+"Ctrl + Shift + N",
+"Create new task (Run new task)"
+],
+[
+"F5",
+"Refresh/update view"
+],
+[
+"Spacebar",
+"Pause/resume updates"
+],
+"-- View Options --",
+[
+"Alt + V",
+"View menu"
+],
+[
+"Ctrl + R",
+"Refresh now"
+],
+[
+"Ctrl + U",
+"Update speed (via Options menu)"
+],
+[
+"Enter",
+"Properties of selected item"
+],
+[
+"Alt + Enter",
+"Properties of selected item"
+],
+"-- Navigation Within Tabs --",
+[
+"Up/Down Arrow",
+"Navigate through list items"
+],
+[
+"Page Up/Page Down",
+"Navigate by page"
+],
+[
+"Home",
+"Go to first item"
+],
+[
+"End",
+"Go to last item"
+],
+[
+"Tab",
+"Move between sections/panes"
+],
+[
+"Shift + Tab",
+"Move backward between sections"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all items"
+],
+[
+"Ctrl + Click",
+"Multi-select items"
+],
+[
+"Shift + Click",
+"Select range of items"
+],
+[
+"Shift + Arrow Keys",
+"Extend selection"
+],
+"-- Detailed View Options --",
+[
+"Right-click header",
+"Column options"
+],
+[
+"Click column header",
+"Sort by that column"
+],
+[
+"Shift + Click header",
+"Secondary sort"
+],
+"-- Performance Tab --",
+[
+"C",
+"CPU graph"
+],
+[
+"M",
+"Memory graph"
+],
+[
+"D",
+"Disk graph"
+],
+[
+"N",
+"Network graph"
+],
+[
+"G",
+"GPU graph (if available)"
+],
+"-- Services Tab --",
+[
+"S",
+"Start service"
+],
+[
+"T",
+"Stop service"
+],
+[
+"R",
+"Restart service"
+],
+[
+"Enter",
+"Service properties"
+],
+"-- General --",
+[
+"F1",
+"Help"
+],
+[
+"Alt + F4",
+"Close Task Manager"
+],
+[
+"Esc",
+"Close or cancel"
+],
+[
+"Ctrl + F",
+"Find process (in some versions)"
+],
+"-- Windows 11 Task Manager (22H2+) Redesigned Navigation --",
+"The Windows 11 Task Manager uses a left-hand side-nav pane (hamburger menu) instead of tabs. Ctrl+1..Ctrl+7 still work to jump to the equivalent pages:",
+[
+"Ctrl + 1",
+"Processes page"
+],
+[
+"Ctrl + 2",
+"Performance page"
+],
+[
+"Ctrl + 3",
+"App history page"
+],
+[
+"Ctrl + 4",
+"Startup apps page"
+],
+[
+"Ctrl + 5",
+"Users page"
+],
+[
+"Ctrl + 6",
+"Details page"
+],
+[
+"Ctrl + 7",
+"Services page"
+],
+[
+"Ctrl + K",
+"Open Settings (gear icon)"
+],
+[
+"Ctrl + N",
+"Run new task (replaces the old File menu)"
+],
+[
+"Alt + E",
+"End task on selected process"
+],
+[
+"Alt + N",
+"Run new task (keyboard equivalent of button)"
+],
+[
+"Ctrl + F (22H2+)",
+"Filter processes (search box at top)"
+],
+[
+"Esc",
+"Clear filter / close search"
+],
+"-- Efficiency Mode (Windows 11 22H2+) --",
+"With a process selected on the Processes page:",
+[
+"Alt + V, then F",
+"Efficiency mode toggle (throttle app CPU / EcoQoS)"
+],
+"(Or right-click > Efficiency mode)",
+"Note: Task Manager in Windows 11 22H2 was redesigned with a hamburger-nav side pane, dark mode, an efficiency mode, and a heatmap for the Processes list; 23H2 added live kernel memory dump. Windows 10 Task Manager retains the classic tab layout. Ctrl+Alt+Delete > Task Manager is the only way to launch it with no interactive desktop (e.g. from lock screen)."
+]

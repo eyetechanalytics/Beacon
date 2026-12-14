@@ -1,0 +1,122 @@
+[
+"MAGIC BY FREEDOM SCIENTIFIC SHORTCUTS",
+"-- Version Note --",
+"Applicable to: MAGic Screen Magnification Software v14.x - v15.x",
+"(Freedom Scientific / Vispero). MAGic key defaults to Caps Lock",
+"or Insert (configurable in MAGic Settings).",
+"Verified as current 2026. Note: Vispero has largely consolidated",
+"magnification users onto ZoomText / Fusion; MAGic receives maintenance updates.",
+"-- Magnification Controls --",
+[
+"MAGic Key + Num Pad Plus",
+"Increase magnification level"
+],
+[
+"MAGic Key + Num Pad Minus",
+"Decrease magnification level"
+],
+[
+"MAGic Key + Shift + Delete",
+"Toggle between 1x and the current magnification"
+],
+[
+"Ctrl + = (Equals)",
+"Increase magnification"
+],
+[
+"Ctrl + - (Dash)",
+"Decrease magnification"
+],
+[
+"MAGic Key + Delete",
+"Toggle magnification on/off"
+],
+"-- View Modes --",
+[
+"MAGic Key + Num Pad Slash",
+"Switch to the next magnified view"
+],
+[
+"MAGic Key + Shift + Num Pad Slash",
+"Switch to the previous magnified view"
+],
+"-- Mouse & Cursor Tracking --",
+[
+"MAGic Key + R",
+"Toggle tracking on/off"
+],
+[
+"MAGic Key + F",
+"Toggle focus enhancements on/off"
+],
+"-- Speech (MAGic with Speech edition) --",
+[
+"MAGic Key + S",
+"Say current sentence"
+],
+[
+"MAGic Key + Alt",
+"Say current word"
+],
+[
+"MAGic Key + A",
+"Read from cursor to end of document"
+],
+[
+"MAGic Key + T",
+"Say title bar (current window title)"
+],
+[
+"MAGic Key + F11",
+"Voice Profiles"
+],
+[
+"MAGic Key + F3",
+"Toggle full speech or speech on demand"
+],
+"-- Mouse Enhancements --",
+[
+"MAGic Key + F4",
+"Toggle mouse enhancements on/off"
+],
+[
+"MAGic Key + F8",
+"Toggle cursor enhancements on/off"
+],
+"-- Color & Display --",
+[
+"MAGic Key + F12",
+"Toggle color enhancements on/off"
+],
+"-- General --",
+[
+"MAGic Key + U",
+"Minimize or restore the MAGic user interface"
+],
+[
+"MAGic Key + O",
+"Open Quick Settings"
+],
+[
+"Ctrl + Alt + M",
+"Start MAGic (default hot key)"
+],
+[
+"MAGic Key + Q",
+"Toggle the Quick View frame"
+],
+[
+"MAGic Key + F10",
+"Start Locator"
+],
+[
+"MAGic Key + Esc",
+"Refresh the screen"
+],
+"-- Note: MAGic + JAWS (FUSION) --",
+"When MAGic is used together with JAWS, the combined product is",
+"called JAWS & MAGic (or Freedom Scientific Fusion). Both sets of",
+"shortcuts are active simultaneously. JAWS handles screen reading;",
+"MAGic handles magnification. See the ZoomText guide for an",
+"alternative combined reader/magnifier solution."
+]

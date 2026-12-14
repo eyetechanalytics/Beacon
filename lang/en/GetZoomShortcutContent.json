@@ -1,0 +1,156 @@
+[
+"ZOOM KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Zoom Desktop Client version 5.x and 6.x (Windows).",
+"Some shortcuts require 'Enable keyboard shortcuts' in Zoom Accessibility settings.",
+"-- Meeting Controls (General) --",
+[
+"Alt + A",
+"Mute/unmute audio"
+],
+[
+"Alt + V",
+"Start/stop video"
+],
+[
+"Alt + S",
+"Open the share screen window, or stop sharing (toolbar focus required)"
+],
+[
+"Alt + Shift + S",
+"Show/hide windows and applications available to share"
+],
+[
+"Alt + T",
+"Pause/resume screen sharing (Host)"
+],
+[
+"Alt + Shift + R",
+"Begin remote control"
+],
+[
+"Alt + R",
+"Start/stop local recording"
+],
+[
+"Alt + C",
+"Start/stop cloud recording"
+],
+[
+"Alt + P",
+"Pause/resume recording"
+],
+[
+"Alt + F",
+"Enter or exit full screen"
+],
+[
+"Alt + U",
+"Display/hide participants panel"
+],
+[
+"Alt + I",
+"Open invite window"
+],
+[
+"Alt + Shift + I",
+"Copy the invitation link"
+],
+[
+"Alt + Y",
+"Raise/lower hand"
+],
+[
+"Alt + Q",
+"End meeting (Host) or Leave meeting"
+],
+[
+"Alt + M",
+"Mute/unmute audio for everyone except host (Host only)"
+],
+"-- Chat --",
+[
+"Alt + H",
+"Show/hide in-meeting chat panel"
+],
+[
+"Alt + Shift + T",
+"Screenshot (within Zoom chat)"
+],
+"-- View Navigation --",
+[
+"Alt + F1",
+"Switch to active speaker view in video meeting"
+],
+[
+"Alt + F2",
+"Switch to gallery video view in video meeting"
+],
+"PageUp:             View previous 25 video participants in gallery view",
+"PageDown:           View next 25 video participants in gallery view",
+"-- Other --",
+[
+"Ctrl + 2",
+"Read active speaker name"
+],
+[
+"Ctrl + Shift + O",
+"Open the AI chat panel"
+],
+[
+"Ctrl + Alt + Shift",
+"Move focus to Zoom's meeting controls"
+],
+[
+"Alt + N",
+"Switch camera"
+],
+[
+"Space",
+"Push to talk (temporary unmute when muted)"
+],
+"Check Zoom settings for latest reaction shortcuts as they can be customized.",
+"-- Reactions and Nonverbal Feedback --",
+[
+"Ctrl + Shift + Y",
+"Open the Reactions panel"
+],
+"(Reaction emoji hotkeys can be customized in Settings > Keyboard Shortcuts.)",
+"-- Zoom Desktop App (Outside a Meeting) --",
+[
+"Ctrl + Alt + Shift + H",
+"Show/hide floating meeting controls"
+],
+[
+"Ctrl + F",
+"Search contacts or Meetings tab"
+],
+[
+"Ctrl + N",
+"Start new chat (Chat tab)"
+],
+[
+"Ctrl + T",
+"Jump to a chat with someone"
+],
+[
+"Ctrl + J",
+"Join a meeting"
+],
+[
+"Ctrl + Shift + J",
+"Open the Calendar panel"
+],
+[
+"Ctrl + Tab",
+"Next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Previous tab"
+],
+"-- Zoom AI Companion (2024+) --",
+"(Zoom AI Companion summaries, meeting recap, and smart compose are accessed through on-screen buttons; no default keyboard shortcuts. Requires a paid license and host enabling.)",
+"-- Verified: 2026 --",
+"Zoom Workplace (rebranded from Zoom One in 2024) unifies meetings, chat, mail, calendar, whiteboard, and AI Companion under one app. Shortcuts above apply to the Meetings/Chat tabs; Zoom Mail/Calendar use standard Outlook-style navigation (Ctrl+1..Ctrl+5 for list switching)."
+]

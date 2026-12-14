@@ -1,0 +1,273 @@
+[
+"ADOBE READER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Adobe Acrobat Reader DC and Adobe Acrobat (2020, 2022, 2023+).",
+"Also applies to Adobe Acrobat Pro. Windows defaults shown.",
+"-- Navigation --",
+[
+"Up Arrow / Down Arrow",
+"Scroll up / down"
+],
+[
+"Left Arrow / Right Arrow",
+"Go to previous / next page"
+],
+[
+"Space or Page Down",
+"Scroll down one screen"
+],
+[
+"Shift + Space or Page Up",
+"Scroll up one screen"
+],
+[
+"Home",
+"Go to first page"
+],
+[
+"End",
+"Go to last page"
+],
+[
+"Ctrl + Page Down",
+"Go to next page"
+],
+[
+"Ctrl + Page Up",
+"Go to previous page"
+],
+[
+"Ctrl + Shift + N",
+"Go to page..."
+],
+[
+"Alt + Left Arrow",
+"Go back to previous view"
+],
+[
+"Alt + Right Arrow",
+"Go forward to next view"
+],
+[
+"Ctrl + Home",
+"Go to first page"
+],
+[
+"Ctrl + End",
+"Go to last page"
+],
+"-- View --",
+[
+"Ctrl + 0",
+"Fit page to window"
+],
+[
+"Ctrl + 1",
+"Actual size"
+],
+[
+"Ctrl + 2",
+"Fit width"
+],
+[
+"Ctrl + 3",
+"Fit visible"
+],
+[
+"Ctrl + Y",
+"Rotate page clockwise"
+],
+[
+"Ctrl + Shift + Y",
+"Rotate page counter-clockwise"
+],
+[
+"Ctrl + +/-",
+"Zoom in/out"
+],
+[
+"Ctrl + L",
+"Full screen mode"
+],
+[
+"Ctrl + H",
+"Toggle reading mode"
+],
+[
+"Ctrl + 4",
+"Reflow view (wrap text to fit)"
+],
+[
+"Shift + Ctrl + 5",
+"Change reading settings for the current document"
+],
+[
+"Shift + Ctrl + V",
+"Read out loud the current page only"
+],
+[
+"Shift + Ctrl + B",
+"Read out loud the whole document"
+],
+[
+"Shift + Ctrl + C",
+"Pause reading out loud"
+],
+[
+"Shift + Ctrl + E",
+"Stop reading out loud"
+],
+[
+"Ctrl + Alt + 0",
+"View as thumbnails (might vary)"
+],
+[
+"Ctrl + U",
+"Reading Mode (formerly Remove page headers and footers, behavior may vary)"
+],
+"-- Document Management --",
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + W",
+"Close file"
+],
+[
+"Ctrl + S",
+"Save file"
+],
+[
+"Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + F",
+"Find text"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Shift + F3",
+"Find previous"
+],
+[
+"Ctrl + Shift + F",
+"Search across multiple PDFs"
+],
+[
+"Ctrl + D",
+"Document Properties"
+],
+[
+"Ctrl + Alt + I",
+"Accessibility Setup Assistant (might vary)"
+],
+[
+"Ctrl + Shift + P",
+"Page setup"
+],
+"-- Forms and Fillable PDFs --",
+[
+"Tab",
+"Move to next form field"
+],
+[
+"Shift + Tab",
+"Move to previous form field"
+],
+[
+"Spacebar",
+"Toggle checkbox / activate button"
+],
+[
+"Enter",
+"Accept or submit (in fields) / execute default button"
+],
+[
+"Esc",
+"Cancel / exit field"
+],
+[
+"Up/Down Arrows",
+"Select radio button / list item"
+],
+"-- Commenting and Review --",
+[
+"S",
+"Add a comment (sticky note) tool"
+],
+[
+"T",
+"Edit text tool"
+],
+[
+"U",
+"Highlight text tool"
+],
+[
+"K or J",
+"Add a stamp tool"
+],
+[
+"V",
+"Select tool (with single-key accelerators enabled)"
+],
+[
+"H",
+"Pan (Hand) tool (with single-key accelerators enabled)"
+],
+[
+"D",
+"Select current drawing markup tool"
+],
+[
+"Shift + D",
+"Cycle through the drawing markup tools"
+],
+[
+"Alt + L, C",
+"Enable comment tool (via menu)"
+],
+"-- Menu Mnemonics (Adobe Acrobat Reader/Pro Menu Bar) --",
+"Press and release Alt (or F10) to activate the menu bar.",
+[
+"Alt + F",
+"File menu (N Open, R Reopen, B Create, C Combine Files (Pro), P Save, A Save As, T Save as Other, E Export a PDF, U Share File, H Attach to Email, V Revert, O Close, M Compare (Pro), I Properties, P Print, T Setup)"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, R Redo, T Cut, C Copy, P Paste, D Delete, A Select All, L Deselect All, F Find, Advanced Search, K Check Spelling, B Look Up Selected Word, E Protection (Pro), M Accessibility (Pro), S Manage Tools, P Preferences - Ctrl+K)"
+],
+[
+"Alt + V",
+"View menu (R Rotate View, N Navigation Panels, W Page Display, Z Zoom, O Tools, C Comment, X Show/Hide, B Display Theme (Light/Dark), F Full Screen - Ctrl+L, T Read Out Loud (Shift+Ctrl+Y), L Liquid Mode (if enabled))"
+],
+[
+"Alt + S",
+"Sign menu (Request E-signatures, Fill & Sign, Work with Certificates)"
+],
+[
+"Alt + W",
+"Window menu (C Cascade, T Tile, list of open documents)"
+],
+[
+"Alt + H",
+"Help menu (A About, W What's New, K Help - F1, V Online Support, C Check for Updates)"
+],
+"-- AI Assistant in Acrobat (2024+) --",
+[
+"Ctrl + Shift + M (some builds)",
+"Open AI Assistant panel (requires Acrobat subscription with AI add-on)"
+],
+"Liquid Mode (mobile and desktop): View menu > Liquid Mode, or tap the droplet icon. Reflow content, add bookmarks, resize text.",
+"-- Verified: 2026 --",
+"Adobe Acrobat Reader / Acrobat DC has been renamed simply to Adobe Acrobat. The 2024+ releases added AI Assistant (generative summary and Q&A), Liquid Mode on desktop, Request e-signatures, and cloud collaboration (Share for comment, Send to Word)."
+]

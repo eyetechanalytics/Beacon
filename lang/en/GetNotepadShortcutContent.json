@@ -1,0 +1,263 @@
+[
+"WINDOWS NOTEPAD SHORTCUTS",
+"-- File Operations --",
+[
+"Ctrl + N",
+"New document"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + W",
+"Close window"
+],
+[
+"Alt + F4",
+"Exit Notepad"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Delete",
+"Delete selected text"
+],
+[
+"Ctrl + L",
+"Delete current line"
+],
+"-- Find and Replace --",
+[
+"Ctrl + F",
+"Find"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Shift + F3",
+"Find previous"
+],
+[
+"Ctrl + H",
+"Replace"
+],
+[
+"Ctrl + G",
+"Go to line"
+],
+"-- Navigation --",
+[
+"Ctrl + Home",
+"Go to beginning of document"
+],
+[
+"Ctrl + End",
+"Go to end of document"
+],
+[
+"Ctrl + Left/Right",
+"Move cursor by word"
+],
+[
+"Ctrl + Up/Down",
+"Move cursor by paragraph"
+],
+[
+"Page Up/Page Down",
+"Scroll by page"
+],
+"-- Selection --",
+[
+"Shift + Arrow keys",
+"Extend selection"
+],
+[
+"Ctrl + Shift + Left/Right",
+"Select word by word"
+],
+[
+"Ctrl + Shift + Home",
+"Select to beginning of document"
+],
+[
+"Ctrl + Shift + End",
+"Select to end of document"
+],
+[
+"Shift + Page Up/Down",
+"Select by page"
+],
+"-- View --",
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Restore default zoom"
+],
+[
+"F11",
+"Full screen mode (Windows 11)"
+],
+[
+"Ctrl + Shift + F",
+"Toggle status bar"
+],
+"-- Text Formatting (Limited) --",
+[
+"Ctrl + Shift + >",
+"Increase font size (Windows 11)"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size (Windows 11)"
+],
+[
+"Ctrl + Shift + A",
+"Change font (Windows 11)"
+],
+"-- Date and Time --",
+[
+"F5",
+"Insert current date and time"
+],
+"-- Tabs (Windows 11 Notepad) --",
+[
+"Ctrl + T",
+"Open new tab"
+],
+[
+"Ctrl + W",
+"Close current tab"
+],
+[
+"Ctrl + Tab",
+"Switch to next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Switch to previous tab"
+],
+[
+"Ctrl + 1 - Ctrl + 8",
+"Switch to tab by number"
+],
+[
+"Ctrl + 9",
+"Switch to last tab"
+],
+"-- AI and Editor Features (Windows 11, 2024+) --",
+[
+"Ctrl + E",
+"Start/continue Copilot Rewrite on selection (where enabled)"
+],
+[
+"Ctrl + Shift + V",
+"Paste as plain text"
+],
+[
+"Ctrl + K",
+"Toggle spell check on/off (if enabled in Settings)"
+],
+[
+"Alt + Enter",
+"Open selected URL / launch address (context menu item)"
+],
+"-- Menu Mnemonics (classic / legacy Notepad, pre-Windows 11) --",
+[
+"Alt",
+"Activate menu bar (legacy builds)"
+],
+[
+"Alt + F",
+"File menu"
+],
+[
+"Alt + F, N",
+"New"
+],
+[
+"Alt + F, O",
+"Open"
+],
+[
+"Alt + F, S",
+"Save"
+],
+[
+"Alt + F, A",
+"Save As"
+],
+[
+"Alt + F, U",
+"Page Setup"
+],
+[
+"Alt + F, P",
+"Print"
+],
+[
+"Alt + F, X",
+"Exit"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, T Cut, C Copy, P Paste, L Delete, F Find, N Find Next, R Replace, G Go To, A Select All, D Time/Date)"
+],
+[
+"Alt + O",
+"Format menu (W Word Wrap, F Font)"
+],
+[
+"Alt + V",
+"View menu (S Status Bar, Z Zoom submenu)"
+],
+[
+"Alt + H",
+"Help menu (V View Help, A About)"
+],
+"Note: Windows 11 Notepad (2024+) added tabs, autosave with session restore, dark mode, character count, spell check, find-and-replace improvements, Markdown-style formatting toggle, and Copilot-powered Rewrite in supported regions. Classic menu-bar mnemonics above apply to Windows 10 and earlier Windows 11 builds."
+]

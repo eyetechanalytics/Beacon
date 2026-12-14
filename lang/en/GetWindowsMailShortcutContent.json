@@ -1,0 +1,212 @@
+[
+"WINDOWS MAIL APP SHORTCUTS",
+"-- Navigation --",
+[
+"Ctrl + 1",
+"Go to Mail"
+],
+[
+"Ctrl + 2",
+"Go to Calendar"
+],
+[
+"Ctrl + G",
+"Go to folder"
+],
+[
+"Ctrl + Shift + I",
+"Go to Inbox"
+],
+[
+"Ctrl + Shift + O",
+"Go to Outbox"
+],
+[
+"F6",
+"Move between panes"
+],
+"-- Email Management --",
+[
+"Ctrl + N",
+"New email"
+],
+[
+"Ctrl + R",
+"Reply"
+],
+[
+"Ctrl + Shift + R",
+"Reply all"
+],
+[
+"Ctrl + F",
+"Forward"
+],
+[
+"Ctrl + Enter",
+"Send"
+],
+[
+"Delete",
+"Delete email"
+],
+[
+"Ctrl + U",
+"Mark as unread"
+],
+[
+"Ctrl + Q",
+"Mark as read"
+],
+[
+"Ctrl + Shift + A",
+"Mark all as read"
+],
+"-- Reading Emails --",
+[
+"Up/Down Arrow",
+"Previous/Next email"
+],
+[
+"Enter",
+"Open email"
+],
+[
+"Spacebar",
+"Scroll down in email"
+],
+[
+"Shift + Spacebar",
+"Scroll up in email"
+],
+[
+"Esc",
+"Close email"
+],
+"-- Composing --",
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + F",
+"Font"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Tab",
+"Move to next field"
+],
+[
+"Shift + Tab",
+"Move to previous field"
+],
+"-- Organization --",
+[
+"Ctrl + Shift + V",
+"Move to folder"
+],
+[
+"Ctrl + Shift + 1",
+"Flag email"
+],
+[
+"Insert",
+"Flag/unflag email"
+],
+[
+"Ctrl + M",
+"Create folder"
+],
+[
+"F2",
+"Rename folder"
+],
+"-- Search --",
+[
+"Ctrl + E or F3",
+"Search"
+],
+[
+"Ctrl + Shift + F",
+"Advanced search"
+],
+[
+"Esc",
+"Clear search"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all emails"
+],
+[
+"Ctrl + Click",
+"Multi-select emails"
+],
+[
+"Shift + Click",
+"Select range of emails"
+],
+[
+"Spacebar",
+"Select/deselect email"
+],
+"-- View Options --",
+[
+"Ctrl + 1",
+"Message list view"
+],
+[
+"Ctrl + 2",
+"Reading pane bottom"
+],
+[
+"Ctrl + 3",
+"Reading pane right"
+],
+[
+"Ctrl + 4",
+"Reading pane off"
+],
+[
+"F5",
+"Sync/refresh"
+],
+"Note: The Windows Mail app is retired. Microsoft ended support for Windows Mail, Calendar and People on December 31, 2024; you can no longer send or receive email in it. Use new Outlook for Windows. The shortcuts above applied to the old app and are not verified."
+]

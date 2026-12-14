@@ -1,0 +1,280 @@
+{
+ "WINDOWS POWERSHELL SHORTCUTS": "ATAJOS DE TECLADO DE WINDOWS POWERSHELL (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Command Line Editing --": "-- Edición de la línea de comandos --",
+ "Up/Down Arrow\tNavigate command history": [
+  "Up/Down Arrow",
+  "Moverse por el historial de comandos"
+ ],
+ "Left/Right Arrow\tMove cursor character by character": [
+  "Left/Right Arrow",
+  "Mover el cursor carácter por carácter"
+ ],
+ "Ctrl + Left/Right\tMove cursor word by word": [
+  "Ctrl + Left/Right",
+  "Mover el cursor palabra por palabra"
+ ],
+ "Home/End\tMove to beginning/end of line": [
+  "Home/End",
+  "Ir al principio / final de la línea"
+ ],
+ "Ctrl + Home/End\tDelete text from cursor to beginning/end of line (PSReadLine)": [
+  "Ctrl + Home/End",
+  "Eliminar el texto desde el cursor hasta el principio / final de la línea (PSReadLine)"
+ ],
+ "Backspace\tDelete character before cursor": [
+  "Backspace",
+  "Eliminar el carácter anterior al cursor"
+ ],
+ "Delete\tDelete character at cursor": [
+  "Delete",
+  "Eliminar el carácter situado en el cursor"
+ ],
+ "Ctrl + Backspace\tDelete word before cursor": [
+  "Ctrl + Backspace",
+  "Eliminar la palabra anterior al cursor"
+ ],
+ "Ctrl + Delete\tDelete word after cursor": [
+  "Ctrl + Delete",
+  "Eliminar la palabra posterior al cursor"
+ ],
+ "Esc\tClear command line": [
+  "Esc",
+  "Borrar la línea de comandos"
+ ],
+ "Enter\tExecute command": [
+  "Enter",
+  "Ejecutar el comando"
+ ],
+ "Shift + Enter\tInsert a new line without executing (multi-line input)": [
+  "Shift + Enter",
+  "Insertar una línea nueva sin ejecutar (entrada de varias líneas)"
+ ],
+ "-- Selection and Clipboard --": "-- Selección y portapapeles --",
+ "Ctrl + A\tSelect all text": [
+  "Ctrl + A",
+  "Seleccionar todo el texto"
+ ],
+ "Ctrl + C\tCopy selection to clipboard": [
+  "Ctrl + C",
+  "Copiar la selección al portapapeles"
+ ],
+ "Ctrl + V\tPaste from clipboard": [
+  "Ctrl + V",
+  "Pegar desde el portapapeles"
+ ],
+ "Ctrl + X\tCut selection to clipboard": [
+  "Ctrl + X",
+  "Cortar la selección al portapapeles"
+ ],
+ "Shift + Arrow Keys\tExtend selection": [
+  "Shift + Arrow Keys",
+  "Ampliar la selección"
+ ],
+ "Shift + Home/End\tSelect to beginning/end of line": [
+  "Shift + Home/End",
+  "Seleccionar hasta el principio / final de la línea"
+ ],
+ "Ctrl + Shift + Home/End\tSelect to beginning/end of buffer": [
+  "Ctrl + Shift + Home/End",
+  "Seleccionar hasta el principio / final del búfer"
+ ],
+ "Shift + Page Up/Down\tSelect page up/down": [
+  "Shift + Page Up/Down",
+  "Seleccionar una página hacia arriba / abajo"
+ ],
+ "-- History Navigation --": "-- Navegación por el historial --",
+ "F7\tShow command history in popup": [
+  "F7",
+  "Mostrar el historial de comandos en una ventana emergente"
+ ],
+ "F8\tSearch history backwards": [
+  "F8",
+  "Buscar hacia atrás en el historial"
+ ],
+ "Shift + F8\tSearch history forwards": [
+  "Shift + F8",
+  "Buscar hacia delante en el historial"
+ ],
+ "F9\tSelect command from history by number": [
+  "F9",
+  "Elegir un comando del historial por su número"
+ ],
+ "Page Up/Page Down\tScroll the display up/down one screen": [
+  "Page Up/Page Down",
+  "Desplazar la pantalla una página hacia arriba / abajo"
+ ],
+ "Ctrl + R\tSearch history incrementally backward": [
+  "Ctrl + R",
+  "Búsqueda incremental hacia atrás en el historial"
+ ],
+ "Ctrl + S\tSearch history incrementally forward": [
+  "Ctrl + S",
+  "Búsqueda incremental hacia delante en el historial"
+ ],
+ "-- Advanced Editing --": "-- Edición avanzada --",
+ "Tab\tTab completion / auto-complete": [
+  "Tab",
+  "Autocompletar con Tab"
+ ],
+ "Shift + Tab\tReverse tab completion": [
+  "Shift + Tab",
+  "Autocompletar en sentido inverso"
+ ],
+ "Ctrl + Space\tMenu completion (interactive list of completions)": [
+  "Ctrl + Space",
+  "Autocompletar con menú (lista interactiva)"
+ ],
+ "Ctrl + M\tToggle mark mode": [
+  "Ctrl + M",
+  "Activar o desactivar el modo Marcar"
+ ],
+ "F1\tCharacter-by-character completion": [
+  "F1",
+  "Completar carácter por carácter"
+ ],
+ "F2\tCopy to character": [
+  "F2",
+  "Copiar hasta un carácter"
+ ],
+ "F3\tCopy remainder of line": [
+  "F3",
+  "Copiar el resto de la línea"
+ ],
+ "F4\tDelete to character": [
+  "F4",
+  "Eliminar hasta un carácter"
+ ],
+ "F5\tCycle through history": [
+  "F5",
+  "Recorrer el historial"
+ ],
+ "F6\tInsert EOF character (Ctrl+Z)": [
+  "F6",
+  "Insertar el carácter de fin de archivo (Ctrl+Z)"
+ ],
+ "-- Window and Display --": "-- Ventana y pantalla --",
+ "Alt + Enter\tToggle fullscreen mode": [
+  "Alt + Enter",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Plus (+)\tIncrease font size": [
+  "Ctrl + Plus (+)",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Minus (-)\tDecrease font size": [
+  "Ctrl + Minus (-)",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + 0\tReset font size": [
+  "Ctrl + 0",
+  "Restablecer el tamaño de fuente"
+ ],
+ "Alt + F4\tClose PowerShell window": [
+  "Alt + F4",
+  "Cerrar la ventana de PowerShell"
+ ],
+ "Ctrl + L\tClear screen (same as Clear-Host)": [
+  "Ctrl + L",
+  "Borrar la pantalla (igual que Clear-Host)"
+ ],
+ "Ctrl + C\tCancel current operation": [
+  "Ctrl + C",
+  "Cancelar la operación actual"
+ ],
+ "Ctrl + Break\tBreak current operation": [
+  "Ctrl + Break",
+  "Interrumpir la operación actual"
+ ],
+ "-- Search --": "-- Búsqueda --",
+ "Ctrl + F\tFind text in buffer": [
+  "Ctrl + F",
+  "Buscar texto en el búfer"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Shift + F3\tFind previous": [
+  "Shift + F3",
+  "Buscar anterior"
+ ],
+ "-- PowerShell ISE Specific (if using ISE) --": "-- Propios de PowerShell ISE --",
+ "Ctrl + N\tNew script": [
+  "Ctrl + N",
+  "Script nuevo"
+ ],
+ "Ctrl + O\tOpen script": [
+  "Ctrl + O",
+  "Abrir un script"
+ ],
+ "Ctrl + S\tSave script": [
+  "Ctrl + S",
+  "Guardar el script"
+ ],
+ "F5\tRun script": [
+  "F5",
+  "Ejecutar el script"
+ ],
+ "F8\tRun selection": [
+  "F8",
+  "Ejecutar la selección"
+ ],
+ "F9\tSet/clear breakpoint": [
+  "F9",
+  "Poner o quitar un punto de interrupción"
+ ],
+ "F10\tStep over": [
+  "F10",
+  "Paso a paso por procedimientos"
+ ],
+ "F11\tStep into": [
+  "F11",
+  "Paso a paso por instrucciones"
+ ],
+ "Shift + F11\tStep out": [
+  "Shift + F11",
+  "Salir del paso a paso"
+ ],
+ "Shift + F5\tStop debugging": [
+  "Shift + F5",
+  "Detener la depuración"
+ ],
+ "Ctrl + Shift + F9\tRemove all breakpoints": [
+  "Ctrl + Shift + F9",
+  "Quitar todos los puntos de interrupción"
+ ],
+ "Ctrl + Shift + D\tDisplay call stack (ISE, while debugging)": [
+  "Ctrl + Shift + D",
+  "Mostrar la pila de llamadas (ISE, al depurar)"
+ ],
+ "Ctrl + Shift + L\tList breakpoints (ISE, while debugging)": [
+  "Ctrl + Shift + L",
+  "Enumerar los puntos de interrupción (ISE, al depurar)"
+ ],
+ "-- PowerShell Commands --": "-- Comandos de PowerShell --",
+ "Get-Help\tGet help for commands": [
+  "Get-Help",
+  "Obtener ayuda sobre los comandos"
+ ],
+ "Get-Command\tList available commands": [
+  "Get-Command",
+  "Enumerar los comandos disponibles"
+ ],
+ "Get-History\tView command history": [
+  "Get-History",
+  "Ver el historial de comandos"
+ ],
+ "Clear-Host\tClear screen": [
+  "Clear-Host",
+  "Borrar la pantalla"
+ ],
+ "Get-Location\tShow current directory": [
+  "Get-Location",
+  "Mostrar el directorio actual"
+ ],
+ "Set-Location\tChange directory": [
+  "Set-Location",
+  "Cambiar de directorio"
+ ],
+ "Note: Shortcuts may vary between Windows PowerShell, PowerShell Core, and PowerShell ISE.": "Nota: los atajos pueden variar entre Windows PowerShell, PowerShell Core y PowerShell ISE."
+}

@@ -1,0 +1,98 @@
+{
+ "READ&WRITE BY TEXTHELP SHORTCUTS": "ATAJOS DE TECLADO DE READ&WRITE DE TEXTHELP (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Read&Write for Windows version 12.x - 13.x (Texthelp).": "Se aplica a: Read&Write para Windows, versiones 12.x a 13.x (Texthelp).",
+ "Also available for Mac, Chrome, Edge, Google Docs, and Microsoft Word.": "También disponible para Mac, Chrome, Edge, Documentos de Google y Microsoft Word.",
+ "Shortcuts may vary slightly across versions and license types.": "Los atajos pueden variar un poco según la versión y el tipo de licencia.",
+ "Verified as current 2026.": "Comprobado como vigente en 2026.",
+ "-- Overview --": "-- Descripción general --",
+ "Read&Write is a floating literacy toolbar that sits above any": "Read&Write es una barra flotante de ayuda a la lectoescritura que se coloca sobre cualquier",
+ "application. Most functions are activated via toolbar buttons,": "aplicación. La mayoría de las funciones se activan con los botones de la barra,",
+ "but core reading and launch shortcuts are listed below.": "pero abajo se indican los atajos principales de lectura y de inicio.",
+ "-- Launching & Toolbar --": "-- Inicio y barra de herramientas --",
+ "Ctrl + Alt + K\tKeyboard access to Read&Write (move keyboard focus to the toolbar)": [
+  "Ctrl + Alt + K",
+  "Acceso por teclado a Read&Write (lleva el foco del teclado a la barra)"
+ ],
+ "Windows key then type 'Read&Write' to launch the application.": "Pulse la tecla Windows y escriba «Read&Write» para abrir la aplicación.",
+ "-- Text-to-Speech (Reading) --": "-- Texto a voz (lectura) --",
+ "Ctrl + Alt + Z\tSpeak current (read aloud)": [
+  "Ctrl + Alt + Z",
+  "Leer en voz alta"
+ ],
+ "Ctrl + Alt + X\tPause speech": [
+  "Ctrl + Alt + X",
+  "Pausar la voz"
+ ],
+ "Ctrl + Alt + C\tStop speech": [
+  "Ctrl + Alt + C",
+  "Detener la voz"
+ ],
+ "Ctrl + Alt + Q\tRewind speech": [
+  "Ctrl + Alt + Q",
+  "Retroceder en la lectura"
+ ],
+ "Ctrl + Alt + W\tFast forward speech": [
+  "Ctrl + Alt + W",
+  "Avanzar en la lectura"
+ ],
+ "Read&Write highlights each word as it is spoken (dual colour": "Read&Write resalta cada palabra mientras la dice (resaltado en dos",
+ "highlighting: sentence highlight + word highlight).": "colores: uno para la frase y otro para la palabra).",
+ "-- Screenshot Reader --": "-- Lector de capturas de pantalla --",
+ "Draw a box around any text in an image or inaccessible window": "Dibuje un recuadro alrededor de cualquier texto de una imagen o de una ventana inaccesible",
+ "and Read&Write will read it aloud using OCR.": "y Read&Write lo leerá en voz alta con OCR.",
+ "-- Word Prediction --": "-- Predicción de palabras --",
+ "Ctrl + Alt + P\tOpen Prediction (word prediction)": [
+  "Ctrl + Alt + P",
+  "Abrir la Predicción (predicción de palabras)"
+ ],
+ "Suggests completions as you type. Press Tab or number key to": "Sugiere cómo completar lo que escribe. Pulse Tab o una tecla de número para",
+ "insert the highlighted prediction.": "insertar la predicción resaltada.",
+ "-- Dictionary & Reference --": "-- Diccionario y consulta --",
+ "Ctrl + Alt + D\tLook up the selected word in the Dictionary": [
+  "Ctrl + Alt + D",
+  "Buscar la palabra seleccionada en el Diccionario"
+ ],
+ "Ctrl + Alt + F\tLook up the selected word in the Picture Dictionary": [
+  "Ctrl + Alt + F",
+  "Buscar la palabra seleccionada en el Diccionario de imágenes"
+ ],
+ "-- Writing Support --": "-- Ayuda para la escritura --",
+ "Ctrl + Alt + B\tOpen Spelling (Read&Write spell checker)": [
+  "Ctrl + Alt + B",
+  "Abrir Ortografía (el corrector de Read&Write)"
+ ],
+ "Ctrl + Alt + V\tCheck It": [
+  "Ctrl + Alt + V",
+  "Check It (revisión)"
+ ],
+ "Reads each error aloud and suggests corrections with definitions.": "Lee cada error en voz alta y sugiere correcciones con definiciones.",
+ "-- Talking & Typing (Speech Input) --": "-- Hablar y escribir (entrada por voz) --",
+ "Uses Windows Speech Recognition or Dictation engine under the hood.": "Usa por debajo el Reconocimiento de voz de Windows o el motor de dictado.",
+ "-- Study Skills --": "-- Técnicas de estudio --",
+ "Collect Highlights, Voice Notes, and Fact Mapper are activated via": "Recopilar resaltados, las notas de voz y Fact Mapper se activan con",
+ "toolbar buttons or the Read&Write menu — no default hotkeys.": "los botones de la barra o con el menú de Read&Write; no tienen teclas predeterminadas.",
+ "-- PDF Reader --": "-- Lector de PDF --",
+ "When a PDF is open in the Read&Write PDF Reader, the same speech": "Con un PDF abierto en el lector de PDF de Read&Write, valen los mismos atajos",
+ "shortcuts (Ctrl + Alt + Z, X, C) apply for play/pause/stop. The toolbar reacts to the PDF context": "de voz (Ctrl + Alt + Z, X, C) para reproducir, pausar y detener. La barra se adapta al PDF",
+ "automatically.": "automáticamente.",
+ "Ctrl + Alt + A\tOpen the PDF Reader": [
+  "Ctrl + Alt + A",
+  "Abrir el lector de PDF"
+ ],
+ "Ctrl + Alt + S\tScan Text": [
+  "Ctrl + Alt + S",
+  "Escanear texto"
+ ],
+ "-- Using Read&Write with Screen Readers --": "-- Usar Read&Write con lectores de pantalla --",
+ "Read&Write and JAWS/NVDA can run simultaneously. To avoid speech": "Read&Write y JAWS o NVDA pueden ejecutarse a la vez. Para evitar que las voces",
+ "conflicts, mute the screen reader's speech while Read&Write is reading,": "se pisen, silencie la voz del lector de pantalla mientras Read&Write lee,",
+ "or configure each product to use a different speech synthesizer.": "o configure cada producto con un sintetizador distinto.",
+ "-- 2024+ AI Features --": "-- Funciones de IA (2024 y posteriores) --",
+ "Read&Write 13 adds AI-powered summarization, simplification, and": "Read&Write 13 añade resumen, simplificación y ayuda a la",
+ "generative writing assistance accessible via the toolbar's 'AI Assistant'": "redacción con IA generativa desde el botón AI Assistant de la barra.",
+ "button. Available in Microsoft Edge, Chrome, and Google Docs editions.": "Disponible en las ediciones para Microsoft Edge, Chrome y Documentos de Google.",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Covers Read&Write desktop v12/v13, browser extensions, and AI features": "Cubre Read&Write de escritorio v12/v13, las extensiones de navegador y las funciones de IA",
+ "rolled out in 2024-2026.": "publicadas entre 2024 y 2026."
+}

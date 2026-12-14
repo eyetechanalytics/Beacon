@@ -1,0 +1,226 @@
+{
+ "AUDACITY KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE AUDACITY",
+ "-- Playback and Recording --": "-- Reproducción y grabación --",
+ "Spacebar\tPlay/Stop": [
+  "Spacebar",
+  "Reproducir / Detener"
+ ],
+ "Shift + Spacebar\tPlay Once/Stop (plays the looping region once)": [
+  "Shift + Spacebar",
+  "Reproducir una vez / Detener (reproduce una vez la región de bucle)"
+ ],
+ "P\tPause": [
+  "P",
+  "Pausa"
+ ],
+ "B\tPlay to Selection": [
+  "B",
+  "Reproducir hasta la selección"
+ ],
+ "R\tRecord": [
+  "R",
+  "Grabar desde la diapositiva actual"
+ ],
+ "Shift + R\tRecord New Track": [
+  "Shift + R",
+  "Grabar una pista nueva"
+ ],
+ "L\tLoop on/off": [
+  "L",
+  "Activar o desactivar el bucle"
+ ],
+ "X\tPlay/Stop and Set Cursor": [
+  "X",
+  "Reproducir / Detener y colocar el cursor"
+ ],
+ "C\tPlay Cut Preview": [
+  "C",
+  "Reproducir la vista previa del corte"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Home\tGo to Start of Project": [
+  "Home",
+  "Ir al principio del proyecto"
+ ],
+ "End\tGo to End of Project": [
+  "End",
+  "Ir al final del proyecto"
+ ],
+ "Left Arrow\tMove Cursor Left": [
+  "Left Arrow",
+  "Mover el cursor a la izquierda"
+ ],
+ "Right Arrow\tMove Cursor Right": [
+  "Right Arrow",
+  "Mover el cursor a la derecha"
+ ],
+ "Shift + Left/Right Arrow\tExtend Selection Left/Right": [
+  "Shift + Left/Right Arrow",
+  "Ampliar la selección a la izquierda / derecha"
+ ],
+ "Alt + Left/Right Arrow\tMove to Previous/Next Label": [
+  "Alt + Left/Right Arrow",
+  "Ir a la etiqueta anterior / siguiente"
+ ],
+ "J\tMove Cursor to Track Start": [
+  "J",
+  "Mover el cursor al principio de la pista"
+ ],
+ "K\tMove Cursor to Track End": [
+  "K",
+  "Mover el cursor al final de la pista"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + A\tSelect All": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + K\tDelete without moving clipboard": [
+  "Ctrl + K",
+  "Eliminar sin copiar al portapapeles"
+ ],
+ "Ctrl + T\tTrim Audio (outside selection)": [
+  "Ctrl + T",
+  "Recortar el audio (lo que queda fuera de la selección)"
+ ],
+ "Ctrl + Alt + K\tDelete and leave gap (nothing to the right is shifted)": [
+  "Ctrl + Alt + K",
+  "Eliminar y dejar un hueco (no se desplaza lo que hay a la derecha)"
+ ],
+ "Ctrl + D\tDuplicate Selection": [
+  "Ctrl + D",
+  "Duplicar la selección"
+ ],
+ "Ctrl + Alt + I\tSplit New (Full shortcut set only, not a default)": [
+  "Ctrl + Alt + I",
+  "Dividir y nuevo (solo en el conjunto completo de atajos, no es predeterminado)"
+ ],
+ "Ctrl + I\tSplit Clip": [
+  "Ctrl + I",
+  "Dividir el clip"
+ ],
+ "Ctrl + J\tJoin Clips (Full shortcut set only, not a default)": [
+  "Ctrl + J",
+  "Unir clips (solo en el conjunto completo de atajos, no es predeterminado)"
+ ],
+ "Ctrl + L\tSilence Audio Selection": [
+  "Ctrl + L",
+  "Silenciar el audio seleccionado"
+ ],
+ "Ctrl + B\tAdd Label at Selection": [
+  "Ctrl + B",
+  "Añadir una etiqueta en la selección"
+ ],
+ "Ctrl + M\tAdd Label at Playback Position": [
+  "Ctrl + M",
+  "Añadir una etiqueta en la posición de reproducción"
+ ],
+ "-- Zooming --": "-- Zoom --",
+ "Ctrl + 1\tZoom In": [
+  "Ctrl + 1",
+  "Acercar"
+ ],
+ "Ctrl + 2\tZoom Normal": [
+  "Ctrl + 2",
+  "Zoom normal"
+ ],
+ "Ctrl + 3\tZoom Out": [
+  "Ctrl + 3",
+  "Alejar"
+ ],
+ "Ctrl + E\tZoom to Selection": [
+  "Ctrl + E",
+  "Ampliar la selección"
+ ],
+ "Ctrl + F\tFit to Width (zoom out until the whole project fits in the window)": [
+  "Ctrl + F",
+  "Ajustar al ancho (aleja hasta que todo el proyecto cabe en la ventana)"
+ ],
+ "Ctrl + Shift + F\tFit to Height (all tracks fit the window)": [
+  "Ctrl + Shift + F",
+  "Ajustar al alto (todas las pistas caben en la ventana)"
+ ],
+ "Shift + Z\tZoom Toggle (between two preset levels)": [
+  "Shift + Z",
+  "Alternar el zoom (entre dos niveles predefinidos)"
+ ],
+ "-- File Management --": "-- Archivos --",
+ "Ctrl + N\tNew Project": [
+  "Ctrl + N",
+  "Proyecto nuevo"
+ ],
+ "Ctrl + O\tOpen Project": [
+  "Ctrl + O",
+  "Abrir un proyecto"
+ ],
+ "Ctrl + S\tSave Project": [
+  "Ctrl + S",
+  "Guardar el proyecto"
+ ],
+ "Ctrl + Shift + E\tExport Audio...": [
+  "Ctrl + Shift + E",
+  "Exportar audio..."
+ ],
+ "Ctrl + Shift + L\tExport Multiple...": [
+  "Ctrl + Shift + L",
+  "Exportar múltiple..."
+ ],
+ "Ctrl + Shift + I\tImport Audio...": [
+  "Ctrl + Shift + I",
+  "Importar audio..."
+ ],
+ "Ctrl + W\tClose Window/Project": [
+  "Ctrl + W",
+  "Cerrar la ventana o el proyecto"
+ ],
+ "Ctrl + Q\tExit Audacity": [
+  "Ctrl + Q",
+  "Salir de Audacity"
+ ],
+ "Ctrl + P\tOpen Preferences": [
+  "Ctrl + P",
+  "Abrir Preferencias"
+ ],
+ "-- Tools --": "-- Herramientas --",
+ "F1\tSelection Tool": [
+  "F1",
+  "Herramienta de selección"
+ ],
+ "F2\tEnvelope Tool": [
+  "F2",
+  "Herramienta de envolvente"
+ ],
+ "F3\tDraw Tool": [
+  "F3",
+  "Herramienta de dibujo"
+ ],
+ "F4\tZoom Tool": [
+  "F4",
+  "Herramienta de zoom"
+ ],
+ "F6\tMulti-Tool Mode": [
+  "F6",
+  "Modo multiherramienta"
+ ],
+ "Note: Audacity allows extensive customization of shortcuts via Edit > Preferences > Keyboard.": "Nota: Audacity permite personalizar los atajos en Editar > Preferencias > Teclado. Teclas no comprobadas con Audacity en español."
+}

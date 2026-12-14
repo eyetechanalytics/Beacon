@@ -1,0 +1,62 @@
+[
+"-- AppReader (All Applications) --",
+[
+"Caps Lock + Alt + R",
+"Launch AppReader for the current application"
+],
+[
+"Caps Lock + Alt + A",
+"Launch AppReader in App View"
+],
+[
+"Caps Lock + Alt + T",
+"Launch AppReader in Text View"
+],
+[
+"Caps Lock + Alt + Left Mouse Click",
+"Launch AppReader and read from the pointer"
+],
+[
+"Escape",
+"Stop AppReader"
+],
+"-- Magnification Controls --",
+[
+"Caps Lock + Up Arrow",
+"Increase zoom level"
+],
+[
+"Caps Lock + Down Arrow",
+"Decrease zoom level"
+],
+[
+"Caps Lock + Ctrl + Enter",
+"Turn ZoomText on or off"
+],
+[
+"Caps Lock + Z",
+"Change zoom window type"
+],
+[
+"Caps Lock + Enter",
+"Toggle between the current zoom level and 1x"
+],
+"-- Text-to-Speech --",
+[
+"Caps Lock + Alt + Enter",
+"Voice on or off"
+],
+[
+"Caps Lock + Alt + S",
+"Launch the SpeakIt tool (click or drag to read)"
+],
+[
+"Caps Lock + Alt + Right Arrow / Left Arrow",
+"Say next / previous sentence"
+],
+"-- Find & Navigation Assist --",
+[
+"Caps Lock + Ctrl + F",
+"Launch Finder (search, skim and navigate documents and web pages)"
+]
+]

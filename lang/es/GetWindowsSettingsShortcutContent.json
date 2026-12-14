@@ -1,0 +1,170 @@
+{
+ "WINDOWS SETTINGS APP SHORTCUTS": "ATAJOS DE TECLADO DE LA APLICACIÓN CONFIGURACIÓN DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Opening Settings --": "-- Abrir Configuración --",
+ "Windows + I\tOpen Settings app": [
+  "Windows + I",
+  "Abrir la aplicación Configuración"
+ ],
+ "Windows + U\tOpen Accessibility settings": [
+  "Windows + U",
+  "Abrir la configuración de Accesibilidad"
+ ],
+ "Windows + K\tOpen Cast in Quick Settings": [
+  "Windows + K",
+  "Abrir Transmitir en la Configuración rápida"
+ ],
+ "Windows + P\tOpen Project settings": [
+  "Windows + P",
+  "Abrir las opciones de Proyectar"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Tab\tCycle forward through regions": [
+  "Tab",
+  "Avanzar por las zonas"
+ ],
+ "Shift + Tab\tCycle backward through regions": [
+  "Shift + Tab",
+  "Retroceder por las zonas"
+ ],
+ "Arrow Keys\tNavigate within categories": [
+  "Arrow Keys",
+  "Moverse dentro de las categorías"
+ ],
+ "Enter\tSelect the current item in focus": [
+  "Enter",
+  "Seleccionar el elemento que tiene el foco"
+ ],
+ "Spacebar\tToggle switch or select": [
+  "Spacebar",
+  "Cambiar el interruptor o seleccionar"
+ ],
+ "Backspace\tGo back to previous page": [
+  "Backspace",
+  "Volver a la página anterior"
+ ],
+ "Alt + Left Arrow\tGo back": [
+  "Alt + Left Arrow",
+  "Ir atrás"
+ ],
+ "Esc\tClose Settings or go back": [
+  "Esc",
+  "Cerrar Configuración o volver atrás"
+ ],
+ "-- Search --": "-- Búsqueda --",
+ "Ctrl + F\tSearch settings": [
+  "Ctrl + F",
+  "Buscar en la configuración"
+ ],
+ "Windows + S, then type 'Settings'\tQuick search and open": [
+  "Windows + S, then type 'Settings'",
+  "Buscar y abrir rápidamente (en Windows en español, escriba «Configuración»)"
+ ],
+ "Enter\tExecute search": [
+  "Enter",
+  "Ejecutar la búsqueda"
+ ],
+ "Esc\tClear search": [
+  "Esc",
+  "Borrar la búsqueda"
+ ],
+ "-- Quick Access to Categories --": "-- Acceso rápido a las categorías --",
+ "Type and press Enter when Settings is open:": "Con Configuración abierta, escriba y pulse Intro (en Windows en español, escriba el nombre en español):",
+ "'System'\tGo to System settings": [
+  "'System'",
+  "Ir a la configuración de Sistema"
+ ],
+ "'Devices'\tGo to Devices settings": [
+  "'Devices'",
+  "Ir a la configuración de Dispositivos"
+ ],
+ "'Phone'\tGo to Phone settings": [
+  "'Phone'",
+  "Ir a la configuración de Teléfono"
+ ],
+ "'Network'\tGo to Network & Internet": [
+  "'Network'",
+  "Ir a Red e Internet"
+ ],
+ "'Personalization'\tGo to Personalization": [
+  "'Personalization'",
+  "Ir a Personalización"
+ ],
+ "'Apps'\tGo to Apps settings": [
+  "'Apps'",
+  "Ir a la configuración de Aplicaciones"
+ ],
+ "'Accounts'\tGo to Accounts settings": [
+  "'Accounts'",
+  "Ir a la configuración de Cuentas"
+ ],
+ "'Time'\tGo to Time & Language": [
+  "'Time'",
+  "Ir a Hora e idioma"
+ ],
+ "'Gaming'\tGo to Gaming settings": [
+  "'Gaming'",
+  "Ir a la configuración de Juegos"
+ ],
+ "'Ease'\tGo to Accessibility": [
+  "'Ease'",
+  "Ir a Accesibilidad"
+ ],
+ "'Privacy'\tGo to Privacy & Security": [
+  "'Privacy'",
+  "Ir a Privacidad y seguridad"
+ ],
+ "'Update'\tGo to Windows Update": [
+  "'Update'",
+  "Ir a Windows Update"
+ ],
+ "-- Common Settings Shortcuts --": "-- Atajos comunes de configuración --",
+ "Windows + X\tQuick admin menu (Power User menu)": [
+  "Windows + X",
+  "Menú rápido de administración (menú de usuario avanzado)"
+ ],
+ "Windows + R, type 'ms-settings:'\tDirect settings shortcuts": [
+  "Windows + R, type 'ms-settings:'",
+  "Accesos directos a páginas de configuración"
+ ],
+ "Examples:": "Ejemplos:",
+ "ms-settings:display  - Display settings": "ms-settings:display  - Configuración de pantalla",
+ "ms-settings:sound    - Sound settings": "ms-settings:sound    - Configuración de sonido",
+ "ms-settings:network-wifi - Wi-Fi settings": "ms-settings:network-wifi - Configuración de Wi-Fi",
+ "ms-settings:bluetooth - Bluetooth settings": "ms-settings:bluetooth - Configuración de Bluetooth",
+ "ms-settings:privacy-microphone - Microphone privacy": "ms-settings:privacy-microphone - Privacidad del micrófono",
+ "-- Within Settings Pages --": "-- Dentro de las páginas de configuración --",
+ "F5\tRefresh current page": [
+  "F5",
+  "Actualizar la página actual"
+ ],
+ "Ctrl + R\tRefresh current page": [
+  "Ctrl + R",
+  "Actualizar la página actual"
+ ],
+ "Page Up/Page Down\tScroll within settings page": [
+  "Page Up/Page Down",
+  "Desplazarse dentro de la página"
+ ],
+ "Home\tGo to top of page": [
+  "Home",
+  "Ir al principio de la página"
+ ],
+ "End\tGo to bottom of page": [
+  "End",
+  "Ir al final de la página"
+ ],
+ "-- Accessibility in Settings --": "-- Accesibilidad en Configuración --",
+ "F6\tCycle through page sections": [
+  "F6",
+  "Recorrer las secciones de la página"
+ ],
+ "Ctrl + F6\tCycle through panes": [
+  "Ctrl + F6",
+  "Recorrer los paneles"
+ ],
+ "Alt + D\tGo to address/breadcrumb area": [
+  "Alt + D",
+  "Ir a la zona de la dirección o ruta de navegación"
+ ],
+ "Note: Settings app layout and shortcuts may vary between Windows versions.": "Nota: el diseño y los atajos de Configuración pueden variar entre versiones de Windows."
+}

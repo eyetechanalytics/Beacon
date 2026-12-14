@@ -1,0 +1,31 @@
+{
+ "-- General Dragon Commands (All Applications) --": "-- Comandos generales de Dragon (todas las aplicaciones; comandos en inglés) --",
+ "[Scratch that]\tDelete last utterance": [
+  "[Scratch that]",
+  "Eliminar lo último que se dijo"
+ ],
+ "[Undo that]\tUndo last action": [
+  "[Undo that]",
+  "Deshacer la última acción"
+ ],
+ "[Click <control>]\tClick any visible button or control by name": [
+  "[Click <control>]",
+  "Hacer clic en cualquier botón o control visible por su nombre"
+ ],
+ "[Press <key>]\tPress a specific keyboard key by voice": [
+  "[Press <key>]",
+  "Pulsar una tecla concreta con la voz"
+ ],
+ "[Microphone off]\tTurn microphone off": [
+  "[Microphone off]",
+  "Apagar el micrófono"
+ ],
+ "[What can I say]\tOpen Dragon command reference": [
+  "[What can I say]",
+  "Abrir la referencia de comandos de Dragon"
+ ],
+ "Plus (+) numpad\tToggle microphone on/off": [
+  "Plus (+) numpad",
+  "Activar o desactivar el micrófono"
+ ]
+}

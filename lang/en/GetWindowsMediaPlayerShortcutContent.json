@@ -1,0 +1,172 @@
+[
+"WINDOWS MEDIA PLAYER SHORTCUTS",
+"-- Note: Shortcuts might vary slightly between WMP versions. --",
+"-- Playback Controls --",
+[
+"Ctrl + P",
+"Play or pause"
+],
+[
+"Ctrl + S",
+"Stop playback"
+],
+[
+"Ctrl + F",
+"Next track"
+],
+[
+"Ctrl + B",
+"Previous track"
+],
+[
+"Ctrl + Shift + F",
+"Fast forward"
+],
+[
+"Ctrl + Shift + B",
+"Rewind"
+],
+[
+"F8",
+"Decrease volume"
+],
+[
+"F9",
+"Increase volume"
+],
+[
+"F10",
+"Show the Library menu bar"
+],
+[
+"F7",
+"Mute/unmute volume"
+],
+"-- Window and Display --",
+[
+"Alt + 1",
+"Video size 50%"
+],
+[
+"Alt + 2",
+"Video size 100%"
+],
+[
+"Alt + 3",
+"Video size 200%"
+],
+[
+"Alt + Enter",
+"Toggle full-screen mode"
+],
+[
+"Ctrl + 1",
+"Switch to Library view"
+],
+[
+"Ctrl + 2",
+"Switch to Skin mode"
+],
+[
+"Ctrl + 3",
+"Switch to Player mode (Now Playing)"
+],
+[
+"Ctrl + M",
+"Show/hide menu bar (in Library mode)"
+],
+"-- DVD Playback (if applicable) --",
+[
+"Ctrl + Shift + M",
+"DVD menu"
+],
+[
+"Ctrl + Shift + C",
+"Toggle captions/subtitles"
+],
+"-- Other --",
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + J",
+"Eject CD or DVD (if applicable); Ctrl + E focuses the Search box"
+],
+[
+"Ctrl + H",
+"Turn shuffle on/off"
+],
+[
+"Ctrl + T",
+"Turn repeat on/off"
+],
+[
+"F1",
+"Open Help"
+],
+"-- Windows 11 Media Player (2022+, modern replacement) --",
+"Note: The classic Windows Media Player (WMP 12) shortcuts above apply to Windows 10 and earlier. Windows 11 ships a new modern 'Media Player' app that replaces both WMP 12 and Groove Music.",
+[
+"Spacebar",
+"Play / Pause"
+],
+[
+"Left / Right Arrow",
+"Seek back / forward 10 seconds (video) or previous/next track (audio)"
+],
+[
+"Ctrl + Left / Right",
+"Previous / Next track"
+],
+[
+"Up / Down Arrow",
+"Volume up / down"
+],
+[
+"F",
+"Toggle full screen (video)"
+],
+[
+"Esc",
+"Exit full screen"
+],
+[
+"M",
+"Mute / unmute"
+],
+[
+"Ctrl + L",
+"Open URL / stream"
+],
+[
+"Ctrl + H",
+"Toggle shuffle"
+],
+[
+"Ctrl + R",
+"Toggle repeat mode (Off / All / One)"
+],
+[
+"Ctrl + P",
+"Create new playlist"
+],
+[
+"Ctrl + F",
+"Search library"
+],
+[
+"F5",
+"Refresh library"
+],
+[
+"Ctrl + ,",
+"Open Settings"
+],
+[
+"Alt + Left Arrow",
+"Back (navigation)"
+],
+"-- Verified: 2026 --",
+"The Windows 11 Media Player app also supports video playback (.mp4/.mkv/.mov), CD audio ripping, and basic video trimming. It replaced Groove Music. Windows Media Player Legacy (WMP 12) can still be installed as an optional feature under Settings > Apps > Optional features."
+]

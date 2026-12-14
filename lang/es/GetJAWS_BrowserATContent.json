@@ -1,0 +1,138 @@
+{
+ "-- Virtual Cursor Navigation --": "-- Navegación con el Cursor Virtual --",
+ "Insert + Z\tToggle Virtual PC Cursor on/off": [
+  "Insert + Z",
+  "Activar o desactivar el Cursor del PC Virtual"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading at level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "Tab / Shift + Tab\tNext/Previous link": [
+  "Tab / Shift + Tab",
+  "Enlace siguiente/anterior"
+ ],
+ "K / Shift + K\tNext/Previous PlaceMarker": [
+  "K / Shift + K",
+  "Marcador siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form control": [
+  "F / Shift + F",
+  "Control de formulario siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "E / Shift + E\tNext/Previous edit field": [
+  "E / Shift + E",
+  "Campo de edición siguiente/anterior"
+ ],
+ "X / Shift + X\tNext/Previous checkbox": [
+  "X / Shift + X",
+  "Casilla de verificación siguiente/anterior"
+ ],
+ "C / Shift + C\tNext/Previous combo box": [
+  "C / Shift + C",
+  "Cuadro combinado siguiente/anterior"
+ ],
+ "A / Shift + A\tNext/Previous radio button": [
+  "A / Shift + A",
+  "Botón de opción siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "L / Shift + L\tNext/Previous list": [
+  "L / Shift + L",
+  "Lista siguiente/anterior"
+ ],
+ "I / Shift + I\tNext/Previous list item": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior"
+ ],
+ "N / Shift + N\tSkip past links to the next/previous non-link text": [
+  "N / Shift + N",
+  "Saltar los enlaces hasta el texto sin enlaces siguiente/anterior"
+ ],
+ "R / Shift + R\tNext/Previous region (landmark)": [
+  "R / Shift + R",
+  "Región siguiente/anterior"
+ ],
+ "Q\tMove to main region": [
+  "Q",
+  "Ir a la región principal"
+ ],
+ "-- Element Lists --": "-- Listas de elementos --",
+ "Insert + F6\tOpen headings list": [
+  "Insert + F6",
+  "Abrir la lista de encabezados"
+ ],
+ "Insert + F7\tOpen links list": [
+  "Insert + F7",
+  "Abrir la lista de enlaces"
+ ],
+ "Insert + F5\tOpen form fields list": [
+  "Insert + F5",
+  "Abrir la lista de campos de formulario"
+ ],
+ "Insert + F3\tOpen Elements List (all page features)": [
+  "Insert + F3",
+  "Abrir la lista de elementos (todos los elementos de la página)"
+ ],
+ "Insert + F9\tOpen frames list": [
+  "Insert + F9",
+  "Abrir la lista de marcos"
+ ],
+ "Insert + A\tRead address bar": [
+  "Insert + A",
+  "Leer la barra de direcciones"
+ ],
+ "Ctrl + Insert + R\tList regions (Ctrl + Insert + B, E, T and other quick key letters list those elements)": [
+  "Ctrl + Insert + R",
+  "Lista de regiones (Ctrl + Insert + B, E, T y otras letras de navegación rápida muestran esos elementos)"
+ ],
+ "-- Forms & Interaction --": "-- Formularios e interacción --",
+ "Enter\tEnter Forms Mode (activate form field)": [
+  "Enter",
+  "Entrar en el modo formularios (activar el campo de formulario)"
+ ],
+ "Numpad Plus\tExit Forms Mode": [
+  "Numpad Plus",
+  "Salir del modo formularios"
+ ],
+ "Escape\tExit Forms Mode / return to Virtual Cursor": [
+  "Escape",
+  "Salir del modo formularios y volver al Cursor Virtual"
+ ],
+ "-- Reading & Misc --": "-- Lectura y otros --",
+ "Insert + Down Arrow\tRead page from current position": [
+  "Insert + Down Arrow",
+  "Leer la página desde la posición actual"
+ ],
+ "Insert + Space, P, C\tPicture Smart - describe the current graphic": [
+  "Insert + Space, P, C",
+  "Picture Smart: describir el gráfico actual"
+ ],
+ "Insert + Shift + E\tPage Explorer - AI summary of the current web page (JAWS 2026+)": [
+  "Insert + Shift + E",
+  "Page Explorer: resumen con IA de la página web actual (JAWS 2026 y posteriores)"
+ ],
+ "Insert + V\tJAWS Quick Settings (adjust verbosity for web)": [
+  "Insert + V",
+  "Opciones rápidas de JAWS (ajustar la verbosidad en la web)"
+ ],
+ "Insert + F2\tRun JAWS Manager dialog": [
+  "Insert + F2",
+  "Abrir el cuadro de gestores de JAWS"
+ ]
+}

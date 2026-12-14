@@ -1,0 +1,149 @@
+{
+ "CANVA KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE CANVA",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Canva editor in browser or desktop. Canva publishes a current shortcuts help page and an official shortcuts infographic; some shortcuts can vary by editor type or focused object.": "Se aplica a: editor de Canva en el navegador o en el escritorio. Canva publica una página de ayuda con los atajos actuales y una infografía oficial; algunos atajos cambian según el tipo de editor o el objeto que tiene el foco.",
+ "Tip: In Canva, use search if a command is not available from the current focus or design type.": "Sugerencia: en Canva, use la búsqueda si un comando no está disponible desde el foco o el tipo de diseño actual.",
+ "-- Moving Elements --": "-- Mover elementos --",
+ "Arrow Keys\tMove selected element 1 pixel": [
+  "Arrow Keys",
+  "Mover el elemento seleccionado 1 píxel"
+ ],
+ "Shift + Arrow Keys\tMove selected element 10 pixels": [
+  "Shift + Arrow Keys",
+  "Mover el elemento seleccionado 10 píxeles"
+ ],
+ "Esc\tDeselect selected element": [
+  "Esc",
+  "Anular la selección del elemento"
+ ],
+ "Ctrl + [ or Ctrl + Up\tMove element up in layer/order": [
+  "Ctrl + [ or Ctrl + Up",
+  "Subir el elemento en el orden de capas"
+ ],
+ "Ctrl + ] or Ctrl + Down\tMove element down in layer/order": [
+  "Ctrl + ] or Ctrl + Down",
+  "Bajar el elemento en el orden de capas"
+ ],
+ "Ctrl + Alt + [\tSelect previous overlapping element": [
+  "Ctrl + Alt + [",
+  "Seleccionar el elemento superpuesto anterior"
+ ],
+ "Ctrl + Alt + ]\tSelect next overlapping element": [
+  "Ctrl + Alt + ]",
+  "Seleccionar el elemento superpuesto siguiente"
+ ],
+ "-- Text --": "-- Texto --",
+ "T\tAdd text element": [
+  "T",
+  "Añadir un elemento de texto"
+ ],
+ "Ctrl + Shift + L\tLeft align text": [
+  "Ctrl + Shift + L",
+  "Alinear el texto a la izquierda"
+ ],
+ "Ctrl + Shift + C\tCenter align text": [
+  "Ctrl + Shift + C",
+  "Centrar el texto"
+ ],
+ "Ctrl + Shift + R\tRight align text": [
+  "Ctrl + Shift + R",
+  "Alinear el texto a la derecha"
+ ],
+ "Ctrl + Alt + C\tCopy style to another text box": [
+  "Ctrl + Alt + C",
+  "Copiar el estilo para otro cuadro de texto"
+ ],
+ "Ctrl + Alt + V\tPaste style to another text box": [
+  "Ctrl + Alt + V",
+  "Pegar el estilo en otro cuadro de texto"
+ ],
+ "Ctrl + Alt + J\tMatch textbox width in a grouped textbox set": [
+  "Ctrl + Alt + J",
+  "Igualar el ancho de los cuadros de texto de un grupo"
+ ],
+ "Ctrl + Shift + K\tTransform text to uppercase": [
+  "Ctrl + Shift + K",
+  "Convertir el texto a mayúsculas"
+ ],
+ "-- Selection and Objects --": "-- Selección y objetos --",
+ "Slash /:                Start searching": "Barra /:                Empezar a buscar",
+ "Delete\tDelete selected element": [
+  "Delete",
+  "Eliminar el elemento seleccionado"
+ ],
+ "Ctrl + C\tCopy elements": [
+  "Ctrl + C",
+  "Copiar elementos"
+ ],
+ "Ctrl + V\tPaste elements": [
+  "Ctrl + V",
+  "Pegar elementos"
+ ],
+ "Ctrl + G\tGroup selected elements": [
+  "Ctrl + G",
+  "Agrupar los elementos seleccionados"
+ ],
+ "Ctrl + Shift + G\tUngroup selected elements": [
+  "Ctrl + Shift + G",
+  "Desagrupar los elementos seleccionados"
+ ],
+ "Ctrl + A\tSelect all elements": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos"
+ ],
+ "Shift + Click\tAdd or remove elements from selection": [
+  "Shift + Click",
+  "Añadir o quitar elementos de la selección"
+ ],
+ "Ctrl + Click\tSelect element behind overlapping elements": [
+  "Ctrl + Click",
+  "Seleccionar el elemento que queda detrás de otros"
+ ],
+ "Shift + Drag\tResize proportionally": [
+  "Shift + Drag",
+  "Cambiar el tamaño proporcionalmente"
+ ],
+ "Alt + Drag\tDuplicate selected element": [
+  "Alt + Drag",
+  "Duplicar el elemento seleccionado"
+ ],
+ "Ctrl + D\tDuplicate selected element": [
+  "Ctrl + D",
+  "Duplicar el elemento seleccionado"
+ ],
+ "-- Editing and View --": "-- Edición y vista --",
+ "Ctrl + Z\tUndo action": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo action": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + Plus\tZoom in": [
+  "Ctrl + Plus",
+  "Acercar"
+ ],
+ "Ctrl + Minus\tZoom out": [
+  "Ctrl + Minus",
+  "Alejar"
+ ],
+ "Ctrl + Colon twice\tShow grid lines": [
+  "Ctrl + Colon twice",
+  "Mostrar las líneas de la cuadrícula"
+ ],
+ "Shift + Alt + Plus\tIncrease grid padding": [
+  "Shift + Alt + Plus",
+  "Aumentar el margen de la cuadrícula"
+ ],
+ "Shift + Alt + Minus\tDecrease grid padding": [
+  "Shift + Alt + Minus",
+  "Reducir el margen de la cuadrícula"
+ ],
+ "Ctrl + Shift + Enter\tStart presentation mode": [
+  "Ctrl + Shift + Enter",
+  "Iniciar el modo de presentación"
+ ],
+ "-- Notes --": "-- Notas --",
+ "Canva's visual editor changes available actions based on whether text, images, pages, frames, or grouped elements are selected. If a shortcut is silent, first move focus back to the editor canvas and confirm that a compatible object is selected.": "El editor visual de Canva cambia las acciones disponibles según se haya seleccionado texto, imágenes, páginas, marcos o elementos agrupados. Si un atajo no hace nada, lleve primero el foco al lienzo del editor y compruebe que hay seleccionado un objeto compatible."
+}

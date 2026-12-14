@@ -1,0 +1,144 @@
+{
+ "YOUTUBE KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE YOUTUBE",
+ "-- Playback Controls --": "-- Controles de reproducción --",
+ "K or Spacebar\tToggle Play/Pause": [
+  "K or Spacebar",
+  "Reproducir o pausar"
+ ],
+ "J\tRewind 10 seconds": [
+  "J",
+  "Retroceder 10 segundos"
+ ],
+ "L\tFast forward 10 seconds": [
+  "L",
+  "Avanzar 10 segundos"
+ ],
+ "Left Arrow\tRewind 5 seconds": [
+  "Left Arrow",
+  "Retroceder 5 segundos"
+ ],
+ "Right Arrow\tFast forward 5 seconds": [
+  "Right Arrow",
+  "Avanzar 5 segundos"
+ ],
+ "Ctrl + Right Arrow\tGo to next chapter": [
+  "Ctrl + Right Arrow",
+  "Ir al capítulo siguiente"
+ ],
+ "Ctrl + Left Arrow\tGo to previous chapter": [
+  "Ctrl + Left Arrow",
+  "Ir al capítulo anterior"
+ ],
+ ", (comma):          Go to previous frame (while paused)": ", (coma):           Ir al fotograma anterior (en pausa)",
+ ". (period):         Go to next frame (while paused)": ". (punto):          Ir al fotograma siguiente (en pausa)",
+ "Shift + . (>)\tSpeed up playback rate": [
+  "Shift + . (>)",
+  "Aumentar la velocidad de reproducción"
+ ],
+ "Shift + , (<)\tSlow down playback rate": [
+  "Shift + , (<)",
+  "Reducir la velocidad de reproducción"
+ ],
+ "Home\tGo to beginning of video": [
+  "Home",
+  "Ir al principio del vídeo"
+ ],
+ "End\tGo to end of video": [
+  "End",
+  "Ir al final del vídeo"
+ ],
+ "Numbers 1-9:        Seek to 10% - 90% of the video duration": "Números 1 a 9:      Ir al 10 % - 90 % de la duración del vídeo",
+ "0 (zero)\tSeek to the beginning of the video": [
+  "0 (zero)",
+  "Ir al principio del vídeo"
+ ],
+ "Shift + P\tGo to previous video (in playlist)": [
+  "Shift + P",
+  "Ir al vídeo anterior (en una lista de reproducción)"
+ ],
+ "Shift + N\tGo to next video (in playlist)": [
+  "Shift + N",
+  "Ir al vídeo siguiente (en una lista de reproducción)"
+ ],
+ "-- Volume and Display --": "-- Volumen y pantalla --",
+ "M\tToggle Mute/Unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "Up Arrow\tIncrease volume 5%": [
+  "Up Arrow",
+  "Subir el volumen un 5 %"
+ ],
+ "Down Arrow\tDecrease volume 5%": [
+  "Down Arrow",
+  "Bajar el volumen un 5 %"
+ ],
+ "F\tToggle Full Screen": [
+  "F",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Esc\tExit Full Screen": [
+  "Esc",
+  "Salir de la pantalla completa"
+ ],
+ "T\tToggle Theater Mode": [
+  "T",
+  "Activar o desactivar el modo cine"
+ ],
+ "I\tToggle Miniplayer": [
+  "I",
+  "Activar o desactivar el minirreproductor"
+ ],
+ "/\tGo to search box": [
+  "/",
+  "Ir al cuadro de búsqueda"
+ ],
+ "Shift + ?\tOpen this keyboard shortcuts panel on YouTube": [
+  "Shift + ?",
+  "Abrir el panel de atajos de teclado de YouTube"
+ ],
+ "-- Captions and Subtitles --": "-- Subtítulos --",
+ "C\tToggle Captions On/Off (if available)": [
+  "C",
+  "Activar o desactivar los subtítulos (si los hay)"
+ ],
+ "O\tRotate through text opacity levels": [
+  "O",
+  "Cambiar la opacidad del texto"
+ ],
+ "W\tRotate through window opacity levels": [
+  "W",
+  "Cambiar la opacidad de la ventana"
+ ],
+ "+ (plus)\tIncrease caption font size": [
+  "+ (plus)",
+  "Aumentar el tamaño de letra de los subtítulos"
+ ],
+ "- (minus):          Decrease caption font size": "- (menos):          Reducir el tamaño de letra de los subtítulos",
+ "-- 360° Video --": "-- Vídeo en 360° --",
+ "W\tPan up": [
+  "W",
+  "Desplazar hacia arriba"
+ ],
+ "A\tPan left": [
+  "A",
+  "Desplazar a la izquierda"
+ ],
+ "S\tPan down": [
+  "S",
+  "Desplazar hacia abajo"
+ ],
+ "D\tPan right": [
+  "D",
+  "Desplazar a la derecha"
+ ],
+ "] (right bracket)\tZoom in": [
+  "] (right bracket)",
+  "Acercar"
+ ],
+ "[ (left bracket)\tZoom out": [
+  "[ (left bracket)",
+  "Alejar"
+ ],
+ "Note: Focus must be on the video player for most shortcuts to work.": "Nota: el foco debe estar en el reproductor de vídeo para que funcione la mayoría de los atajos. Las teclas de símbolos pueden estar en otro lugar en un teclado español."
+}

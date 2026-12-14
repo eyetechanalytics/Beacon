@@ -1,0 +1,135 @@
+[
+"KURZWEIL 1000 KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Kurzweil 1000 v14 through v15 (Kurzweil Education / Cambium Learning).",
+"Designed for blind users; all functions are keyboard-accessible.",
+"Verified as current 2026.",
+"-- Reading Controls --",
+[
+"F5",
+"Start or stop reading at the cursor (toggle)"
+],
+[
+"F6",
+"Go back one reading unit (line, sentence or paragraph)"
+],
+[
+"Ctrl + F5",
+"Return to the previous cursor position"
+],
+[
+"Ctrl + F6",
+"Move to the next open document"
+],
+[
+"Ctrl + Shift + F6",
+"Move to the previous open document"
+],
+[
+"F7",
+"Repeat the current reading unit"
+],
+[
+"F8",
+"Go forward one reading unit"
+],
+[
+"F11",
+"Decrease reading speed"
+],
+[
+"F12",
+"Increase reading speed"
+],
+[
+"Ctrl + Left/Right",
+"Move to the previous/next word when editing text"
+],
+[
+"Ctrl + Up/Down",
+"Skip backward/forward one paragraph"
+],
+[
+"Ctrl + Home/End",
+"Go to beginning/end of document"
+],
+"-- Document Navigation --",
+[
+"Ctrl + G",
+"Go to page"
+],
+[
+"Ctrl + F",
+"Find text"
+],
+[
+"Page Up / Page Down",
+"Go to previous/next page"
+],
+[
+"Ctrl + Page Up",
+"Move up one screen"
+],
+[
+"Ctrl + Page Down",
+"Move down one screen"
+],
+"-- File Operations --",
+[
+"Ctrl + O",
+"Open a document"
+],
+[
+"Ctrl + S",
+"Save current document"
+],
+[
+"Ctrl + P",
+"Print document"
+],
+[
+"F4",
+"Close the current document"
+],
+[
+"Ctrl + N",
+"New document"
+],
+"-- Tools & Settings --",
+[
+"Ctrl + T",
+"Hear the time (press twice for the date)"
+],
+[
+"F9",
+"Start a new scan (F9 again cancels)"
+],
+[
+"Ctrl + B",
+"Create a bookmark at the cursor (press twice for a multi-level bookmark)"
+],
+[
+"Ctrl + I",
+"Toggle italic when editing text"
+],
+[
+"F1",
+"Open Kurzweil 1000 Help"
+],
+[
+"Shift + F1",
+"Hear the current page number, line number and document name"
+],
+[
+"F3",
+"Continue the last search forward (Shift + F3 searches backward)"
+],
+[
+"Ctrl + F8",
+"Expand the selection by word, line, sentence, paragraph, page"
+],
+[
+"Alt + F4",
+"Exit Kurzweil 1000"
+]
+]

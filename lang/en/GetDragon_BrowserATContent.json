@@ -1,0 +1,48 @@
+[
+"-- Web Navigation by Voice --",
+[
+"[Go to <URL>]",
+"Navigate to a website address"
+],
+[
+"[Click <link text>]",
+"Click a specific link on the page"
+],
+[
+"[Scroll down / up]",
+"Scroll the current page"
+],
+[
+"[Scroll to bottom / top]",
+"Jump to page end or beginning"
+],
+[
+"[Go back / Go forward]",
+"Browser navigation history"
+],
+[
+"[Refresh page]",
+"Reload the current page"
+],
+[
+"[Open new tab]",
+"Open a new browser tab"
+],
+[
+"[Close tab]",
+"Close the current tab"
+],
+"-- Forms & Input --",
+[
+"[Click <button/field>]",
+"Activate a control by its visible label"
+],
+[
+"[Press Enter / Tab]",
+"Send keyboard navigation commands by voice"
+],
+[
+"[Search for <terms>]",
+"Type into the active search box"
+]
+]

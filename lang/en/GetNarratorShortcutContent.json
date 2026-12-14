@@ -1,0 +1,499 @@
+[
+"WINDOWS NARRATOR KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Windows Narrator in Windows 11 with the Standard keyboard layout. Most commands also work in Windows 10, except those marked Windows 11.",
+"The Narrator key is Caps Lock or Insert (either works).",
+"Checked against the Microsoft Narrator keyboard commands and scan mode pages, November 2026.",
+"-- Starting, Stopping and Help --",
+[
+"Windows + Ctrl + Enter",
+"Start or stop Narrator"
+],
+[
+"Windows + Ctrl + N",
+"Open Narrator settings"
+],
+[
+"Narrator + Esc",
+"Exit Narrator"
+],
+[
+"Narrator + 1",
+"Toggle input learning (describes keys as you press them)"
+],
+[
+"Narrator + F1",
+"Show commands list"
+],
+[
+"Narrator + F2",
+"Show commands for current item"
+],
+[
+"Narrator + Z",
+"Lock Narrator key"
+],
+[
+"Narrator + 3",
+"Pass keys to application"
+],
+[
+"Narrator + Alt + F",
+"Provide Narrator feedback"
+],
+"-- General Commands --",
+[
+"Narrator + Right Arrow",
+"Move to next item"
+],
+[
+"Narrator + Left Arrow",
+"Move to previous item"
+],
+[
+"Narrator + Page Up / Page Down",
+"Change view (also Ctrl + Narrator + Up Arrow / Down Arrow)"
+],
+[
+"Narrator + Enter",
+"Do primary action"
+],
+[
+"Narrator + Ctrl + Enter",
+"Toggle search mode"
+],
+[
+"Narrator + Spacebar",
+"Toggle scan mode on or off"
+],
+[
+"Narrator + F12",
+"Read current time and date"
+],
+[
+"Narrator + Backslash",
+"Read the status bar in apps such as Word, Excel and PowerPoint (Windows 11)"
+],
+[
+"Narrator + Shift + B",
+"Read battery and network status (Windows 11)"
+],
+[
+"Narrator + Alt + B",
+"Toggle braille viewer (Windows 11)"
+],
+[
+"Narrator + Ctrl + C",
+"Toggle Screen curtain (Windows 11)"
+],
+[
+"Narrator + Ctrl + D",
+"Describe image using an online service, or get the webpage source of a link"
+],
+[
+"Narrator + S",
+"Get a webpage summary (press twice for summary and popular links)"
+],
+[
+"Narrator + Shift + S",
+"Speech off (Windows 11)"
+],
+[
+"Narrator + Alt + M",
+"Toggle mouse mode"
+],
+[
+"Narrator + H",
+"Turn Outlook column header reading on or off"
+],
+[
+"Narrator + 4",
+"Change capitalization reading mode (Windows 11)"
+],
+"-- Adjust Speech --",
+[
+"Narrator + Plus (+)",
+"Increase voice speed"
+],
+[
+"Narrator + Minus (-)",
+"Decrease voice speed"
+],
+[
+"Ctrl + Narrator + Plus (+)",
+"Increase voice volume"
+],
+[
+"Ctrl + Narrator + Minus (-)",
+"Decrease voice volume"
+],
+[
+"Narrator + Alt + Plus (+)",
+"Move to the next voice (Windows 11)"
+],
+[
+"Narrator + Alt + Minus (-)",
+"Move to the previous voice (Windows 11)"
+],
+[
+"Narrator + Alt + Left Bracket",
+"Change to the prior punctuation reading mode (Windows 11)"
+],
+[
+"Narrator + Alt + Right Bracket",
+"Change to the next punctuation reading mode (Windows 11)"
+],
+[
+"Narrator + V",
+"Increase verbosity mode"
+],
+[
+"Shift + Narrator + V",
+"Decrease verbosity mode"
+],
+[
+"Narrator + 2",
+"Toggle character reading"
+],
+[
+"Narrator + Forward Slash",
+"Read context"
+],
+[
+"Narrator + Alt + Forward Slash",
+"Set read context verbosity"
+],
+[
+"Narrator + Ctrl + Forward Slash",
+"Change read context order"
+],
+"-- Read and Work with Text --",
+[
+"Ctrl",
+"Stop reading"
+],
+[
+"Narrator + Tab",
+"Read item (press twice to spell it)"
+],
+[
+"Narrator + 0 (zero)",
+"Read item advanced"
+],
+[
+"Narrator + T",
+"Read window title"
+],
+[
+"Narrator + W",
+"Read window"
+],
+[
+"Narrator + X",
+"Re-hear what Narrator spoke last"
+],
+[
+"Narrator + Ctrl + X",
+"Copy last spoken phrase to clipboard (Windows 11)"
+],
+[
+"Narrator + Alt + X",
+"Open speech recap window (Windows 11)"
+],
+[
+"Narrator + R",
+"Read from cursor"
+],
+[
+"Narrator + Down Arrow",
+"Start reading document (also Ctrl + Narrator + R)"
+],
+[
+"Narrator + C",
+"Read document"
+],
+[
+"Shift + Narrator + J",
+"Read text from start to cursor"
+],
+[
+"Narrator + Shift + Down Arrow",
+"Read selection (press twice to spell it)"
+],
+"Reading by unit:",
+[
+"Ctrl + Narrator + U / I / O",
+"Read previous / current / next page"
+],
+[
+"Ctrl + Narrator + J / K / L",
+"Read previous / current / next paragraph"
+],
+[
+"Narrator + Ctrl + M",
+"Read previous sentence"
+],
+[
+"Narrator + Ctrl + Comma",
+"Read current sentence"
+],
+[
+"Narrator + Ctrl + Period",
+"Read next sentence"
+],
+[
+"Narrator + U",
+"Read previous line"
+],
+[
+"Narrator + I",
+"Read current line (also Narrator + Up Arrow)"
+],
+[
+"Narrator + O",
+"Read next line"
+],
+[
+"Narrator + J",
+"Read previous word"
+],
+[
+"Narrator + K",
+"Read current word"
+],
+[
+"Narrator + L",
+"Read next word"
+],
+[
+"Narrator + M",
+"Read previous character"
+],
+[
+"Narrator + Comma",
+"Read current character"
+],
+[
+"Narrator + Period",
+"Read next character"
+],
+[
+"Narrator + F",
+"Read next group of formatting information"
+],
+[
+"Shift + Narrator + F",
+"Read previous group of formatting information"
+],
+[
+"Narrator + B",
+"Move to beginning of text"
+],
+[
+"Narrator + E",
+"Move to end of text"
+],
+"-- Navigate Tables --",
+[
+"Ctrl + Alt + Arrow Keys",
+"Jump to next or previous cell in the row or column"
+],
+[
+"Ctrl + Alt + Home",
+"Jump to first cell in table"
+],
+[
+"Ctrl + Alt + End",
+"Jump to last cell in table"
+],
+[
+"Ctrl + Shift + Alt + Left Arrow",
+"Read current row header"
+],
+[
+"Ctrl + Shift + Alt + Up Arrow",
+"Read current column header"
+],
+[
+"Ctrl + Shift + Alt + Right Arrow",
+"Read current row"
+],
+[
+"Ctrl + Shift + Alt + Down Arrow",
+"Read current column"
+],
+[
+"Ctrl + Shift + Alt + Forward Slash",
+"Read which row and column Narrator is in"
+],
+[
+"Ctrl + Alt + Page Up",
+"Jump to table cell"
+],
+[
+"Ctrl + Alt + Page Down",
+"Jump to cell contents"
+],
+"-- Narrator Focus, Lists and Find --",
+[
+"Narrator + Home",
+"Move to first item in window"
+],
+[
+"Narrator + End",
+"Move to last item in window"
+],
+[
+"Narrator + Backspace",
+"Go back one item"
+],
+[
+"Narrator + N",
+"Move to main landmark"
+],
+[
+"Narrator + Left Bracket",
+"Move Narrator cursor to system cursor"
+],
+[
+"Narrator + Single Quote",
+"Set focus to item"
+],
+[
+"Narrator + A",
+"Jump to linked item"
+],
+[
+"Shift + Narrator + A",
+"Jump to annotated content"
+],
+[
+"Alt + Narrator + Arrow Keys",
+"Structural navigation: Up parent, Down first child, Left and Right siblings"
+],
+[
+"Narrator + F7",
+"List of links"
+],
+[
+"Narrator + F5",
+"List of landmarks"
+],
+[
+"Narrator + F6",
+"List of headings"
+],
+[
+"Narrator + Ctrl + F",
+"Narrator Find"
+],
+[
+"Narrator + F3",
+"Continue Find forward"
+],
+[
+"Narrator + Shift + F3",
+"Continue Find backward"
+],
+"-- Scan Mode (Web, Email and Documents) --",
+[
+"Enter or Spacebar",
+"Primary action"
+],
+[
+"Shift + Enter",
+"Secondary action"
+],
+[
+"Up Arrow / Down Arrow",
+"Previous / next text or item"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-9 / Shift + 1-9",
+"Next/Previous heading at level 1-9"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"L / Shift + L",
+"Next/Previous list"
+],
+[
+"I / Shift + I",
+"Next/Previous list item"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"E / Shift + E",
+"Next/Previous edit box"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"X / Shift + X",
+"Next/Previous checkbox"
+],
+[
+"C / Shift + C",
+"Next/Previous combo box"
+],
+[
+"R / Shift + R",
+"Next/Previous radio button"
+],
+[
+"D / Shift + D",
+"Next/Previous landmark"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic or image"
+],
+[
+"J / Shift + J",
+"Next/Previous item"
+],
+[
+"N / Shift + N",
+"Text after / before a group of links"
+],
+[
+"P / Shift + P",
+"Read next/previous paragraph"
+],
+"Comma:                  Jump to beginning of element such as a table, list or landmark",
+"Period:                 Jump to end of element such as a table, list or landmark",
+[
+"Ctrl + Alt + Comma / Period",
+"Beginning / end of row in a table"
+],
+[
+"Ctrl + Alt + Shift + Comma / Period",
+"Beginning / end of column in a table"
+],
+[
+"F9",
+"Mark the beginning or end of a block of text"
+],
+[
+"F10",
+"Select all text between a mark and the current point"
+],
+"-- Verified: November 2026 --",
+"Commands follow the Standard keyboard layout. The older Legacy layout uses different keys and can be selected in Narrator settings."
+]

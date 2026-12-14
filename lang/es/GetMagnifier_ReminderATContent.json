@@ -1,0 +1,54 @@
+{
+ "-- Windows Magnifier is running --": "-- La Lupa de Windows está en ejecución --",
+ "Magnifier is a system-wide zoom tool and does not add": "La Lupa es una herramienta de zoom para todo el sistema y no agrega",
+ "application-specific shortcut commands.": "atajos específicos para cada aplicación.",
+ "-- Magnifier Controls (reminder) --": "-- Controles de la Lupa (recordatorio) --",
+ "Win + Plus (+)\tZoom in": [
+  "Win + Plus (+)",
+  "Acercar"
+ ],
+ "Win + Minus (-)\tZoom out": [
+  "Win + Minus (-)",
+  "Alejar"
+ ],
+ "Win + Esc\tExit Magnifier": [
+  "Win + Esc",
+  "Salir de la Lupa"
+ ],
+ "Ctrl + Alt + F\tFull-screen view": [
+  "Ctrl + Alt + F",
+  "Vista de pantalla completa"
+ ],
+ "Ctrl + Alt + L\tLens view": [
+  "Ctrl + Alt + L",
+  "Vista de lente"
+ ],
+ "Ctrl + Alt + D\tDocked view": [
+  "Ctrl + Alt + D",
+  "Vista acoplada"
+ ],
+ "Ctrl + Alt + M\tCycle through views": [
+  "Ctrl + Alt + M",
+  "Recorrer las vistas"
+ ],
+ "Ctrl + Alt + Minus (-)\tToggle between current zoom level and 1x": [
+  "Ctrl + Alt + Minus (-)",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "Ctrl + Alt + Arrow\tPan the magnified view": [
+  "Ctrl + Alt + Arrow",
+  "Desplazar la vista ampliada"
+ ],
+ "Ctrl + Alt + R\tResize the lens with the mouse": [
+  "Ctrl + Alt + R",
+  "Cambiar el tamaño de la lente con el ratón"
+ ],
+ "Shift + Alt + Arrow\tResize the lens with the keyboard": [
+  "Shift + Alt + Arrow",
+  "Cambiar el tamaño de la lente con el teclado"
+ ],
+ "Win + Ctrl + M\tOpen Magnifier Settings": [
+  "Win + Ctrl + M",
+  "Abrir la configuración de la Lupa"
+ ]
+}

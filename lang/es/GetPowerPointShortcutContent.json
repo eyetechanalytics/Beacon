@@ -1,0 +1,1131 @@
+{
+ "MICROSOFT POWERPOINT KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT POWERPOINT",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft PowerPoint 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).": "Se aplica a: Microsoft PowerPoint 2016, 2019, 2021, 2024 y Microsoft 365 (escritorio).",
+ "Verified against Microsoft 365 documentation current as of 2026.": "Basado en la documentación de Microsoft 365 vigente en 2026.",
+ "Most shortcuts also apply to PowerPoint 2013. PowerPoint Online shortcuts may differ.": "La mayoría de los atajos también sirven en PowerPoint 2013; los de PowerPoint para la Web pueden ser distintos. Los atajos con letras que no llevan aviso se probaron en PowerPoint de Microsoft 365 en español (diciembre de 2026) y las letras de la cinta se copiaron de la pantalla; algunos botones estaban atenuados al copiarlas.",
+ "-- Presentation Creation & Management --": "-- Crear y administrar presentaciones --",
+ "Ctrl + N\tCreate a new presentation": [
+  "=Ctrl + U",
+  "Crear una presentación nueva"
+ ],
+ "Ctrl + O\tOpen an existing presentation": [
+  "=Ctrl + A",
+  "Abrir una presentación existente"
+ ],
+ "Ctrl + S\tSave the presentation": [
+  "=Ctrl + G",
+  "Guardar la presentación"
+ ],
+ "F12\tOpen the Save As dialog box": [
+  "F12",
+  "Abrir el cuadro de diálogo Guardar como"
+ ],
+ "Ctrl + W or Ctrl + F4\tClose the presentation": [
+  "=Ctrl + R o Ctrl + F4",
+  "Cerrar la presentación"
+ ],
+ "Ctrl + P\tPrint the presentation": [
+  "Ctrl + P",
+  "Imprimir la presentación"
+ ],
+ "Ctrl + Z\tUndo an action": [
+  "Ctrl + Z",
+  "Deshacer una acción"
+ ],
+ "Ctrl + Y\tRedo an action": [
+  "Ctrl + Y",
+  "Rehacer una acción"
+ ],
+ "F1\tOpen Help": [
+  "F1",
+  "Abrir la Ayuda"
+ ],
+ "F7\tCheck spelling": [
+  "F7",
+  "Revisar la ortografía"
+ ],
+ "-- Working with Slides (Normal View) --": "-- Trabajar con diapositivas (vista Normal) --",
+ "Ctrl + M\tInsert a new slide": [
+  "Ctrl + M",
+  "Insertar una diapositiva nueva"
+ ],
+ "Ctrl + D\tDuplicate the selected slide(s) or object(s)": [
+  "=Ctrl + Mayús + D",
+  "Duplicar las diapositivas seleccionadas (probado con diapositivas; sin comprobar con objetos)"
+ ],
+ "Ctrl + Alt + M\tInsert a new comment": [
+  "Ctrl + Alt + M",
+  "Insertar un comentario nuevo (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Page Up / Page Down\tGo to the previous / next slide": [
+  "Page Up / Page Down",
+  "Ir a la diapositiva anterior / siguiente"
+ ],
+ "Home / End\tGo to the first / last slide in the slide pane": [
+  "Home / End",
+  "Ir a la primera / última diapositiva del panel de diapositivas"
+ ],
+ "Ctrl + Up/Down Arrow (in slide sorter or outline)\tMove selected slide(s) up/down": [
+  "Ctrl + Up/Down Arrow (in slide sorter or outline)",
+  "Mover las diapositivas seleccionadas hacia arriba o hacia abajo"
+ ],
+ "-- Text Formatting (when text is selected) --": "-- Formato de texto (con texto seleccionado) --",
+ "Ctrl + B\tApply or remove bold formatting": [
+  "=Ctrl + N",
+  "Aplicar o quitar negrita"
+ ],
+ "Ctrl + I\tApply or remove italic formatting": [
+  "=Ctrl + K",
+  "Aplicar o quitar cursiva"
+ ],
+ "Ctrl + U\tApply or remove underlining": [
+  "=Ctrl + S",
+  "Aplicar o quitar subrayado"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + ]\tIncrease font size by one point": [
+  "Ctrl + ]",
+  "Aumentar el tamaño de fuente un punto (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + [\tDecrease font size by one point": [
+  "Ctrl + [",
+  "Reducir el tamaño de fuente un punto (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + L\tLeft align text": [
+  "=Ctrl + Q",
+  "Alinear el texto a la izquierda"
+ ],
+ "Ctrl + E\tCenter align text": [
+  "=Ctrl + T",
+  "Centrar el texto"
+ ],
+ "Ctrl + R\tRight align text": [
+  "=Ctrl + D",
+  "Alinear el texto a la derecha"
+ ],
+ "Ctrl + J\tJustify text": [
+  "Ctrl + J",
+  "Justificar el texto"
+ ],
+ "Ctrl + T\tOpen the Font dialog box": [
+  "Ctrl + T",
+  "Abrir el cuadro de diálogo Fuente (en PowerPoint en español Ctrl + T centra el texto; la tecla del cuadro Fuente no se ha encontrado)"
+ ],
+ "Shift + F3\tChange case of selected text": [
+  "Shift + F3",
+  "Cambiar mayúsculas y minúsculas del texto seleccionado"
+ ],
+ "-- Working with Objects --": "-- Trabajar con objetos --",
+ "Ctrl + G\tGroup selected objects": [
+  "Ctrl + G",
+  "Agrupar los objetos seleccionados (en PowerPoint en español Ctrl + G guarda; la tecla para agrupar no se ha comprobado)"
+ ],
+ "Ctrl + Shift + G\tUngroup selected objects": [
+  "Ctrl + Shift + G",
+  "Desagrupar los objetos seleccionados (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + Shift + J\tRegroup selected objects": [
+  "Ctrl + Shift + J",
+  "Reagrupar los objetos seleccionados (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + Shift + C\tCopy attributes of selected object": [
+  "Ctrl + Shift + C",
+  "Copiar el formato del objeto seleccionado (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Ctrl + Shift + V\tPaste attributes to selected object": [
+  "Ctrl + Shift + V",
+  "Pegar el formato en el objeto seleccionado (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Tab / Shift + Tab\tSelect next / previous object on the slide": [
+  "Tab / Shift + Tab",
+  "Seleccionar el objeto siguiente / anterior de la diapositiva"
+ ],
+ "Arrow Keys\tNudge selected object": [
+  "Arrow Keys",
+  "Mover un poco el objeto seleccionado"
+ ],
+ "Ctrl + Arrow Keys\tNudge selected object more finely": [
+  "Ctrl + Arrow Keys",
+  "Mover el objeto seleccionado con más precisión"
+ ],
+ "Shift + Arrow Keys\tResize selected object": [
+  "Shift + Arrow Keys",
+  "Cambiar el tamaño del objeto seleccionado"
+ ],
+ "Alt + H, G, A\tAlign objects (opens Align menu)": [
+  "=Alt + O, G, 1",
+  "Menú Organizar (traer adelante, alinear, agrupar, girar)"
+ ],
+ "Alt + H, S, H\tSelect Shape (opens Shape Format tab)": [
+  "Alt + H, S, H",
+  "Seleccionar forma (abre la pestaña Formato de forma) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "-- Slide Show Presentation --": "-- Durante la presentación con diapositivas (las teclas de letras son las de PowerPoint en inglés y no se han comprobado en español) --",
+ "F5\tStart the slide show from the beginning": [
+  "F5",
+  "Iniciar la presentación desde el principio"
+ ],
+ "Shift + F5\tStart the slide show from the current slide": [
+  "Shift + F5",
+  "Iniciar la presentación desde la diapositiva actual"
+ ],
+ "Alt + F5\tStart the slide show in Presenter View": [
+  "Alt + F5",
+  "Iniciar la presentación en la vista Moderador"
+ ],
+ "Esc\tEnd the slide show": [
+  "Esc",
+  "Terminar la presentación"
+ ],
+ "N, Enter, Page Down, Right Arrow, Down Arrow, or Spacebar\tPerform the next animation or advance to the next slide": [
+  "N, Enter, Page Down, Right Arrow, Down Arrow, or Spacebar",
+  "Ejecutar la animación siguiente o pasar a la diapositiva siguiente"
+ ],
+ "P, Page Up, Left Arrow, Up Arrow, or Backspace\tPerform the previous animation or return to the previous slide": [
+  "P, Page Up, Left Arrow, Up Arrow, or Backspace",
+  "Ejecutar la animación anterior o volver a la diapositiva anterior"
+ ],
+ "[Number] + Enter\tGo to slide number [Number]": [
+  "[Number] + Enter",
+  "Ir a la diapositiva con ese número"
+ ],
+ "B or . (period)\tDisplay a black screen, or return to the slide show from a black screen": [
+  "B or . (period)",
+  "Mostrar una pantalla negra o volver de ella a la presentación"
+ ],
+ "W or , (comma)\tDisplay a white screen, or return to the slide show from a white screen": [
+  "W or , (comma)",
+  "Mostrar una pantalla blanca o volver de ella a la presentación"
+ ],
+ "S\tStop or restart an automatic slide show": [
+  "S",
+  "Detener o reanudar una presentación automática"
+ ],
+ "Ctrl + P\tChange the pointer to a pen": [
+  "Ctrl + P",
+  "Cambiar el puntero a un lápiz"
+ ],
+ "Ctrl + A\tChange the pointer to an arrow": [
+  "Ctrl + A",
+  "Cambiar el puntero a una flecha"
+ ],
+ "Ctrl + L\tChange the pointer to a laser pointer": [
+  "Ctrl + L",
+  "Cambiar el puntero a un puntero láser"
+ ],
+ "Ctrl + E\tChange the pointer to an eraser": [
+  "Ctrl + E",
+  "Cambiar el puntero a un borrador"
+ ],
+ "Ctrl + M\tShow or hide ink markup": [
+  "Ctrl + M",
+  "Mostrar u ocultar las anotaciones a lápiz"
+ ],
+ "E\tErase drawing on screen": [
+  "E",
+  "Borrar los dibujos de la pantalla"
+ ],
+ "Ctrl + H\tHide pointer and navigation button temporarily": [
+  "Ctrl + H",
+  "Ocultar temporalmente el puntero y los botones de navegación"
+ ],
+ "Ctrl + S\tView the All Slides dialog box (during the show)": [
+  "Ctrl + S",
+  "Ver el cuadro Todas las diapositivas (durante la presentación)"
+ ],
+ "Ctrl + T\tView the computer taskbar (during the show)": [
+  "Ctrl + T",
+  "Ver la barra de tareas del equipo (durante la presentación)"
+ ],
+ "Alt + X\tChange the camera source for cameo (during the show, Microsoft 365)": [
+  "Alt + X",
+  "Cambiar la cámara de Cameo (durante la presentación, Microsoft 365)"
+ ],
+ "Shift + F10 or Right-click\tShow the shortcut menu": [
+  "Shift + F10 or Right-click",
+  "Mostrar el menú contextual"
+ ],
+ "-- Outline View --": "-- Vista Esquema --",
+ "Alt + Shift + Left Arrow\tPromote a paragraph": [
+  "Alt + Shift + Left Arrow",
+  "Aumentar el nivel de un párrafo"
+ ],
+ "Alt + Shift + Right Arrow\tDemote a paragraph": [
+  "Alt + Shift + Right Arrow",
+  "Disminuir el nivel de un párrafo"
+ ],
+ "Alt + Shift + Up Arrow\tMove selected paragraphs up": [
+  "Alt + Shift + Up Arrow",
+  "Mover hacia arriba los párrafos seleccionados"
+ ],
+ "Alt + Shift + Down Arrow\tMove selected paragraphs down": [
+  "Alt + Shift + Down Arrow",
+  "Mover hacia abajo los párrafos seleccionados"
+ ],
+ "Alt + Shift + 1\tShow heading level 1": [
+  "Alt + Shift + 1",
+  "Mostrar el nivel de título 1"
+ ],
+ "Alt + Shift + Plus (+)\tExpand text below a heading": [
+  "Alt + Shift + Plus (+)",
+  "Expandir el texto bajo un título"
+ ],
+ "Alt + Shift + Minus (-)\tCollapse text below a heading": [
+  "Alt + Shift + Minus (-)",
+  "Contraer el texto bajo un título"
+ ],
+ "-- Ribbon Key Tips (Alt Key Access) --": "-- Sugerencias de teclas de la cinta de opciones (acceso con Alt) --",
+ "Press and release Alt (or F10) to show Key Tips. Then press the letter(s) for your command.": "Pulse y suelte Alt (o F10) para ver las sugerencias de teclas y después pulse la letra o letras del comando. Las letras cambian con el idioma y la versión de Office: guíese siempre por las que aparecen en pantalla.",
+ "Press Esc or Alt again to cancel Key Tips.": "Pulse Esc o Alt otra vez para cancelar las sugerencias de teclas.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + F\tFile (Backstage view)": [
+  "=Alt + A",
+  "Archivo (vista Backstage)"
+ ],
+ "Alt + H\tHome tab": [
+  "=Alt + O",
+  "Pestaña Inicio"
+ ],
+ "Alt + N\tInsert tab": [
+  "=Alt + B, 2",
+  "Pestaña Insertar"
+ ],
+ "Alt + JI\tDraw tab (when enabled)": [
+  "=Alt + J, I",
+  "Pestaña Dibujar (si está activada)"
+ ],
+ "Alt + G\tDesign tab": [
+  "=Alt + S",
+  "Pestaña Diseño"
+ ],
+ "Alt + K\tTransitions tab": [
+  "=Alt + T",
+  "Pestaña Transiciones"
+ ],
+ "Alt + A\tAnimations tab": [
+  "=Alt + X",
+  "Pestaña Animaciones"
+ ],
+ "Alt + S\tSlide Show tab": [
+  "=Alt + Ó",
+  "Pestaña Presentación con diapositivas"
+ ],
+ "Alt + E\tRecording tab": [
+  "=Alt + Y, 1",
+  "Pestaña Grabar"
+ ],
+ "Alt + R\tReview tab": [
+  "Alt + R",
+  "Pestaña Revisar"
+ ],
+ "Alt + W\tView tab": [
+  "Alt + W",
+  "Pestaña Vista"
+ ],
+ "Alt + JT\tTable Tools Design (contextual)": [
+  "Alt + JT",
+  "Diseño de tabla (contextual) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Alt + JL\tTable Tools Layout (contextual)": [
+  "Alt + JL",
+  "Disposición de tabla (contextual) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Alt + JD\tShape / Drawing Format (contextual)": [
+  "Alt + JD",
+  "Formato de forma (contextual) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Alt + JP\tPicture Format (contextual)": [
+  "Alt + JP",
+  "Formato de imagen (contextual) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Alt + Y, 2\tHelp tab": [
+  "=Alt + N",
+  "Pestaña Ayuda"
+ ],
+ "Alt + Q\tSearch / Tell Me what you want to do": [
+  "Alt + Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- File (Backstage) Menu (Alt + F, then) --": "-- Menú Archivo (vista Backstage) (la letra de la pestaña y después) --",
+ "H\tHome": [
+  "=I",
+  "Inicio"
+ ],
+ "N\tNew": [
+  "N",
+  "Nuevo"
+ ],
+ "O\tOpen": [
+  "=Q",
+  "Abrir"
+ ],
+ "I\tInfo": [
+  "=F",
+  "Información"
+ ],
+ "S\tSave": [
+  "=D",
+  "Guardar"
+ ],
+ "A\tSave As": [
+  "=V",
+  "Guardar como"
+ ],
+ "P\tPrint": [
+  "=K",
+  "Imprimir"
+ ],
+ "D\tShare": [
+  "=H",
+  "Compartir"
+ ],
+ "E\tExport": [
+  "=X",
+  "Exportar"
+ ],
+ "T\tOptions": [
+  "=O",
+  "Opciones"
+ ],
+ "C\tClose": [
+  "=E",
+  "Cerrar"
+ ],
+ "-- Home Tab (Alt + H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "VS\tPaste Special": [
+  "VS",
+  "Pegado especial (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "I\tNew Slide": [
+  "=PN",
+  "Nueva diapositiva"
+ ],
+ "L\tLayout": [
+  "=ID",
+  "Diseño de la diapositiva"
+ ],
+ "G\tReset slide": [
+  "=SV",
+  "Restablecer la diapositiva"
+ ],
+ "O\tSection (menu)": [
+  "=T1",
+  "Sección (menú)"
+ ],
+ "FF\tFont Name": [
+  "=FU",
+  "Nombre de la fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "FG\tIncrease Font Size": [
+  "=FA",
+  "Aumentar tamaño de fuente"
+ ],
+ "FK\tDecrease Font Size": [
+  "=TD",
+  "Disminuir tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "4\tStrikethrough": [
+  "4",
+  "Tachado"
+ ],
+ "5\tText Shadow": [
+  "5",
+  "Sombra de texto"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "6\tCharacter Spacing": [
+  "6",
+  "Espaciado entre caracteres"
+ ],
+ "7\tChange Case": [
+  "=71",
+  "Cambiar mayúsculas y minúsculas"
+ ],
+ "E\tClear Formatting": [
+  "=WO",
+  "Borrar todo el formato"
+ ],
+ "U\tBullets": [
+  "=QI",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=QN",
+  "Numeración"
+ ],
+ "AO\tDecrease List Level": [
+  "=PI",
+  "Disminuir nivel de lista"
+ ],
+ "AI\tIncrease List Level": [
+  "=GU",
+  "Aumentar nivel de lista"
+ ],
+ "K\tLine Spacing": [
+  "=EI",
+  "Interlineado"
+ ],
+ "T\tText Direction": [
+  "=RD",
+  "Dirección del texto"
+ ],
+ "AT\tAlign Text (Top/Middle/Bottom)": [
+  "=NA",
+  "Alinear texto (arriba, en el medio, abajo)"
+ ],
+ "M\tConvert to SmartArt": [
+  "=OC",
+  "Convertir en SmartArt"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "AJ\tJustify": [
+  "=UU",
+  "Justificar"
+ ],
+ "S1\tColumns": [
+  "=WC",
+  "Columnas"
+ ],
+ "SH\tShapes gallery": [
+  "=72",
+  "Galería de formas"
+ ],
+ "A\tArrange menu (Bring Forward, Send Back, Group, Align, Rotate, Selection Pane)": [
+  "=G1",
+  "Menú Organizar (traer adelante, enviar atrás, agrupar, alinear, girar, panel de selección)"
+ ],
+ "SG\tShape Style": [
+  "=RS",
+  "Estilos rápidos de forma"
+ ],
+ "SF\tShape Fill": [
+  "=NE",
+  "Relleno de forma"
+ ],
+ "SO\tShape Outline": [
+  "SO",
+  "Contorno de forma"
+ ],
+ "SE\tShape Effects": [
+  "=MF",
+  "Efectos de forma"
+ ],
+ "D\tDesigner pane (M365)": [
+  "=D2",
+  "Panel Diseñador (Microsoft 365)"
+ ],
+ "FD\tFind": [
+  "=BU",
+  "Buscar (Buscar y reemplazar)"
+ ],
+ "R\tReplace": [
+  "=BU",
+  "Reemplazar (Buscar y reemplazar)"
+ ],
+ "SL\tSelect menu": [
+  "=Ó",
+  "Menú Seleccionar"
+ ],
+ "-- Insert Tab (Alt + N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "NS\tNew Slide": [
+  "=P1",
+  "Nueva diapositiva"
+ ],
+ "T\tTable": [
+  "=BA",
+  "Tabla"
+ ],
+ "P\tPictures (PD=This Device, PS=Stock Images, PO=Online Pictures)": [
+  "=I1",
+  "Imágenes (dentro del menú, siga las letras en pantalla)"
+ ],
+ "SC\tScreenshot": [
+  "=AA",
+  "Captura de pantalla"
+ ],
+ "PH\tPhoto Album": [
+  "=L",
+  "Álbum de fotografías"
+ ],
+ "SH\tShapes": [
+  "=7",
+  "Formas"
+ ],
+ "I1\tIcons": [
+  "=NS",
+  "Iconos"
+ ],
+ "3D\t3D Models": [
+  "=S3",
+  "Modelos 3D"
+ ],
+ "M\tSmartArt": [
+  "=RM",
+  "SmartArt"
+ ],
+ "C\tChart": [
+  "=X",
+  "Gráfico"
+ ],
+ "Z\tZoom (Summary/Section/Slide Zoom)": [
+  "=V1",
+  "Vista general (de resumen, de sección o de diapositiva)"
+ ],
+ "I\tLink / Hyperlink": [
+  "=I2",
+  "Vínculo / Hipervínculo"
+ ],
+ "ZA\tAction (action button links)": [
+  "=N1",
+  "Acción"
+ ],
+ "L\tNew Comment": [
+  "=G1",
+  "Nuevo comentario"
+ ],
+ "X\tText Box": [
+  "=BC",
+  "Cuadro de texto"
+ ],
+ "H\tHeader & Footer": [
+  "=EN",
+  "Encabezado y pie de página"
+ ],
+ "W\tWordArt": [
+  "W",
+  "WordArt"
+ ],
+ "D\tDate & Time": [
+  "=J",
+  "Fecha y hora"
+ ],
+ "SN\tSlide Number": [
+  "=MN",
+  "Número de diapositiva"
+ ],
+ "J\tObject": [
+  "=H",
+  "Objeto"
+ ],
+ "E\tEquation": [
+  "=C2",
+  "Ecuación"
+ ],
+ "U\tSymbol": [
+  "=SO",
+  "Símbolo"
+ ],
+ "V\tVideo (VE=Stock Videos, VO=Online Video, VP=This Device, VR=Screen Recording)": [
+  "=V2",
+  "Vídeo (dentro del menú, siga las letras en pantalla)"
+ ],
+ "AU\tAudio (A=This PC, AO=Online Audio, AR=Record Audio)": [
+  "=U",
+  "Audio (dentro del menú, siga las letras en pantalla)"
+ ],
+ "R\tScreen Recording": [
+  "=G2",
+  "Grabación de pantalla"
+ ],
+ "-- Design Tab (Alt + G, then) --": "-- Pestaña Diseño (la letra de la pestaña y después) --",
+ "H\tThemes gallery": [
+  "=T",
+  "Galería de temas"
+ ],
+ "V\tVariants": [
+  "V",
+  "Variantes"
+ ],
+ "S\tSlide Size (S=Standard 4:3, W=Widescreen 16:9, C=Custom)": [
+  "=M",
+  "Tamaño de diapositiva (dentro del menú, siga las letras en pantalla)"
+ ],
+ "F\tFormat Background": [
+  "F",
+  "Formato del fondo (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "D\tDesigner / Design Ideas (M365)": [
+  "D",
+  "Sugerencias de diseño (Microsoft 365)"
+ ],
+ "-- Transitions Tab (Alt + K, then) --": "-- Pestaña Transiciones (la letra de la pestaña y después) --",
+ "P\tPreview": [
+  "=P1",
+  "Vista previa"
+ ],
+ "T\tTransitions gallery": [
+  "=Ñ",
+  "Galería de transiciones"
+ ],
+ "O\tEffect Options": [
+  "O",
+  "Opciones de efectos"
+ ],
+ "S\tSound": [
+  "S",
+  "Sonido"
+ ],
+ "E\tDuration": [
+  "=N",
+  "Duración"
+ ],
+ "A\tApply to All": [
+  "=L",
+  "Aplicar a todas"
+ ],
+ "M\tOn Mouse Click (toggle)": [
+  "=A",
+  "Al hacer clic con el mouse (activar o desactivar)"
+ ],
+ "I\tAfter (auto-advance) timing": [
+  "=P2",
+  "Después de (avance automático)"
+ ],
+ "-- Animations Tab (Alt + A, then) --": "-- Pestaña Animaciones (la letra de la pestaña y después); varios botones estaban atenuados y sus letras no se pudieron leer --",
+ "S\tAnimation Styles gallery": [
+  "S",
+  "Galería de animaciones (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "AA\tAdd Animation": [
+  "=A",
+  "Agregar animación"
+ ],
+ "PP\tAnimation Pane": [
+  "=L",
+  "Panel de animación"
+ ],
+ "T\tTrigger (T=On Click, B=On Bookmark)": [
+  "T",
+  "Desencadenar (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "FP\tAnimation Painter": [
+  "FP",
+  "Copiar animación (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "C\tStart (options)": [
+  "C",
+  "Inicio (opciones) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "D\tDuration": [
+  "D",
+  "Duración (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Y\tDelay": [
+  "Y",
+  "Retraso (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "R\tReorder (U=Earlier, W=Later)": [
+  "R",
+  "Reordenar animación (mover antes, mover después) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "-- Slide Show Tab (Alt + S, then) --": "-- Pestaña Presentación con diapositivas (en español Alt + Ó; sus letras no se han copiado, se muestran las de PowerPoint en inglés) --",
+ "B\tFrom Beginning (F5)": [
+  "B",
+  "Desde el principio (F5)"
+ ],
+ "C\tFrom Current Slide (Shift+F5)": [
+  "C",
+  "Desde la diapositiva actual (Mayús + F5)"
+ ],
+ "P\tPresenter View (toggle in show)": [
+  "P",
+  "Vista Moderador"
+ ],
+ "N\tPresent Online / Live Presentations (M365)": [
+  "N",
+  "Presentar en línea / presentaciones en directo (Microsoft 365)"
+ ],
+ "U\tCustom Slide Show": [
+  "U",
+  "Presentación personalizada"
+ ],
+ "S\tSet Up Slide Show": [
+  "S",
+  "Configurar la presentación con diapositivas"
+ ],
+ "H\tHide Slide": [
+  "H",
+  "Ocultar diapositiva"
+ ],
+ "R\tRehearse Timings": [
+  "R",
+  "Ensayar intervalos"
+ ],
+ "Y\tRecord (then F=From Beginning, R=From Current)": [
+  "Y",
+  "Grabar"
+ ],
+ "V\tPlay Narrations (toggle)": [
+  "V",
+  "Reproducir narraciones"
+ ],
+ "T\tUse Timings (toggle)": [
+  "T",
+  "Usar intervalos"
+ ],
+ "SC\tShow Media Controls": [
+  "SC",
+  "Mostrar controles multimedia"
+ ],
+ "M\tMonitor (for multi-display)": [
+  "M",
+  "Monitor (con varias pantallas)"
+ ],
+ "-- Record Tab (Alt + E, then) --": "-- Pestaña Grabar (la letra de la pestaña y después) --",
+ "R\tRecord": [
+  "=CS",
+  "Grabar desde la diapositiva actual"
+ ],
+ "B\tRecord from Beginning": [
+  "B",
+  "Grabar desde el principio"
+ ],
+ "S\tSave as Show": [
+  "S",
+  "Guardar como presentación"
+ ],
+ "E\tExport to Video": [
+  "=V",
+  "Exportar a vídeo"
+ ],
+ "K\tCameo (camera object, M365)": [
+  "=C1",
+  "Cameo (objeto de cámara, Microsoft 365)"
+ ],
+ "Z\tScreenshot": [
+  "=G1",
+  "Grabación de pantalla"
+ ],
+ "-- Review Tab (Alt + R, then) --": "-- Pestaña Revisar (la letra de la pestaña y después) --",
+ "S\tSpelling (F7)": [
+  "=HR",
+  "Ortografía (F7)"
+ ],
+ "TH\tThesaurus": [
+  "=Ó",
+  "Sinónimos"
+ ],
+ "A\tCheck Accessibility": [
+  "A",
+  "Comprobar accesibilidad"
+ ],
+ "SL\tSmart Lookup": [
+  "SL",
+  "Búsqueda inteligente (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "T\tTranslate": [
+  "=T1",
+  "Traducir"
+ ],
+ "L\tLanguage": [
+  "=ID",
+  "Idioma"
+ ],
+ "NC\tNew Comment": [
+  "=NU",
+  "Nuevo comentario"
+ ],
+ "DC\tDelete Comment": [
+  "=L",
+  "Eliminar comentario"
+ ],
+ "PC\tPrevious Comment": [
+  "=K",
+  "Comentario anterior"
+ ],
+ "NE\tNext Comment": [
+  "=G",
+  "Comentario siguiente"
+ ],
+ "SC\tShow Comments": [
+  "=E",
+  "Mostrar comentarios"
+ ],
+ "C\tCompare": [
+  "C",
+  "Comparar (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "Z\tEnd Review": [
+  "Z",
+  "Finalizar revisión (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "H\tHide/Show Ink": [
+  "=O",
+  "Ocultar o mostrar la entrada de lápiz"
+ ],
+ "-- View Tab (Alt + W, then) --": "-- Pestaña Vista (la letra de la pestaña y después) --",
+ "L\tNormal view": [
+  "=K",
+  "Vista Normal"
+ ],
+ "O\tOutline view": [
+  "=Q",
+  "Vista Esquema"
+ ],
+ "I\tSlide Sorter": [
+  "=J",
+  "Clasificador de diapositivas"
+ ],
+ "P\tNotes Page": [
+  "=Ñ",
+  "Página de notas"
+ ],
+ "R\tReading View": [
+  "=D",
+  "Vista Lectura"
+ ],
+ "M\tSlide Master": [
+  "=P",
+  "Patrón de diapositivas"
+ ],
+ "H\tHandout Master": [
+  "H",
+  "Patrón de documentos"
+ ],
+ "N\tNotes Master": [
+  "=F1",
+  "Patrón de notas"
+ ],
+ "R2\tRuler (toggle)": [
+  "=R",
+  "Regla (mostrar u ocultar)"
+ ],
+ "VG\tGridlines (toggle)": [
+  "=L",
+  "Líneas de cuadrícula (mostrar u ocultar)"
+ ],
+ "VS\tGuides (toggle)": [
+  "=U",
+  "Guías (mostrar u ocultar)"
+ ],
+ "Q\tZoom dialog": [
+  "=GO",
+  "Cuadro de diálogo Zoom"
+ ],
+ "FW\tFit to Window": [
+  "=F2",
+  "Ajustar a la ventana"
+ ],
+ "CG\tColor": [
+  "=W",
+  "Color"
+ ],
+ "CS\tGrayscale": [
+  "=EE",
+  "Escala de grises"
+ ],
+ "CB\tBlack and White": [
+  "=X",
+  "Blanco y negro"
+ ],
+ "N2\tNew Window": [
+  "=N",
+  "Nueva ventana"
+ ],
+ "A\tArrange All": [
+  "=O",
+  "Organizar todo"
+ ],
+ "C\tCascade": [
+  "=A",
+  "Cascada"
+ ],
+ "MD\tMove Split": [
+  "=EO",
+  "Mover división"
+ ],
+ "W\tSwitch Windows": [
+  "=B",
+  "Cambiar ventanas"
+ ],
+ "MM\tMacros": [
+  "=MA",
+  "Macros"
+ ],
+ "-- Help Tab (Alt + Y, then) --": "-- Pestaña Ayuda (la letra de la pestaña y después) --",
+ "H\tHelp": [
+  "=A",
+  "Ayuda"
+ ],
+ "T\tContact Support": [
+  "=S",
+  "Ponerse en contacto con el soporte técnico"
+ ],
+ "V\tShow Training": [
+  "=M",
+  "Mostrar aprendizaje"
+ ],
+ "N\tWhat's New": [
+  "N",
+  "Novedades"
+ ],
+ "-- Draw Tab (Alt + JI, then, when enabled) --": "-- Pestaña Dibujar (la letra de la pestaña y después) --",
+ "SE\tSelect": [
+  "SE",
+  "Seleccionar (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "LE\tLasso Select": [
+  "LE",
+  "Selección de lazo (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "EE\tEraser": [
+  "EE",
+  "Borrador (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "P1..P4:                 Pen tools 1-4": "Lápices y marcadores: se eligen en la galería Herramientas de dibujo (G)",
+ "H1..H2:                 Highlighters": "Las letras de cada lápiz y marcador no se han comprobado en español",
+ "C\tColor": [
+  "C",
+  "Color (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "TK\tThickness": [
+  "TK",
+  "Grosor (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "IR\tInk Replay": [
+  "IR",
+  "Reproducción de entrada de lápiz (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "D\tDraw with Touch (toggle)": [
+  "D",
+  "Dibujar con el tacto (activar o desactivar) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "K\tInk to Shape": [
+  "K",
+  "Entrada de lápiz a forma (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "I\tInk to Math": [
+  "I",
+  "Entrada de lápiz a matemáticas (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "RI\tRuler": [
+  "=R",
+  "Regla"
+ ],
+ "-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --": "-- Pestaña Programador (se activa en Archivo > Opciones > Personalizar cinta de opciones; letras de Office en inglés, sin comprobar en español) --",
+ "V\tVisual Basic Editor (Alt + F11 equivalent)": [
+  "V",
+  "Editor de Visual Basic (igual que Alt + F11) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "PM\tMacros (Alt + F8)": [
+  "PM",
+  "Macros (Alt + F8) (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "PS\tMacro Security": [
+  "PS",
+  "Seguridad de macros (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "P\tAdd-ins": [
+  "P",
+  "Complementos (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "O\tCOM Add-ins": [
+  "O",
+  "Complementos COM (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "A1..A9:                 Insert ActiveX Controls": "A1..A9:                 Insertar controles ActiveX (letras de PowerPoint en inglés)",
+ "-- Contextual Tabs (appear when an object is selected) --": "-- Pestañas contextuales (aparecen al seleccionar un objeto; letras de Office en inglés, sin comprobar en español) --",
+ "Alt + JT\tTable Design (when inside a table)": [
+  "Alt + JT",
+  "Diseño de tabla (dentro de una tabla)"
+ ],
+ "Alt + JL\tTable Layout (when inside a table)": [
+  "Alt + JL",
+  "Disposición de tabla (dentro de una tabla)"
+ ],
+ "Alt + JP\tPicture Format (when picture selected)": [
+  "Alt + JP",
+  "Formato de imagen (con una imagen seleccionada)"
+ ],
+ "Alt + JD\tShape Format (when shape / text box selected)": [
+  "Alt + JD",
+  "Formato de forma (con una forma o un cuadro de texto seleccionado)"
+ ],
+ "Alt + JC\tChart Design (when chart selected)": [
+  "Alt + JC",
+  "Diseño de gráfico (con un gráfico seleccionado)"
+ ],
+ "Alt + JA\tChart Format (when chart selected)": [
+  "Alt + JA",
+  "Formato de gráfico (con un gráfico seleccionado)"
+ ],
+ "Alt + JN\tSmartArt Design (when SmartArt selected)": [
+  "Alt + JN",
+  "Diseño de SmartArt (con un SmartArt seleccionado)"
+ ],
+ "Alt + JB\tSmartArt Format (when SmartArt selected)": [
+  "Alt + JB",
+  "Formato de SmartArt (con un SmartArt seleccionado)"
+ ],
+ "Alt + JV\tVideo / Playback (when video selected)": [
+  "Alt + JV",
+  "Vídeo / Reproducción (con un vídeo seleccionado)"
+ ],
+ "Alt + JR\tRecording tools (when recording)": [
+  "Alt + JR",
+  "Herramientas de grabación (al grabar)"
+ ],
+ "-- Quick Access Toolbar --": "-- Barra de herramientas de acceso rápido --",
+ "Alt + 1..9\tActivate QAT button 1-9": [
+  "Alt + 1..9",
+  "Activar el botón 1 a 9 de la barra de acceso rápido"
+ ],
+ "Alt + 01..09\tActivate QAT buttons 10-18": [
+  "Alt + 01..09",
+  "Activar los botones 10 a 18 de la barra de acceso rápido"
+ ]
+}

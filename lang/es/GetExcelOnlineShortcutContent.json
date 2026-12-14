@@ -1,0 +1,593 @@
+{
+ "MICROSOFT EXCEL ONLINE SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT EXCEL PARA LA WEB (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Excel for the Web (Microsoft 365), verified as current 2026.": "Se aplica a: Excel para la Web (Microsoft 365), comprobado como vigente en 2026.",
+ "Tip: Press Ctrl + / at any time for the in-app shortcuts list.": "Sugerencia: pulse Ctrl + / en cualquier momento para ver la lista de atajos de la aplicación.",
+ "Some keyboard shortcuts that work in desktop Excel are captured by the browser": "En la versión web, el navegador captura algunos atajos que funcionan en Excel de escritorio.",
+ "in the web version. Press Alt + Windows key (or F10) to access ribbon Key Tips.": "Pulse Alt + tecla Windows (o F10) para usar las sugerencias de teclas de la cinta.",
+ "-- General Navigation --": "-- Navegación general --",
+ "Arrow Keys\tMove between cells": [
+  "Arrow Keys",
+  "Moverse entre celdas"
+ ],
+ "Tab\tMove to next cell (right)": [
+  "Tab",
+  "Ir a la celda siguiente (derecha)"
+ ],
+ "Shift + Tab\tMove to previous cell (left)": [
+  "Shift + Tab",
+  "Ir a la celda anterior (izquierda)"
+ ],
+ "Enter\tMove down one cell": [
+  "Enter",
+  "Bajar una celda"
+ ],
+ "Shift + Enter\tMove up one cell": [
+  "Shift + Enter",
+  "Subir una celda"
+ ],
+ "Ctrl + Home\tGo to cell A1": [
+  "Ctrl + Home",
+  "Ir a la celda A1"
+ ],
+ "Ctrl + G\tGo to a specific cell": [
+  "Ctrl + G",
+  "Ir a una celda concreta"
+ ],
+ "Ctrl + End\tGo to last used cell": [
+  "Ctrl + End",
+  "Ir a la última celda usada"
+ ],
+ "Ctrl + Arrow Keys\tMove to edge of data region": [
+  "Ctrl + Arrow Keys",
+  "Ir al borde de la región de datos"
+ ],
+ "Page Up/Page Down\tMove one screen up/down": [
+  "Page Up/Page Down",
+  "Moverse una pantalla hacia arriba / abajo"
+ ],
+ "Ctrl + Alt + Page Up/Down\tSwitch between worksheets (Ctrl + Page Up/Down in Teams or non-Chrome browsers)": [
+  "Ctrl + Alt + Page Up/Down",
+  "Cambiar de hoja (Ctrl + Re Pág / Av Pág en Teams o en navegadores que no sean Chrome)"
+ ],
+ "Shift + F11\tAdd / insert a new worksheet (new sheet)": [
+  "Shift + F11",
+  "Insertar una hoja nueva"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Arrow Keys\tExtend selection": [
+  "Shift + Arrow Keys",
+  "Ampliar la selección"
+ ],
+ "Ctrl + A\tSelect all data or entire worksheet": [
+  "Ctrl + A",
+  "Seleccionar todos los datos o toda la hoja"
+ ],
+ "Ctrl + Spacebar\tSelect entire column": [
+  "Ctrl + Spacebar",
+  "Seleccionar toda la columna"
+ ],
+ "Shift + Spacebar\tSelect entire row": [
+  "Shift + Spacebar",
+  "Seleccionar toda la fila"
+ ],
+ "Ctrl + Shift + End\tSelect to last used cell": [
+  "Ctrl + Shift + End",
+  "Seleccionar hasta la última celda usada"
+ ],
+ "Ctrl + Shift + Arrow\tSelect to edge of data": [
+  "Ctrl + Shift + Arrow",
+  "Seleccionar hasta el borde de los datos"
+ ],
+ "-- Editing --": "-- Edición --",
+ "F2\tEdit active cell": [
+  "F2",
+  "Modificar la celda activa"
+ ],
+ "Delete\tClear cell contents": [
+  "Delete",
+  "Borrar el contenido de la celda"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + D\tFill down": [
+  "Ctrl + D",
+  "Rellenar hacia abajo"
+ ],
+ "Ctrl + R\tFill right": [
+  "Ctrl + R",
+  "Rellenar hacia la derecha"
+ ],
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "Alt + Enter\tStart a new line in the same cell": [
+  "Alt + Enter",
+  "Empezar una línea nueva dentro de la misma celda"
+ ],
+ "-- Formulas --": "-- Fórmulas --",
+ "= (equals):             Start formula": "= (igual):              Iniciar una fórmula",
+ "Alt + = (equals)\tAutoSum": [
+  "Alt + = (equals)",
+  "Autosuma"
+ ],
+ "F4\tToggle absolute/relative references": [
+  "F4",
+  "Alternar entre referencias absolutas y relativas"
+ ],
+ "Ctrl + ` (grave)\tShow/hide formulas": [
+  "Ctrl + ` (grave)",
+  "Mostrar u ocultar las fórmulas"
+ ],
+ "Ctrl + Shift + Enter\tEnter array formula": [
+  "Ctrl + Shift + Enter",
+  "Introducir una fórmula matricial"
+ ],
+ "F9\tCalculate all worksheets": [
+  "F9",
+  "Calcular todas las hojas"
+ ],
+ "-- Formatting --": "-- Formato --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + 1\tFormat Cells dialog": [
+  "Ctrl + 1",
+  "Cuadro de diálogo Formato de celdas"
+ ],
+ "Ctrl + Shift + $\tCurrency format": [
+  "Ctrl + Shift + $",
+  "Formato de moneda"
+ ],
+ "Ctrl + Shift + %\tPercentage format": [
+  "Ctrl + Shift + %",
+  "Formato de porcentaje"
+ ],
+ "Ctrl + Shift + #\tDate format": [
+  "Ctrl + Shift + #",
+  "Formato de fecha"
+ ],
+ "Ctrl + Shift + @\tTime format": [
+  "Ctrl + Shift + @",
+  "Formato de hora"
+ ],
+ "Ctrl + Shift + !\tNumber format": [
+  "Ctrl + Shift + !",
+  "Formato de número"
+ ],
+ "-- Data Management --": "-- Gestión de datos --",
+ "Alt + Down Arrow\tShow AutoFilter dropdown": [
+  "Alt + Down Arrow",
+  "Mostrar la lista desplegable del filtro automático"
+ ],
+ "Ctrl + Shift + L\tApply/remove filter": [
+  "Ctrl + Shift + L",
+  "Aplicar o quitar el filtro"
+ ],
+ "Alt + WinKey, H, I, R\tInsert row above the current row": [
+  "Alt + WinKey, H, I, R",
+  "Insertar una fila encima de la actual"
+ ],
+ "Alt + WinKey, H, I, C\tInsert column to the left of the current column": [
+  "Alt + WinKey, H, I, C",
+  "Insertar una columna a la izquierda de la actual"
+ ],
+ "Alt + H, D, R\tDelete row": [
+  "Alt + H, D, R",
+  "Eliminar la fila"
+ ],
+ "Alt + H, D, C\tDelete column": [
+  "Alt + H, D, C",
+  "Eliminar la columna"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew workbook": [
+  "Ctrl + N",
+  "Libro nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Alt + F2\tSave As": [
+  "Alt + F2",
+  "Guardar como"
+ ],
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + H\tFind and Replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Alt + Q\tJump to Search (Tell Me)": [
+  "Alt + Q",
+  "Ir a la búsqueda"
+ ],
+ "Alt + F1\tInsert a chart": [
+  "Alt + F1",
+  "Insertar un gráfico"
+ ],
+ "Alt + Shift + A\tOpen the Accessibility Shortcuts Menu": [
+  "Alt + Shift + A",
+  "Abrir el menú de atajos de accesibilidad"
+ ],
+ "-- Ribbon Key Tips (Excel for the Web) --": "-- Sugerencias de teclas de la cinta (Excel para la Web) --",
+ "Press Alt + Windows key (or F10) to display Key Tips on each tab.": "Pulse Alt + tecla Windows (o F10) para ver las sugerencias de teclas de cada pestaña. Las letras son las de la interfaz en inglés.",
+ "Press Esc to cancel Key Tips.": "Pulse Esc para cancelar las sugerencias de teclas.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + WinKey, F\tFile": [
+  "Alt + WinKey, F",
+  "Archivo"
+ ],
+ "Alt + WinKey, H\tHome": [
+  "Alt + WinKey, H",
+  "Inicio"
+ ],
+ "Alt + WinKey, N\tInsert": [
+  "Alt + WinKey, N",
+  "Insertar"
+ ],
+ "Alt + WinKey, G\tDraw (when enabled)": [
+  "Alt + WinKey, G",
+  "Dibujar (si está activada)"
+ ],
+ "Alt + WinKey, P\tPage Layout": [
+  "Alt + WinKey, P",
+  "Disposición de página"
+ ],
+ "Alt + WinKey, M\tFormulas": [
+  "Alt + WinKey, M",
+  "Fórmulas"
+ ],
+ "Alt + WinKey, A\tData": [
+  "Alt + WinKey, A",
+  "Datos"
+ ],
+ "Alt + WinKey, R\tReview": [
+  "Alt + WinKey, R",
+  "Revisar"
+ ],
+ "Alt + WinKey, W\tView": [
+  "Alt + WinKey, W",
+  "Vista"
+ ],
+ "Alt + WinKey, Y\tHelp": [
+  "Alt + WinKey, Y",
+  "Ayuda"
+ ],
+ "Alt + WinKey, Q\tSearch / Tell Me": [
+  "Alt + WinKey, Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- Home Tab (Alt + WinKey, H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "FF\tFont": [
+  "FF",
+  "Fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "B\tBorders": [
+  "=RB",
+  "Bordes"
+ ],
+ "H\tFill Color": [
+  "=H1",
+  "Color de relleno"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "W\tWrap Text": [
+  "=UJ",
+  "Ajustar texto"
+ ],
+ "M\tMerge & Center": [
+  "M",
+  "Combinar y centrar"
+ ],
+ "N\tNumber Format": [
+  "N",
+  "Formato de número"
+ ],
+ "P\tPercent Style": [
+  "=WS",
+  "Estilo porcentual (letra sin confirmar)"
+ ],
+ "K\tComma Style": [
+  "=K2",
+  "Estilo millares"
+ ],
+ "L\tConditional Formatting": [
+  "L",
+  "Formato condicional"
+ ],
+ "T\tFormat as Table": [
+  "=P",
+  "Dar formato como tabla"
+ ],
+ "J\tCell Styles": [
+  "=SS",
+  "Estilos de celda"
+ ],
+ "I\tInsert cells menu": [
+  "I",
+  "Menú Insertar celdas"
+ ],
+ "D\tDelete cells menu": [
+  "D",
+  "Menú Eliminar celdas"
+ ],
+ "U\tAutoSum": [
+  "=WA",
+  "Autosuma"
+ ],
+ "FD\tFill down": [
+  "FD",
+  "Rellenar hacia abajo"
+ ],
+ "E\tClear": [
+  "E",
+  "Borrar"
+ ],
+ "SO\tSort & Filter": [
+  "SO",
+  "Ordenar y filtrar"
+ ],
+ "FD2\tFind & Select": [
+  "FD2",
+  "Buscar y seleccionar"
+ ],
+ "-- Insert Tab (Alt + WinKey, N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "V\tPivotTable": [
+  "V",
+  "Tabla dinámica"
+ ],
+ "T\tTable": [
+  "=BA",
+  "Tabla"
+ ],
+ "P\tPictures": [
+  "P",
+  "Imágenes"
+ ],
+ "SH\tShapes": [
+  "=7",
+  "Formas"
+ ],
+ "C\tChart": [
+  "=X",
+  "Gráfico"
+ ],
+ "I\tLink": [
+  "I",
+  "Vínculo"
+ ],
+ "NC\tComment": [
+  "NC",
+  "Comentario"
+ ],
+ "CH\tCheck Box (new in 2024)": [
+  "CH",
+  "Casilla (nueva en 2024)"
+ ],
+ "N1..N8:                 Chart type menus (see desktop Excel)": "N1..N8:                 Menús de tipos de gráfico (vea Excel de escritorio)",
+ "-- Page Layout (Alt + WinKey, P, then) --": "-- Disposición de página (la letra de la pestaña y después) --",
+ "M\tMargins": [
+  "M",
+  "Márgenes"
+ ],
+ "O\tOrientation": [
+  "=R",
+  "Orientación"
+ ],
+ "SZ\tSize": [
+  "=J",
+  "Tamaño"
+ ],
+ "VG\tView Gridlines": [
+  "VG",
+  "Ver líneas de división"
+ ],
+ "PG\tPrint Gridlines": [
+  "PG",
+  "Imprimir líneas de división"
+ ],
+ "VH\tView Headings": [
+  "=H",
+  "Ver encabezados"
+ ],
+ "-- Formulas (Alt + WinKey, M, then) --": "-- Fórmulas (la letra de la pestaña y después) --",
+ "F\tInsert Function": [
+  "=3",
+  "Insertar función"
+ ],
+ "R\tRecently Used": [
+  "=R1",
+  "Usado recientemente"
+ ],
+ "I\tFinancial": [
+  "=B",
+  "Financieras"
+ ],
+ "E\tLogical": [
+  "=L",
+  "Lógicas"
+ ],
+ "T\tText": [
+  "=X",
+  "Texto"
+ ],
+ "D\tDate & Time": [
+  "=J",
+  "Fecha y hora"
+ ],
+ "L\tLookup & Reference": [
+  "=N",
+  "Búsqueda y referencia"
+ ],
+ "G\tMath & Trig": [
+  "=T",
+  "Matemáticas y trigonométricas"
+ ],
+ "Q\tMore Functions": [
+  "Q",
+  "Más funciones"
+ ],
+ "X\tCalculation Options": [
+  "X",
+  "Opciones para el cálculo"
+ ],
+ "-- Data (Alt + WinKey, A, then) --": "-- Datos (la letra de la pestaña y después) --",
+ "RA\tRefresh All": [
+  "=K1",
+  "Actualizar todo"
+ ],
+ "SA\tSort A to Z": [
+  "SA",
+  "Ordenar de A a Z (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "SD\tSort Z to A": [
+  "SD",
+  "Ordenar de Z a A (letra de Excel en inglés, sin comprobar en español)"
+ ],
+ "T\tFilter": [
+  "T",
+  "Filtro"
+ ],
+ "E\tText to Columns": [
+  "=C",
+  "Texto en columnas"
+ ],
+ "M\tRemove Duplicates": [
+  "=Q",
+  "Quitar duplicados"
+ ],
+ "FC\tForecast": [
+  "FC",
+  "Previsión"
+ ],
+ "-- Review (Alt + WinKey, R, then) --": "-- Revisar (la letra de la pestaña y después) --",
+ "S\tCheck Accessibility": [
+  "S",
+  "Comprobar accesibilidad"
+ ],
+ "NC\tNew Comment": [
+  "=NU",
+  "Nuevo comentario"
+ ],
+ "DC\tDelete Comment": [
+  "=L",
+  "Eliminar comentario"
+ ],
+ "SL\tShow Comments": [
+  "=H1",
+  "Mostrar comentarios"
+ ],
+ "-- View (Alt + WinKey, W, then) --": "-- Vista (la letra de la pestaña y después) --",
+ "FB\tFormula Bar": [
+  "FB",
+  "Barra de fórmulas"
+ ],
+ "VG\tGridlines": [
+  "VG",
+  "Líneas de cuadrícula"
+ ],
+ "VH\tHeadings": [
+  "VH",
+  "Encabezados"
+ ],
+ "F\tFreeze Panes": [
+  "F",
+  "Inmovilizar paneles"
+ ],
+ "J\tZoom": [
+  "=GO",
+  "Zoom"
+ ],
+ "R\tReading View": [
+  "=D",
+  "Vista Lectura"
+ ],
+ "Note: Some advanced Excel features may be limited in the online version.": "Nota: algunas funciones avanzadas de Excel pueden estar limitadas en la versión en línea."
+}

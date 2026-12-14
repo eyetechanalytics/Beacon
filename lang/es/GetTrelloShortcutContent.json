@@ -1,0 +1,128 @@
+{
+ "TRELLO KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE TRELLO (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Trello web. Atlassian documents Shift + ? as the in-app shortcut list; Beacon includes the official common commands plus common Trello board/card commands that are shown in Trello's shortcut overlay.": "Se aplica a: Trello en la web. Atlassian documenta Mayús + ? como la lista de atajos de la aplicación; Beacon incluye los comandos oficiales más comunes y los de tableros y tarjetas que aparecen en esa lista.",
+ "Tip: Press Shift + ? in Trello to open the current full shortcut list. Keyboard shortcuts can be disabled under Account, Settings, Accessibility.": "Sugerencia: pulse Mayús + ? en Trello para abrir la lista completa actual. Los atajos se pueden desactivar en Cuenta, Configuración, Accesibilidad.",
+ "-- Shortcut Help and Search --": "-- Ayuda de atajos y búsqueda --",
+ "Shift + ?\tOpen Trello keyboard shortcuts list": [
+  "Shift + ?",
+  "Abrir la lista de atajos de teclado de Trello"
+ ],
+ "B\tOpen a different board / board search": [
+  "B",
+  "Abrir otro tablero / búsqueda de tableros"
+ ],
+ "/\tFocus search": [
+  "/",
+  "Llevar el foco a la búsqueda"
+ ],
+ "F\tOpen card filter": [
+  "F",
+  "Abrir el filtro de tarjetas"
+ ],
+ "X\tClear active filters": [
+  "X",
+  "Quitar los filtros activos"
+ ],
+ "W\tToggle board menu": [
+  "W",
+  "Abrir o cerrar el menú del tablero"
+ ],
+ "-- Card Navigation --": "-- Navegación por las tarjetas --",
+ "J or Down Arrow\tSelect the card below": [
+  "J or Down Arrow",
+  "Seleccionar la tarjeta de abajo"
+ ],
+ "K or Up Arrow\tSelect the card above": [
+  "K or Up Arrow",
+  "Seleccionar la tarjeta de arriba"
+ ],
+ "Left Arrow\tSelect card in the list to the left": [
+  "Left Arrow",
+  "Seleccionar la tarjeta de la lista de la izquierda"
+ ],
+ "Right Arrow\tSelect card in the list to the right": [
+  "Right Arrow",
+  "Seleccionar la tarjeta de la lista de la derecha"
+ ],
+ "Enter\tOpen selected card": [
+  "Enter",
+  "Abrir la tarjeta seleccionada"
+ ],
+ "Esc\tClose card, dialog, composer, or menu": [
+  "Esc",
+  "Cerrar la tarjeta, el cuadro de diálogo, el editor o el menú"
+ ],
+ "-- Card Creation and Editing --": "-- Creación y edición de tarjetas --",
+ "N\tCreate a new card below the selected or hovered card": [
+  "N",
+  "Crear una tarjeta nueva debajo de la seleccionada o señalada"
+ ],
+ "T\tEdit card title": [
+  "T",
+  "Editar el título de la tarjeta"
+ ],
+ "E\tQuick edit selected or hovered card": [
+  "E",
+  "Edición rápida de la tarjeta seleccionada o señalada"
+ ],
+ "C\tArchive selected or hovered card": [
+  "C",
+  "Archivar la tarjeta seleccionada o señalada"
+ ],
+ "D\tOpen due date picker for card": [
+  "D",
+  "Abrir el selector de fecha de vencimiento de la tarjeta"
+ ],
+ "L\tOpen labels menu for card": [
+  "L",
+  "Abrir el menú de etiquetas de la tarjeta"
+ ],
+ "M\tOpen members menu for card": [
+  "M",
+  "Abrir el menú de miembros de la tarjeta"
+ ],
+ "Space\tAssign or unassign yourself on the card": [
+  "Space",
+  "Asignarse la tarjeta o quitarse de ella"
+ ],
+ "S\tSubscribe or unsubscribe from card": [
+  "S",
+  "Suscribirse a la tarjeta o cancelar la suscripción"
+ ],
+ "V\tVote on card when the Voting Power-Up is available": [
+  "V",
+  "Votar la tarjeta cuando el Power-Up de votación está disponible"
+ ],
+ "-- Board Actions --": "-- Acciones del tablero --",
+ "Q\tFilter cards assigned to you": [
+  "Q",
+  "Filtrar las tarjetas asignadas a usted"
+ ],
+ "Z\tUndo last supported action": [
+  "Z",
+  "Deshacer la última acción compatible"
+ ],
+ "Shift + Z\tRedo an undone action": [
+  "Shift + Z",
+  "Rehacer una acción deshecha"
+ ],
+ "R\tRepeat the last supported action": [
+  "R",
+  "Repetir la última acción compatible"
+ ],
+ "Ctrl + C\tCopy selected card": [
+  "Ctrl + C",
+  "Copiar la tarjeta seleccionada"
+ ],
+ "Ctrl + V\tPaste copied card": [
+  "Ctrl + V",
+  "Pegar la tarjeta copiada"
+ ],
+ "Shift + Mouse Wheel\tScroll board horizontally": [
+  "Shift + Mouse Wheel",
+  "Desplazar el tablero horizontalmente"
+ ],
+ "-- Notes --": "-- Notas --",
+ "Trello warns that deleting is permanent and undo does not reverse deletion of cards, lists, labels, and similar content. Use Shift + ? in Trello to verify account-specific or Power-Up-specific shortcuts.": "Trello advierte de que la eliminación es definitiva y de que deshacer no recupera tarjetas, listas, etiquetas ni contenido similar eliminados. Use Mayús + ? en Trello para comprobar los atajos propios de su cuenta o de sus Power-Ups."
+}

@@ -1,0 +1,88 @@
+[
+"NATURALREADER SHORTCUTS",
+"-- Version Note --",
+"Applicable to: NaturalReader Desktop for Windows version 16.x / 17.x",
+"(Natural Soft). Also available as a web app and browser extension.",
+"Keyboard shortcuts may vary between the desktop and web versions.",
+"Verified as current 2026. Recent versions add AI Premium voices and",
+"AI pronunciation editor.",
+"-- Playback Controls --",
+[
+"F4",
+"Play / Pause reading"
+],
+[
+"F5",
+"Stop reading (resets position to start)"
+],
+[
+"F6",
+"Skip forward one sentence"
+],
+[
+"F7",
+"Go back one sentence"
+],
+[
+"Ctrl + Right Arrow",
+"Skip forward"
+],
+[
+"Ctrl + Left Arrow",
+"Skip backward"
+],
+"-- Speed & Voice --",
+[
+"Ctrl + Up Arrow",
+"Increase reading speed"
+],
+[
+"Ctrl + Down Arrow",
+"Decrease reading speed"
+],
+"Speed range: 0.5x to 4.0x. Voice selection is via the dropdown",
+"in the toolbar — 20+ AI voices available in paid tiers.",
+"-- Floating Toolbar (Mini Player) --",
+"NaturalReader displays a small floating toolbar you can drag",
+"anywhere on screen. The toolbar follows the active document window.",
+"Play, Pause, Stop, and speed buttons are accessible from the toolbar.",
+"-- Text Import --",
+[
+"Ctrl + N",
+"New document / text entry panel"
+],
+[
+"Ctrl + O",
+"Open a file (TXT, DOCX, PDF, EPUB, etc.)"
+],
+[
+"Ctrl + V then F4",
+"Paste text into NaturalReader and begin reading"
+],
+"-- OCR (Image & Scan Reading) --",
+[
+"Insert > Camera / Screenshot",
+"Take screenshot and read text via OCR"
+],
+"Drag & drop an image file onto NaturalReader to read it.",
+"-- Browser Extension (Chrome / Edge / Firefox) --",
+"Click the NaturalReader extension icon to open the floating mini player",
+"on any webpage. Select text and press Play to read selected content.",
+[
+"Alt + N (configurable)",
+"Toggle extension mini player"
+],
+"-- Workspace Shortcuts --",
+[
+"Ctrl + S",
+"Save current document/text"
+],
+[
+"Ctrl + Z",
+"Undo last text edit"
+],
+[
+"Ctrl + A",
+"Select all text in current document"
+]
+]

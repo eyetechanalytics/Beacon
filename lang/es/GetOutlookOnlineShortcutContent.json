@@ -1,0 +1,379 @@
+{
+ "MICROSOFT OUTLOOK ONLINE SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT OUTLOOK EN LA WEB (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Outlook on the web (outlook.office.com) and the 'new Outlook'": "Se aplica a: Outlook en la web (outlook.office.com) y a la aplicación «nuevo Outlook»",
+ "for Windows app (both use the same Outlook on the Web code base).": "para Windows (ambos usan la misma base de Outlook en la web).",
+ "Verified as current for 2026. Note that Outlook on the Web has two keyboard": "Comprobado como vigente en 2026. Outlook en la web tiene varios perfiles de",
+ "shortcut profiles: Outlook (default), Gmail, Yahoo Mail, or Off. Change in": "atajos: Outlook (predeterminado), Gmail, Yahoo Mail o desactivados. Se cambia en",
+ "Settings > General > Accessibility > Keyboard shortcuts. Shortcuts below assume": "Configuración > General > Accesibilidad > Métodos abreviados de teclado. Los atajos de abajo suponen",
+ "the 'Outlook' profile. New Outlook for Windows differs where noted. Press ?": "el perfil Outlook. Se indica dónde difiere el nuevo Outlook para Windows. Pulse ?",
+ "(Shift + /) to show the built-in shortcut list.": "(Mayús + /) para ver la lista de atajos integrada.",
+ "-- Navigation --": "-- Navegación --",
+ "G then I:               Go to Inbox": "G luego I:              Ir a la Bandeja de entrada",
+ "G then D:               Go to Drafts": "G luego D:              Ir a Borradores",
+ "G then S:               Go to Sent Items": "G luego S:              Ir a Elementos enviados",
+ "Ctrl + Alt + 2\tGo to Calendar (Ctrl + 2 in new Outlook for Windows)": [
+  "Ctrl + Alt + 2",
+  "Ir a Calendario (Ctrl + 2 en el nuevo Outlook para Windows)"
+ ],
+ "Ctrl + Alt + 1\tGo to Mail (Ctrl + 1 in new Outlook for Windows)": [
+  "Ctrl + Alt + 1",
+  "Ir a Correo (Ctrl + 1 en el nuevo Outlook para Windows)"
+ ],
+ "Ctrl + Alt + 4\tGo to People (Ctrl + 4 in new Outlook for Windows)": [
+  "Ctrl + Alt + 4",
+  "Ir a Contactos (Ctrl + 4 en el nuevo Outlook para Windows)"
+ ],
+ "Ctrl + Alt + 3\tGo to Copilot (Ctrl + 3 in new Outlook for Windows)": [
+  "Ctrl + Alt + 3",
+  "Ir a Copilot (Ctrl + 3 en el nuevo Outlook para Windows)"
+ ],
+ "Alt + Q\tSearch": [
+  "Alt + Q",
+  "Buscar"
+ ],
+ "?\tShow keyboard shortcuts": [
+  "?",
+  "Mostrar los atajos de teclado"
+ ],
+ "-- Reading Email --": "-- Leer el correo --",
+ "J/K\tNext/Previous message": [
+  "J/K",
+  "Mensaje siguiente / anterior"
+ ],
+ "Enter\tOpen message": [
+  "Enter",
+  "Abrir el mensaje"
+ ],
+ "Shift + Enter\tOpen selected message in a new window": [
+  "Shift + Enter",
+  "Abrir el mensaje seleccionado en una ventana nueva"
+ ],
+ "Esc\tClose message or go back": [
+  "Esc",
+  "Cerrar el mensaje o volver atrás"
+ ],
+ "Spacebar\tScroll down in message": [
+  "Spacebar",
+  "Bajar dentro del mensaje"
+ ],
+ "Shift + Spacebar\tScroll up in message": [
+  "Shift + Spacebar",
+  "Subir dentro del mensaje"
+ ],
+ "-- Message Actions --": "-- Acciones con mensajes --",
+ "N\tNew message": [
+  "N",
+  "Mensaje nuevo"
+ ],
+ "R\tReply": [
+  "R",
+  "Responder"
+ ],
+ "Shift + R\tReply all": [
+  "Shift + R",
+  "Responder a todos"
+ ],
+ "Shift + F / Ctrl + Shift + F\tForward selected message (Outlook on the web)": [
+  "Shift + F / Ctrl + Shift + F",
+  "Reenviar el mensaje seleccionado (Outlook en la web)"
+ ],
+ "Ctrl + F\tForward selected message (new Outlook for Windows)": [
+  "Ctrl + F",
+  "Reenviar el mensaje seleccionado (nuevo Outlook para Windows)"
+ ],
+ "Ctrl + Enter\tSend": [
+  "Ctrl + Enter",
+  "Enviar"
+ ],
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Tab\tMove to next field": [
+  "Tab",
+  "Ir al campo siguiente"
+ ],
+ "Shift + Tab\tMove to previous field": [
+  "Shift + Tab",
+  "Ir al campo anterior"
+ ],
+ "-- Email Management --": "-- Gestión del correo --",
+ "Delete\tDelete message": [
+  "Delete",
+  "Eliminar el mensaje"
+ ],
+ "Shift + Delete\tPermanently delete": [
+  "Shift + Delete",
+  "Eliminar definitivamente"
+ ],
+ "E\tArchive message (Outlook on the web)": [
+  "E",
+  "Archivar el mensaje (Outlook en la web)"
+ ],
+ "Q\tMark as read (Ctrl + Q in new Outlook for Windows)": [
+  "Q",
+  "Marcar como leído (Ctrl + Q en el nuevo Outlook para Windows)"
+ ],
+ "U\tMark as unread (Ctrl + U in new Outlook for Windows)": [
+  "U",
+  "Marcar como no leído (Ctrl + U en el nuevo Outlook para Windows)"
+ ],
+ "Insert\tFlag a message or mark a flagged message as complete": [
+  "Insert",
+  "Marcar un mensaje con bandera o marcar como completado uno que ya la tiene"
+ ],
+ "C\tCategorize": [
+  "C",
+  "Categorizar"
+ ],
+ "V\tMove to folder": [
+  "V",
+  "Mover a una carpeta"
+ ],
+ "S\tMark as spam": [
+  "S",
+  "Marcar como correo no deseado"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Up/Down\tSelect multiple items": [
+  "Shift + Up/Down",
+  "Seleccionar varios elementos"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Space\tSelect/deselect item": [
+  "Space",
+  "Seleccionar el elemento o anular su selección"
+ ],
+ "-- Calendar (when in Calendar view) --": "-- Calendario (en la vista Calendario) --",
+ "N\tNew event": [
+  "N",
+  "Evento nuevo"
+ ],
+ "Alt + Shift + Y\tGo to today": [
+  "Alt + Shift + Y",
+  "Ir a hoy"
+ ],
+ "Shift + Alt + 1\tDay view (Ctrl + Alt + 1 in new Outlook for Windows)": [
+  "Shift + Alt + 1",
+  "Vista Día (Ctrl + Alt + 1 en el nuevo Outlook para Windows)"
+ ],
+ "Shift + Alt + 2\tWork week view (Ctrl + Alt + 2 in new Outlook for Windows)": [
+  "Shift + Alt + 2",
+  "Vista Semana laboral (Ctrl + Alt + 2 en el nuevo Outlook para Windows)"
+ ],
+ "Shift + Alt + 3\tFull week view": [
+  "Shift + Alt + 3",
+  "Vista Semana completa"
+ ],
+ "Shift + Alt + 4\tMonth view (Ctrl + Alt + 4 in new Outlook for Windows)": [
+  "Shift + Alt + 4",
+  "Vista Mes (Ctrl + Alt + 4 en el nuevo Outlook para Windows)"
+ ],
+ "Shift + Left/Right Arrow\tPrevious/next time period (Ctrl + Alt + Left/Right Arrow in new Outlook for Windows)": [
+  "Shift + Left/Right Arrow",
+  "Periodo anterior / siguiente (Ctrl + Alt + Flecha izquierda / derecha en el nuevo Outlook para Windows)"
+ ],
+ "Ctrl + G\tGo to date": [
+  "Ctrl + G",
+  "Ir a una fecha"
+ ],
+ "-- People/Contacts --": "-- Contactos --",
+ "Shift + N\tNew contact (in People view)": [
+  "Shift + N",
+  "Contacto nuevo (en la vista Contactos)"
+ ],
+ "Delete\tDelete contact": [
+  "Delete",
+  "Eliminar el contacto"
+ ],
+ "Enter\tOpen contact": [
+  "Enter",
+  "Abrir el contacto"
+ ],
+ "Shift + E\tEdit contact": [
+  "Shift + E",
+  "Editar el contacto"
+ ],
+ "-- General --": "-- General --",
+ "F5\tRefresh": [
+  "F5",
+  "Actualizar"
+ ],
+ "Ctrl + .\tOpen settings": [
+  "Ctrl + .",
+  "Abrir la configuración"
+ ],
+ "Alt + .\tMove focus to the ribbon": [
+  "Alt + .",
+  "Llevar el foco a la cinta"
+ ],
+ "Shift + F10\tShow context menu": [
+  "Shift + F10",
+  "Mostrar el menú contextual"
+ ],
+ "-- Ribbon Key Tips (Outlook on the Web / new Outlook) --": "-- Sugerencias de teclas de la cinta (Outlook en la web / nuevo Outlook) --",
+ "Press Alt + Windows key (or F10) to display Key Tips on the simplified ribbon.": "Pulse Alt + tecla Windows (o F10) para ver las sugerencias de teclas de la cinta simplificada. Las letras son las de la interfaz en inglés.",
+ "Press Esc to cancel Key Tips. Most commands in Outlook on the web are accessed by": "Pulse Esc para cancelar las sugerencias de teclas. En Outlook en la web, la mayoría de los comandos se usan con",
+ "single-letter shortcuts (see above) rather than the ribbon. The ribbon provides the": "atajos de una letra (vea arriba) y no con la cinta. La cinta ofrece los",
+ "same commands in a discoverable form.": "mismos comandos de una forma más fácil de descubrir. Las letras son las de la interfaz en inglés.",
+ "-- Top-Level Tabs (Mail view) --": "-- Pestañas principales (vista Correo) --",
+ "Alt + WinKey, H\tHome": [
+  "Alt + WinKey, H",
+  "Inicio"
+ ],
+ "Alt + WinKey, V\tView": [
+  "Alt + WinKey, V",
+  "Vista"
+ ],
+ "Alt + WinKey, Y\tHelp": [
+  "Alt + WinKey, Y",
+  "Ayuda"
+ ],
+ "Alt + WinKey, F\tFile (if present)": [
+  "Alt + WinKey, F",
+  "Archivo (si existe)"
+ ],
+ "-- Home Tab (Mail) (Alt + WinKey, H, then) --": "-- Pestaña Inicio (Correo) (la letra de la pestaña y después) --",
+ "N\tNew mail": [
+  "N",
+  "Correo nuevo"
+ ],
+ "D\tDelete": [
+  "D",
+  "Eliminar"
+ ],
+ "A\tArchive": [
+  "A",
+  "Archivar"
+ ],
+ "RP\tReply": [
+  "RP",
+  "Responder"
+ ],
+ "RA\tReply All": [
+  "RA",
+  "Responder a todos"
+ ],
+ "FW\tForward": [
+  "FW",
+  "Reenviar"
+ ],
+ "M\tMove": [
+  "M",
+  "Mover"
+ ],
+ "J\tJunk / Report": [
+  "J",
+  "Correo no deseado / Informar"
+ ],
+ "F\tFlag / Follow up": [
+  "F",
+  "Marcar / Seguimiento"
+ ],
+ "R\tRules (if available)": [
+  "R",
+  "Reglas (si están disponibles)"
+ ],
+ "U\tMark as unread": [
+  "U",
+  "Marcar como no leído"
+ ],
+ "S\tSweep": [
+  "S",
+  "Limpiar"
+ ],
+ "P\tPin": [
+  "P",
+  "Anclar"
+ ],
+ "T\tTranslate": [
+  "=TR",
+  "Traducir"
+ ],
+ "AL\tRead Aloud": [
+  "AL",
+  "Leer en voz alta"
+ ],
+ "-- View Tab (Alt + WinKey, V, then) --": "-- Pestaña Vista (la letra de la pestaña y después) --",
+ "D\tDensity (Compact / Comfortable / Spacious)": [
+  "D",
+  "Densidad (compacta, cómoda, amplia)"
+ ],
+ "MS\tMessage layout (reading pane position)": [
+  "MS",
+  "Diseño de los mensajes (posición del panel de lectura)"
+ ],
+ "CN\tConversation view (on/off)": [
+  "CN",
+  "Vista de conversación (activar o desactivar)"
+ ],
+ "F\tFocused Inbox (on/off)": [
+  "F",
+  "Bandeja de entrada Prioritarios (activar o desactivar)"
+ ],
+ "I\tImmersive Reader (when open in a message)": [
+  "I",
+  "Lector inmersivo (con un mensaje abierto)"
+ ],
+ "ZI\tZoom in / out": [
+  "ZI",
+  "Acercar / alejar"
+ ],
+ "-- Compose Window (message open for editing) --": "-- Ventana de redacción (mensaje abierto para editar) --",
+ "The Format menu of the compose window exposes font, alignment, lists, tables, and": "El menú Formato de la ventana de redacción da acceso a la fuente, la alineación, las listas, las tablas y las",
+ "insert actions; when toolbar has focus, arrow keys navigate, Enter activates.": "acciones de inserción; con el foco en la barra de herramientas, las flechas mueven e Intro activa.",
+ "-- Calendar View Ribbon (Home: Alt + WinKey, H, then) --": "-- Cinta de la vista Calendario (Inicio: la letra de la pestaña y después) --",
+ "TM\tToday": [
+  "TM",
+  "Hoy"
+ ],
+ "D\tDay": [
+  "D",
+  "Día"
+ ],
+ "KW\tWork week": [
+  "KW",
+  "Semana laboral"
+ ],
+ "WW\tWeek": [
+  "WW",
+  "Semana"
+ ],
+ "MO\tMonth": [
+  "MO",
+  "Mes"
+ ],
+ "A\tAdd calendar": [
+  "A",
+  "Agregar calendario"
+ ],
+ "SH\tShare": [
+  "SH",
+  "Compartir"
+ ],
+ "PR\tPrint": [
+  "PR",
+  "Imprimir"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Note: Outlook on the web uses a simplified (single-line) ribbon. Many commands are": "Nota: Outlook en la web usa una cinta simplificada (de una línea). Muchos comandos",
+ "also reachable via the single-letter shortcuts above. Custom-assigned keyboard": "también se alcanzan con los atajos de una letra de arriba. El perfil de atajos",
+ "profile (Outlook / Gmail / Yahoo) affects the single-letter commands but not the": "elegido (Outlook, Gmail, Yahoo) afecta a los comandos de una letra pero no a las",
+ "Alt + WinKey ribbon Key Tips.": "sugerencias de teclas de la cinta con Alt + tecla Windows."
+}

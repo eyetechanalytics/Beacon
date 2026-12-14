@@ -1,0 +1,199 @@
+[
+"WINDOWS TERMINAL SHORTCUTS",
+"-- Tab Management --",
+[
+"Ctrl + Shift + T",
+"Open new tab"
+],
+[
+"Ctrl + Shift + W",
+"Close current pane (closes the tab if it is the last pane)"
+],
+[
+"Ctrl + Tab",
+"Switch to next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Switch to previous tab"
+],
+[
+"Ctrl + Shift + D",
+"Duplicate current tab"
+],
+[
+"Ctrl + Alt + 1-9",
+"Switch to tab by number (9 = last tab)"
+],
+[
+"Ctrl + Shift + Space",
+"Open dropdown menu"
+],
+"-- Pane Management --",
+[
+"Alt + Shift + D",
+"Split pane automatically"
+],
+[
+"Alt + Shift + - (minus)",
+"Split pane horizontally"
+],
+[
+"Alt + Shift + + (plus)",
+"Split pane vertically"
+],
+[
+"Alt + Arrow Keys",
+"Move focus between panes"
+],
+[
+"Alt + Shift + Arrow",
+"Resize focused pane"
+],
+[
+"Ctrl + Shift + W",
+"Close focused pane"
+],
+"-- New Instance Management --",
+[
+"Ctrl + Shift + 1",
+"Open new tab with profile 1"
+],
+[
+"Ctrl + Shift + 2",
+"Open new tab with profile 2"
+],
+[
+"Ctrl + Shift + 3",
+"Open new tab with profile 3"
+],
+"(Continue for other profiles...)",
+[
+"Ctrl + Shift + N",
+"Open new window"
+],
+[
+"Alt + F4",
+"Close window"
+],
+"-- Text and Clipboard --",
+[
+"Ctrl + C",
+"Copy selected text (or interrupt command)"
+],
+[
+"Ctrl + V",
+"Paste from clipboard"
+],
+[
+"Ctrl + Shift + C",
+"Copy selected text"
+],
+[
+"Ctrl + Shift + V",
+"Paste from clipboard"
+],
+[
+"Ctrl + Shift + A",
+"Select all text"
+],
+[
+"Ctrl + Shift + F",
+"Find text"
+],
+"-- Scrolling and Navigation --",
+[
+"Ctrl + Shift + Up",
+"Scroll up"
+],
+[
+"Ctrl + Shift + Down",
+"Scroll down"
+],
+[
+"Ctrl + Shift + Page Up",
+"Scroll up by page"
+],
+[
+"Ctrl + Shift + Page Down",
+"Scroll down by page"
+],
+[
+"Ctrl + Shift + Home",
+"Scroll to top"
+],
+[
+"Ctrl + Shift + End",
+"Scroll to bottom"
+],
+[
+"Ctrl + Shift + K",
+"Clear buffer"
+],
+"-- Font and Appearance --",
+[
+"Ctrl + Plus (+)",
+"Increase font size"
+],
+[
+"Ctrl + Minus (-)",
+"Decrease font size"
+],
+[
+"Ctrl + 0",
+"Reset font size to default"
+],
+[
+"F11",
+"Toggle fullscreen mode"
+],
+[
+"Alt + Enter",
+"Toggle fullscreen mode"
+],
+"-- Command Palette and Settings --",
+[
+"Ctrl + Shift + P",
+"Open command palette"
+],
+[
+"Ctrl + Shift + . (period)",
+"Open suggestions"
+],
+[
+"Win + grave accent key",
+"Quake mode (summon the dropdown terminal window)"
+],
+[
+"Alt + Space",
+"Open the window system menu"
+],
+[
+"Ctrl + ,",
+"Open settings"
+],
+[
+"Ctrl + Shift + ,",
+"Open settings.json file"
+],
+[
+"Ctrl + Alt + ,",
+"Open defaults.json file"
+],
+"-- Special Features --",
+[
+"Ctrl + Shift + M",
+"Toggle mark mode"
+],
+[
+"Alt + Click",
+"Open hyperlink"
+],
+"-- Profile Management --",
+[
+"Ctrl + Shift + [1-9]",
+"Open new tab with nth profile"
+],
+"-- Debug and Development --",
+"Note: Windows Terminal is highly customizable. These are default shortcuts which can be modified in settings.json."
+]

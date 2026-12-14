@@ -1,0 +1,116 @@
+{
+ "FACEBOOK KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE FACEBOOK (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Facebook desktop website. Facebook says keyboard shortcuts are available on desktop, and single-character shortcuts can be turned on or off under Display & Accessibility > Keyboard.": "Se aplica a: sitio web de Facebook para ordenador. Según Facebook, los atajos están disponibles en el ordenador y los de un solo carácter se activan o desactivan en Pantalla y accesibilidad > Teclado.",
+ "Tip: Press ? or Shift + / on Facebook to open the site's current keyboard shortcut help.": "Sugerencia: pulse ? o Mayús + / en Facebook para abrir la ayuda de atajos actual del sitio.",
+ "-- Feed Navigation --": "-- Navegación por el feed --",
+ "J\tMove to next Feed story": [
+  "J",
+  "Ir a la publicación siguiente del feed"
+ ],
+ "K\tMove to previous Feed story": [
+  "K",
+  "Ir a la publicación anterior del feed"
+ ],
+ "Enter\tSee more of the selected story": [
+  "Enter",
+  "Ver más de la publicación seleccionada"
+ ],
+ "O\tOpen attachment for the selected story": [
+  "O",
+  "Abrir el adjunto de la publicación seleccionada"
+ ],
+ "/\tSearch Facebook": [
+  "/",
+  "Buscar en Facebook"
+ ],
+ "Q\tSearch Messenger contacts": [
+  "Q",
+  "Buscar contactos de Messenger"
+ ],
+ "-- Feed Actions --": "-- Acciones en el feed --",
+ "P\tCreate a new post": [
+  "P",
+  "Crear una publicación nueva"
+ ],
+ "L\tLike or unlike selected story": [
+  "L",
+  "Indicar que le gusta la publicación seleccionada, o quitarlo"
+ ],
+ "C\tComment on selected story": [
+  "C",
+  "Comentar la publicación seleccionada"
+ ],
+ "S\tShare selected story": [
+  "S",
+  "Compartir la publicación seleccionada"
+ ],
+ "-- Facebook Access Keys --": "-- Teclas de acceso de Facebook --",
+ "Windows Chrome/Edge:   Alt + access key": "Chrome o Edge en Windows:   Alt + tecla de acceso",
+ "Windows Firefox:       Shift + Alt + access key": "Firefox en Windows:    Mayús + Alt + tecla de acceso",
+ "Mac browsers:          Control + Option + access key": "Navegadores de Mac:    Control + Opción + tecla de acceso",
+ "0\tHelp Center": [
+  "0",
+  "Servicio de ayuda"
+ ],
+ "1\tHome": [
+  "1",
+  "Inicio"
+ ],
+ "2\tProfile / timeline": [
+  "2",
+  "Perfil / biografía"
+ ],
+ "3\tFriends / friend requests": [
+  "3",
+  "Amigos / solicitudes de amistad"
+ ],
+ "4\tMessages, if available in your Facebook layout": [
+  "4",
+  "Mensajes, si su diseño de Facebook los incluye"
+ ],
+ "5\tNotifications": [
+  "5",
+  "Notificaciones"
+ ],
+ "6\tGeneral account settings": [
+  "6",
+  "Configuración general de la cuenta"
+ ],
+ "7\tPrivacy settings or activity log, depending on layout": [
+  "7",
+  "Configuración de privacidad o registro de actividad, según el diseño"
+ ],
+ "8\tFacebook page / About Facebook": [
+  "8",
+  "Página de Facebook / Información sobre Facebook"
+ ],
+ "9\tTerms and policies": [
+  "9",
+  "Condiciones y políticas"
+ ],
+ "M\tCompose a new message, where supported": [
+  "M",
+  "Redactar un mensaje nuevo, donde esté disponible"
+ ],
+ "?\tSearch / keyboard help, depending on browser and layout": [
+  "?",
+  "Búsqueda o ayuda de teclado, según el navegador y el diseño"
+ ],
+ "-- Photos and Media --": "-- Fotos y contenido multimedia --",
+ "Left / Right Arrow\tPrevious or next photo in photo viewer": [
+  "Left / Right Arrow",
+  "Foto anterior o siguiente en el visor de fotos"
+ ],
+ "L\tLike or unlike photo in photo viewer": [
+  "L",
+  "Indicar que le gusta la foto en el visor, o quitarlo"
+ ],
+ "Esc\tClose photo viewer or dialog": [
+  "Esc",
+  "Cerrar el visor de fotos o el cuadro de diálogo"
+ ],
+ "-- Screen Reader Notes --": "-- Notas para lectores de pantalla --",
+ "Facebook shortcuts work best when focus is in Facebook and not in a text field. If JAWS, NVDA, or Narrator is using its web reading mode, single-letter Facebook shortcuts may be intercepted by the screen reader.": "Los atajos de Facebook funcionan mejor cuando el foco está en Facebook y no en un campo de texto. Si JAWS, NVDA o Narrador están en su modo de lectura web, el lector de pantalla puede interceptar los atajos de una sola letra.",
+ "Use the combined Beacon guide for the focused app to see the relevant screen-reader mode reminders below the Facebook section.": "Use la guía combinada de Beacon para la aplicación activa: debajo de la sección de Facebook verá los recordatorios del modo del lector de pantalla."
+}

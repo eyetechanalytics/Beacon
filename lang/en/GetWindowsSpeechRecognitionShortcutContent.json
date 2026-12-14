@@ -1,0 +1,150 @@
+[
+"WINDOWS SPEECH RECOGNITION SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Windows Speech Recognition (WSR), the classic voice",
+"input system included with Windows 10 and Windows 11. Note:",
+"Windows 11 22H2+ also includes the newer, recommended 'Voice Access'",
+"feature (see the Voice Access guide). Microsoft states Voice Access replaced WSR in Windows 11 22H2 and later (September 2024); WSR remains in older versions.",
+"Verified as current 2026. Microsoft recommends Voice Access for new setups.",
+"-- Opening Windows Speech Recognition --",
+[
+"Windows + Ctrl + S",
+"Start Windows Speech Recognition"
+],
+"Start menu > Windows Speech Recognition (first-time setup required)",
+"-- Listening Control --",
+[
+"Say 'Start listening'",
+"Switch microphone on"
+],
+[
+"Say 'Stop listening'",
+"Switch microphone off (WSR stays open)"
+],
+[
+"Say 'What can I say?'",
+"Show a list of applicable commands"
+],
+[
+"Say 'Cancel'",
+"Dismiss the last instruction"
+],
+"-- Dictation --",
+[
+"Say any text",
+"Types the spoken text at cursor position"
+],
+[
+"Say 'New line'",
+"Equivalent to pressing Enter"
+],
+[
+"Say 'New paragraph'",
+"Insert double line break"
+],
+[
+"Say 'Tab'",
+"Insert a tab"
+],
+[
+"Say 'Press [key name]'",
+"Simulate a keyboard key (e.g. 'press Escape')"
+],
+"-- Correction & Editing --",
+[
+"Say 'Correct [word]'",
+"Open correction panel for specified word"
+],
+[
+"Say 'Delete that'",
+"Delete the last dictated text"
+],
+[
+"Say 'Undo that'",
+"Undo last action"
+],
+[
+"Say 'Select [word]'",
+"Select a specific word in the document"
+],
+[
+"Say 'Select all'",
+"Select all text (Ctrl+A equivalent)"
+],
+[
+"Say 'Scratch that'",
+"Delete last phrase and try again"
+],
+"-- Navigation --",
+[
+"Say 'Go to start of document'",
+"Move cursor to beginning of document"
+],
+[
+"Say 'Go to end of document'",
+"Move cursor to end of document"
+],
+[
+"Say 'Move up/down [#] lines'",
+"Move cursor by line count"
+],
+[
+"Say 'Move right/left [#] words'",
+"Move cursor by word count"
+],
+"-- UI Interaction --",
+[
+"Say 'Show numbers'",
+"Overlay numbers on clickable items"
+],
+[
+"Say '[number] OK'",
+"Activate the numbered item (for example 19 OK)"
+],
+[
+"Say 'OK' or 'Cancel'",
+"Confirm or dismiss dialogs"
+],
+[
+"Say 'Click [item name]'",
+"Click a visible UI control"
+],
+[
+"Say 'Double-click [name]'",
+"Double-click a control"
+],
+[
+"Say 'Right-click [name]'",
+"Right-click a control"
+],
+[
+"Say 'Mousegrid'",
+"Show the mouse grid; say a square number to move there, or 'Click [number]' to select it"
+],
+"-- Formatting --",
+[
+"Say 'Bold that'",
+"Bold selected/last dictated text"
+],
+[
+"Say 'Italicize that'",
+"Italicize selected text"
+],
+[
+"Say 'Underline that'",
+"Underline selected text"
+],
+[
+"Say 'All caps [word]'",
+"Dictate word in capitals"
+],
+"-- Speech Recognition Panel --",
+[
+"Microphone button",
+"Toggle listening (click with mouse/keyboard)"
+],
+[
+"Say 'Open Speech Dictionary'",
+"Manage custom words and pronunciations"
+]
+]

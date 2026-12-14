@@ -1,0 +1,82 @@
+{
+ "-- AppReader --": "-- AppReader --",
+ "Caps Lock + Alt + R\tLaunch AppReader": [
+  "Caps Lock + Alt + R",
+  "Iniciar AppReader"
+ ],
+ "Caps Lock + Alt + A\tLaunch AppReader in App View (reads the Word document with highlighting)": [
+  "Caps Lock + Alt + A",
+  "Iniciar AppReader en la vista de aplicación (lee el documento de Word con resaltado)"
+ ],
+ "Caps Lock + Alt + T\tLaunch AppReader in Text View (enlarged, plain reading view)": [
+  "Caps Lock + Alt + T",
+  "Iniciar AppReader en la vista de texto (vista de lectura sencilla y ampliada)"
+ ],
+ "Caps Lock + Alt + S\tLaunch the SpeakIt tool (click or drag to read)": [
+  "Caps Lock + Alt + S",
+  "Iniciar la herramienta SpeakIt (haga clic o arrastre para leer)"
+ ],
+ "Caps Lock + Alt + Left Mouse Click\tLaunch AppReader and read from the pointer": [
+  "Caps Lock + Alt + Left Mouse Click",
+  "Iniciar AppReader y leer desde el puntero"
+ ],
+ "Left / Right Arrow\tWhile reading: skip to previous/next sentence": [
+  "Left / Right Arrow",
+  "Durante la lectura: saltar a la oración anterior/siguiente"
+ ],
+ "Escape\tStop AppReader": [
+  "Escape",
+  "Detener AppReader"
+ ],
+ "-- DocReader --": "-- DocReader --",
+ "Caps Lock + Alt + D\tOpen DocReader (enlarged, plain reading view)": [
+  "Caps Lock + Alt + D",
+  "Abrir DocReader (vista de lectura sencilla y ampliada)"
+ ],
+ "Spacebar / Enter\tStart or pause DocReader": [
+  "Spacebar / Enter",
+  "Iniciar o pausar DocReader"
+ ],
+ "Left / Right Arrow\tPrevious / Next page in DocReader": [
+  "Left / Right Arrow",
+  "Página anterior / siguiente en DocReader"
+ ],
+ "Up / Down Arrow\tScroll within the current DocReader page": [
+  "Up / Down Arrow",
+  "Desplazarse dentro de la página actual de DocReader"
+ ],
+ "+ / - (numpad)\tIncrease / Decrease DocReader text size": [
+  "=+ / - (teclado numérico)",
+  "Aumentar / disminuir el tamaño del texto de DocReader"
+ ],
+ "Escape\tClose DocReader": [
+  "Escape",
+  "Cerrar DocReader"
+ ],
+ "-- Magnification in Word --": "-- Ampliación en Word --",
+ "Caps Lock + Up Arrow\tIncrease zoom level": [
+  "Caps Lock + Up Arrow",
+  "Aumentar el nivel de zoom"
+ ],
+ "Caps Lock + Down Arrow\tDecrease zoom level": [
+  "Caps Lock + Down Arrow",
+  "Disminuir el nivel de zoom"
+ ],
+ "Caps Lock + Enter\tToggle between the current zoom level and 1x": [
+  "Caps Lock + Enter",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "Caps Lock + Ctrl + Enter\tTurn ZoomText on or off": [
+  "Caps Lock + Ctrl + Enter",
+  "Activar o desactivar ZoomText"
+ ],
+ "-- Text-to-Speech --": "-- Texto a voz --",
+ "Caps Lock + Alt + Enter\tVoice on or off": [
+  "Caps Lock + Alt + Enter",
+  "Activar o desactivar la voz"
+ ],
+ "Caps Lock + Alt + Right Arrow / Left Arrow\tSay next / previous sentence": [
+  "Caps Lock + Alt + Right Arrow / Left Arrow",
+  "Leer la oración siguiente / anterior"
+ ]
+}

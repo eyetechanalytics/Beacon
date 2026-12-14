@@ -1,0 +1,241 @@
+[
+"DAVINCI RESOLVE KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: DaVinci Resolve 17, 18, and 19 (Blackmagic Design, free and Studio).",
+"Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.",
+"Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.",
+"-- Playback (JKL Transport) --",
+[
+"Space",
+"Play / Stop"
+],
+[
+"L",
+"Play forward (press again to increase speed)"
+],
+[
+"K",
+"Stop"
+],
+[
+"J",
+"Reverse play (press again to increase speed)"
+],
+[
+"K + L",
+"Slow forward (hold K, tap L)"
+],
+[
+"K + J",
+"Slow reverse (hold K, tap J)"
+],
+[
+"Home",
+"Go to start of timeline"
+],
+[
+"End",
+"Go to end of timeline"
+],
+[
+"Left / Right Arrow",
+"Step one frame"
+],
+[
+"Shift + Left / Right",
+"Step one second"
+],
+[
+"Up / Down Arrow",
+"Go to previous / next edit point"
+],
+[
+"Ctrl + Home / End",
+"Go to beginning / end of project"
+],
+"-- In/Out Points & Marking --",
+[
+"I",
+"Mark In point"
+],
+[
+"O",
+"Mark Out point"
+],
+[
+"Alt + I",
+"Clear In point"
+],
+[
+"Alt + O",
+"Clear Out point"
+],
+[
+"X",
+"Mark around selected clip"
+],
+[
+"D",
+"Enable / disable selected clip"
+],
+[
+"M",
+"Add marker at playhead"
+],
+[
+"Ctrl + M",
+"Add marker with notes"
+],
+[
+"Shift + Up / Down",
+"Go to previous / next marker"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + S",
+"Save project"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + X",
+"Cut (to clipboard)"
+],
+[
+"Delete",
+"Ripple delete (close gap)"
+],
+[
+"Backspace",
+"Delete (leave gap)"
+],
+[
+"Ctrl + A",
+"Select all clips"
+],
+[
+"Ctrl + D",
+"Change clip duration"
+],
+[
+"Ctrl + T",
+"Add the standard transition (default cross dissolve) at the selected edit"
+],
+[
+"Ctrl + B",
+"Split clip (blade at playhead)"
+],
+[
+"Ctrl + \\",
+"Split clip (add an edit at the playhead)"
+],
+[
+"Ctrl + Shift + L",
+"Toggle linked selection on / off"
+],
+[
+"Shift + Z",
+"Fit timeline to window"
+],
+[
+"N",
+"Toggle snapping on / off"
+],
+[
+"Q",
+"Toggle between Source and Timeline viewers"
+],
+[
+"E",
+"Extend edit to playhead"
+],
+[
+"F",
+"Match frame"
+],
+"-- Tools (Edit Page) --",
+[
+"A",
+"Selection / Arrow tool"
+],
+[
+"T",
+"Trim mode"
+],
+[
+"B",
+"Blade tool"
+],
+[
+"Ctrl + Shift + A",
+"Deselect all"
+],
+"-- Page Switching --",
+[
+"Shift + 1",
+"Project Manager"
+],
+[
+"Shift + 2",
+"Edit page"
+],
+[
+"Shift + 3",
+"Fusion page"
+],
+[
+"Shift + 4",
+"Color page"
+],
+[
+"Shift + 5",
+"Fairlight page"
+],
+[
+"Shift + 6",
+"Deliver page"
+],
+[
+"Shift + 8",
+"Media page"
+],
+"-- Color Page --",
+[
+"Alt + S",
+"Add color version"
+],
+[
+"Ctrl + G",
+"Reset all grades (node graph)"
+],
+[
+"Shift + H",
+"Highlight mode"
+],
+[
+"Ctrl + D",
+"Toggle bypass for current node"
+],
+[
+"Ctrl + Alt + G",
+"Grab still (create gallery still)"
+],
+[
+"Ctrl + Left / Right",
+"Go to previous / next clip"
+]
+]

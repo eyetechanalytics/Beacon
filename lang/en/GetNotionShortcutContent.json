@@ -1,0 +1,320 @@
+[
+"NOTION KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Notion web and desktop on Windows/Linux unless noted. Notion uses Cmd/Ctrl in its docs, meaning Command on Mac and Control on Windows/Linux.",
+"Notion notes that its shortcuts are documented for English/QWERTY keyboards.",
+"-- Search and Navigation --",
+[
+"Ctrl + F",
+"Search within the current page"
+],
+[
+"Ctrl + P",
+"Open search / jump to a recently viewed page"
+],
+[
+"Ctrl + K",
+"Open search / jump to a recently viewed page"
+],
+[
+"Ctrl + L",
+"Copy current page URL"
+],
+[
+"Ctrl + [",
+"Go back one page"
+],
+[
+"Ctrl + ]",
+"Go forward one page"
+],
+[
+"Ctrl + Shift + L",
+"Toggle dark mode / light mode"
+],
+[
+"Ctrl + Shift + U",
+"Go up one level in the page hierarchy"
+],
+[
+"Ctrl + K",
+"Previous database page while in database peek view"
+],
+[
+"Ctrl + J",
+"Next database page while in database peek view"
+],
+"-- Desktop and Tabs --",
+[
+"Ctrl + N",
+"Create a new page"
+],
+[
+"Ctrl + Shift + N",
+"Open a new Notion window"
+],
+[
+"Ctrl + T",
+"Create a new Notion tab"
+],
+[
+"Ctrl + Shift + T",
+"Reopen the last closed tab"
+],
+[
+"Ctrl + Click",
+"Open a link as a new Notion tab"
+],
+[
+"Windows + . or Windows + ;",
+"Open the emoji picker"
+],
+"-- Text and Inline Editing --",
+[
+"Enter",
+"Insert a line of text"
+],
+[
+"Shift + Enter",
+"Insert a line break within a block"
+],
+[
+"Ctrl + Shift + M",
+"Create a comment"
+],
+[
+"Ctrl + B",
+"Bold selected text"
+],
+[
+"Ctrl + I",
+"Italic selected text"
+],
+[
+"Ctrl + U",
+"Underline selected text"
+],
+[
+"Ctrl + Shift + S",
+"Strikethrough selected text"
+],
+[
+"Ctrl + K",
+"Add a link to selected text"
+],
+[
+"Ctrl + E",
+"Format selected text as inline code"
+],
+[
+"Tab",
+"Indent / nest a block"
+],
+[
+"Shift + Tab",
+"Un-indent / un-nest a block"
+],
+"-- Create Content Blocks --",
+[
+"Ctrl + Shift + 0",
+"Create text"
+],
+[
+"Ctrl + Shift + 1",
+"Create heading 1"
+],
+[
+"Ctrl + Shift + 2",
+"Create heading 2"
+],
+[
+"Ctrl + Shift + 3",
+"Create heading 3"
+],
+[
+"Ctrl + Shift + 4",
+"Create to-do checkbox"
+],
+[
+"Ctrl + Shift + 5",
+"Create bulleted list"
+],
+[
+"Ctrl + Shift + 6",
+"Create numbered list"
+],
+[
+"Ctrl + Shift + 7",
+"Create toggle list"
+],
+[
+"Ctrl + Shift + 8",
+"Create code block"
+],
+[
+"Ctrl + Shift + 9",
+"Create or convert line to page"
+],
+[
+"Ctrl + Plus",
+"Zoom in"
+],
+[
+"Ctrl + Minus",
+"Zoom out"
+],
+[
+"Ctrl + R",
+"Fill table/database cells right"
+],
+[
+"Ctrl + D",
+"Fill table/database cells down"
+],
+"-- Select, Edit, and Move Blocks --",
+[
+"Esc",
+"Select current block or clear selected blocks"
+],
+[
+"Ctrl + A once",
+"Select the block where the cursor is located"
+],
+[
+"Space",
+"Open selected image full screen, or exit full screen"
+],
+[
+"Arrow Keys",
+"Select a different block"
+],
+[
+"Shift + Up/Down",
+"Expand selection up or down"
+],
+[
+"Alt + Shift + Click",
+"Select or deselect an entire block"
+],
+[
+"Shift + Click",
+"Select a block and all blocks between it and the previous selection"
+],
+[
+"Backspace/Delete",
+"Delete selected blocks"
+],
+[
+"Ctrl + D",
+"Duplicate selected blocks"
+],
+[
+"Enter",
+"Edit selected text block or open selected page"
+],
+[
+"Ctrl + /",
+"Edit or change selected block type, color, duplicate, or move"
+],
+[
+"Ctrl + Shift + Arrow",
+"Move selected block"
+],
+[
+"Ctrl + Alt + T",
+"Expand or close all toggles in a toggle list"
+],
+[
+"Ctrl + Shift + H",
+"Apply last used text or highlight color"
+],
+[
+"Ctrl + Enter",
+"Modify current block: open page, check item, toggle item, or full-screen media"
+],
+"-- Markdown While Typing --",
+"Two asterisks around text: Bold",
+"One asterisk around text:  Italic",
+"Backtick around text:      Inline code",
+"Tilde around text:         Strikethrough",
+"Asterisk, dash, or plus then Space: Create bulleted list",
+"Open bracket plus close bracket then Space: Create to-do checkbox",
+"1., a., or i. then Space: Create numbered list",
+[
+"# then Space",
+"Create heading 1"
+],
+[
+"## then Space",
+"Create heading 2"
+],
+[
+"### then Space",
+"Create heading 3"
+],
+"> then Space:         Create toggle list",
+"Quote mark then Space: Create quote block",
+"---:                   Create divider",
+"-- Commands While Typing --",
+[
+"/",
+"Open slash command menu"
+],
+[
+"/text or /plain",
+"Create text block"
+],
+[
+"/page",
+"Create a new page"
+],
+[
+"/bullet",
+"Create bulleted list"
+],
+[
+"/num",
+"Create numbered list"
+],
+[
+"/todo",
+"Create to-do list"
+],
+[
+"/toggle",
+"Create toggle list"
+],
+[
+"/div",
+"Create divider"
+],
+[
+"/quote",
+"Create quote block"
+],
+[
+"/h1, /h2, /h3",
+"Create headings"
+],
+[
+"/link",
+"Link to another page"
+],
+[
+"/image, /pdf, /book, /video, /audio",
+"Insert media or embeds"
+],
+"@:                     Mention person, page, date, or reminder",
+[
+"[[",
+"Link a page or create a sub-page"
+],
+[
+"+",
+"Create a sub-page, create another page, or link a page"
+],
+[
+"Esc",
+"Dismiss slash, mention, or page-linking command menus"
+]
+]

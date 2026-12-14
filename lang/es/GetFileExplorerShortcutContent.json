@@ -1,0 +1,210 @@
+{
+ "WINDOWS FILE EXPLORER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL EXPLORADOR DE ARCHIVOS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Windows key + E\tOpen File Explorer": [
+  "Windows key + E",
+  "Abrir el Explorador de archivos"
+ ],
+ "Alt + D or Ctrl + L or F4\tSelect the address bar": [
+  "Alt + D or Ctrl + L or F4",
+  "Seleccionar la barra de direcciones"
+ ],
+ "Alt + Up Arrow\tGo up one level in the folder hierarchy": [
+  "Alt + Up Arrow",
+  "Subir un nivel en la jerarquía de carpetas"
+ ],
+ "Alt + Left Arrow or Backspace\tGo back to the previous folder": [
+  "Alt + Left Arrow or Backspace",
+  "Volver a la carpeta anterior"
+ ],
+ "Alt + Right Arrow\tGo forward to the next folder": [
+  "Alt + Right Arrow",
+  "Avanzar a la carpeta siguiente"
+ ],
+ "F5 or Ctrl + R\tRefresh the active window": [
+  "F5 or Ctrl + R",
+  "Actualizar la ventana activa"
+ ],
+ "F6 or Tab\tCycle through elements in the window (address bar, search, panes, content)": [
+  "F6 or Tab",
+  "Recorrer los elementos de la ventana (barra de direcciones, búsqueda, paneles, contenido)"
+ ],
+ "Ctrl + F or F3\tFocus the search box": [
+  "Ctrl + F or F3",
+  "Llevar el foco al cuadro de búsqueda"
+ ],
+ "F11\tMaximize or minimize the active window (Full screen)": [
+  "F11",
+  "Maximizar o minimizar la ventana activa (pantalla completa)"
+ ],
+ "-- File and Folder Operations --": "-- Operaciones con archivos y carpetas --",
+ "Ctrl + N\tOpen a new File Explorer window (same location if in Win10/11 with setting)": [
+  "Ctrl + N",
+  "Abrir una ventana nueva del Explorador de archivos"
+ ],
+ "Ctrl + Shift + N\tCreate a new folder": [
+  "Ctrl + Shift + N",
+  "Crear una carpeta nueva"
+ ],
+ "F2\tRename the selected item": [
+  "F2",
+  "Cambiar el nombre del elemento seleccionado"
+ ],
+ "Delete\tMove the selected item to the Recycle Bin": [
+  "Delete",
+  "Mover el elemento seleccionado a la Papelera de reciclaje"
+ ],
+ "Shift + Delete\tPermanently delete the selected item (without moving to Recycle Bin)": [
+  "Shift + Delete",
+  "Eliminar definitivamente el elemento seleccionado (sin pasar por la Papelera)"
+ ],
+ "Ctrl + C\tCopy the selected item(s)": [
+  "Ctrl + C",
+  "Copiar los elementos seleccionados"
+ ],
+ "Ctrl + X\tCut the selected item(s)": [
+  "Ctrl + X",
+  "Cortar los elementos seleccionados"
+ ],
+ "Ctrl + V\tPaste the copied or cut item(s)": [
+  "Ctrl + V",
+  "Pegar los elementos copiados o cortados"
+ ],
+ "Ctrl + Z\tUndo an action": [
+  "Ctrl + Z",
+  "Deshacer una acción"
+ ],
+ "Ctrl + Y\tRedo an action": [
+  "Ctrl + Y",
+  "Rehacer una acción"
+ ],
+ "Alt + Enter\tOpen the Properties dialog box for the selected item": [
+  "Alt + Enter",
+  "Abrir el cuadro de propiedades del elemento seleccionado"
+ ],
+ "Ctrl + W or Alt + F4\tClose the current window": [
+  "Ctrl + W or Alt + F4",
+  "Cerrar la ventana actual"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all items in the current window": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos de la ventana actual"
+ ],
+ "Shift + Arrow Key\tSelect multiple contiguous items": [
+  "Shift + Arrow Key",
+  "Seleccionar varios elementos contiguos"
+ ],
+ "Ctrl + Arrow Key + Spacebar\tSelect multiple individual items": [
+  "Ctrl + Arrow Key + Spacebar",
+  "Seleccionar varios elementos sueltos"
+ ],
+ "Ctrl + Click\tSelect multiple individual items": [
+  "Ctrl + Click",
+  "Seleccionar varios elementos sueltos"
+ ],
+ "Shift + Click\tSelect a block of items": [
+  "Shift + Click",
+  "Seleccionar un bloque de elementos"
+ ],
+ "-- View and Layout --": "-- Vista y diseño --",
+ "Ctrl + Mouse scroll wheel\tChange the size of file and folder icons (view)": [
+  "Ctrl + Mouse scroll wheel",
+  "Cambiar el tamaño de los iconos de archivos y carpetas (vista)"
+ ],
+ "Alt + P\tDisplay the preview pane": [
+  "Alt + P",
+  "Mostrar el panel de vista previa"
+ ],
+ "Alt + Shift + P\tDisplay the details pane (Windows 7 style, not always present)": [
+  "Alt + Shift + P",
+  "Mostrar el panel de detalles (estilo de Windows 7, no siempre disponible)"
+ ],
+ "Ctrl + Shift + E\tExpand all folders in the navigation pane tree": [
+  "Ctrl + Shift + E",
+  "Expandir todas las carpetas del árbol del panel de navegación"
+ ],
+ "Ctrl + D\tDelete the selected item and move it to the Recycle Bin": [
+  "Ctrl + D",
+  "Eliminar el elemento seleccionado y moverlo a la Papelera de reciclaje"
+ ],
+ "Ctrl + Shift + 1\tExtra large icons view": [
+  "Ctrl + Shift + 1",
+  "Vista Iconos muy grandes"
+ ],
+ "Ctrl + Shift + 2\tLarge icons view": [
+  "Ctrl + Shift + 2",
+  "Vista Iconos grandes"
+ ],
+ "Ctrl + Shift + 3\tMedium icons view": [
+  "Ctrl + Shift + 3",
+  "Vista Iconos medianos"
+ ],
+ "Ctrl + Shift + 4\tSmall icons view": [
+  "Ctrl + Shift + 4",
+  "Vista Iconos pequeños"
+ ],
+ "Ctrl + Shift + 5\tList view": [
+  "Ctrl + Shift + 5",
+  "Vista Lista"
+ ],
+ "Ctrl + Shift + 6\tDetails view": [
+  "Ctrl + Shift + 6",
+  "Vista Detalles"
+ ],
+ "Ctrl + Shift + 7\tTiles view": [
+  "Ctrl + Shift + 7",
+  "Vista Mosaicos"
+ ],
+ "Ctrl + Shift + 8\tContent view": [
+  "Ctrl + Shift + 8",
+  "Vista Contenido"
+ ],
+ "Alt + V\tOpen the View tab on the classic ribbon (Windows 10 / legacy File Explorer)": [
+  "Alt + V",
+  "Abrir la pestaña Vista de la cinta clásica (Windows 10 / Explorador antiguo; letra de Windows en inglés)"
+ ],
+ "F10 or Alt\tActivate classic menu/ribbon access keys when present": [
+  "F10 or Alt",
+  "Activar las teclas de acceso del menú o la cinta clásicos, si existen"
+ ],
+ "Shift + F10 or Menu key\tDisplay the context menu (right-click menu) for the selected item": [
+  "Shift + F10 or Menu key",
+  "Mostrar el menú contextual del elemento seleccionado"
+ ],
+ "-- Ribbon Navigation (Windows 10 / legacy File Explorer) --": "-- Navegación por la cinta (Windows 10 / Explorador antiguo) --",
+ "Alt or F10\tShow available ribbon Key Tips, then press displayed letters": [
+  "Alt or F10",
+  "Mostrar las sugerencias de teclas de la cinta y después pulsar las letras que aparecen"
+ ],
+ "-- Tabs (Windows 11 22H2+ File Explorer) --": "-- Pestañas (Explorador de archivos de Windows 11 22H2 y posteriores) --",
+ "Ctrl + T\tOpen new tab": [
+  "Ctrl + T",
+  "Abrir una pestaña nueva"
+ ],
+ "Ctrl + W\tClose current tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña actual"
+ ],
+ "Ctrl + Tab\tSwitch to next tab": [
+  "Ctrl + Tab",
+  "Ir a la pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tSwitch to previous tab": [
+  "Ctrl + Shift + Tab",
+  "Ir a la pestaña anterior"
+ ],
+ "Ctrl + 1 - Ctrl + 9\tMove to that tab number": [
+  "Ctrl + 1 - Ctrl + 9",
+  "Ir a la pestaña con ese número"
+ ],
+ "Ctrl + F4\tClose current tab": [
+  "Ctrl + F4",
+  "Cerrar la pestaña actual"
+ ],
+ "Ctrl + Shift + T\tReopen closed tab (Windows 11 24H2+)": [
+  "Ctrl + Shift + T",
+  "Volver a abrir la pestaña cerrada (Windows 11 24H2 y posteriores)"
+ ],
+ "Note: Windows 11 22H2 introduced tabs in File Explorer; 23H2 added Gallery view and File Explorer Home; 24H2 added tab reopening (Ctrl+Shift+T), Archive format support (.7z, .rar, .tar), and modernized address bar with breadcrumbs. The classic ribbon (Windows 8/10 File Explorer) was replaced with a single command bar in Windows 11.": "Nota: Windows 11 22H2 introdujo las pestañas en el Explorador de archivos; la 23H2 añadió la vista Galería y la página Inicio; la 24H2 añadió reabrir pestañas (Ctrl+Mayús+T), compatibilidad con archivos .7z, .rar y .tar y una barra de direcciones modernizada. La cinta clásica (Windows 8 y 10) se sustituyó por una sola barra de comandos en Windows 11."
+}

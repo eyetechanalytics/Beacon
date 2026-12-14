@@ -1,0 +1,65 @@
+[
+"-- Dictating in Word --",
+[
+"[New line]",
+"Insert line break (Enter)"
+],
+[
+"[New paragraph]",
+"Insert paragraph break"
+],
+[
+"[Scratch that]",
+"Delete last utterance"
+],
+[
+"[Select <word/phrase>]",
+"Select text to correct or format"
+],
+[
+"[Bold/Italicize/Underline] that",
+"Format selected text"
+],
+[
+"[Correct that]",
+"Open correction window for last phrase"
+],
+"-- Navigation in Word --",
+[
+"[Go to top / bottom]",
+"Move to document beginning or end"
+],
+[
+"[Go to next/previous paragraph]",
+"Jump by paragraph"
+],
+[
+"[Insert before/after <phrase>]",
+"Place cursor near a phrase"
+],
+[
+"[Go to beginning/end of line]",
+"Move to line start/end"
+],
+"-- Formatting by Voice --",
+[
+"[Set font size <N>]",
+"Change font size to N points"
+],
+[
+"[Set font <name>]",
+"Change the current font"
+],
+[
+"[Center / Left / Right align that]",
+"Align selected paragraph"
+],
+[
+"[Indent that]",
+"Indent the current paragraph"
+],
+[
+"[Bullet that / Number that]",
+"Apply list formatting"
+]
+]

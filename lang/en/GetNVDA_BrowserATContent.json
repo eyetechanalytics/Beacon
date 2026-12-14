@@ -1,0 +1,114 @@
+[
+"-- Browse Mode Quick Navigation --",
+[
+"NVDA + Space",
+"Toggle Browse Mode / Focus Mode"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"K / Shift + K",
+"Next/Previous link"
+],
+[
+"L / Shift + L",
+"Next/Previous list"
+],
+[
+"I / Shift + I",
+"Next/Previous list item"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form control"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"E / Shift + E",
+"Next/Previous edit field"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"X / Shift + X",
+"Next/Previous checkbox"
+],
+[
+"C / Shift + C",
+"Next/Previous combo box"
+],
+[
+"Q / Shift + Q",
+"Next/Previous block quote"
+],
+[
+"R / Shift + R",
+"Next/Previous radio button"
+],
+[
+"D / Shift + D",
+"Next/Previous landmark"
+],
+[
+"A / Shift + A",
+"Next/Previous annotation (comment, editor revision)"
+],
+"-- Element Lists & Search --",
+[
+"NVDA + F7",
+"Elements List (links, headings, form fields, buttons)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find on page"
+],
+[
+"NVDA + F3",
+"Find next (after NVDA Find)"
+],
+"-- Forms Interaction --",
+[
+"Enter",
+"Activate link / enter form field (enters Focus Mode)"
+],
+[
+"Escape",
+"Exit Focus Mode (return to Browse Mode)"
+],
+[
+"NVDA + Shift + Space",
+"Toggle single letter navigation on or off for this page"
+],
+[
+"NVDA + F2",
+"Pass the next key straight through to the page"
+],
+"-- Reading --",
+[
+"NVDA + Down Arrow",
+"Read page from current position"
+],
+[
+"Ctrl",
+"Stop reading"
+],
+[
+"NVDA + Up Arrow",
+"Read current line"
+]
+]

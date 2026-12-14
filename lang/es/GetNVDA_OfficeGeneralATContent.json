@@ -1,0 +1,39 @@
+{
+ "-- General NVDA + Office Application Commands --": "-- Órdenes generales de NVDA en las aplicaciones de Office --",
+ "NVDA + Space\tToggle Browse Mode / Focus Mode": [
+  "NVDA + Space",
+  "Alternar entre el modo exploración y el modo foco"
+ ],
+ "NVDA + Down Arrow\tRead from cursor to end": [
+  "NVDA + Down Arrow",
+  "Leer desde el cursor hasta el final"
+ ],
+ "NVDA + Up Arrow\tRead current line": [
+  "NVDA + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "NVDA + F7\tElements List (headings, links, annotations)": [
+  "NVDA + F7",
+  "Lista de Elementos (encabezados, enlaces, anotaciones)"
+ ],
+ "NVDA + Ctrl + F\tNVDA Find dialog": [
+  "NVDA + Ctrl + F",
+  "Diálogo Buscar de NVDA"
+ ],
+ "NVDA + F\tReport font/formatting at cursor": [
+  "NVDA + F",
+  "Anunciar la fuente y el formato en el cursor"
+ ],
+ "NVDA + Alt + C\tReport comment in Word or note in Excel at the cursor": [
+  "NVDA + Alt + C",
+  "Anunciar el comentario de Word o la nota de Excel en el cursor"
+ ],
+ "NVDA + Shift + C / NVDA + Shift + R\tSet column / row headers in Word and Excel tables": [
+  "NVDA + Shift + C / NVDA + Shift + R",
+  "Establecer los encabezados de columna / fila en las tablas de Word y Excel"
+ ],
+ "Ctrl + Alt + Arrows\tNavigate table cells with header announcements": [
+  "Ctrl + Alt + Arrows",
+  "Moverse por las celdas de la tabla con anuncio de los encabezados"
+ ]
+}

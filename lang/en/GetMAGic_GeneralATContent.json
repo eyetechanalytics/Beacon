@@ -1,0 +1,43 @@
+[
+"-- Overview --",
+"MAGic is a screen magnification tool from Freedom Scientific (the",
+"makers of JAWS). When JAWS and MAGic are both licensed, they can",
+"operate simultaneously as 'Freedom Scientific FUSION'. MAGic alone",
+"provides optional limited speech but is primarily a magnifier.",
+"-- Core Magnification Shortcuts --",
+[
+"MAGic Key + Num Pad Plus",
+"Increase magnification (also Ctrl + = )"
+],
+[
+"MAGic Key + Num Pad Minus",
+"Decrease magnification (also Ctrl + - )"
+],
+[
+"MAGic Key + Delete",
+"Toggle magnification on/off"
+],
+"-- Running MAGic with JAWS --",
+"Both sets of keyboard shortcuts remain active. JAWS handles all",
+"screen reading; MAGic handles all magnification. There are no",
+"command conflicts by default.",
+"If using FUSION, check the JAWS guide for reading shortcuts.",
+"-- Running MAGic with NVDA --",
+"MAGic and NVDA can run simultaneously. NVDA handles screen reading;",
+"MAGic handles magnification. Both products are independent.",
+"The MAGic Key modifier should not conflict with NVDA's Insert key.",
+"-- MAGic Speech (limited) --",
+[
+"MAGic Key + F3",
+"Toggle full speech or speech on demand"
+],
+[
+"MAGic Key + S",
+"Say current sentence"
+],
+[
+"MAGic Key + Alt",
+"Say current word"
+],
+"Disable MAGic speech if a dedicated screen reader is also running."
+]

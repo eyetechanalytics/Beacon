@@ -1,0 +1,199 @@
+{
+ "WINDOWS TERMINAL SHORTCUTS": "ATAJOS DE TECLADO DE TERMINAL DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Tab Management --": "-- Gestión de pestañas --",
+ "Ctrl + Shift + T\tOpen new tab": [
+  "Ctrl + Shift + T",
+  "Abrir una pestaña nueva"
+ ],
+ "Ctrl + Shift + W\tClose current pane (closes the tab if it is the last pane)": [
+  "Ctrl + Shift + W",
+  "Cerrar el panel actual (cierra la pestaña si es el último panel)"
+ ],
+ "Ctrl + Tab\tSwitch to next tab": [
+  "Ctrl + Tab",
+  "Ir a la pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tSwitch to previous tab": [
+  "Ctrl + Shift + Tab",
+  "Ir a la pestaña anterior"
+ ],
+ "Ctrl + Shift + D\tDuplicate current tab": [
+  "Ctrl + Shift + D",
+  "Duplicar la pestaña actual"
+ ],
+ "Ctrl + Alt + 1-9\tSwitch to tab by number (9 = last tab)": [
+  "Ctrl + Alt + 1-9",
+  "Ir a la pestaña con ese número (9 = última pestaña)"
+ ],
+ "Ctrl + Shift + Space\tOpen dropdown menu": [
+  "Ctrl + Shift + Space",
+  "Abrir el menú desplegable"
+ ],
+ "-- Pane Management --": "-- Gestión de paneles --",
+ "Alt + Shift + D\tSplit pane automatically": [
+  "Alt + Shift + D",
+  "Dividir el panel automáticamente"
+ ],
+ "Alt + Shift + - (minus)\tSplit pane horizontally": [
+  "Alt + Shift + - (minus)",
+  "Dividir el panel horizontalmente"
+ ],
+ "Alt + Shift + + (plus)\tSplit pane vertically": [
+  "Alt + Shift + + (plus)",
+  "Dividir el panel verticalmente"
+ ],
+ "Alt + Arrow Keys\tMove focus between panes": [
+  "Alt + Arrow Keys",
+  "Mover el foco entre los paneles"
+ ],
+ "Alt + Shift + Arrow\tResize focused pane": [
+  "Alt + Shift + Arrow",
+  "Cambiar el tamaño del panel que tiene el foco"
+ ],
+ "Ctrl + Shift + W\tClose focused pane": [
+  "Ctrl + Shift + W",
+  "Cerrar el panel que tiene el foco"
+ ],
+ "-- New Instance Management --": "-- Instancias nuevas --",
+ "Ctrl + Shift + 1\tOpen new tab with profile 1": [
+  "Ctrl + Shift + 1",
+  "Abrir una pestaña nueva con el perfil 1"
+ ],
+ "Ctrl + Shift + 2\tOpen new tab with profile 2": [
+  "Ctrl + Shift + 2",
+  "Abrir una pestaña nueva con el perfil 2"
+ ],
+ "Ctrl + Shift + 3\tOpen new tab with profile 3": [
+  "Ctrl + Shift + 3",
+  "Abrir una pestaña nueva con el perfil 3"
+ ],
+ "(Continue for other profiles...)": "(Y así con los demás perfiles...)",
+ "Ctrl + Shift + N\tOpen new window": [
+  "Ctrl + Shift + N",
+  "Abrir una ventana nueva"
+ ],
+ "Alt + F4\tClose window": [
+  "Alt + F4",
+  "Cerrar la ventana"
+ ],
+ "-- Text and Clipboard --": "-- Texto y portapapeles --",
+ "Ctrl + C\tCopy selected text (or interrupt command)": [
+  "Ctrl + C",
+  "Copiar el texto seleccionado (o interrumpir el comando)"
+ ],
+ "Ctrl + V\tPaste from clipboard": [
+  "Ctrl + V",
+  "Pegar desde el portapapeles"
+ ],
+ "Ctrl + Shift + C\tCopy selected text": [
+  "Ctrl + Shift + C",
+  "Copiar el texto seleccionado"
+ ],
+ "Ctrl + Shift + V\tPaste from clipboard": [
+  "Ctrl + Shift + V",
+  "Pegar desde el portapapeles"
+ ],
+ "Ctrl + Shift + A\tSelect all text": [
+  "Ctrl + Shift + A",
+  "Seleccionar todo el texto"
+ ],
+ "Ctrl + Shift + F\tFind text": [
+  "Ctrl + Shift + F",
+  "Buscar texto"
+ ],
+ "-- Scrolling and Navigation --": "-- Desplazamiento y navegación --",
+ "Ctrl + Shift + Up\tScroll up": [
+  "Ctrl + Shift + Up",
+  "Desplazarse hacia arriba"
+ ],
+ "Ctrl + Shift + Down\tScroll down": [
+  "Ctrl + Shift + Down",
+  "Desplazarse hacia abajo"
+ ],
+ "Ctrl + Shift + Page Up\tScroll up by page": [
+  "Ctrl + Shift + Page Up",
+  "Desplazarse una página hacia arriba"
+ ],
+ "Ctrl + Shift + Page Down\tScroll down by page": [
+  "Ctrl + Shift + Page Down",
+  "Desplazarse una página hacia abajo"
+ ],
+ "Ctrl + Shift + Home\tScroll to top": [
+  "Ctrl + Shift + Home",
+  "Ir al principio"
+ ],
+ "Ctrl + Shift + End\tScroll to bottom": [
+  "Ctrl + Shift + End",
+  "Ir al final"
+ ],
+ "Ctrl + Shift + K\tClear buffer": [
+  "Ctrl + Shift + K",
+  "Borrar el búfer"
+ ],
+ "-- Font and Appearance --": "-- Fuente y apariencia --",
+ "Ctrl + Plus (+)\tIncrease font size": [
+  "Ctrl + Plus (+)",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Minus (-)\tDecrease font size": [
+  "Ctrl + Minus (-)",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + 0\tReset font size to default": [
+  "Ctrl + 0",
+  "Restablecer el tamaño de fuente predeterminado"
+ ],
+ "F11\tToggle fullscreen mode": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Alt + Enter\tToggle fullscreen mode": [
+  "Alt + Enter",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "-- Command Palette and Settings --": "-- Paleta de comandos y configuración --",
+ "Ctrl + Shift + P\tOpen command palette": [
+  "Ctrl + Shift + P",
+  "Abrir la paleta de comandos"
+ ],
+ "Ctrl + Shift + . (period)\tOpen suggestions": [
+  "Ctrl + Shift + . (period)",
+  "Abrir las sugerencias"
+ ],
+ "Win + grave accent key\tQuake mode (summon the dropdown terminal window)": [
+  "Win + grave accent key",
+  "Modo Quake (muestra la ventana desplegable del terminal)"
+ ],
+ "Alt + Space\tOpen the window system menu": [
+  "Alt + Space",
+  "Abrir el menú del sistema de la ventana"
+ ],
+ "Ctrl + ,\tOpen settings": [
+  "Ctrl + ,",
+  "Abrir la configuración"
+ ],
+ "Ctrl + Shift + ,\tOpen settings.json file": [
+  "Ctrl + Shift + ,",
+  "Abrir el archivo settings.json"
+ ],
+ "Ctrl + Alt + ,\tOpen defaults.json file": [
+  "Ctrl + Alt + ,",
+  "Abrir el archivo defaults.json"
+ ],
+ "-- Special Features --": "-- Funciones especiales --",
+ "Ctrl + Shift + M\tToggle mark mode": [
+  "Ctrl + Shift + M",
+  "Activar o desactivar el modo Marcar"
+ ],
+ "Alt + Click\tOpen hyperlink": [
+  "Alt + Click",
+  "Abrir el hipervínculo"
+ ],
+ "-- Profile Management --": "-- Gestión de perfiles --",
+ "Ctrl + Shift + [1-9]\tOpen new tab with nth profile": [
+  "Ctrl + Shift + [1-9]",
+  "Abrir una pestaña nueva con el perfil de ese número"
+ ],
+ "-- Debug and Development --": "-- Depuración y desarrollo --",
+ "Note: Windows Terminal is highly customizable. These are default shortcuts which can be modified in settings.json.": "Nota: Terminal de Windows es muy personalizable. Estos son los atajos predeterminados y se pueden cambiar en settings.json."
+}

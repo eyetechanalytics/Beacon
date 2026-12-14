@@ -1,0 +1,278 @@
+{
+ "ADOBE PREMIERE PRO KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE ADOBE PREMIERE PRO (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Adobe Premiere Pro 2022 (22.x), 2023 (23.x), and 2024 (24.x).": "Se aplica a: Adobe Premiere Pro 2022 (22.x), 2023 (23.x) y 2024 (24.x).",
+ "Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.": "Se muestran los valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.": "Nota: valores predeterminados de Windows. En Mac se usa Cmd en la mayoría de los atajos con Ctrl.",
+ "-- Playback --": "-- Reproducción --",
+ "Space\tPlay / Stop": [
+  "Space",
+  "Reproducir / Detener"
+ ],
+ "L\tPlay forward (JKL shuttle)": [
+  "L",
+  "Reproducir hacia delante (control JKL)"
+ ],
+ "K\tStop (JKL shuttle)": [
+  "K",
+  "Detener (control JKL)"
+ ],
+ "J\tReverse (JKL shuttle)": [
+  "J",
+  "Reproducir hacia atrás (control JKL)"
+ ],
+ "Home\tGo to beginning of sequence": [
+  "Home",
+  "Ir al principio de la secuencia"
+ ],
+ "End\tGo to end of sequence": [
+  "End",
+  "Ir al final de la secuencia"
+ ],
+ "Left / Right Arrow\tStep one frame": [
+  "Left / Right Arrow",
+  "Avanzar o retroceder un fotograma"
+ ],
+ "Shift + Left / Right\tStep 5 frames": [
+  "Shift + Left / Right",
+  "Avanzar o retroceder 5 fotogramas"
+ ],
+ "Page Up\tShow previous screen (timeline)": [
+  "Page Up",
+  "Mostrar la pantalla anterior (línea de tiempo)"
+ ],
+ "Page Down\tShow next screen (timeline)": [
+  "Page Down",
+  "Mostrar la pantalla siguiente (línea de tiempo)"
+ ],
+ "Shift + Home\tPlay from In to Out": [
+  "Shift + Home",
+  "Reproducir del punto de entrada al de salida"
+ ],
+ "-- In/Out Points --": "-- Puntos de entrada y salida --",
+ "I\tSet In point": [
+  "I",
+  "Establecer el punto de entrada"
+ ],
+ "O\tSet Out point": [
+  "O",
+  "Establecer el punto de salida"
+ ],
+ "D\tSelect clip at playhead": [
+  "D",
+  "Seleccionar el clip situado en el cabezal de reproducción"
+ ],
+ "Shift + I\tGo to In point": [
+  "Shift + I",
+  "Ir al punto de entrada"
+ ],
+ "Shift + O\tGo to Out point": [
+  "Shift + O",
+  "Ir al punto de salida"
+ ],
+ "Ctrl + Shift + I\tClear In point": [
+  "Ctrl + Shift + I",
+  "Borrar el punto de entrada"
+ ],
+ "Ctrl + Shift + O\tClear Out point": [
+  "Ctrl + Shift + O",
+  "Borrar el punto de salida"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Shift + S\tSave as": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + K\tAdd edit (cut) at playhead": [
+  "Ctrl + K",
+  "Añadir una edición (corte) en el cabezal de reproducción"
+ ],
+ "Ctrl + Shift + K\tAdd edit on all tracks at playhead": [
+  "Ctrl + Shift + K",
+  "Añadir una edición en todas las pistas en el cabezal de reproducción"
+ ],
+ "Delete\tDelete leaving gap": [
+  "Delete",
+  "Eliminar dejando el hueco"
+ ],
+ "Shift + Delete\tRipple delete (close gap)": [
+  "Shift + Delete",
+  "Eliminar con desplazamiento (cierra el hueco)"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste (insert at playhead)": [
+  "Ctrl + V",
+  "Pegar (insertar en el cabezal de reproducción)"
+ ],
+ "Ctrl + Shift + V\tPaste insert": [
+  "Ctrl + Shift + V",
+  "Pegar insertando"
+ ],
+ "Ctrl + D\tApply default video transition": [
+  "Ctrl + D",
+  "Aplicar la transición de vídeo predeterminada"
+ ],
+ "Ctrl + Shift + D\tApply default audio transition": [
+  "Ctrl + Shift + D",
+  "Aplicar la transición de audio predeterminada"
+ ],
+ "Ctrl + M\tOpen Export / Media dialog": [
+  "Ctrl + M",
+  "Abrir el cuadro de exportación de medios"
+ ],
+ "Ctrl + N\tNew sequence": [
+  "Ctrl + N",
+  "Secuencia nueva"
+ ],
+ "Ctrl + A\tSelect all clips": [
+  "Ctrl + A",
+  "Seleccionar todos los clips"
+ ],
+ "Ctrl + Shift + A\tDeselect all": [
+  "Ctrl + Shift + A",
+  "Anular toda la selección"
+ ],
+ "Ctrl + R\tSpeed / Duration": [
+  "Ctrl + R",
+  "Velocidad / Duración"
+ ],
+ "Ctrl + G\tGroup selected clips": [
+  "Ctrl + G",
+  "Agrupar los clips seleccionados"
+ ],
+ "Ctrl + Shift + G\tUngroup selected clips": [
+  "Ctrl + Shift + G",
+  "Desagrupar los clips seleccionados"
+ ],
+ "Ctrl + Alt + K\tOpen Keyboard Shortcuts dialog": [
+  "Ctrl + Alt + K",
+  "Abrir el cuadro de diálogo Métodos abreviados de teclado"
+ ],
+ "M\tAdd marker": [
+  "M",
+  "Añadir un marcador"
+ ],
+ "Alt + Shift + Left Arrow\tNudge clip selection left five frames": [
+  "Alt + Shift + Left Arrow",
+  "Mover la selección de clips cinco fotogramas a la izquierda"
+ ],
+ "Alt + Shift + Right Arrow\tNudge clip selection right five frames": [
+  "Alt + Shift + Right Arrow",
+  "Mover la selección de clips cinco fotogramas a la derecha"
+ ],
+ "-- Tools --": "-- Herramientas --",
+ "V\tSelection tool": [
+  "V",
+  "Herramienta Selección"
+ ],
+ "A\tTrack select forward tool": [
+  "A",
+  "Herramienta Seleccionar pista hacia delante"
+ ],
+ "Shift + A\tTrack select backward tool": [
+  "Shift + A",
+  "Herramienta Seleccionar pista hacia atrás"
+ ],
+ "B\tRipple edit tool": [
+  "B",
+  "Herramienta Edición de rizo"
+ ],
+ "N\tRolling edit tool": [
+  "N",
+  "Herramienta Edición de desplazamiento"
+ ],
+ "R\tRate stretch tool": [
+  "R",
+  "Herramienta Ampliar velocidad"
+ ],
+ "C\tRazor (cut) tool": [
+  "C",
+  "Herramienta Cuchilla (cortar)"
+ ],
+ "Y\tSlip tool": [
+  "Y",
+  "Herramienta Desplazar"
+ ],
+ "U\tSlide tool": [
+  "U",
+  "Herramienta Deslizar"
+ ],
+ "P\tPen tool": [
+  "P",
+  "Herramienta Pluma"
+ ],
+ "H\tHand tool": [
+  "H",
+  "Herramienta Mano"
+ ],
+ "Z\tZoom tool": [
+  "Z",
+  "Herramienta Zoom"
+ ],
+ "-- View & Panels --": "-- Vista y paneles --",
+ "(backtick):               Maximize panel under cursor": "(acento grave):           Maximizar el panel situado bajo el cursor",
+ "Ctrl + ` (grave)\tToggle full screen program monitor": [
+  "Ctrl + ` (grave)",
+  "Activar o desactivar el monitor de programa a pantalla completa"
+ ],
+ "Alt + Shift + 2\tAssembly workspace": [
+  "Alt + Shift + 2",
+  "Espacio de trabajo Ensamblaje"
+ ],
+ "Alt + Shift + 6\tEditing workspace": [
+  "Alt + Shift + 6",
+  "Espacio de trabajo Edición"
+ ],
+ "Alt + Shift + 5\tColor workspace": [
+  "Alt + Shift + 5",
+  "Espacio de trabajo Color"
+ ],
+ "Alt + Shift + 7\tEffects workspace": [
+  "Alt + Shift + 7",
+  "Espacio de trabajo Efectos"
+ ],
+ "Alt + Shift + 3\tAudio workspace": [
+  "Alt + Shift + 3",
+  "Espacio de trabajo Audio"
+ ],
+ "Shift + 1\tProjects panel": [
+  "Shift + 1",
+  "Panel Proyecto"
+ ],
+ "Shift + 2\tSource Monitor panel": [
+  "Shift + 2",
+  "Panel Monitor de origen"
+ ],
+ "Shift + 3\tTimeline panel": [
+  "Shift + 3",
+  "Panel Línea de tiempo"
+ ],
+ "Shift + 4\tProgram Monitor panel": [
+  "Shift + 4",
+  "Panel Monitor de programa"
+ ],
+ "= / -: Zoom timeline in / out (Ctrl + = / Ctrl + - change video track height)": "= / -: Acercar o alejar la línea de tiempo (Ctrl + = / Ctrl + - cambian la altura de las pistas de vídeo)",
+ "Shift + Z\tFit timeline to window": [
+  "Shift + Z",
+  "Ajustar la línea de tiempo a la ventana"
+ ],
+ "Ctrl + Shift + F\tFind in timeline": [
+  "Ctrl + Shift + F",
+  "Buscar en la línea de tiempo"
+ ]
+}

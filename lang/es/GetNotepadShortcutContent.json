@@ -1,0 +1,263 @@
+{
+ "WINDOWS NOTEPAD SHORTCUTS": "ATAJOS DE TECLADO DEL BLOC DE NOTAS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew document": [
+  "Ctrl + N",
+  "Documento nuevo"
+ ],
+ "Ctrl + O\tOpen file": [
+  "Ctrl + O",
+  "Abrir un archivo"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Shift + S\tSave As": [
+  "Ctrl + Shift + S",
+  "Guardar como"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + W\tClose window": [
+  "Ctrl + W",
+  "Cerrar la ventana"
+ ],
+ "Alt + F4\tExit Notepad": [
+  "Alt + F4",
+  "Salir del Bloc de notas"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Delete\tDelete selected text": [
+  "Delete",
+  "Eliminar el texto seleccionado"
+ ],
+ "Ctrl + L\tDelete current line": [
+  "Ctrl + L",
+  "Eliminar la línea actual"
+ ],
+ "-- Find and Replace --": "-- Buscar y reemplazar --",
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Shift + F3\tFind previous": [
+  "Shift + F3",
+  "Buscar anterior"
+ ],
+ "Ctrl + H\tReplace": [
+  "Ctrl + H",
+  "Reemplazar"
+ ],
+ "Ctrl + G\tGo to line": [
+  "Ctrl + G",
+  "Ir a la línea"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Home\tGo to beginning of document": [
+  "Ctrl + Home",
+  "Ir al principio del documento"
+ ],
+ "Ctrl + End\tGo to end of document": [
+  "Ctrl + End",
+  "Ir al final del documento"
+ ],
+ "Ctrl + Left/Right\tMove cursor by word": [
+  "Ctrl + Left/Right",
+  "Mover el cursor palabra por palabra"
+ ],
+ "Ctrl + Up/Down\tMove cursor by paragraph": [
+  "Ctrl + Up/Down",
+  "Mover el cursor párrafo por párrafo"
+ ],
+ "Page Up/Page Down\tScroll by page": [
+  "Page Up/Page Down",
+  "Desplazarse página por página"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Shift + Arrow keys\tExtend selection": [
+  "Shift + Arrow keys",
+  "Ampliar la selección"
+ ],
+ "Ctrl + Shift + Left/Right\tSelect word by word": [
+  "Ctrl + Shift + Left/Right",
+  "Seleccionar palabra por palabra"
+ ],
+ "Ctrl + Shift + Home\tSelect to beginning of document": [
+  "Ctrl + Shift + Home",
+  "Seleccionar hasta el principio del documento"
+ ],
+ "Ctrl + Shift + End\tSelect to end of document": [
+  "Ctrl + Shift + End",
+  "Seleccionar hasta el final del documento"
+ ],
+ "Shift + Page Up/Down\tSelect by page": [
+  "Shift + Page Up/Down",
+  "Seleccionar página por página"
+ ],
+ "-- View --": "-- Vista --",
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0\tRestore default zoom": [
+  "Ctrl + 0",
+  "Restablecer el zoom predeterminado"
+ ],
+ "F11\tFull screen mode (Windows 11)": [
+  "F11",
+  "Modo de pantalla completa (Windows 11)"
+ ],
+ "Ctrl + Shift + F\tToggle status bar": [
+  "Ctrl + Shift + F",
+  "Mostrar u ocultar la barra de estado"
+ ],
+ "-- Text Formatting (Limited) --": "-- Formato de texto (limitado) --",
+ "Ctrl + Shift + >\tIncrease font size (Windows 11)": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente (Windows 11)"
+ ],
+ "Ctrl + Shift + <\tDecrease font size (Windows 11)": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente (Windows 11)"
+ ],
+ "Ctrl + Shift + A\tChange font (Windows 11)": [
+  "Ctrl + Shift + A",
+  "Cambiar la fuente (Windows 11)"
+ ],
+ "-- Date and Time --": "-- Fecha y hora --",
+ "F5\tInsert current date and time": [
+  "F5",
+  "Insertar la fecha y la hora actuales"
+ ],
+ "-- Tabs (Windows 11 Notepad) --": "-- Pestañas (Bloc de notas de Windows 11) --",
+ "Ctrl + T\tOpen new tab": [
+  "Ctrl + T",
+  "Abrir una pestaña nueva"
+ ],
+ "Ctrl + W\tClose current tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña actual"
+ ],
+ "Ctrl + Tab\tSwitch to next tab": [
+  "Ctrl + Tab",
+  "Ir a la pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tSwitch to previous tab": [
+  "Ctrl + Shift + Tab",
+  "Ir a la pestaña anterior"
+ ],
+ "Ctrl + 1 - Ctrl + 8\tSwitch to tab by number": [
+  "Ctrl + 1 - Ctrl + 8",
+  "Ir a la pestaña con ese número"
+ ],
+ "Ctrl + 9\tSwitch to last tab": [
+  "Ctrl + 9",
+  "Ir a la última pestaña"
+ ],
+ "-- AI and Editor Features (Windows 11, 2024+) --": "-- IA y funciones del editor (Windows 11, 2024 y posteriores) --",
+ "Ctrl + E\tStart/continue Copilot Rewrite on selection (where enabled)": [
+  "Ctrl + E",
+  "Iniciar o continuar Reescribir con Copilot sobre la selección (donde esté disponible)"
+ ],
+ "Ctrl + Shift + V\tPaste as plain text": [
+  "Ctrl + Shift + V",
+  "Pegar como texto sin formato"
+ ],
+ "Ctrl + K\tToggle spell check on/off (if enabled in Settings)": [
+  "Ctrl + K",
+  "Activar o desactivar la revisión ortográfica (si está habilitada en Configuración)"
+ ],
+ "Alt + Enter\tOpen selected URL / launch address (context menu item)": [
+  "Alt + Enter",
+  "Abrir la URL seleccionada (elemento del menú contextual)"
+ ],
+ "-- Menu Mnemonics (classic / legacy Notepad, pre-Windows 11) --": "-- Letras de los menús (Bloc de notas clásico, anterior a Windows 11; letras de Windows en inglés) --",
+ "Alt\tActivate menu bar (legacy builds)": [
+  "Alt",
+  "Activar la barra de menús (versiones antiguas)"
+ ],
+ "Alt + F\tFile menu": [
+  "Alt + F",
+  "Menú Archivo"
+ ],
+ "Alt + F, N\tNew": [
+  "Alt + F, N",
+  "Nuevo"
+ ],
+ "Alt + F, O\tOpen": [
+  "Alt + F, O",
+  "Abrir"
+ ],
+ "Alt + F, S\tSave": [
+  "Alt + F, S",
+  "Guardar"
+ ],
+ "Alt + F, A\tSave As": [
+  "Alt + F, A",
+  "Guardar como"
+ ],
+ "Alt + F, U\tPage Setup": [
+  "Alt + F, U",
+  "Configurar página"
+ ],
+ "Alt + F, P\tPrint": [
+  "Alt + F, P",
+  "Imprimir"
+ ],
+ "Alt + F, X\tExit": [
+  "Alt + F, X",
+  "Salir"
+ ],
+ "Alt + E\tEdit menu (U Undo, T Cut, C Copy, P Paste, L Delete, F Find, N Find Next, R Replace, G Go To, A Select All, D Time/Date)": [
+  "Alt + E",
+  "Menú Edición (deshacer, cortar, copiar, pegar, eliminar, buscar, buscar siguiente, reemplazar, ir a, seleccionar todo, hora y fecha)"
+ ],
+ "Alt + O\tFormat menu (W Word Wrap, F Font)": [
+  "Alt + O",
+  "Menú Formato (ajuste de línea, fuente)"
+ ],
+ "Alt + V\tView menu (S Status Bar, Z Zoom submenu)": [
+  "Alt + V",
+  "Menú Ver (barra de estado, zoom)"
+ ],
+ "Alt + H\tHelp menu (V View Help, A About)": [
+  "Alt + H",
+  "Menú Ayuda (ver la ayuda, acerca de)"
+ ],
+ "Note: Windows 11 Notepad (2024+) added tabs, autosave with session restore, dark mode, character count, spell check, find-and-replace improvements, Markdown-style formatting toggle, and Copilot-powered Rewrite in supported regions. Classic menu-bar mnemonics above apply to Windows 10 and earlier Windows 11 builds.": "Nota: el Bloc de notas de Windows 11 (2024 y posteriores) añadió pestañas, guardado automático con restauración de la sesión, modo oscuro, recuento de caracteres, revisión ortográfica, mejoras en buscar y reemplazar, formato de estilo Markdown y Reescribir con Copilot en las regiones compatibles. Las letras de menú clásicas valen para Windows 10 y las primeras versiones de Windows 11."
+}

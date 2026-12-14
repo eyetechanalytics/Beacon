@@ -1,0 +1,82 @@
+{
+ "-- Reading Messages --": "-- Lectura de mensajes --",
+ "Insert + Down Arrow\tRead entire message (in reading pane)": [
+  "Insert + Down Arrow",
+  "Leer todo el mensaje (en el panel de lectura)"
+ ],
+ "Insert + Up Arrow\tRead current line of message": [
+  "Insert + Up Arrow",
+  "Leer la línea actual del mensaje"
+ ],
+ "Insert + Numpad 5\tRead current word in message": [
+  "Insert + Numpad 5",
+  "Leer la palabra actual del mensaje"
+ ],
+ "Insert + Shift + Down Arrow\tRead selected text": [
+  "Insert + Shift + Down Arrow",
+  "Leer el texto seleccionado"
+ ],
+ "Insert + Tab\tRead sender/subject of selected message": [
+  "Insert + Tab",
+  "Leer el remitente y el asunto del mensaje seleccionado"
+ ],
+ "Alt + 1\tRead the From field of the open message": [
+  "Alt + 1",
+  "Leer el campo De del mensaje abierto"
+ ],
+ "Alt + 2\tRead the Date field of the open message": [
+  "Alt + 2",
+  "Leer el campo Fecha del mensaje abierto"
+ ],
+ "Alt + 3 through Alt + 0\tRead the other message header fields": [
+  "=Alt + 3 a Alt + 0",
+  "Leer los demás campos del encabezado del mensaje"
+ ],
+ "Alt + Insert + Grave Accent\tMove to the message body": [
+  "Alt + Insert + Grave Accent",
+  "Ir al cuerpo del mensaje"
+ ],
+ "Ctrl + Insert + I\tAnnounce the Outlook information bar": [
+  "Ctrl + Insert + I",
+  "Anunciar la barra de información de Outlook"
+ ],
+ "-- Message List Navigation --": "-- Navegación por la lista de mensajes --",
+ "F6\tCycle between panes (folders, message list, reading pane)": [
+  "F6",
+  "Recorrer los paneles (carpetas, lista de mensajes, panel de lectura)"
+ ],
+ "Insert + F5\tList form fields in compose window": [
+  "Insert + F5",
+  "Lista de campos de formulario de la ventana de redacción"
+ ],
+ "Insert + F7\tList links in current message": [
+  "Insert + F7",
+  "Lista de enlaces del mensaje actual"
+ ],
+ "Insert + F6\tList headings in current message": [
+  "Insert + F6",
+  "Lista de encabezados del mensaje actual"
+ ],
+ "-- Attachments --": "-- Datos adjuntos --",
+ "Insert + F3\tOpen Elements List (finds attachments among other items)": [
+  "Insert + F3",
+  "Abrir la lista de elementos (incluye los datos adjuntos, entre otros)"
+ ],
+ "Tab (in message)\tCycle through message header fields and attachments": [
+  "=Tab (en el mensaje)",
+  "Recorrer los campos del encabezado del mensaje y los datos adjuntos"
+ ],
+ "-- Compose Window --": "-- Ventana de redacción --",
+ "Insert + A\tList attachments in the open message": [
+  "Insert + A",
+  "Lista de datos adjuntos del mensaje abierto"
+ ],
+ "Insert + F\tRead current font/formatting in compose body": [
+  "Insert + F",
+  "Leer la fuente y el formato actuales en el cuerpo del mensaje que se redacta"
+ ],
+ "Insert + V\tAdjust verbosity for typing echo and punctuation": [
+  "Insert + V",
+  "Ajustar la verbosidad del eco de escritura y de la puntuación"
+ ]
+}

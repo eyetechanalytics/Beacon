@@ -1,0 +1,447 @@
+{
+ "MICROSOFT POWERPOINT ONLINE SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT POWERPOINT PARA LA WEB (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: PowerPoint for the Web (Microsoft 365), verified as current 2026.": "Se aplica a: PowerPoint para la Web (Microsoft 365), comprobado como vigente en 2026.",
+ "Tip: Press Ctrl + / (or Ctrl + ?) at any time for the in-app shortcut cheat sheet.": "Sugerencia: pulse Ctrl + / (o Ctrl + ?) en cualquier momento para ver la hoja de atajos de la aplicación.",
+ "-- General --": "-- General --",
+ "Ctrl + N\tNew presentation": [
+  "Ctrl + N",
+  "Presentación nueva"
+ ],
+ "Ctrl + O\tOpen presentation": [
+  "Ctrl + O",
+  "Abrir una presentación"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + F\tFind": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Alt + Q\tGo to the Search / Tell Me field": [
+  "Alt + Q",
+  "Ir al campo de búsqueda"
+ ],
+ "Ctrl + F6\tMove between slide pane, notes pane, status bar, title bar, ribbon and thumbnail pane": [
+  "Ctrl + F6",
+  "Moverse entre el panel de diapositivas, el de notas, la barra de estado, la barra de título, la cinta y el panel de miniaturas"
+ ],
+ "Ctrl + F5\tStart slideshow from beginning": [
+  "Ctrl + F5",
+  "Iniciar la presentación desde el principio"
+ ],
+ "Ctrl + Shift + F5\tStart slideshow from current slide": [
+  "Ctrl + Shift + F5",
+  "Iniciar la presentación desde la diapositiva actual"
+ ],
+ "Esc\tEnd slideshow": [
+  "Esc",
+  "Terminar la presentación"
+ ],
+ "-- Slide Management --": "-- Gestión de diapositivas --",
+ "Ctrl + M\tNew slide": [
+  "Ctrl + M",
+  "Diapositiva nueva"
+ ],
+ "Ctrl + D\tDuplicate selected objects": [
+  "Ctrl + D",
+  "Duplicar los objetos seleccionados"
+ ],
+ "Delete\tDelete selected slide or object": [
+  "Delete",
+  "Eliminar la diapositiva o el objeto seleccionado"
+ ],
+ "Page Up/Page Down\tNavigate between slides": [
+  "Page Up/Page Down",
+  "Moverse entre las diapositivas"
+ ],
+ "Home/End\tFirst/last slide": [
+  "Home/End",
+  "Primera / última diapositiva"
+ ],
+ "Ctrl + Up/Down Arrow\tMove selected slide up/down in thumbnail pane": [
+  "Ctrl + Up/Down Arrow",
+  "Subir o bajar la diapositiva seleccionada en el panel de miniaturas"
+ ],
+ "Ctrl + Shift + Up/Down Arrow\tMove selected slide to beginning/end": [
+  "Ctrl + Shift + Up/Down Arrow",
+  "Mover la diapositiva seleccionada al principio / final"
+ ],
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + E\tCenter align": [
+  "Ctrl + E",
+  "Centrar"
+ ],
+ "Ctrl + L\tLeft align": [
+  "Ctrl + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + R\tRight align": [
+  "Ctrl + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente"
+ ],
+ "Shift + F3\tChange case": [
+  "Shift + F3",
+  "Cambiar mayúsculas y minúsculas"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "Tab\tIndent (in text)": [
+  "Tab",
+  "Aumentar la sangría (en el texto)"
+ ],
+ "Shift + Tab\tOutdent (in text)": [
+  "Shift + Tab",
+  "Reducir la sangría (en el texto)"
+ ],
+ "-- Object Manipulation --": "-- Manipulación de objetos --",
+ "Ctrl + G\tGroup objects": [
+  "Ctrl + G",
+  "Agrupar objetos"
+ ],
+ "Ctrl + Shift + G\tUngroup objects": [
+  "Ctrl + Shift + G",
+  "Desagrupar los objetos"
+ ],
+ "Ctrl + Shift + C\tCopy formatting": [
+  "Ctrl + Shift + C",
+  "Copiar el formato"
+ ],
+ "Ctrl + Shift + V\tPaste text, unformatted": [
+  "Ctrl + Shift + V",
+  "Pegar el texto sin formato"
+ ],
+ "Arrow Keys\tMove selected object": [
+  "Arrow Keys",
+  "Mover el objeto seleccionado"
+ ],
+ "Shift + Arrow Keys\tResize object": [
+  "Shift + Arrow Keys",
+  "Cambiar el tamaño del objeto"
+ ],
+ "Ctrl + Arrow Keys\tSmall movements": [
+  "Ctrl + Arrow Keys",
+  "Movimientos pequeños"
+ ],
+ "-- Slideshow Controls --": "-- Controles de la presentación --",
+ "Spacebar/Enter\tNext slide or animation": [
+  "Spacebar/Enter",
+  "Diapositiva o animación siguiente"
+ ],
+ "Backspace/Page Up\tPrevious slide": [
+  "Backspace/Page Up",
+  "Diapositiva anterior"
+ ],
+ "J\tTurn captions or subtitles on or off (in slideshow)": [
+  "J",
+  "Activar o desactivar los subtítulos (durante la presentación)"
+ ],
+ "B\tBlack screen": [
+  "B",
+  "Pantalla negra"
+ ],
+ "W\tWhite screen": [
+  "W",
+  "Pantalla blanca"
+ ],
+ "G, then Left/Right Arrow, then Enter\tGo to specific slide": [
+  "G, then Left/Right Arrow, then Enter",
+  "Ir a una diapositiva concreta"
+ ],
+ "Ctrl + P\tPen tool (in slideshow)": [
+  "Ctrl + P",
+  "Herramienta Pluma (durante la presentación)"
+ ],
+ "Ctrl + A\tArrow pointer (in slideshow)": [
+  "Ctrl + A",
+  "Puntero de flecha (durante la presentación)"
+ ],
+ "-- Comments --": "-- Comentarios --",
+ "Ctrl + Alt + M\tInsert comment": [
+  "Ctrl + Alt + M",
+  "Insertar un comentario"
+ ],
+ "Ctrl + Shift + X\tReply to comment": [
+  "Ctrl + Shift + X",
+  "Responder al comentario"
+ ],
+ "-- Ribbon Key Tips (PowerPoint for the Web) --": "-- Sugerencias de teclas de la cinta (PowerPoint para la Web) --",
+ "Press Alt + Windows key (or F10) to display Key Tips. Press Esc to cancel.": "Pulse Alt + tecla Windows (o F10) para ver las sugerencias de teclas. Pulse Esc para cancelar. Las letras son las de la interfaz en inglés.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + WinKey, F\tFile": [
+  "Alt + WinKey, F",
+  "Archivo"
+ ],
+ "Alt + WinKey, H\tHome": [
+  "Alt + WinKey, H",
+  "Inicio"
+ ],
+ "Alt + WinKey, N\tInsert": [
+  "Alt + WinKey, N",
+  "Insertar"
+ ],
+ "Alt + WinKey, G\tDesign": [
+  "Alt + WinKey, G",
+  "Diseño"
+ ],
+ "Alt + WinKey, K\tTransitions": [
+  "Alt + WinKey, K",
+  "Transiciones"
+ ],
+ "Alt + WinKey, A\tAnimations": [
+  "Alt + WinKey, A",
+  "Animaciones"
+ ],
+ "Alt + WinKey, S\tSlide Show": [
+  "Alt + WinKey, S",
+  "Presentación con diapositivas"
+ ],
+ "Alt + WinKey, R\tReview": [
+  "Alt + WinKey, R",
+  "Revisar"
+ ],
+ "Alt + WinKey, W\tView": [
+  "Alt + WinKey, W",
+  "Vista"
+ ],
+ "Alt + WinKey, Y\tHelp": [
+  "Alt + WinKey, Y",
+  "Ayuda"
+ ],
+ "Alt + WinKey, Q\tSearch / Tell Me": [
+  "Alt + WinKey, Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- Home Tab (Alt + WinKey, H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "I\tNew Slide": [
+  "=PN",
+  "Nueva diapositiva"
+ ],
+ "L\tLayout": [
+  "=ID",
+  "Diseño de la diapositiva"
+ ],
+ "FF\tFont": [
+  "FF",
+  "Fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "U\tBullets": [
+  "=ÑV",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=IN",
+  "Numeración"
+ ],
+ "SH\tShapes": [
+  "=7",
+  "Formas"
+ ],
+ "A\tArrange": [
+  "A",
+  "Organizar"
+ ],
+ "D\tDesigner": [
+  "D",
+  "Diseñador"
+ ],
+ "-- Insert Tab (Alt + WinKey, N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "NS\tNew Slide": [
+  "=P1",
+  "Nueva diapositiva"
+ ],
+ "T\tTable": [
+  "=BA",
+  "Tabla"
+ ],
+ "P\tPictures": [
+  "P",
+  "Imágenes"
+ ],
+ "M\tSmartArt": [
+  "=RM",
+  "SmartArt"
+ ],
+ "I\tLink": [
+  "I",
+  "Vínculo"
+ ],
+ "L\tComment": [
+  "L",
+  "Comentario"
+ ],
+ "X\tText Box": [
+  "=3",
+  "Cuadro de texto"
+ ],
+ "V\tVideo (online)": [
+  "V",
+  "Vídeo (en línea)"
+ ],
+ "-- Design Tab (Alt + WinKey, G, then) --": "-- Pestaña Diseño (la letra de la pestaña y después) --",
+ "H\tThemes gallery": [
+  "=T",
+  "Galería de temas"
+ ],
+ "V\tVariants": [
+  "V",
+  "Variantes"
+ ],
+ "S\tSlide Size": [
+  "S",
+  "Tamaño de diapositiva"
+ ],
+ "F\tFormat Background": [
+  "F",
+  "Formato del fondo (tecla o letra de PowerPoint en inglés, sin comprobar en español)"
+ ],
+ "D\tDesigner (Design Ideas)": [
+  "D",
+  "Diseñador (ideas de diseño)"
+ ],
+ "-- Slide Show (Alt + WinKey, S, then) --": "-- Presentación con diapositivas (la letra de la pestaña y después) --",
+ "B\tFrom Beginning (Ctrl+F5)": [
+  "B",
+  "Desde el principio (Ctrl+F5)"
+ ],
+ "C\tFrom Current Slide (Ctrl+Shift+F5)": [
+  "C",
+  "Desde la diapositiva actual (Ctrl+Mayús+F5)"
+ ],
+ "N\tPresent Online / Live Presentation": [
+  "N",
+  "Presentar en línea / presentación en directo"
+ ],
+ "-- Review (Alt + WinKey, R, then) --": "-- Revisar (la letra de la pestaña y después) --",
+ "NC\tNew Comment": [
+  "=NU",
+  "Nuevo comentario"
+ ],
+ "SC\tShow Comments": [
+  "=E",
+  "Mostrar comentarios"
+ ],
+ "A\tCheck Accessibility": [
+  "A",
+  "Comprobar accesibilidad"
+ ],
+ "LO\tRead Aloud": [
+  "LO",
+  "Leer en voz alta"
+ ],
+ "-- View (Alt + WinKey, W, then) --": "-- Vista (la letra de la pestaña y después) --",
+ "L\tEditing view": [
+  "L",
+  "Vista de edición"
+ ],
+ "I\tReading view": [
+  "I",
+  "Vista de lectura"
+ ],
+ "R\tSlide Sorter": [
+  "R",
+  "Clasificador de diapositivas"
+ ],
+ "P\tNotes": [
+  "P",
+  "Notas"
+ ],
+ "J\tZoom": [
+  "=GO",
+  "Zoom"
+ ],
+ "Note: Some features may be limited compared to PowerPoint desktop version.": "Nota: algunas funciones pueden estar limitadas frente a la versión de escritorio de PowerPoint."
+}

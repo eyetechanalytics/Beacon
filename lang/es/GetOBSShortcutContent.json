@@ -1,0 +1,107 @@
+{
+ "OBS STUDIO KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE OBS STUDIO",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: OBS Studio 28.x and later (free, open source, Windows/Mac/Linux).": "Se aplica a: OBS Studio 28.x y posteriores (gratuito, de código abierto, Windows, Mac y Linux).",
+ "Many shortcuts are unbound by default and must be assigned in Settings > Hotkeys.": "Muchos atajos no vienen asignados y hay que asignarlos en Configuración > Atajos.",
+ "Note: Many OBS shortcuts are unbound by default and must be assigned": "Nota: muchos atajos de OBS no vienen asignados y hay que asignarlos",
+ "in Settings > Hotkeys. The entries below include both defaults and": "en Configuración > Atajos. La lista incluye tanto los predeterminados como",
+ "the most commonly assigned hotkeys.": "los que se asignan con más frecuencia.",
+ "-- Streaming & Recording --": "-- Transmisión y grabación --",
+ "Assign in Settings:         Start / stop streaming": "Asignar en Configuración:   Iniciar o detener la transmisión",
+ "Assign in Settings:         Start / stop recording": "Asignar en Configuración:   Iniciar o detener la grabación",
+ "Assign in Settings:         Pause / resume recording": "Asignar en Configuración:   Pausar o reanudar la grabación",
+ "Assign in Settings:         Split recording (create new file segment)": "Asignar en Configuración:   Dividir la grabación (crear un archivo nuevo)",
+ "Assign in Settings:         Start / stop virtual camera": "Asignar en Configuración:   Iniciar o detener la cámara virtual",
+ "-- Scenes --": "-- Escenas --",
+ "Assign in Settings:         Switch to Scene 1, 2, 3... (per scene)": "Asignar en Configuración:   Cambiar a la escena 1, 2, 3... (una por escena)",
+ "Alt + Up / Down\tSelect previous / next scene in list": [
+  "Alt + Up / Down",
+  "Seleccionar la escena anterior / siguiente de la lista"
+ ],
+ "Ctrl + Up / Down\tMove selected source up / down in the sources list": [
+  "Ctrl + Up / Down",
+  "Subir / bajar la fuente seleccionada en la lista de fuentes"
+ ],
+ "Ctrl + D\tCenter selected source to screen": [
+  "Ctrl + D",
+  "Centrar la fuente seleccionada en la pantalla"
+ ],
+ "Delete\tRemove selected scene or source": [
+  "Delete",
+  "Quitar la escena o la fuente seleccionada"
+ ],
+ "F2\tRename selected scene or source": [
+  "F2",
+  "Cambiar el nombre de la escena o la fuente seleccionada"
+ ],
+ "-- Studio Mode --": "-- Modo Estudio --",
+ "Assign in Settings:         Toggle Studio Mode": "Asignar en Configuración:   Activar o desactivar el modo Estudio",
+ "Assign in Settings:         Transition (cut preview to program)": "Asignar en Configuración:   Transición (pasar la vista previa a programa)",
+ "Space (hold) + drag\tMove the preview (preview set to Fixed Scaling)": [
+  "Space (hold) + drag",
+  "Mover la vista previa (con la vista previa en escala fija)"
+ ],
+ "-- Sources & Mixing --": "-- Fuentes y mezcla --",
+ "Assign in Settings:         Mute / unmute specific audio source": "Asignar en Configuración:   Silenciar o reactivar una fuente de audio concreta",
+ "Assign in Settings:         Push-to-talk / push-to-mute": "Asignar en Configuración:   Pulsar para hablar / pulsar para silenciar",
+ "Ctrl + E\tEdit transform of selected source": [
+  "Ctrl + E",
+  "Editar la transformación de la fuente seleccionada"
+ ],
+ "Ctrl + F\tFit selected source to screen": [
+  "Ctrl + F",
+  "Ajustar la fuente seleccionada a la pantalla"
+ ],
+ "Ctrl + A\tSelect all sources in scene": [
+  "Ctrl + A",
+  "Seleccionar todas las fuentes de la escena"
+ ],
+ "Ctrl + C / V\tCopy / paste source": [
+  "Ctrl + C / V",
+  "Copiar / pegar la fuente"
+ ],
+ "Ctrl + Home / End\tMove selected source to top / bottom of sources list": [
+  "Ctrl + Home / End",
+  "Mover la fuente seleccionada al principio / final de la lista de fuentes"
+ ],
+ "Ctrl + G\tGroup selected sources": [
+  "Ctrl + G",
+  "Agrupar las fuentes seleccionadas"
+ ],
+ "Alt + Drag edge\tCrop source in preview": [
+  "Alt + Drag edge",
+  "Recortar la fuente en la vista previa"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "-- Preview & Layout --": "-- Vista previa y disposición --",
+ "Ctrl + R\tReset source position / size": [
+  "Ctrl + R",
+  "Restablecer la posición y el tamaño de la fuente"
+ ],
+ "Arrow keys\tNudge selected source (when its bounding box is active in the preview)": [
+  "Arrow keys",
+  "Mover un poco la fuente seleccionada (con su recuadro activo en la vista previa)"
+ ],
+ "-- Application --": "-- Aplicación --",
+ "Ctrl + S\tStretch selected source to screen": [
+  "Ctrl + S",
+  "Estirar la fuente seleccionada a la pantalla"
+ ],
+ "Ctrl + Z\tUndo last action": [
+  "Ctrl + Z",
+  "Deshacer la última acción"
+ ],
+ "Ctrl + Q\tQuit OBS": [
+  "Ctrl + Q",
+  "Salir de OBS"
+ ],
+ "Tip: Go to Settings > Hotkeys to assign shortcuts for everything above": "Sugerencia: vaya a Configuración > Atajos para asignar atajos a todo lo anterior,",
+ "including per-scene switching, recording control, and audio mixing.": "incluidos el cambio de escena, el control de la grabación y la mezcla de audio."
+}

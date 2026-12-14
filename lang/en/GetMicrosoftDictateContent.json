@@ -1,0 +1,73 @@
+[
+"MICROSOFT DICTATE (VOICE TYPING) SHORTCUTS",
+"Microsoft Dictate, also known as Windows Voice Typing, allows you to input text using your voice in most text fields.",
+"-- Starting and Stopping Dictation --",
+[
+"Windows key + H",
+"Start or stop voice typing. This opens the dictation bar."
+],
+[
+"Windows key + Alt + H",
+"Move keyboard focus to the voice typing menu"
+],
+[
+"Click the Microphone icon",
+"On the dictation bar to toggle dictation on/off."
+],
+"-- Basic Commands (while dictation is active) --",
+[
+"Say 'Delete that' or 'Scratch that'",
+"Deletes the last dictated phrase."
+],
+[
+"Say 'Delete last [number] words'",
+"Deletes the specified number of words (e.g., 'Delete last 3 words')."
+],
+[
+"Say 'Clear selection'",
+"Unselects any selected text."
+],
+[
+"Say 'Select [word or phrase]'",
+"Selects the specified word or phrase."
+],
+[
+"Say 'Select last [number] words'",
+"Selects the last few words."
+],
+[
+"Say 'Stop dictating' or 'Pause dictation'",
+"Pauses dictation (similar to pressing Win + H again)."
+],
+"-- Punctuation --",
+"You can dictate most common punctuation marks by saying their names:",
+"'Period' or 'Full stop' -> .",
+"'Comma' -> ,",
+"'Question mark' -> ?",
+"'Exclamation mark' or 'Exclamation point' -> !",
+"'Newline' or 'New paragraph' -> Starts a new line/paragraph",
+"'Colon' -> :",
+"'Semicolon' -> ;",
+"'Open parenthesis' / 'Close parenthesis' -> ( / )",
+"...and many others.",
+"-- Formatting and Editing --",
+[
+"Say 'Undo that' or 'Revert'",
+"Undoes the previous change"
+],
+[
+"Say 'Press Enter', 'Press Backspace', 'Press Tab' or 'Press Space'",
+"Presses that key"
+],
+[
+"Say 'Start spelling' / 'Stop spelling'",
+"Turns spelling mode on and off"
+],
+"-- Tips for Better Accuracy --",
+"- Speak clearly and at a natural pace.",
+"- Use a good quality microphone.",
+"- Minimize background noise.",
+"- Dictate in a quiet environment.",
+"- Ensure your language settings in Windows match the language you are speaking.",
+"For a full list of commands, you can often say 'What can I say?' or check Microsoft's official documentation for Windows Voice Typing."
+]

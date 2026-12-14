@@ -1,0 +1,280 @@
+[
+"WINDOWS POWERSHELL SHORTCUTS",
+"-- Command Line Editing --",
+[
+"Up/Down Arrow",
+"Navigate command history"
+],
+[
+"Left/Right Arrow",
+"Move cursor character by character"
+],
+[
+"Ctrl + Left/Right",
+"Move cursor word by word"
+],
+[
+"Home/End",
+"Move to beginning/end of line"
+],
+[
+"Ctrl + Home/End",
+"Delete text from cursor to beginning/end of line (PSReadLine)"
+],
+[
+"Backspace",
+"Delete character before cursor"
+],
+[
+"Delete",
+"Delete character at cursor"
+],
+[
+"Ctrl + Backspace",
+"Delete word before cursor"
+],
+[
+"Ctrl + Delete",
+"Delete word after cursor"
+],
+[
+"Esc",
+"Clear command line"
+],
+[
+"Enter",
+"Execute command"
+],
+[
+"Shift + Enter",
+"Insert a new line without executing (multi-line input)"
+],
+"-- Selection and Clipboard --",
+[
+"Ctrl + A",
+"Select all text"
+],
+[
+"Ctrl + C",
+"Copy selection to clipboard"
+],
+[
+"Ctrl + V",
+"Paste from clipboard"
+],
+[
+"Ctrl + X",
+"Cut selection to clipboard"
+],
+[
+"Shift + Arrow Keys",
+"Extend selection"
+],
+[
+"Shift + Home/End",
+"Select to beginning/end of line"
+],
+[
+"Ctrl + Shift + Home/End",
+"Select to beginning/end of buffer"
+],
+[
+"Shift + Page Up/Down",
+"Select page up/down"
+],
+"-- History Navigation --",
+[
+"F7",
+"Show command history in popup"
+],
+[
+"F8",
+"Search history backwards"
+],
+[
+"Shift + F8",
+"Search history forwards"
+],
+[
+"F9",
+"Select command from history by number"
+],
+[
+"Page Up/Page Down",
+"Scroll the display up/down one screen"
+],
+[
+"Ctrl + R",
+"Search history incrementally backward"
+],
+[
+"Ctrl + S",
+"Search history incrementally forward"
+],
+"-- Advanced Editing --",
+[
+"Tab",
+"Tab completion / auto-complete"
+],
+[
+"Shift + Tab",
+"Reverse tab completion"
+],
+[
+"Ctrl + Space",
+"Menu completion (interactive list of completions)"
+],
+[
+"Ctrl + M",
+"Toggle mark mode"
+],
+[
+"F1",
+"Character-by-character completion"
+],
+[
+"F2",
+"Copy to character"
+],
+[
+"F3",
+"Copy remainder of line"
+],
+[
+"F4",
+"Delete to character"
+],
+[
+"F5",
+"Cycle through history"
+],
+[
+"F6",
+"Insert EOF character (Ctrl+Z)"
+],
+"-- Window and Display --",
+[
+"Alt + Enter",
+"Toggle fullscreen mode"
+],
+[
+"Ctrl + Plus (+)",
+"Increase font size"
+],
+[
+"Ctrl + Minus (-)",
+"Decrease font size"
+],
+[
+"Ctrl + 0",
+"Reset font size"
+],
+[
+"Alt + F4",
+"Close PowerShell window"
+],
+[
+"Ctrl + L",
+"Clear screen (same as Clear-Host)"
+],
+[
+"Ctrl + C",
+"Cancel current operation"
+],
+[
+"Ctrl + Break",
+"Break current operation"
+],
+"-- Search --",
+[
+"Ctrl + F",
+"Find text in buffer"
+],
+[
+"F3",
+"Find next"
+],
+[
+"Shift + F3",
+"Find previous"
+],
+"-- PowerShell ISE Specific (if using ISE) --",
+[
+"Ctrl + N",
+"New script"
+],
+[
+"Ctrl + O",
+"Open script"
+],
+[
+"Ctrl + S",
+"Save script"
+],
+[
+"F5",
+"Run script"
+],
+[
+"F8",
+"Run selection"
+],
+[
+"F9",
+"Set/clear breakpoint"
+],
+[
+"F10",
+"Step over"
+],
+[
+"F11",
+"Step into"
+],
+[
+"Shift + F11",
+"Step out"
+],
+[
+"Shift + F5",
+"Stop debugging"
+],
+[
+"Ctrl + Shift + F9",
+"Remove all breakpoints"
+],
+[
+"Ctrl + Shift + D",
+"Display call stack (ISE, while debugging)"
+],
+[
+"Ctrl + Shift + L",
+"List breakpoints (ISE, while debugging)"
+],
+"-- PowerShell Commands --",
+[
+"Get-Help",
+"Get help for commands"
+],
+[
+"Get-Command",
+"List available commands"
+],
+[
+"Get-History",
+"View command history"
+],
+[
+"Clear-Host",
+"Clear screen"
+],
+[
+"Get-Location",
+"Show current directory"
+],
+[
+"Set-Location",
+"Change directory"
+],
+"Note: Shortcuts may vary between Windows PowerShell, PowerShell Core, and PowerShell ISE."
+]

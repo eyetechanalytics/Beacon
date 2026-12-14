@@ -1,0 +1,568 @@
+{
+ "REAPER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE REAPER (teclas de la versión en inglés, sin comprobar en español)",
+ "REAPER is fully customizable — press ? to open the Actions List to search,": "REAPER se puede personalizar por completo: pulse ? para abrir la lista de acciones y buscar,",
+ "view, and reassign any shortcut. These are standard default shortcuts.": "ver y reasignar cualquier atajo. Estos son los atajos predeterminados.",
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "Ctrl + N\tNew project": [
+  "Ctrl + N",
+  "Proyecto nuevo"
+ ],
+ "Ctrl + O\tOpen project": [
+  "Ctrl + O",
+  "Abrir un proyecto"
+ ],
+ "Ctrl + Shift + O\tOpen project in new project tab": [
+  "Ctrl + Shift + O",
+  "Abrir un proyecto en una pestaña nueva"
+ ],
+ "Ctrl + S\tSave project": [
+  "Ctrl + S",
+  "Guardar el proyecto"
+ ],
+ "Ctrl + Shift + S\tSave project as...": [
+  "Ctrl + Shift + S",
+  "Guardar el proyecto como..."
+ ],
+ "Alt + Shift + S\tSave copy of project as...": [
+  "Alt + Shift + S",
+  "Guardar una copia del proyecto como..."
+ ],
+ "Ctrl + W\tClose current project tab": [
+  "Ctrl + W",
+  "Cerrar la pestaña del proyecto actual"
+ ],
+ "Ctrl + Q\tQuit REAPER": [
+  "Ctrl + Q",
+  "Salir de REAPER"
+ ],
+ "-- Undo / Redo --": "-- Deshacer y rehacer --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + Y\tRedo (alternative)": [
+  "Ctrl + Y",
+  "Rehacer (alternativa)"
+ ],
+ "-- Transport & Playback --": "-- Transporte y reproducción --",
+ "Spacebar\tToggle play / stop (from edit cursor)": [
+  "Spacebar",
+  "Reproducir o detener (desde el cursor de edición)"
+ ],
+ "Enter\tPause playback (at the current play cursor position)": [
+  "Enter",
+  "Pausar la reproducción (en la posición actual del cursor de reproducción)"
+ ],
+ "Shift + Spacebar\tPlay from start of time selection": [
+  "Shift + Spacebar",
+  "Reproducir desde el principio de la selección de tiempo"
+ ],
+ "Ctrl + Alt + Spacebar\tPlay / stop and return to play position": [
+  "Ctrl + Alt + Spacebar",
+  "Reproducir o detener y volver a la posición de reproducción"
+ ],
+ "Backspace\tStop and return to start of project": [
+  "Backspace",
+  "Detener y volver al principio del proyecto"
+ ],
+ "Home\tMove edit cursor to start of project": [
+  "Home",
+  "Mover el cursor de edición al principio del proyecto"
+ ],
+ "End\tMove edit cursor to end of project": [
+  "End",
+  "Mover el cursor de edición al final del proyecto"
+ ],
+ "Ctrl + R\tStart / stop recording": [
+  "Ctrl + R",
+  "Iniciar o detener la grabación"
+ ],
+ "F9\tToggle metronome / click track": [
+  "F9",
+  "Activar o desactivar el metrónomo"
+ ],
+ "F10\tToggle auto-arm selected track on selection change": [
+  "F10",
+  "Activar o desactivar el armado automático de la pista al cambiar la selección"
+ ],
+ "R\tToggle repeat (loop) mode": [
+  "R",
+  "Activar o desactivar el modo de repetición (bucle)"
+ ],
+ "Ctrl + L\tToggle show all takes (when room)": [
+  "Ctrl + L",
+  "Mostrar u ocultar todas las tomas (si hay espacio)"
+ ],
+ "-- Edit Cursor & Timeline Navigation --": "-- Cursor de edición y navegación por la línea de tiempo --",
+ "Left Arrow\tMove edit cursor left by one grid unit": [
+  "Left Arrow",
+  "Mover el cursor de edición una unidad de rejilla a la izquierda"
+ ],
+ "Right Arrow\tMove edit cursor right by one grid unit": [
+  "Right Arrow",
+  "Mover el cursor de edición una unidad de rejilla a la derecha"
+ ],
+ "Ctrl + Left Arrow\tMove edit cursor left by one measure": [
+  "Ctrl + Left Arrow",
+  "Mover el cursor de edición un compás a la izquierda"
+ ],
+ "Ctrl + Right Arrow\tMove edit cursor right by one measure": [
+  "Ctrl + Right Arrow",
+  "Mover el cursor de edición un compás a la derecha"
+ ],
+ "Ctrl + J\tJump To dialog (go to a specific time or marker)": [
+  "Ctrl + J",
+  "Cuadro Saltar a (ir a un tiempo o marcador concreto)"
+ ],
+ "[\tGo to previous marker or region": [
+  "[",
+  "Ir al marcador o región anterior"
+ ],
+ "]\tGo to next marker or region": [
+  "]",
+  "Ir al marcador o región siguiente"
+ ],
+ "Ctrl + [\tGo to start of previous region": [
+  "Ctrl + [",
+  "Ir al principio de la región anterior"
+ ],
+ "Ctrl + ]\tGo to start of next region": [
+  "Ctrl + ]",
+  "Ir al principio de la región siguiente"
+ ],
+ "Ctrl + Alt + Up Arrow\tGo to previous track": [
+  "Ctrl + Alt + Up Arrow",
+  "Ir a la pista anterior"
+ ],
+ "Ctrl + Alt + Down Arrow\tGo to next track": [
+  "Ctrl + Alt + Down Arrow",
+  "Ir a la pista siguiente"
+ ],
+ "Ctrl + Up Arrow\tMove selected track(s) up in the track list": [
+  "Ctrl + Up Arrow",
+  "Subir las pistas seleccionadas en la lista de pistas"
+ ],
+ "Ctrl + Down Arrow\tMove selected track(s) down in the track list": [
+  "Ctrl + Down Arrow",
+  "Bajar las pistas seleccionadas en la lista de pistas"
+ ],
+ "Ctrl + Shift + J\tScroll arrange view to show edit cursor": [
+  "Ctrl + Shift + J",
+  "Desplazar la vista de arreglo para mostrar el cursor de edición"
+ ],
+ "-- Zoom --": "-- Zoom --",
+ "Page Up\tMake all tracks the same height and size up": [
+  "Page Up",
+  "Igualar la altura de todas las pistas y aumentarla"
+ ],
+ "Page Down\tMake all tracks the same height and size down": [
+  "Page Down",
+  "Igualar la altura de todas las pistas y reducirla"
+ ],
+ "Ctrl + Page Up\tZoom to time selection": [
+  "Ctrl + Page Up",
+  "Ampliar la selección de tiempo"
+ ],
+ "Ctrl + Page Down\tZoom back to project": [
+  "Ctrl + Page Down",
+  "Volver al zoom del proyecto"
+ ],
+ "+ / - (plus / minus)\tZoom in / out horizontally": [
+  "+ / - (plus / minus)",
+  "Acercar / alejar horizontalmente"
+ ],
+ "Ctrl + =\tZoom in horizontally": [
+  "Ctrl + =",
+  "Acercar horizontalmente"
+ ],
+ "Ctrl + -\tZoom out horizontally": [
+  "Ctrl + -",
+  "Alejar horizontalmente"
+ ],
+ "Ctrl + Shift + H\tZoom to selected items / time selection": [
+  "Ctrl + Shift + H",
+  "Ampliar los elementos seleccionados o la selección de tiempo"
+ ],
+ "Ctrl + Shift + A\tZoom out to show all items": [
+  "Ctrl + Shift + A",
+  "Alejar para mostrar todos los elementos"
+ ],
+ "Mouse Wheel: Zoom timeline horizontally (Alt + Mouse Wheel scrolls horizontally)": "Rueda del ratón: zoom horizontal de la línea de tiempo (Alt + rueda desplaza horizontalmente)",
+ "Ctrl + Scroll Wheel\tZoom track heights vertically": [
+  "Ctrl + Scroll Wheel",
+  "Zoom vertical de la altura de las pistas"
+ ],
+ "-- Track Management --": "-- Gestión de pistas --",
+ "Ctrl + T\tInsert new track (below the selected track)": [
+  "Ctrl + T",
+  "Insertar una pista nueva (debajo de la seleccionada)"
+ ],
+ "Ctrl + Shift + T\tInsert track after selected track": [
+  "Ctrl + Shift + T",
+  "Insertar una pista después de la seleccionada"
+ ],
+ "Delete\tRemove selected tracks (when track header focused)": [
+  "Delete",
+  "Quitar las pistas seleccionadas (con el foco en la cabecera de pista)"
+ ],
+ "F2\tRename selected track": [
+  "F2",
+  "Cambiar el nombre de la pista seleccionada"
+ ],
+ "F5\tToggle solo for selected track(s)": [
+  "F5",
+  "Activar o desactivar el solo de las pistas seleccionadas"
+ ],
+ "F6\tUnsolo all tracks": [
+  "F6",
+  "Quitar el solo de todas las pistas"
+ ],
+ "F7\tToggle mute for selected track(s)": [
+  "F7",
+  "Silenciar o reactivar las pistas seleccionadas"
+ ],
+ "F8\tUnmute all tracks": [
+  "F8",
+  "Reactivar el sonido de todas las pistas"
+ ],
+ "Ctrl + G\tGroup selected tracks into a folder track": [
+  "Ctrl + G",
+  "Agrupar las pistas seleccionadas en una pista de carpeta"
+ ],
+ "Ctrl + Shift + N\tInsert virtual instrument on new track": [
+  "Ctrl + Shift + N",
+  "Insertar un instrumento virtual en una pista nueva"
+ ],
+ "Ctrl + Shift + I\tOpen track audio input settings": [
+  "Ctrl + Shift + I",
+  "Abrir la configuración de entrada de audio de la pista"
+ ],
+ "F\tOpen / close FX chain for selected track(s)": [
+  "F",
+  "Abrir o cerrar la cadena de efectos de las pistas seleccionadas"
+ ],
+ "Shift + F\tOpen the FX Browser": [
+  "Shift + F",
+  "Abrir el explorador de efectos"
+ ],
+ "-- Item / Media Editing --": "-- Edición de elementos y medios --",
+ "S\tSplit selected items at edit cursor": [
+  "S",
+  "Dividir los elementos seleccionados en el cursor de edición"
+ ],
+ "Shift + S\tSplit items at time selection (or razor edit)": [
+  "Shift + S",
+  "Dividir los elementos en la selección de tiempo (o edición de cuchilla)"
+ ],
+ "G\tGroup selected items": [
+  "G",
+  "Agrupar los elementos seleccionados"
+ ],
+ "T\tGo to next take": [
+  "T",
+  "Ir a la toma siguiente"
+ ],
+ "Shift + T\tGo to previous take": [
+  "Shift + T",
+  "Ir a la toma anterior"
+ ],
+ "I\tSet item start to edit cursor (trim left edge)": [
+  "I",
+  "Llevar el inicio del elemento al cursor de edición (recorta el borde izquierdo)"
+ ],
+ "O\tSet item end to edit cursor (trim right edge)": [
+  "O",
+  "Llevar el final del elemento al cursor de edición (recorta el borde derecho)"
+ ],
+ "Ctrl + A\tSelect all items on all tracks": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos de todas las pistas"
+ ],
+ "Ctrl + D\tDuplicate selected items": [
+  "Ctrl + D",
+  "Duplicar los elementos seleccionados"
+ ],
+ "Ctrl + X\tCut selected items": [
+  "Ctrl + X",
+  "Cortar los elementos seleccionados"
+ ],
+ "Ctrl + C\tCopy selected items": [
+  "Ctrl + C",
+  "Copiar los elementos seleccionados"
+ ],
+ "Ctrl + V\tPaste at edit cursor": [
+  "Ctrl + V",
+  "Pegar en el cursor de edición"
+ ],
+ "Ctrl + Shift + V\tPaste in place (at original time position)": [
+  "Ctrl + Shift + V",
+  "Pegar en su sitio (en la posición de tiempo original)"
+ ],
+ "Delete\tRemove selected items (in arrange view)": [
+  "Delete",
+  "Quitar los elementos seleccionados (en la vista de arreglo)"
+ ],
+ "F2\tOpen item properties for selected item(s)": [
+  "F2",
+  "Abrir las propiedades de los elementos seleccionados"
+ ],
+ "Alt + Left Arrow\tScroll view left": [
+  "Alt + Left Arrow",
+  "Desplazar la vista a la izquierda"
+ ],
+ "Alt + Right Arrow\tScroll view right": [
+  "Alt + Right Arrow",
+  "Desplazar la vista a la derecha"
+ ],
+ "Ctrl + Shift + E\tOpen item properties dialog": [
+  "Ctrl + Shift + E",
+  "Abrir el cuadro de propiedades del elemento"
+ ],
+ "E\tOpen FX chain for selected item(s)": [
+  "E",
+  "Abrir la cadena de efectos de los elementos seleccionados"
+ ],
+ "Escape\tDeselect all items / clear time selection": [
+  "Escape",
+  "Anular la selección de todos los elementos / borrar la selección de tiempo"
+ ],
+ "-- Time Selection --": "-- Selección de tiempo --",
+ "Shift + Left Arrow\tExtend time selection to the left": [
+  "Shift + Left Arrow",
+  "Ampliar la selección de tiempo hacia la izquierda"
+ ],
+ "Shift + Right Arrow\tExtend time selection to the right": [
+  "Shift + Right Arrow",
+  "Ampliar la selección de tiempo hacia la derecha"
+ ],
+ "Ctrl + Shift + Home\tExtend time selection to project start": [
+  "Ctrl + Shift + Home",
+  "Ampliar la selección de tiempo hasta el principio del proyecto"
+ ],
+ "Ctrl + Shift + End\tExtend time selection to project end": [
+  "Ctrl + Shift + End",
+  "Ampliar la selección de tiempo hasta el final del proyecto"
+ ],
+ "Alt + [\tSet time selection start to edit cursor": [
+  "Alt + [",
+  "Poner el inicio de la selección de tiempo en el cursor de edición"
+ ],
+ "Alt + ]\tSet time selection end to edit cursor": [
+  "Alt + ]",
+  "Poner el final de la selección de tiempo en el cursor de edición"
+ ],
+ "Ctrl + Shift + X\tCut selected area of items (items inside the time selection)": [
+  "Ctrl + Shift + X",
+  "Cortar la zona seleccionada de los elementos (lo que queda dentro de la selección de tiempo)"
+ ],
+ "Escape\tClear time selection": [
+  "Escape",
+  "Borrar la selección de tiempo"
+ ],
+ "-- Markers & Regions --": "-- Marcadores y regiones --",
+ "M\tInsert marker at edit cursor (or play position)": [
+  "M",
+  "Insertar un marcador en el cursor de edición (o en la posición de reproducción)"
+ ],
+ "Shift + M\tInsert and immediately name a marker": [
+  "Shift + M",
+  "Insertar un marcador y ponerle nombre"
+ ],
+ "Shift + R\tCreate region from time selection": [
+  "Shift + R",
+  "Crear una región a partir de la selección de tiempo"
+ ],
+ "Shift + Ctrl + M\tInsert and name region from time selection": [
+  "Shift + Ctrl + M",
+  "Insertar una región con nombre a partir de la selección de tiempo"
+ ],
+ "1 - 0:                      Go to marker 1 through 10 (number keys)": "1 - 0:                      Ir al marcador 1 a 10 (teclas numéricas)",
+ "Ctrl + 1 - 0\tSet/move marker 1-10 to edit cursor": [
+  "Ctrl + 1 - 0",
+  "Poner o mover el marcador 1 a 10 al cursor de edición"
+ ],
+ "Ctrl + Shift + G\tOpen Go To Marker / Region dialog": [
+  "Ctrl + Shift + G",
+  "Abrir el cuadro Ir a marcador o región"
+ ],
+ "Shift + Delete\tRemove selected marker or region": [
+  "Shift + Delete",
+  "Quitar el marcador o la región seleccionados"
+ ],
+ "-- Envelopes & Automation --": "-- Envolventes y automatización --",
+ "Ctrl + E\tOpen Screensets / Layouts window": [
+  "Ctrl + E",
+  "Abrir la ventana de conjuntos de pantalla y diseños"
+ ],
+ "V\tToggle volume envelope for selected track": [
+  "V",
+  "Mostrar u ocultar la envolvente de volumen de la pista seleccionada"
+ ],
+ "Alt + L\tOpen Snap/Grid settings": [
+  "Alt + L",
+  "Abrir la configuración de ajuste y rejilla"
+ ],
+ "Alt + R\tOpen Routing Matrix": [
+  "Alt + R",
+  "Abrir la matriz de enrutamiento"
+ ],
+ "Alt + W\tSet automation mode: Write for selected tracks": [
+  "Alt + W",
+  "Modo de automatización Escritura para las pistas seleccionadas"
+ ],
+ "Alt + T\tSet automation mode: Trim/Read for selected tracks": [
+  "Alt + T",
+  "Modo de automatización Recorte/Lectura para las pistas seleccionadas"
+ ],
+ "Alt + O\tSet automation mode: Off for selected tracks": [
+  "Alt + O",
+  "Modo de automatización Desactivado para las pistas seleccionadas"
+ ],
+ "-- MIDI Editing (Piano Roll / MIDI Editor) --": "-- Edición MIDI (piano roll / editor MIDI) --",
+ "Double-click MIDI item\tOpen item in MIDI editor": [
+  "Double-click MIDI item",
+  "Abrir el elemento en el editor MIDI"
+ ],
+ "Ctrl + A\tSelect all MIDI notes": [
+  "Ctrl + A",
+  "Seleccionar todas las notas MIDI"
+ ],
+ "Ctrl + Shift + A\tDeselect all MIDI notes": [
+  "Ctrl + Shift + A",
+  "Anular la selección de todas las notas MIDI"
+ ],
+ "Delete\tDelete selected MIDI notes": [
+  "Delete",
+  "Eliminar las notas MIDI seleccionadas"
+ ],
+ "Ctrl + D\tDuplicate selected notes": [
+  "Ctrl + D",
+  "Duplicar las notas seleccionadas"
+ ],
+ "Ctrl + X\tCut selected notes": [
+  "Ctrl + X",
+  "Cortar las notas seleccionadas"
+ ],
+ "Ctrl + C\tCopy selected notes": [
+  "Ctrl + C",
+  "Copiar las notas seleccionadas"
+ ],
+ "Ctrl + V\tPaste notes at edit cursor": [
+  "Ctrl + V",
+  "Pegar las notas en el cursor de edición"
+ ],
+ "Ctrl + Q\tQuantize selected notes": [
+  "Ctrl + Q",
+  "Cuantizar las notas seleccionadas"
+ ],
+ "Shift + Q\tOpen Quantize Settings dialog": [
+  "Shift + Q",
+  "Abrir el cuadro de configuración de cuantización"
+ ],
+ "Ctrl + Left Arrow\tMove selected notes left by one grid unit": [
+  "Ctrl + Left Arrow",
+  "Mover las notas seleccionadas una unidad de rejilla a la izquierda"
+ ],
+ "Ctrl + Right Arrow\tMove selected notes right by one grid unit": [
+  "Ctrl + Right Arrow",
+  "Mover las notas seleccionadas una unidad de rejilla a la derecha"
+ ],
+ "Ctrl + Up Arrow\tTranspose selected notes up by one semitone (or NumPad 8)": [
+  "Ctrl + Up Arrow",
+  "Subir un semitono las notas seleccionadas (o 8 del teclado numérico)"
+ ],
+ "Ctrl + Down Arrow\tTranspose selected notes down by one semitone (or NumPad 2)": [
+  "Ctrl + Down Arrow",
+  "Bajar un semitono las notas seleccionadas (o 2 del teclado numérico)"
+ ],
+ "Alt + NumPad 8\tTranspose selected notes up by one octave": [
+  "Alt + NumPad 8",
+  "Subir una octava las notas seleccionadas"
+ ],
+ "Alt + NumPad 2\tTranspose selected notes down by one octave": [
+  "Alt + NumPad 2",
+  "Bajar una octava las notas seleccionadas"
+ ],
+ "Ctrl + E\tOpen MIDI event list editor": [
+  "Ctrl + E",
+  "Abrir el editor de lista de eventos MIDI"
+ ],
+ "Ctrl + H\tHumanize MIDI notes (randomize timing/velocity)": [
+  "Ctrl + H",
+  "Humanizar las notas MIDI (variar al azar tiempo y velocidad)"
+ ],
+ "Alt + Scroll Wheel\tZoom piano roll horizontally": [
+  "Alt + Scroll Wheel",
+  "Zoom horizontal del piano roll"
+ ],
+ "Ctrl + Scroll Wheel\tZoom piano roll vertically": [
+  "Ctrl + Scroll Wheel",
+  "Zoom vertical del piano roll"
+ ],
+ "-- FX & Plugins --": "-- Efectos y plugins --",
+ "F\tOpen FX chain for selected track(s)": [
+  "F",
+  "Abrir la cadena de efectos de las pistas seleccionadas"
+ ],
+ "-- Views & Windows --": "-- Vistas y ventanas --",
+ "Ctrl + Alt + M\tShow / hide master track": [
+  "Ctrl + Alt + M",
+  "Mostrar u ocultar la pista maestra"
+ ],
+ "Ctrl + Alt + Y\tShow / hide Media Explorer": [
+  "Ctrl + Alt + Y",
+  "Mostrar u ocultar el explorador de medios"
+ ],
+ "Ctrl + Alt + T\tShow / hide Transport bar": [
+  "Ctrl + Alt + T",
+  "Mostrar u ocultar la barra de transporte"
+ ],
+ "Ctrl + Alt + E\tShow / hide MIDI editor": [
+  "Ctrl + Alt + E",
+  "Mostrar u ocultar el editor MIDI"
+ ],
+ "Ctrl + P\tOpen REAPER Preferences": [
+  "Ctrl + P",
+  "Abrir las preferencias de REAPER"
+ ],
+ "Ctrl + Alt + P\tShow / hide Performance Meter": [
+  "Ctrl + Alt + P",
+  "Mostrar u ocultar el medidor de rendimiento"
+ ],
+ "Alt + Enter\tOpen Project Settings": [
+  "Alt + Enter",
+  "Abrir la configuración del proyecto"
+ ],
+ "?\tOpen Actions List (search/assign shortcuts)": [
+  "?",
+  "Abrir la lista de acciones (buscar y asignar atajos)"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Alt + Shift + S\tSave new version of project (auto-increment name)": [
+  "Ctrl + Alt + Shift + S",
+  "Guardar una versión nueva del proyecto (nombre con numeración automática)"
+ ],
+ "-- Rendering & Export --": "-- Renderizado y exportación --",
+ "Ctrl + Alt + R\tOpen Render dialog (export/bounce project)": [
+  "Ctrl + Alt + R",
+  "Abrir el cuadro de renderizado (exportar el proyecto)"
+ ],
+ "Ctrl + Shift + R\tRe-render using previous render settings": [
+  "Ctrl + Shift + R",
+  "Volver a renderizar con la configuración anterior"
+ ],
+ "Ctrl + Shift + B\tBatch render stems / regions": [
+  "Ctrl + Shift + B",
+  "Renderizar por lotes pistas o regiones"
+ ],
+ "Note: REAPER allows complete shortcut customization via the Actions List (?).": "Nota: REAPER permite personalizar todos los atajos desde la lista de acciones (?).",
+ "Many commands have no default shortcut and can be freely assigned.": "Muchos comandos no tienen atajo predeterminado y se pueden asignar libremente.",
+ "Check Extensions > ReaPack for additional scripts and action packages.": "Consulte Extensions > ReaPack para ver más scripts y paquetes de acciones."
+}

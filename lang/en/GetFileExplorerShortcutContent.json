@@ -1,0 +1,210 @@
+[
+"WINDOWS FILE EXPLORER KEYBOARD SHORTCUTS",
+"-- Navigation --",
+[
+"Windows key + E",
+"Open File Explorer"
+],
+[
+"Alt + D or Ctrl + L or F4",
+"Select the address bar"
+],
+[
+"Alt + Up Arrow",
+"Go up one level in the folder hierarchy"
+],
+[
+"Alt + Left Arrow or Backspace",
+"Go back to the previous folder"
+],
+[
+"Alt + Right Arrow",
+"Go forward to the next folder"
+],
+[
+"F5 or Ctrl + R",
+"Refresh the active window"
+],
+[
+"F6 or Tab",
+"Cycle through elements in the window (address bar, search, panes, content)"
+],
+[
+"Ctrl + F or F3",
+"Focus the search box"
+],
+[
+"F11",
+"Maximize or minimize the active window (Full screen)"
+],
+"-- File and Folder Operations --",
+[
+"Ctrl + N",
+"Open a new File Explorer window (same location if in Win10/11 with setting)"
+],
+[
+"Ctrl + Shift + N",
+"Create a new folder"
+],
+[
+"F2",
+"Rename the selected item"
+],
+[
+"Delete",
+"Move the selected item to the Recycle Bin"
+],
+[
+"Shift + Delete",
+"Permanently delete the selected item (without moving to Recycle Bin)"
+],
+[
+"Ctrl + C",
+"Copy the selected item(s)"
+],
+[
+"Ctrl + X",
+"Cut the selected item(s)"
+],
+[
+"Ctrl + V",
+"Paste the copied or cut item(s)"
+],
+[
+"Ctrl + Z",
+"Undo an action"
+],
+[
+"Ctrl + Y",
+"Redo an action"
+],
+[
+"Alt + Enter",
+"Open the Properties dialog box for the selected item"
+],
+[
+"Ctrl + W or Alt + F4",
+"Close the current window"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all items in the current window"
+],
+[
+"Shift + Arrow Key",
+"Select multiple contiguous items"
+],
+[
+"Ctrl + Arrow Key + Spacebar",
+"Select multiple individual items"
+],
+[
+"Ctrl + Click",
+"Select multiple individual items"
+],
+[
+"Shift + Click",
+"Select a block of items"
+],
+"-- View and Layout --",
+[
+"Ctrl + Mouse scroll wheel",
+"Change the size of file and folder icons (view)"
+],
+[
+"Alt + P",
+"Display the preview pane"
+],
+[
+"Alt + Shift + P",
+"Display the details pane (Windows 7 style, not always present)"
+],
+[
+"Ctrl + Shift + E",
+"Expand all folders in the navigation pane tree"
+],
+[
+"Ctrl + D",
+"Delete the selected item and move it to the Recycle Bin"
+],
+[
+"Ctrl + Shift + 1",
+"Extra large icons view"
+],
+[
+"Ctrl + Shift + 2",
+"Large icons view"
+],
+[
+"Ctrl + Shift + 3",
+"Medium icons view"
+],
+[
+"Ctrl + Shift + 4",
+"Small icons view"
+],
+[
+"Ctrl + Shift + 5",
+"List view"
+],
+[
+"Ctrl + Shift + 6",
+"Details view"
+],
+[
+"Ctrl + Shift + 7",
+"Tiles view"
+],
+[
+"Ctrl + Shift + 8",
+"Content view"
+],
+[
+"Alt + V",
+"Open the View tab on the classic ribbon (Windows 10 / legacy File Explorer)"
+],
+[
+"F10 or Alt",
+"Activate classic menu/ribbon access keys when present"
+],
+[
+"Shift + F10 or Menu key",
+"Display the context menu (right-click menu) for the selected item"
+],
+"-- Ribbon Navigation (Windows 10 / legacy File Explorer) --",
+[
+"Alt or F10",
+"Show available ribbon Key Tips, then press displayed letters"
+],
+"-- Tabs (Windows 11 22H2+ File Explorer) --",
+[
+"Ctrl + T",
+"Open new tab"
+],
+[
+"Ctrl + W",
+"Close current tab"
+],
+[
+"Ctrl + Tab",
+"Switch to next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Switch to previous tab"
+],
+[
+"Ctrl + 1 - Ctrl + 9",
+"Move to that tab number"
+],
+[
+"Ctrl + F4",
+"Close current tab"
+],
+[
+"Ctrl + Shift + T",
+"Reopen closed tab (Windows 11 24H2+)"
+],
+"Note: Windows 11 22H2 introduced tabs in File Explorer; 23H2 added Gallery view and File Explorer Home; 24H2 added tab reopening (Ctrl+Shift+T), Archive format support (.7z, .rar, .tar), and modernized address bar with breadcrumbs. The classic ribbon (Windows 8/10 File Explorer) was replaced with a single command bar in Windows 11."
+]

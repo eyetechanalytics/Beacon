@@ -1,0 +1,105 @@
+[
+"DOLPHIN SUPERNOVA SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Dolphin SuperNova Access Suite v22.x - v23.x",
+"(Dolphin Computer Access). SuperNova modifier key defaults to",
+"Caps Lock (laptop layout) or Num Pad Insert (desktop layout).",
+"Abbreviated below as 'SN Key'.",
+"Verified as current 2026.",
+"-- Starting & Stopping Speech --",
+[
+"Left Ctrl + 0",
+"Voice on/off"
+],
+[
+"Left Ctrl",
+"Mute voice (silence current speech)"
+],
+"-- Reading Commands --",
+"Num Pad Plus: Start Read From Here",
+[
+"Left Shift + Num Pad 2",
+"Speak from cursor"
+],
+"Num Pad 4: Speak character",
+"Num Pad 5: Speak word",
+"Num Pad 6: Speak line",
+"-- Document Navigation (Browse Mode) --",
+[
+"H",
+"Move to next heading"
+],
+[
+"Shift + H",
+"Move to previous heading"
+],
+[
+"F",
+"Move to next form field"
+],
+[
+"Shift + F",
+"Move to previous form field"
+],
+[
+"L",
+"Move to next list"
+],
+[
+"T",
+"Move to next table"
+],
+[
+"SN Key + Space",
+"Open the Control Panel pop-up menu"
+],
+"-- Magnification Controls --",
+[
+"Left Ctrl + Num Pad Plus",
+"Increase magnification"
+],
+[
+"Left Ctrl + Num Pad Minus",
+"Decrease magnification"
+],
+[
+"Left Ctrl + Num Pad Enter",
+"Toggle magnification on/off"
+],
+"-- View Modes --",
+[
+"Left Ctrl + Num Pad 7",
+"Cycle magnification views"
+],
+[
+"Left Ctrl + Num Pad 4",
+"Modify the magnification view"
+],
+"-- Focus & Tracking --",
+"-- Color & Display --",
+[
+"Left Ctrl + Num Pad 0",
+"Colour scheme on/off"
+],
+"-- Control Panel --",
+[
+"Left Ctrl + Space",
+"Open the SuperNova Control Panel"
+],
+[
+"SN Key + F1",
+"SuperNova Help"
+],
+[
+"Left Shift + SN Key + F1",
+"Open the Hotkey Helper"
+],
+[
+"SN Key + Tab",
+"Launch Item Finder"
+],
+[
+"Left Ctrl + Left Shift + Num Pad Slash",
+"Speak time and date"
+]
+]

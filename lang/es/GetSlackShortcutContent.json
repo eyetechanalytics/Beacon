@@ -1,0 +1,192 @@
+{
+ "SLACK KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE SLACK",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Slack desktop app for Windows/Linux (2022–present).": "Se aplica a: aplicación de escritorio de Slack para Windows y Linux (2022 hasta hoy). Teclas no comprobadas con Slack en español.",
+ "Mac uses Cmd instead of Ctrl. Web app shortcuts are largely the same.": "En Mac se usa Cmd en lugar de Ctrl. Los atajos de la aplicación web son casi los mismos.",
+ "Note: Windows/Linux desktop app defaults.": "Nota: valores predeterminados de la aplicación de escritorio para Windows y Linux.",
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + K\tJump to a conversation (quick switcher)": [
+  "Ctrl + K",
+  "Ir a una conversación (cambio rápido)"
+ ],
+ "Ctrl + Shift + T\tOpen Threads view": [
+  "Ctrl + Shift + T",
+  "Abrir la vista Hilos"
+ ],
+ "Ctrl + Shift + 2\tBrowse direct messages": [
+  "Ctrl + Shift + 2",
+  "Explorar los mensajes directos"
+ ],
+ "Ctrl + Shift + L\tBrowse all channels": [
+  "Ctrl + Shift + L",
+  "Explorar todos los canales"
+ ],
+ "Ctrl + Shift + A\tAll unreads view": [
+  "Ctrl + Shift + A",
+  "Vista de todos los no leídos"
+ ],
+ "Ctrl + Shift + S\tExpand or collapse the workspace switcher": [
+  "Ctrl + Shift + S",
+  "Expandir o contraer el selector de espacios de trabajo"
+ ],
+ "Ctrl + Shift + M\tActivity (mentions & reactions)": [
+  "Ctrl + Shift + M",
+  "Actividad (menciones y reacciones)"
+ ],
+ "Ctrl + Shift + I\tChannel info pane": [
+  "Ctrl + Shift + I",
+  "Panel de información del canal"
+ ],
+ "Ctrl + Shift + E\tOpen the People view": [
+  "Ctrl + Shift + E",
+  "Abrir la vista Personas"
+ ],
+ "F6\tMove focus to next section": [
+  "F6",
+  "Llevar el foco a la sección siguiente"
+ ],
+ "Shift + F6\tMove focus to previous section": [
+  "Shift + F6",
+  "Llevar el foco a la sección anterior"
+ ],
+ "Alt + Up\tPrevious channel or DM": [
+  "Alt + Up",
+  "Canal o mensaje directo anterior"
+ ],
+ "Alt + Down\tNext channel or DM": [
+  "Alt + Down",
+  "Canal o mensaje directo siguiente"
+ ],
+ "Alt + Shift + Up\tPrevious unread channel or DM": [
+  "Alt + Shift + Up",
+  "Canal o mensaje directo no leído anterior"
+ ],
+ "Alt + Shift + Down\tNext unread channel or DM": [
+  "Alt + Shift + Down",
+  "Canal o mensaje directo no leído siguiente"
+ ],
+ "Alt + Left\tGo back in history": [
+  "Alt + Left",
+  "Retroceder en el historial"
+ ],
+ "Alt + Right\tGo forward in history": [
+  "Alt + Right",
+  "Avanzar en el historial"
+ ],
+ "Ctrl + Shift + 1\tOpen the Home view": [
+  "Ctrl + Shift + 1",
+  "Abrir la vista Inicio"
+ ],
+ "-- Messaging --": "-- Mensajes --",
+ "Ctrl + N\tCompose new message": [
+  "Ctrl + N",
+  "Redactar un mensaje nuevo"
+ ],
+ "Ctrl + Shift + K\tCompose new message (alternative)": [
+  "Ctrl + Shift + K",
+  "Redactar un mensaje nuevo (alternativa)"
+ ],
+ "Ctrl + Shift + N\tCreate a new canvas": [
+  "Ctrl + Shift + N",
+  "Crear un canvas nuevo"
+ ],
+ "Enter\tSend message": [
+  "Enter",
+  "Enviar el mensaje"
+ ],
+ "Shift + Enter\tNew line in message": [
+  "Shift + Enter",
+  "Línea nueva en el mensaje"
+ ],
+ "Up Arrow\tEdit your last message (when input is empty)": [
+  "Up Arrow",
+  "Editar su último mensaje (con el cuadro de mensaje vacío)"
+ ],
+ "Ctrl + Shift + Enter\tCreate a code snippet": [
+  "Ctrl + Shift + Enter",
+  "Crear un fragmento de código"
+ ],
+ "Escape\tCancel / dismiss": [
+  "Escape",
+  "Cancelar o cerrar"
+ ],
+ "-- Message Formatting --": "-- Formato de los mensajes --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + Shift + X\tStrikethrough": [
+  "Ctrl + Shift + X",
+  "Tachado"
+ ],
+ "Ctrl + Shift + C\tInline code": [
+  "Ctrl + Shift + C",
+  "Código en línea"
+ ],
+ "Ctrl + Shift + 7\tNumbered list": [
+  "Ctrl + Shift + 7",
+  "Lista numerada"
+ ],
+ "Ctrl + Shift + 8\tBulleted list": [
+  "Ctrl + Shift + 8",
+  "Lista con viñetas"
+ ],
+ "Ctrl + Shift + 9\tBlock quote": [
+  "Ctrl + Shift + 9",
+  "Cita en bloque"
+ ],
+ "Ctrl + Shift + F\tApply markdown formatting": [
+  "Ctrl + Shift + F",
+  "Aplicar formato Markdown"
+ ],
+ "-- Calls & Huddles --": "-- Llamadas y juntas (huddles) --",
+ "Ctrl + Shift + H\tStart or join a huddle": [
+  "Ctrl + Shift + H",
+  "Iniciar una junta (huddle) o unirse a ella"
+ ],
+ "Ctrl + Shift + Space\tToggle mute on a huddle": [
+  "Ctrl + Shift + Space",
+  "Silenciar o reactivar el micrófono en una junta"
+ ],
+ "V\tToggle video in call": [
+  "V",
+  "Activar o desactivar el vídeo en la llamada"
+ ],
+ "Escape\tLeave huddle": [
+  "Escape",
+  "Salir de la junta"
+ ],
+ "-- Search & Other --": "-- Búsqueda y otros --",
+ "Ctrl + F\tSearch current conversation": [
+  "Ctrl + F",
+  "Buscar en la conversación actual"
+ ],
+ "Ctrl + G\tStart a search": [
+  "Ctrl + G",
+  "Iniciar una búsqueda"
+ ],
+ "Ctrl + /\tShow all keyboard shortcuts": [
+  "Ctrl + /",
+  "Mostrar todos los atajos de teclado"
+ ],
+ "Ctrl + ,\tOpen Preferences": [
+  "Ctrl + ,",
+  "Abrir Preferencias"
+ ],
+ "Ctrl + Shift + Y\tSet your status": [
+  "Ctrl + Shift + Y",
+  "Establecer su estado"
+ ],
+ "Ctrl + Shift + P\tOpen your profile": [
+  "Ctrl + Shift + P",
+  "Abrir su perfil"
+ ],
+ "Ctrl + Q\tQuit Slack": [
+  "Ctrl + Q",
+  "Salir de Slack"
+ ]
+}

@@ -1,0 +1,36 @@
+[
+"-- Dictating Email --",
+[
+"[New line] / [New paragraph]",
+"Line and paragraph breaks in compose"
+],
+[
+"[Scratch that]",
+"Delete last utterance in email body"
+],
+[
+"[Correct that]",
+"Correct last phrase in email"
+],
+[
+"[Send email / Send message]",
+"Send the composed email"
+],
+"-- Navigating Outlook --",
+[
+"[Click Inbox / Sent / Drafts]",
+"Switch Outlook folders by voice"
+],
+[
+"[Open email from <name>]",
+"Open a message from a specific sender"
+],
+[
+"[Reply / Reply all / Forward]",
+"Reply or forward current message"
+],
+[
+"[Delete email]",
+"Delete the selected message"
+]
+]

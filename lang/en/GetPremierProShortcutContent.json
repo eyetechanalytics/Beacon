@@ -1,0 +1,278 @@
+[
+"ADOBE PREMIERE PRO KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Adobe Premiere Pro 2022 (22.x), 2023 (23.x), and 2024 (24.x).",
+"Windows defaults shown. Mac uses Cmd for most Ctrl shortcuts.",
+"Note: Windows defaults. Mac uses Cmd for most Ctrl shortcuts.",
+"-- Playback --",
+[
+"Space",
+"Play / Stop"
+],
+[
+"L",
+"Play forward (JKL shuttle)"
+],
+[
+"K",
+"Stop (JKL shuttle)"
+],
+[
+"J",
+"Reverse (JKL shuttle)"
+],
+[
+"Home",
+"Go to beginning of sequence"
+],
+[
+"End",
+"Go to end of sequence"
+],
+[
+"Left / Right Arrow",
+"Step one frame"
+],
+[
+"Shift + Left / Right",
+"Step 5 frames"
+],
+[
+"Page Up",
+"Show previous screen (timeline)"
+],
+[
+"Page Down",
+"Show next screen (timeline)"
+],
+[
+"Shift + Home",
+"Play from In to Out"
+],
+"-- In/Out Points --",
+[
+"I",
+"Set In point"
+],
+[
+"O",
+"Set Out point"
+],
+[
+"D",
+"Select clip at playhead"
+],
+[
+"Shift + I",
+"Go to In point"
+],
+[
+"Shift + O",
+"Go to Out point"
+],
+[
+"Ctrl + Shift + I",
+"Clear In point"
+],
+[
+"Ctrl + Shift + O",
+"Clear Out point"
+],
+"-- Editing --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Shift + S",
+"Save as"
+],
+[
+"Ctrl + K",
+"Add edit (cut) at playhead"
+],
+[
+"Ctrl + Shift + K",
+"Add edit on all tracks at playhead"
+],
+[
+"Delete",
+"Delete leaving gap"
+],
+[
+"Shift + Delete",
+"Ripple delete (close gap)"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste (insert at playhead)"
+],
+[
+"Ctrl + Shift + V",
+"Paste insert"
+],
+[
+"Ctrl + D",
+"Apply default video transition"
+],
+[
+"Ctrl + Shift + D",
+"Apply default audio transition"
+],
+[
+"Ctrl + M",
+"Open Export / Media dialog"
+],
+[
+"Ctrl + N",
+"New sequence"
+],
+[
+"Ctrl + A",
+"Select all clips"
+],
+[
+"Ctrl + Shift + A",
+"Deselect all"
+],
+[
+"Ctrl + R",
+"Speed / Duration"
+],
+[
+"Ctrl + G",
+"Group selected clips"
+],
+[
+"Ctrl + Shift + G",
+"Ungroup selected clips"
+],
+[
+"Ctrl + Alt + K",
+"Open Keyboard Shortcuts dialog"
+],
+[
+"M",
+"Add marker"
+],
+[
+"Alt + Shift + Left Arrow",
+"Nudge clip selection left five frames"
+],
+[
+"Alt + Shift + Right Arrow",
+"Nudge clip selection right five frames"
+],
+"-- Tools --",
+[
+"V",
+"Selection tool"
+],
+[
+"A",
+"Track select forward tool"
+],
+[
+"Shift + A",
+"Track select backward tool"
+],
+[
+"B",
+"Ripple edit tool"
+],
+[
+"N",
+"Rolling edit tool"
+],
+[
+"R",
+"Rate stretch tool"
+],
+[
+"C",
+"Razor (cut) tool"
+],
+[
+"Y",
+"Slip tool"
+],
+[
+"U",
+"Slide tool"
+],
+[
+"P",
+"Pen tool"
+],
+[
+"H",
+"Hand tool"
+],
+[
+"Z",
+"Zoom tool"
+],
+"-- View & Panels --",
+"(backtick):               Maximize panel under cursor",
+[
+"Ctrl + ` (grave)",
+"Toggle full screen program monitor"
+],
+[
+"Alt + Shift + 2",
+"Assembly workspace"
+],
+[
+"Alt + Shift + 6",
+"Editing workspace"
+],
+[
+"Alt + Shift + 5",
+"Color workspace"
+],
+[
+"Alt + Shift + 7",
+"Effects workspace"
+],
+[
+"Alt + Shift + 3",
+"Audio workspace"
+],
+[
+"Shift + 1",
+"Projects panel"
+],
+[
+"Shift + 2",
+"Source Monitor panel"
+],
+[
+"Shift + 3",
+"Timeline panel"
+],
+[
+"Shift + 4",
+"Program Monitor panel"
+],
+"= / -: Zoom timeline in / out (Ctrl + = / Ctrl + - change video track height)",
+[
+"Shift + Z",
+"Fit timeline to window"
+],
+[
+"Ctrl + Shift + F",
+"Find in timeline"
+]
+]

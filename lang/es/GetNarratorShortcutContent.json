@@ -1,0 +1,499 @@
+{
+ "WINDOWS NARRATOR KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL NARRADOR DE WINDOWS",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows Narrator in Windows 11 with the Standard keyboard layout. Most commands also work in Windows 10, except those marked Windows 11.": "Se aplica a: Narrador de Windows en Windows 11 con la distribución de teclado Estándar. La mayoría de los comandos también funcionan en Windows 10, excepto los marcados como Windows 11.",
+ "The Narrator key is Caps Lock or Insert (either works).": "La tecla Narrador es Bloq Mayús o Insert (sirve cualquiera de las dos).",
+ "Checked against the Microsoft Narrator keyboard commands and scan mode pages, November 2026.": "Comprobado con las páginas de Microsoft sobre los comandos de teclado y el modo de examen del Narrador, noviembre de 2026.",
+ "-- Starting, Stopping and Help --": "-- Iniciar, detener y ayuda --",
+ "Windows + Ctrl + Enter\tStart or stop Narrator": [
+  "Windows + Ctrl + Enter",
+  "Iniciar o detener el Narrador"
+ ],
+ "Windows + Ctrl + N\tOpen Narrator settings": [
+  "Windows + Ctrl + N",
+  "Abrir la configuración del Narrador"
+ ],
+ "Narrator + Esc\tExit Narrator": [
+  "Narrator + Esc",
+  "Salir del Narrador"
+ ],
+ "Narrator + 1\tToggle input learning (describes keys as you press them)": [
+  "Narrator + 1",
+  "Activar o desactivar el aprendizaje de entrada (describe las teclas al pulsarlas)"
+ ],
+ "Narrator + F1\tShow commands list": [
+  "Narrator + F1",
+  "Mostrar la lista de comandos"
+ ],
+ "Narrator + F2\tShow commands for current item": [
+  "Narrator + F2",
+  "Mostrar los comandos del elemento actual"
+ ],
+ "Narrator + Z\tLock Narrator key": [
+  "Narrator + Z",
+  "Bloquear la tecla Narrador"
+ ],
+ "Narrator + 3\tPass keys to application": [
+  "Narrator + 3",
+  "Pasar las teclas a la aplicación"
+ ],
+ "Narrator + Alt + F\tProvide Narrator feedback": [
+  "Narrator + Alt + F",
+  "Enviar comentarios sobre el Narrador"
+ ],
+ "-- General Commands --": "-- Comandos generales --",
+ "Narrator + Right Arrow\tMove to next item": [
+  "Narrator + Right Arrow",
+  "Ir al elemento siguiente"
+ ],
+ "Narrator + Left Arrow\tMove to previous item": [
+  "Narrator + Left Arrow",
+  "Ir al elemento anterior"
+ ],
+ "Narrator + Page Up / Page Down\tChange view (also Ctrl + Narrator + Up Arrow / Down Arrow)": [
+  "Narrator + Page Up / Page Down",
+  "Cambiar de vista (también Ctrl + Narrador + Flecha arriba / Flecha abajo)"
+ ],
+ "Narrator + Enter\tDo primary action": [
+  "Narrator + Enter",
+  "Realizar la acción principal"
+ ],
+ "Narrator + Ctrl + Enter\tToggle search mode": [
+  "Narrator + Ctrl + Enter",
+  "Activar o desactivar el modo de búsqueda"
+ ],
+ "Narrator + Spacebar\tToggle scan mode on or off": [
+  "Narrator + Spacebar",
+  "Activar o desactivar el modo de examen"
+ ],
+ "Narrator + F12\tRead current time and date": [
+  "Narrator + F12",
+  "Leer la hora y la fecha actuales"
+ ],
+ "Narrator + Backslash\tRead the status bar in apps such as Word, Excel and PowerPoint (Windows 11)": [
+  "Narrator + Backslash",
+  "Leer la barra de estado en aplicaciones como Word, Excel y PowerPoint (Windows 11)"
+ ],
+ "Narrator + Shift + B\tRead battery and network status (Windows 11)": [
+  "Narrator + Shift + B",
+  "Leer el estado de la batería y de la red (Windows 11)"
+ ],
+ "Narrator + Alt + B\tToggle braille viewer (Windows 11)": [
+  "Narrator + Alt + B",
+  "Activar o desactivar el visor braille (Windows 11)"
+ ],
+ "Narrator + Ctrl + C\tToggle Screen curtain (Windows 11)": [
+  "Narrator + Ctrl + C",
+  "Activar o desactivar la cortina de pantalla (Windows 11)"
+ ],
+ "Narrator + Ctrl + D\tDescribe image using an online service, or get the webpage source of a link": [
+  "Narrator + Ctrl + D",
+  "Describir una imagen mediante un servicio en línea, u obtener el origen de la página web de un enlace"
+ ],
+ "Narrator + S\tGet a webpage summary (press twice for summary and popular links)": [
+  "Narrator + S",
+  "Obtener un resumen de la página web (púlselo dos veces para el resumen y los enlaces populares)"
+ ],
+ "Narrator + Shift + S\tSpeech off (Windows 11)": [
+  "Narrator + Shift + S",
+  "Desactivar la voz (Windows 11)"
+ ],
+ "Narrator + Alt + M\tToggle mouse mode": [
+  "Narrator + Alt + M",
+  "Activar o desactivar el modo de mouse"
+ ],
+ "Narrator + H\tTurn Outlook column header reading on or off": [
+  "Narrator + H",
+  "Activar o desactivar la lectura de los encabezados de columna de Outlook"
+ ],
+ "Narrator + 4\tChange capitalization reading mode (Windows 11)": [
+  "Narrator + 4",
+  "Cambiar el modo de lectura de mayúsculas (Windows 11)"
+ ],
+ "-- Adjust Speech --": "-- Ajustar la voz --",
+ "Narrator + Plus (+)\tIncrease voice speed": [
+  "Narrator + Plus (+)",
+  "Aumentar la velocidad de la voz"
+ ],
+ "Narrator + Minus (-)\tDecrease voice speed": [
+  "Narrator + Minus (-)",
+  "Disminuir la velocidad de la voz"
+ ],
+ "Ctrl + Narrator + Plus (+)\tIncrease voice volume": [
+  "Ctrl + Narrator + Plus (+)",
+  "Subir el volumen de la voz"
+ ],
+ "Ctrl + Narrator + Minus (-)\tDecrease voice volume": [
+  "Ctrl + Narrator + Minus (-)",
+  "Bajar el volumen de la voz"
+ ],
+ "Narrator + Alt + Plus (+)\tMove to the next voice (Windows 11)": [
+  "Narrator + Alt + Plus (+)",
+  "Pasar a la voz siguiente (Windows 11)"
+ ],
+ "Narrator + Alt + Minus (-)\tMove to the previous voice (Windows 11)": [
+  "Narrator + Alt + Minus (-)",
+  "Pasar a la voz anterior (Windows 11)"
+ ],
+ "Narrator + Alt + Left Bracket\tChange to the prior punctuation reading mode (Windows 11)": [
+  "Narrator + Alt + Left Bracket",
+  "Cambiar al modo de lectura de puntuación anterior (Windows 11)"
+ ],
+ "Narrator + Alt + Right Bracket\tChange to the next punctuation reading mode (Windows 11)": [
+  "Narrator + Alt + Right Bracket",
+  "Cambiar al modo de lectura de puntuación siguiente (Windows 11)"
+ ],
+ "Narrator + V\tIncrease verbosity mode": [
+  "Narrator + V",
+  "Aumentar el nivel de detalle"
+ ],
+ "Shift + Narrator + V\tDecrease verbosity mode": [
+  "Shift + Narrator + V",
+  "Disminuir el nivel de detalle"
+ ],
+ "Narrator + 2\tToggle character reading": [
+  "Narrator + 2",
+  "Activar o desactivar la lectura de caracteres"
+ ],
+ "Narrator + Forward Slash\tRead context": [
+  "Narrator + Forward Slash",
+  "Leer el contexto"
+ ],
+ "Narrator + Alt + Forward Slash\tSet read context verbosity": [
+  "Narrator + Alt + Forward Slash",
+  "Establecer el nivel de detalle del contexto"
+ ],
+ "Narrator + Ctrl + Forward Slash\tChange read context order": [
+  "Narrator + Ctrl + Forward Slash",
+  "Cambiar el orden de lectura del contexto"
+ ],
+ "-- Read and Work with Text --": "-- Leer y trabajar con texto --",
+ "Ctrl\tStop reading": [
+  "Ctrl",
+  "Detener la lectura"
+ ],
+ "Narrator + Tab\tRead item (press twice to spell it)": [
+  "Narrator + Tab",
+  "Leer el elemento (púlselo dos veces para deletrearlo)"
+ ],
+ "Narrator + 0 (zero)\tRead item advanced": [
+  "Narrator + 0 (zero)",
+  "Leer el elemento con información avanzada"
+ ],
+ "Narrator + T\tRead window title": [
+  "Narrator + T",
+  "Leer el título de la ventana"
+ ],
+ "Narrator + W\tRead window": [
+  "Narrator + W",
+  "Leer la ventana"
+ ],
+ "Narrator + X\tRe-hear what Narrator spoke last": [
+  "Narrator + X",
+  "Volver a oír lo último que dijo el Narrador"
+ ],
+ "Narrator + Ctrl + X\tCopy last spoken phrase to clipboard (Windows 11)": [
+  "Narrator + Ctrl + X",
+  "Copiar al Portapapeles la última frase pronunciada (Windows 11)"
+ ],
+ "Narrator + Alt + X\tOpen speech recap window (Windows 11)": [
+  "Narrator + Alt + X",
+  "Abrir la ventana de resumen de voz (Windows 11)"
+ ],
+ "Narrator + R\tRead from cursor": [
+  "Narrator + R",
+  "Leer desde el cursor"
+ ],
+ "Narrator + Down Arrow\tStart reading document (also Ctrl + Narrator + R)": [
+  "Narrator + Down Arrow",
+  "Empezar a leer el documento (también Ctrl + Narrador + R)"
+ ],
+ "Narrator + C\tRead document": [
+  "Narrator + C",
+  "Leer el documento"
+ ],
+ "Shift + Narrator + J\tRead text from start to cursor": [
+  "Shift + Narrator + J",
+  "Leer el texto desde el principio hasta el cursor"
+ ],
+ "Narrator + Shift + Down Arrow\tRead selection (press twice to spell it)": [
+  "Narrator + Shift + Down Arrow",
+  "Leer la selección (púlselo dos veces para deletrearla)"
+ ],
+ "Reading by unit:": "Lectura por unidades:",
+ "Ctrl + Narrator + U / I / O\tRead previous / current / next page": [
+  "Ctrl + Narrator + U / I / O",
+  "Leer la página anterior / actual / siguiente"
+ ],
+ "Ctrl + Narrator + J / K / L\tRead previous / current / next paragraph": [
+  "Ctrl + Narrator + J / K / L",
+  "Leer el párrafo anterior / actual / siguiente"
+ ],
+ "Narrator + Ctrl + M\tRead previous sentence": [
+  "Narrator + Ctrl + M",
+  "Leer la oración anterior"
+ ],
+ "Narrator + Ctrl + Comma\tRead current sentence": [
+  "Narrator + Ctrl + Comma",
+  "Leer la oración actual"
+ ],
+ "Narrator + Ctrl + Period\tRead next sentence": [
+  "Narrator + Ctrl + Period",
+  "Leer la oración siguiente"
+ ],
+ "Narrator + U\tRead previous line": [
+  "Narrator + U",
+  "Leer la línea anterior"
+ ],
+ "Narrator + I\tRead current line (also Narrator + Up Arrow)": [
+  "Narrator + I",
+  "Leer la línea actual (también Narrador + Flecha arriba)"
+ ],
+ "Narrator + O\tRead next line": [
+  "Narrator + O",
+  "Leer la línea siguiente"
+ ],
+ "Narrator + J\tRead previous word": [
+  "Narrator + J",
+  "Leer la palabra anterior"
+ ],
+ "Narrator + K\tRead current word": [
+  "Narrator + K",
+  "Leer la palabra actual"
+ ],
+ "Narrator + L\tRead next word": [
+  "Narrator + L",
+  "Leer la palabra siguiente"
+ ],
+ "Narrator + M\tRead previous character": [
+  "Narrator + M",
+  "Leer el carácter anterior"
+ ],
+ "Narrator + Comma\tRead current character": [
+  "Narrator + Comma",
+  "Leer el carácter actual"
+ ],
+ "Narrator + Period\tRead next character": [
+  "Narrator + Period",
+  "Leer el carácter siguiente"
+ ],
+ "Narrator + F\tRead next group of formatting information": [
+  "Narrator + F",
+  "Leer el siguiente grupo de información de formato"
+ ],
+ "Shift + Narrator + F\tRead previous group of formatting information": [
+  "Shift + Narrator + F",
+  "Leer el grupo anterior de información de formato"
+ ],
+ "Narrator + B\tMove to beginning of text": [
+  "Narrator + B",
+  "Ir al principio del texto"
+ ],
+ "Narrator + E\tMove to end of text": [
+  "Narrator + E",
+  "Ir al final del texto"
+ ],
+ "-- Navigate Tables --": "-- Navegar por tablas --",
+ "Ctrl + Alt + Arrow Keys\tJump to next or previous cell in the row or column": [
+  "Ctrl + Alt + Arrow Keys",
+  "Ir a la celda siguiente o anterior de la fila o la columna"
+ ],
+ "Ctrl + Alt + Home\tJump to first cell in table": [
+  "Ctrl + Alt + Home",
+  "Ir a la primera celda de la tabla"
+ ],
+ "Ctrl + Alt + End\tJump to last cell in table": [
+  "Ctrl + Alt + End",
+  "Ir a la última celda de la tabla"
+ ],
+ "Ctrl + Shift + Alt + Left Arrow\tRead current row header": [
+  "Ctrl + Shift + Alt + Left Arrow",
+  "Leer el encabezado de la fila actual"
+ ],
+ "Ctrl + Shift + Alt + Up Arrow\tRead current column header": [
+  "Ctrl + Shift + Alt + Up Arrow",
+  "Leer el encabezado de la columna actual"
+ ],
+ "Ctrl + Shift + Alt + Right Arrow\tRead current row": [
+  "Ctrl + Shift + Alt + Right Arrow",
+  "Leer la fila actual"
+ ],
+ "Ctrl + Shift + Alt + Down Arrow\tRead current column": [
+  "Ctrl + Shift + Alt + Down Arrow",
+  "Leer la columna actual"
+ ],
+ "Ctrl + Shift + Alt + Forward Slash\tRead which row and column Narrator is in": [
+  "Ctrl + Shift + Alt + Forward Slash",
+  "Leer en qué fila y columna está el Narrador"
+ ],
+ "Ctrl + Alt + Page Up\tJump to table cell": [
+  "Ctrl + Alt + Page Up",
+  "Ir a la celda de la tabla"
+ ],
+ "Ctrl + Alt + Page Down\tJump to cell contents": [
+  "Ctrl + Alt + Page Down",
+  "Ir al contenido de la celda"
+ ],
+ "-- Narrator Focus, Lists and Find --": "-- Foco del Narrador, listas y búsqueda --",
+ "Narrator + Home\tMove to first item in window": [
+  "Narrator + Home",
+  "Ir al primer elemento de la ventana"
+ ],
+ "Narrator + End\tMove to last item in window": [
+  "Narrator + End",
+  "Ir al último elemento de la ventana"
+ ],
+ "Narrator + Backspace\tGo back one item": [
+  "Narrator + Backspace",
+  "Retroceder un elemento"
+ ],
+ "Narrator + N\tMove to main landmark": [
+  "Narrator + N",
+  "Ir al punto de referencia principal"
+ ],
+ "Narrator + Left Bracket\tMove Narrator cursor to system cursor": [
+  "Narrator + Left Bracket",
+  "Llevar el cursor del Narrador al cursor del sistema"
+ ],
+ "Narrator + Single Quote\tSet focus to item": [
+  "Narrator + Single Quote",
+  "Llevar el foco al elemento"
+ ],
+ "Narrator + A\tJump to linked item": [
+  "Narrator + A",
+  "Ir al elemento vinculado"
+ ],
+ "Shift + Narrator + A\tJump to annotated content": [
+  "Shift + Narrator + A",
+  "Ir al contenido anotado"
+ ],
+ "Alt + Narrator + Arrow Keys\tStructural navigation: Up parent, Down first child, Left and Right siblings": [
+  "Alt + Narrator + Arrow Keys",
+  "Navegación estructural: arriba, elemento primario; abajo, primer elemento secundario; izquierda y derecha, elementos del mismo nivel"
+ ],
+ "Narrator + F7\tList of links": [
+  "Narrator + F7",
+  "Lista de enlaces"
+ ],
+ "Narrator + F5\tList of landmarks": [
+  "Narrator + F5",
+  "Lista de puntos de referencia"
+ ],
+ "Narrator + F6\tList of headings": [
+  "Narrator + F6",
+  "Lista de encabezados"
+ ],
+ "Narrator + Ctrl + F\tNarrator Find": [
+  "Narrator + Ctrl + F",
+  "Buscar del Narrador"
+ ],
+ "Narrator + F3\tContinue Find forward": [
+  "Narrator + F3",
+  "Continuar la búsqueda hacia delante"
+ ],
+ "Narrator + Shift + F3\tContinue Find backward": [
+  "Narrator + Shift + F3",
+  "Continuar la búsqueda hacia atrás"
+ ],
+ "-- Scan Mode (Web, Email and Documents) --": "-- Modo de examen (web, correo y documentos) --",
+ "Enter or Spacebar\tPrimary action": [
+  "Enter or Spacebar",
+  "Acción principal"
+ ],
+ "Shift + Enter\tSecondary action": [
+  "Shift + Enter",
+  "Acción secundaria"
+ ],
+ "Up Arrow / Down Arrow\tPrevious / next text or item": [
+  "Up Arrow / Down Arrow",
+  "Texto o elemento anterior / siguiente"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-9 / Shift + 1-9\tNext/Previous heading at level 1-9": [
+  "1-9 / Shift + 1-9",
+  "Encabezado siguiente/anterior de nivel 1 a 9"
+ ],
+ "K / Shift + K\tNext/Previous link": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior"
+ ],
+ "L / Shift + L\tNext/Previous list": [
+  "L / Shift + L",
+  "Lista siguiente/anterior"
+ ],
+ "I / Shift + I\tNext/Previous list item": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "E / Shift + E\tNext/Previous edit box": [
+  "E / Shift + E",
+  "Cuadro de edición siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "X / Shift + X\tNext/Previous checkbox": [
+  "X / Shift + X",
+  "Casilla de verificación siguiente/anterior"
+ ],
+ "C / Shift + C\tNext/Previous combo box": [
+  "C / Shift + C",
+  "Cuadro combinado siguiente/anterior"
+ ],
+ "R / Shift + R\tNext/Previous radio button": [
+  "R / Shift + R",
+  "Botón de opción siguiente/anterior"
+ ],
+ "D / Shift + D\tNext/Previous landmark": [
+  "D / Shift + D",
+  "Punto de referencia siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic or image": [
+  "G / Shift + G",
+  "Gráfico o imagen siguiente/anterior"
+ ],
+ "J / Shift + J\tNext/Previous item": [
+  "J / Shift + J",
+  "Elemento siguiente/anterior"
+ ],
+ "N / Shift + N\tText after / before a group of links": [
+  "N / Shift + N",
+  "Texto posterior / anterior a un grupo de enlaces"
+ ],
+ "P / Shift + P\tRead next/previous paragraph": [
+  "P / Shift + P",
+  "Leer el párrafo siguiente/anterior"
+ ],
+ "Comma:                  Jump to beginning of element such as a table, list or landmark": "Coma:                  Ir al principio de un elemento, como una tabla, una lista o un punto de referencia",
+ "Period:                 Jump to end of element such as a table, list or landmark": "Punto:                 Ir al final de un elemento, como una tabla, una lista o un punto de referencia",
+ "Ctrl + Alt + Comma / Period\tBeginning / end of row in a table": [
+  "Ctrl + Alt + Comma / Period",
+  "Principio / final de la fila de una tabla"
+ ],
+ "Ctrl + Alt + Shift + Comma / Period\tBeginning / end of column in a table": [
+  "Ctrl + Alt + Shift + Comma / Period",
+  "Principio / final de la columna de una tabla"
+ ],
+ "F9\tMark the beginning or end of a block of text": [
+  "F9",
+  "Marcar el principio o el final de un bloque de texto"
+ ],
+ "F10\tSelect all text between a mark and the current point": [
+  "F10",
+  "Seleccionar todo el texto entre una marca y el punto actual"
+ ],
+ "-- Verified: November 2026 --": "-- Verificado: noviembre de 2026 --",
+ "Commands follow the Standard keyboard layout. The older Legacy layout uses different keys and can be selected in Narrator settings.": "Los comandos siguen la distribución de teclado Estándar. La distribución Heredada, más antigua, usa otras teclas y se puede elegir en la configuración del Narrador. En los teclados españoles las teclas de símbolos (corchetes, barras, comilla) están en otro lugar; los comandos que las usan no se han comprobado con un teclado español."
+}

@@ -1,0 +1,160 @@
+{
+ "DISCORD KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE DISCORD",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Discord desktop app for Windows/Linux (2022–present).": "Se aplica a: aplicación de escritorio de Discord para Windows y Linux (2022 hasta hoy). Teclas no comprobadas con Discord en español.",
+ "Mac uses Cmd instead of Ctrl. Web app shortcuts are largely the same.": "En Mac se usa Cmd en lugar de Ctrl. Los atajos de la aplicación web son casi los mismos.",
+ "Note: Windows/Linux desktop app defaults.": "Nota: valores predeterminados de la aplicación de escritorio para Windows y Linux.",
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + K\tQuick Switcher (jump to any server, channel, or DM)": [
+  "Ctrl + K",
+  "Cambio rápido (ir a cualquier servidor, canal o mensaje directo)"
+ ],
+ "Ctrl + Alt + Up / Down\tNavigate between servers": [
+  "Ctrl + Alt + Up / Down",
+  "Moverse entre servidores"
+ ],
+ "Alt + Up / Down\tNavigate between channels": [
+  "Alt + Up / Down",
+  "Moverse entre canales"
+ ],
+ "Alt + Shift + Up / Down\tNavigate between unread channels": [
+  "Alt + Shift + Up / Down",
+  "Moverse entre canales no leídos"
+ ],
+ "Ctrl + ]\tGo forward": [
+  "Ctrl + ]",
+  "Ir adelante"
+ ],
+ "Escape\tMark channel as read": [
+  "Escape",
+  "Marcar el canal como leído"
+ ],
+ "Shift + Escape\tMark server as read": [
+  "Shift + Escape",
+  "Marcar el servidor como leído"
+ ],
+ "Ctrl + Shift + Alt + Up / Down\tNavigate between unread channels with mentions": [
+  "Ctrl + Shift + Alt + Up / Down",
+  "Moverse entre canales no leídos con menciones"
+ ],
+ "-- Messaging --": "-- Mensajes --",
+ "Up Arrow\tEdit your last message (when input is empty)": [
+  "Up Arrow",
+  "Editar su último mensaje (con el cuadro de mensaje vacío)"
+ ],
+ "Shift + Enter\tNew line in message": [
+  "Shift + Enter",
+  "Línea nueva en el mensaje"
+ ],
+ "Ctrl + Enter\tSend message (when Ctrl+Enter is set to send)": [
+  "Ctrl + Enter",
+  "Enviar el mensaje (si Ctrl + Intro está configurado para enviar)"
+ ],
+ "Alt + Click (message)\tPin / mark as unread": [
+  "Alt + Click (message)",
+  "Fijar o marcar como no leído"
+ ],
+ "Ctrl + R\tAdd reaction to last message": [
+  "Ctrl + R",
+  "Añadir una reacción al último mensaje"
+ ],
+ "Ctrl + I\tToggle mentions popout (Inbox)": [
+  "Ctrl + I",
+  "Abrir o cerrar la bandeja de menciones"
+ ],
+ "Ctrl + F\tSearch in current server": [
+  "Ctrl + F",
+  "Buscar en el servidor actual"
+ ],
+ "Ctrl + E\tToggle emoji picker": [
+  "Ctrl + E",
+  "Abrir o cerrar el selector de emojis"
+ ],
+ "Ctrl + P\tToggle pins popout": [
+  "Ctrl + P",
+  "Abrir o cerrar los mensajes fijados"
+ ],
+ "Ctrl + Shift + U\tUpload a file": [
+  "Ctrl + Shift + U",
+  "Subir un archivo"
+ ],
+ "Ctrl + Shift + T\tCreate a private group": [
+  "Ctrl + Shift + T",
+  "Crear un grupo privado"
+ ],
+ "Ctrl + Alt + A\tReturn to active audio channel": [
+  "Ctrl + Alt + A",
+  "Volver al canal de audio activo"
+ ],
+ "-- Message Formatting --": "-- Formato de los mensajes --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + Shift + S\tSpoiler tag": [
+  "Ctrl + Shift + S",
+  "Etiqueta de spoiler"
+ ],
+ "-- Voice & Video --": "-- Voz y vídeo --",
+ "Ctrl + Shift + M\tToggle mute": [
+  "Ctrl + Shift + M",
+  "Silenciar o reactivar el micrófono"
+ ],
+ "Ctrl + Shift + D\tToggle deafen": [
+  "Ctrl + Shift + D",
+  "Ensordecer o dejar de ensordecer"
+ ],
+ "Ctrl + Shift + V\tToggle video": [
+  "Ctrl + Shift + V",
+  "Activar o desactivar el vídeo"
+ ],
+ "Ctrl + Shift + H\tGet help": [
+  "Ctrl + Shift + H",
+  "Obtener ayuda"
+ ],
+ "Ctrl +\tToggle overlay (in-game)": [
+  "Ctrl +",
+  "Activar o desactivar la superposición (dentro del juego)"
+ ],
+ "-- App & Window --": "-- Aplicación y ventana --",
+ "Ctrl + ,\tOpen User Settings": [
+  "Ctrl + ,",
+  "Abrir Ajustes de usuario"
+ ],
+ "Ctrl + /\tShow keyboard shortcuts": [
+  "Ctrl + /",
+  "Mostrar los atajos de teclado"
+ ],
+ "Ctrl + Shift + N\tCreate a new server": [
+  "Ctrl + Shift + N",
+  "Crear un servidor nuevo"
+ ],
+ "Ctrl + Shift + W\tClose Discord window (not quit)": [
+  "Ctrl + Shift + W",
+  "Cerrar la ventana de Discord (sin salir)"
+ ],
+ "Ctrl + Shift + F\tToggle full screen": [
+  "Ctrl + Shift + F",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + = / -\tZoom in / out": [
+  "Ctrl + = / -",
+  "Acercar / alejar"
+ ],
+ "Ctrl + 0\tReset zoom": [
+  "Ctrl + 0",
+  "Restablecer el zoom"
+ ],
+ "F1\tOpen help": [
+  "F1",
+  "Abrir la ayuda"
+ ]
+}

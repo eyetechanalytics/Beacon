@@ -1,0 +1,1129 @@
+[
+"MICROSOFT WORD KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Word 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).",
+"Verified against Microsoft 365 documentation current as of 2026.",
+"Most shortcuts also apply to Word 2013. Word Online shortcuts may differ.",
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold selected text"
+],
+[
+"Ctrl + I",
+"Italicize selected text"
+],
+[
+"Ctrl + U",
+"Underline selected text"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + ]",
+"Increase font size by 1 point"
+],
+[
+"Ctrl + [",
+"Decrease font size by 1 point"
+],
+[
+"Ctrl + D or Ctrl + Shift + F",
+"Open Font dialog box"
+],
+[
+"Ctrl + Shift + W",
+"Underline words but not spaces"
+],
+[
+"Ctrl + Shift + D",
+"Double-underline text"
+],
+[
+"Ctrl + Shift + A",
+"Change selected text to all capitals (toggle)"
+],
+[
+"Shift + F3",
+"Change case of selected text (cycle: Sentence case, lowercase, UPPERCASE)"
+],
+[
+"Ctrl + =",
+"Apply subscript formatting"
+],
+[
+"Ctrl + Shift + +",
+"Apply superscript formatting"
+],
+[
+"Ctrl + Spacebar",
+"Remove character formatting (font, size, style, but not highlight)"
+],
+"-- Paragraph Formatting --",
+[
+"Ctrl + L",
+"Left align paragraph"
+],
+[
+"Ctrl + E",
+"Center paragraph"
+],
+[
+"Ctrl + R",
+"Right align paragraph"
+],
+[
+"Ctrl + J",
+"Justify paragraph"
+],
+[
+"Ctrl + 1",
+"Single-space lines"
+],
+[
+"Ctrl + 2",
+"Double-space lines"
+],
+[
+"Ctrl + 5",
+"Set 1.5-line spacing"
+],
+[
+"Ctrl + 0 (zero)",
+"Add or remove one line space preceding a paragraph"
+],
+[
+"Ctrl + M",
+"Indent the paragraph from the left"
+],
+[
+"Ctrl + Shift + M",
+"Remove a paragraph indent from the left"
+],
+[
+"Ctrl + T",
+"Create a hanging indent"
+],
+[
+"Ctrl + Shift + T",
+"Reduce a hanging indent"
+],
+[
+"Ctrl + Q",
+"Remove all paragraph formatting"
+],
+[
+"Ctrl + Shift + S",
+"Open Apply Styles task pane"
+],
+[
+"Alt + Ctrl + 1/2/3",
+"Apply Heading 1/2/3 style"
+],
+[
+"Ctrl + Shift + N",
+"Apply Normal style"
+],
+[
+"Ctrl + Shift + L",
+"Apply List Bullet style"
+],
+"-- Document Navigation & Editing --",
+[
+"Ctrl + Home",
+"Go to the beginning of the document"
+],
+[
+"Ctrl + End",
+"Go to the end of the document"
+],
+[
+"F5 or Ctrl + G",
+"Open the Go To dialog box"
+],
+[
+"Ctrl + H",
+"Open the Replace dialog box"
+],
+[
+"F7",
+"Display the Editor task pane (Spelling & Grammar)"
+],
+[
+"Shift + F7",
+"Open the Thesaurus task pane"
+],
+[
+"Ctrl + Enter",
+"Insert a page break"
+],
+[
+"Ctrl + Shift + Enter",
+"Insert a column break"
+],
+[
+"F4",
+"Repeat the last command or action, if possible"
+],
+[
+"Ctrl + Shift + V",
+"Paste text only"
+],
+[
+"Ctrl + Alt + M",
+"Insert a comment"
+],
+[
+"Ctrl + Shift + E",
+"Turn change tracking on or off"
+],
+[
+"Ctrl + F",
+"Display the Navigation task pane to search the document"
+],
+[
+"Alt + F7",
+"Find the next spelling or grammatical error"
+],
+"-- Working with Tables --",
+[
+"Tab",
+"Move to the next cell / Add a new row at the end of the table"
+],
+[
+"Shift + Tab",
+"Move to the previous cell"
+],
+[
+"Alt + Home/End",
+"First/last cell in a row"
+],
+[
+"Alt + Page Up/Page Down",
+"First/last cell in a column"
+],
+[
+"Alt + Shift + Up/Down Arrow",
+"Move current row up/down"
+],
+"-- Other Useful Shortcuts --",
+[
+"Ctrl + K",
+"Insert a hyperlink"
+],
+[
+"Alt + Shift + D",
+"Insert the current date field"
+],
+[
+"Alt + Shift + T",
+"Insert the current time field"
+],
+[
+"Ctrl + F1",
+"Show or hide the ribbon"
+],
+[
+"F12",
+"Open the Save As dialog box"
+],
+[
+"Alt + Ctrl + F",
+"Insert a footnote"
+],
+[
+"Alt + Ctrl + D",
+"Insert an endnote"
+],
+"-- Ribbon Key Tips (Alt Key Access) --",
+"Press and release Alt to show Key Tips (letter badges) on each ribbon tab.",
+"Then press the letter for the tab, followed by the letter(s) for the command.",
+"Press Esc or Alt again to cancel Key Tips. Press F10 as an alternative to Alt.",
+"-- Top-Level Tabs --",
+[
+"Alt + F",
+"File (Backstage view)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + N",
+"Insert tab"
+],
+[
+"Alt + J, I",
+"Draw tab (when available)"
+],
+[
+"Alt + G",
+"Design tab"
+],
+[
+"Alt + P",
+"Layout tab"
+],
+[
+"Alt + S",
+"References tab"
+],
+[
+"Alt + M",
+"Mailings tab"
+],
+[
+"Alt + R",
+"Review tab"
+],
+[
+"Alt + W",
+"View tab"
+],
+[
+"Alt + Y",
+"Help tab"
+],
+[
+"Alt + Q",
+"Search / Tell Me what you want to do"
+],
+[
+"Alt + 1..9",
+"Activate Quick Access Toolbar item 1-9"
+],
+"-- File (Backstage) Menu (Alt + F, then) --",
+[
+"H",
+"Home"
+],
+[
+"N",
+"New"
+],
+[
+"O",
+"Open"
+],
+[
+"I",
+"Info"
+],
+[
+"S",
+"Save"
+],
+[
+"A",
+"Save As (or Save a Copy on OneDrive files)"
+],
+[
+"P",
+"Print"
+],
+[
+"D",
+"Share"
+],
+[
+"E",
+"Export"
+],
+[
+"C",
+"Close"
+],
+[
+"T",
+"Options (Word Options)"
+],
+[
+"R",
+"Recent (within Open)"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"VS",
+"Paste Special"
+],
+[
+"VT",
+"Paste as Text / Keep Text Only"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"FF",
+"Font Name"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"FG",
+"Grow Font (+1 pt)"
+],
+[
+"FK",
+"Shrink Font (-1 pt)"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline (click arrow for style)"
+],
+[
+"4",
+"Strikethrough"
+],
+[
+"5",
+"Subscript"
+],
+[
+"6",
+"Superscript"
+],
+[
+"7",
+"Change Case menu"
+],
+[
+"H",
+"Text Highlight Color"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"FN",
+"Font dialog (opens Font pane)"
+],
+[
+"E",
+"Text Effects and Typography"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"M",
+"Multilevel List"
+],
+[
+"AO",
+"Decrease Indent"
+],
+[
+"AI",
+"Increase Indent"
+],
+[
+"SO",
+"Sort"
+],
+[
+"8",
+"Show/Hide Paragraph Marks (toggles)"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"AJ",
+"Justify"
+],
+[
+"K",
+"Line and Paragraph Spacing"
+],
+[
+"I",
+"Shading"
+],
+[
+"B",
+"Borders"
+],
+[
+"PG",
+"Paragraph dialog"
+],
+[
+"L",
+"Apply Styles / Styles gallery"
+],
+[
+"FY",
+"Styles Pane"
+],
+[
+"FD",
+"Find (opens Navigation pane)"
+],
+[
+"R",
+"Replace"
+],
+[
+"SL",
+"Select menu (Select All, Objects, Text with Similar Formatting)"
+],
+"-- Insert Tab (Alt + N, then) --",
+[
+"NP",
+"Cover Page"
+],
+[
+"NB",
+"Blank Page"
+],
+[
+"B",
+"Page Break"
+],
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures (then D=This Device, O=Stock Images, F=Online Pictures)"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"M",
+"SmartArt"
+],
+[
+"C",
+"Chart"
+],
+[
+"SC",
+"Screenshot"
+],
+[
+"S1",
+"Icons"
+],
+[
+"3D",
+"3D Models"
+],
+[
+"I",
+"Link / Hyperlink"
+],
+[
+"RF",
+"Cross-reference"
+],
+[
+"K",
+"Bookmark"
+],
+[
+"CC",
+"Comment (new comment)"
+],
+[
+"H",
+"Header"
+],
+[
+"O",
+"Footer"
+],
+[
+"NU",
+"Page Number"
+],
+[
+"X",
+"Text Box"
+],
+[
+"Q",
+"Quick Parts"
+],
+[
+"W",
+"WordArt"
+],
+[
+"RC",
+"Drop Cap"
+],
+[
+"SN",
+"Signature Line"
+],
+[
+"D",
+"Date & Time"
+],
+[
+"J",
+"Object (embed file)"
+],
+[
+"E",
+"Equation"
+],
+[
+"U",
+"Symbol"
+],
+"-- Draw Tab (Alt + J, I, then) --",
+[
+"SE",
+"Select"
+],
+[
+"LE",
+"Lasso Select"
+],
+[
+"EE",
+"Eraser"
+],
+"P1..P4:                 Pen tools 1-4",
+"H1..H2:                 Highlighters",
+[
+"C",
+"Color"
+],
+[
+"TK",
+"Thickness"
+],
+[
+"D",
+"Draw with Touch (toggle)"
+],
+[
+"K",
+"Ink to Shape"
+],
+[
+"I",
+"Ink to Math"
+],
+"-- Design Tab (Alt + G, then) --",
+[
+"TH",
+"Document Themes gallery"
+],
+[
+"F",
+"Document Formatting gallery"
+],
+[
+"TC",
+"Colors"
+],
+[
+"TF",
+"Fonts"
+],
+[
+"PS",
+"Paragraph Spacing"
+],
+[
+"TE",
+"Effects"
+],
+[
+"SD",
+"Set as Default"
+],
+[
+"PW",
+"Watermark"
+],
+[
+"PC",
+"Page Color"
+],
+[
+"PB",
+"Page Borders"
+],
+"-- Layout Tab (Alt + P, then) --",
+[
+"MA",
+"Margins"
+],
+[
+"O",
+"Orientation"
+],
+[
+"SZ",
+"Size (Paper Size)"
+],
+[
+"J",
+"Columns"
+],
+[
+"B",
+"Breaks"
+],
+[
+"LN",
+"Line Numbers"
+],
+[
+"HY",
+"Hyphenation"
+],
+[
+"IL",
+"Indent Left"
+],
+[
+"IR",
+"Indent Right"
+],
+[
+"SB",
+"Spacing Before"
+],
+[
+"SA",
+"Spacing After"
+],
+[
+"AP",
+"Position (for selected object)"
+],
+[
+"TW",
+"Wrap Text"
+],
+[
+"AF",
+"Bring Forward"
+],
+[
+"AE",
+"Send Backward"
+],
+[
+"APP",
+"Selection Pane"
+],
+[
+"AA",
+"Align"
+],
+[
+"AG",
+"Group"
+],
+[
+"RR",
+"Rotate"
+],
+"-- References Tab (Alt + S, then) --",
+[
+"TC",
+"Table of Contents"
+],
+[
+"AT",
+"Add Text (for TOC)"
+],
+[
+"U",
+"Update Table (TOC)"
+],
+[
+"F",
+"Insert Footnote"
+],
+[
+"E",
+"Insert Endnote"
+],
+[
+"N",
+"Next Footnote"
+],
+[
+"H",
+"Show Notes"
+],
+[
+"SR",
+"Search (Researcher / Search pane)"
+],
+[
+"C",
+"Insert Citation"
+],
+[
+"M",
+"Manage Sources"
+],
+[
+"L",
+"Bibliography Style"
+],
+[
+"B",
+"Bibliography"
+],
+[
+"PI",
+"Insert Caption"
+],
+[
+"G",
+"Insert Table of Figures"
+],
+[
+"I",
+"Mark Entry (Index)"
+],
+[
+"X",
+"Insert Index"
+],
+"-- Mailings Tab (Alt + M, then) --",
+[
+"E",
+"Envelopes"
+],
+[
+"L",
+"Labels"
+],
+[
+"SM",
+"Start Mail Merge"
+],
+[
+"SR",
+"Select Recipients"
+],
+[
+"D",
+"Edit Recipient List"
+],
+[
+"HF",
+"Highlight Merge Fields"
+],
+[
+"AB",
+"Address Block"
+],
+[
+"G",
+"Greeting Line"
+],
+[
+"I",
+"Insert Merge Field"
+],
+[
+"P",
+"Preview Results"
+],
+[
+"FM",
+"Finish & Merge"
+],
+"-- Review Tab (Alt + R, then) --",
+[
+"S",
+"Spelling & Grammar / Editor"
+],
+[
+"TH",
+"Thesaurus"
+],
+[
+"W",
+"Word Count"
+],
+[
+"L",
+"Language"
+],
+[
+"C",
+"New Comment"
+],
+[
+"D1",
+"Delete Comment"
+],
+[
+"V",
+"Previous Comment"
+],
+[
+"N",
+"Next Comment"
+],
+[
+"H",
+"Show Comments"
+],
+[
+"G",
+"Track Changes (toggle)"
+],
+[
+"TM",
+"Markup display menu"
+],
+[
+"RP",
+"Reviewing Pane"
+],
+[
+"A2",
+"Accept (then A=This, C=All, S=Stop)"
+],
+[
+"J",
+"Reject (then J=This, R=All, S=Stop)"
+],
+[
+"F",
+"Previous Change"
+],
+[
+"H2",
+"Next Change"
+],
+[
+"PR",
+"Restrict Editing / Protect"
+],
+[
+"LO",
+"Read Aloud (M365)"
+],
+[
+"T",
+"Translate"
+],
+"-- View Tab (Alt + W, then) --",
+[
+"P",
+"Print Layout"
+],
+[
+"F",
+"Focus (M365)"
+],
+[
+"R",
+"Read Mode"
+],
+[
+"L",
+"Web Layout"
+],
+[
+"E",
+"Outline"
+],
+[
+"U",
+"Draft"
+],
+[
+"R2",
+"Ruler (toggle)"
+],
+[
+"G",
+"Gridlines (toggle)"
+],
+[
+"K",
+"Navigation Pane (toggle)"
+],
+[
+"J",
+"Zoom dialog"
+],
+[
+"1",
+"100% zoom"
+],
+[
+"N",
+"New Window"
+],
+[
+"A",
+"Arrange All"
+],
+[
+"S",
+"Split"
+],
+[
+"V",
+"Switch Windows"
+],
+[
+"M",
+"Macros"
+],
+"-- Help Tab (Alt + Y, then) --",
+[
+"H",
+"Help"
+],
+[
+"T",
+"Contact Support"
+],
+[
+"V",
+"Show Training"
+],
+[
+"S1",
+"Send a Smile / Frown (Feedback)"
+],
+[
+"N",
+"What's New"
+],
+"-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --",
+[
+"V",
+"Visual Basic Editor (Alt + F11 equivalent)"
+],
+[
+"PM",
+"Macros (Alt + F8)"
+],
+[
+"R",
+"Record Macro"
+],
+[
+"PS",
+"Macro Security (Trust Center)"
+],
+[
+"P",
+"Add-ins menu (Office / COM / Word)"
+],
+[
+"O",
+"COM Add-ins"
+],
+[
+"X",
+"XML Mapping Pane / Structure"
+],
+[
+"PP",
+"Protect / Restrict Editing"
+],
+[
+"D",
+"Document Template"
+],
+[
+"Z",
+"Block Authors (co-authoring)"
+],
+"-- Contextual Tabs (appear when an object is selected) --",
+[
+"Alt + JT",
+"Table Layout / Design (when inside a table)"
+],
+[
+"Alt + JP",
+"Picture Format (when picture selected)"
+],
+[
+"Alt + JD",
+"Shape Format (when shape/text box selected)"
+],
+[
+"Alt + JC",
+"Chart Design (when chart selected)"
+],
+[
+"Alt + JN",
+"SmartArt Design (when SmartArt selected)"
+],
+[
+"Alt + JU",
+"3D Model Format (when 3D model selected)"
+],
+[
+"Alt + JH",
+"Header & Footer (when editing header/footer)"
+],
+"-- Quick Access Toolbar --",
+[
+"Alt + 1..9",
+"Activate QAT button 1-9"
+],
+[
+"Alt + 01..09",
+"Activate QAT buttons 10-18"
+]
+]

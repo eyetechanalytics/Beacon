@@ -1,0 +1,268 @@
+{
+ "GOOGLE SLIDES KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE PRESENTACIONES DE GOOGLE",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Slides (web-based, browser version, 2022–present).": "Se aplica a: Presentaciones de Google (versión web en el navegador, 2022 hasta hoy).",
+ "Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.": "Se muestran los atajos de Windows y Chromebook. En Mac, use Cmd en lugar de Ctrl.",
+ "-- Slide Navigation (Edit Mode) --": "-- Navegación por las diapositivas (modo de edición) --",
+ "Page Down / Down Arrow\tNext slide": [
+  "Page Down / Down Arrow",
+  "Diapositiva siguiente"
+ ],
+ "Page Up / Up Arrow\tPrevious slide": [
+  "Page Up / Up Arrow",
+  "Diapositiva anterior"
+ ],
+ "Home\tFirst slide": [
+  "Home",
+  "Primera diapositiva"
+ ],
+ "End\tLast slide": [
+  "End",
+  "Última diapositiva"
+ ],
+ "Ctrl + Shift + Down Arrow\tMove slide to end": [
+  "Ctrl + Shift + Down Arrow",
+  "Mover la diapositiva al final"
+ ],
+ "Ctrl + Shift + Up Arrow\tMove slide to beginning": [
+  "Ctrl + Shift + Up Arrow",
+  "Mover la diapositiva al principio"
+ ],
+ "Ctrl + Up/Down Arrow\tMove slide up/down": [
+  "Ctrl + Up/Down Arrow",
+  "Mover la diapositiva hacia arriba o hacia abajo"
+ ],
+ "-- Presentation Mode --": "-- Modo de presentación --",
+ "Ctrl + F5\tStart presentation from beginning (plain F5 reloads the browser page, so it's not usable as a slideshow trigger)": [
+  "Ctrl + F5",
+  "Iniciar la presentación desde el principio (F5 a secas recarga la página del navegador, así que no sirve para iniciarla)"
+ ],
+ "Ctrl + Shift + F5\tStart presentation from current slide": [
+  "Ctrl + Shift + F5",
+  "Iniciar la presentación desde la diapositiva actual"
+ ],
+ "Esc\tExit presentation mode": [
+  "Esc",
+  "Salir del modo de presentación"
+ ],
+ "Spacebar, N, Right Arrow, Down Arrow, Page Down\tNext slide/animation": [
+  "Spacebar, N, Right Arrow, Down Arrow, Page Down",
+  "Diapositiva o animación siguiente"
+ ],
+ "Backspace, P, Left Arrow, Up Arrow, Page Up\tPrevious slide/animation": [
+  "Backspace, P, Left Arrow, Up Arrow, Page Up",
+  "Diapositiva o animación anterior"
+ ],
+ "Number + Enter\tGo to specific slide number": [
+  "Number + Enter",
+  "Ir a una diapositiva por su número"
+ ],
+ "B or .\tBlack screen": [
+  "B or .",
+  "Pantalla negra"
+ ],
+ "W or ,\tWhite screen": [
+  "W or ,",
+  "Pantalla blanca"
+ ],
+ "S\tShow/hide speaker notes": [
+  "S",
+  "Mostrar u ocultar las notas del orador"
+ ],
+ "L\tToggle laser pointer": [
+  "L",
+  "Activar o desactivar el puntero láser"
+ ],
+ "Ctrl + Shift + C\tToggle closed captions while presenting (English only)": [
+  "Ctrl + Shift + C",
+  "Activar o desactivar los subtítulos durante la presentación (solo en inglés)"
+ ],
+ "-- Slide Editing --": "-- Edición de diapositivas --",
+ "Ctrl + M\tInsert new slide": [
+  "Ctrl + M",
+  "Insertar una diapositiva nueva"
+ ],
+ "Ctrl + D\tDuplicate selected slide(s) or object(s)": [
+  "Ctrl + D",
+  "Duplicar las diapositivas o los objetos seleccionados"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y or Ctrl + Shift + Z\tRedo": [
+  "Ctrl + Y or Ctrl + Shift + Z",
+  "Rehacer"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Shift + V\tPaste without formatting": [
+  "Ctrl + Shift + V",
+  "Pegar sin formato"
+ ],
+ "Delete or Backspace\tDelete selected slide(s) or object(s)": [
+  "Delete or Backspace",
+  "Eliminar las diapositivas o los objetos seleccionados"
+ ],
+ "Ctrl + Alt + M\tAdd comment": [
+  "Ctrl + Alt + M",
+  "Añadir un comentario"
+ ],
+ "Ctrl + Alt + C\tCopy formatting of the selected text or shape": [
+  "Ctrl + Alt + C",
+  "Copiar el formato del texto o la forma seleccionados"
+ ],
+ "Ctrl + Alt + V\tPaste formatting of the selected text or shape": [
+  "Ctrl + Alt + V",
+  "Pegar el formato en el texto o la forma seleccionados"
+ ],
+ "Ctrl + K\tInsert link": [
+  "Ctrl + K",
+  "Insertar un enlace"
+ ],
+ "Ctrl + /\tShortcut help menu": [
+  "Ctrl + /",
+  "Ayuda de atajos de teclado"
+ ],
+ "Ctrl + Alt + Shift + S\tOpen speaker notes panel": [
+  "Ctrl + Alt + Shift + S",
+  "Abrir el panel de notas del orador"
+ ],
+ "Ctrl + Alt + Shift + F\tMove focus to filmstrip": [
+  "Ctrl + Alt + Shift + F",
+  "Llevar el foco a la tira de diapositivas"
+ ],
+ "Ctrl + Alt + Shift + C\tMove focus to canvas": [
+  "Ctrl + Alt + Shift + C",
+  "Llevar el foco al lienzo"
+ ],
+ "-- Formatting Text --": "-- Formato de texto --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Alt + Shift + 5\tStrikethrough": [
+  "Alt + Shift + 5",
+  "Tachado"
+ ],
+ "Ctrl + Shift + L\tLeft align": [
+  "Ctrl + Shift + L",
+  "Alinear a la izquierda"
+ ],
+ "Ctrl + Shift + E\tCenter align": [
+  "Ctrl + Shift + E",
+  "Centrar"
+ ],
+ "Ctrl + Shift + R\tRight align": [
+  "Ctrl + Shift + R",
+  "Alinear a la derecha"
+ ],
+ "Ctrl + Shift + J\tJustify": [
+  "Ctrl + Shift + J",
+  "Justificar"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + \\\\\tClear formatting": [
+  "Ctrl + \\\\",
+  "Borrar el formato"
+ ],
+ "-- Objects and Images --": "-- Objetos e imágenes --",
+ "Ctrl + Alt + G\tGroup selected objects": [
+  "Ctrl + Alt + G",
+  "Agrupar los objetos seleccionados"
+ ],
+ "Ctrl + Alt + Shift + G\tUngroup objects": [
+  "Ctrl + Alt + Shift + G",
+  "Desagrupar los objetos"
+ ],
+ "Arrow keys\tMove selected object slightly": [
+  "Arrow keys",
+  "Mover un poco el objeto seleccionado"
+ ],
+ "Shift + Arrow keys\tMove selected object more": [
+  "Shift + Arrow keys",
+  "Mover más el objeto seleccionado"
+ ],
+ "Ctrl + Alt + K / Ctrl + Alt + J\tResize selected object larger / smaller": [
+  "Ctrl + Alt + K / Ctrl + Alt + J",
+  "Agrandar / reducir el objeto seleccionado"
+ ],
+ "Ctrl + Up/Down Arrow\tBring forward / Send backward (with object selected)": [
+  "Ctrl + Up/Down Arrow",
+  "Traer adelante / enviar atrás (con un objeto seleccionado)"
+ ],
+ "Ctrl + Shift + Up/Down Arrow\tBring to front / Send to back (with object selected)": [
+  "Ctrl + Shift + Up/Down Arrow",
+  "Traer al frente / enviar al fondo (con un objeto seleccionado)"
+ ],
+ "(Distribute horizontally/vertically: use Arrange menu > Distribute — no default keyboard shortcut)": "(Distribuir horizontal o verticalmente: use el menú Organizar > Distribuir; no tiene atajo predeterminado)",
+ "-- Menu Access Keys (Google Slides Menu Bar) --": "-- Teclas de acceso a los menús (barra de menús de Presentaciones de Google) --",
+ "Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)": "Teclas de acceso a los menús: en Google Chrome use Alt + letra; en otros navegadores (Edge, Firefox) use Alt + Mayús + letra; en Mac use Ctrl + Opción + letra. Las letras de abajo son las de la interfaz en inglés y no se han comprobado con la interfaz en español, donde cada menú puede tener otra letra.",
+ "Alt + F (Chrome) / Alt + Shift + F (other browsers)\tFile menu (New, Open, Import slides, Make a copy, Share, Download - pptx/pdf/png, Email, Version history, Rename, Move, Move to trash, Page setup, Print)": [
+  "Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+  "Menú Archivo (nuevo, abrir, importar diapositivas, hacer una copia, compartir, descargar en pptx, pdf o png, enviar por correo, historial de versiones, cambiar nombre, mover, mover a la papelera, configuración de página, imprimir)"
+ ],
+ "Alt + E (Chrome) / Alt + Shift + E (other browsers)\tEdit menu (Undo, Redo, Cut, Copy, Paste, Paste without formatting, Duplicate, Delete, Find and replace, Select all)": [
+  "Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+  "Menú Editar (deshacer, rehacer, cortar, copiar, pegar, pegar sin formato, duplicar, eliminar, buscar y reemplazar, seleccionar todo)"
+ ],
+ "Alt + V (Chrome) / Alt + Shift + V (other browsers)\tView menu (Filmstrip, Animations, Presenter view, Present slideshow - Ctrl+F5, Full screen, Show speaker notes, Zoom, Snap to submenu, Theme builder, Show master, Show ruler, HTML view)": [
+  "Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+  "Menú Ver (tira de diapositivas, animaciones, vista de presentador, iniciar presentación con Ctrl+F5, pantalla completa, mostrar notas del orador, zoom, ajustar a, creador de temas, mostrar regla, vista HTML)"
+ ],
+ "Alt + I (Chrome) / Alt + Shift + I (other browsers)\tInsert menu (Image, Text box, Audio, Video, Shape submenu, Table, Chart submenu, Diagram, Word art, Line submenu, Special characters, Animation, Link, Comment, New slide, Slide numbers, Placeholder)": [
+  "Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+  "Menú Insertar (imagen, cuadro de texto, audio, vídeo, forma, tabla, gráfico, diagrama, WordArt, línea, caracteres especiales, animación, enlace, comentario, diapositiva nueva, números de diapositiva, marcador de posición)"
+ ],
+ "Alt + O (Chrome) / Alt + Shift + O (other browsers)\tFormat menu (Text, Align & indent, Line spacing, Bullets & numbering, Columns, Borders & lines, Format options, Image options, Clear formatting)": [
+  "Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+  "Menú Formato (texto, alinear y sangrar, interlineado, viñetas y numeración, columnas, bordes y líneas, opciones de formato, opciones de imagen, borrar formato)"
+ ],
+ "Alt + S (Chrome) / Alt + Shift + S (other browsers)\tSlide menu (New slide - Ctrl+M, Duplicate slide, Delete slide, Skip slide, Move submenu, Change background, Apply layout submenu, Transition, Edit theme, Change theme)": [
+  "Alt + S (Chrome) / Alt + Shift + S (other browsers)",
+  "Menú Diapositiva (diapositiva nueva con Ctrl+M, duplicar, eliminar, omitir, mover, cambiar fondo, aplicar diseño, transición, editar tema, cambiar tema)"
+ ],
+ "Alt + R (Chrome) / Alt + Shift + R (other browsers)\tArrange menu (Order submenu, Align submenu, Center on page, Distribute, Rotate submenu, Group - Ctrl+Alt+G, Ungroup - Ctrl+Alt+Shift+G)": [
+  "Alt + R (Chrome) / Alt + Shift + R (other browsers)",
+  "Menú Organizar (ordenar, alinear, centrar en la página, distribuir, girar, agrupar con Ctrl+Alt+G, desagrupar con Ctrl+Alt+Mayús+G)"
+ ],
+ "Alt + T (Chrome) / Alt + Shift + T (other browsers)\tTools menu (Spelling submenu, Explore - Ctrl+Alt+Shift+I, Accessibility, Preferences)": [
+  "Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+  "Menú Herramientas (ortografía, Explorar con Ctrl+Alt+Mayús+I, accesibilidad, preferencias)"
+ ],
+ "Alt + A (Chrome) / Alt + Shift + A (other browsers)\tAccessibility menu (present when screen reader support is enabled)": [
+  "Alt + A (Chrome) / Alt + Shift + A (other browsers)",
+  "Menú Accesibilidad (aparece cuando la compatibilidad con lectores de pantalla está activada)"
+ ],
+ "Alt + H (Chrome) / Alt + Shift + H (other browsers)\tHelp menu (Help, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)": [
+  "Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+  "Menú Ayuda (ayuda, formación, novedades, denunciar uso inadecuado, privacidad, condiciones, combinaciones de teclas con Ctrl+/)"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Google Slides gained 'Help me visualize' AI image generation, enhanced template gallery, and closed captions with translation during present mode (press Ctrl + Shift + C during a slideshow).": "Presentaciones de Google ha incorporado la generación de imágenes con IA Ayúdame a visualizar, una galería de plantillas mejorada y subtítulos con traducción durante la presentación (pulse Ctrl + Mayús + C durante una presentación)."
+}

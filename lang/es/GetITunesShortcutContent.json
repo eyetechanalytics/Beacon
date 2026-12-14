@@ -1,0 +1,172 @@
+{
+ "APPLE ITUNES / APPLE MUSIC KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE APPLE ITUNES / APPLE MUSIC",
+ "Note: Windows desktop app.": "Nota: aplicación de escritorio para Windows.",
+ "-- Playback --": "-- Reproducción --",
+ "Spacebar\tPlay / Pause": [
+  "Spacebar",
+  "Reproducir / Pausar"
+ ],
+ "Enter\tPlay the selected song": [
+  "Enter",
+  "Reproducir la canción seleccionada"
+ ],
+ "Ctrl + Right\tNext track": [
+  "Ctrl + Right",
+  "Pista siguiente"
+ ],
+ "Ctrl + Left\tPrevious track (or restart)": [
+  "Ctrl + Left",
+  "Pista anterior (o volver a empezar)"
+ ],
+ "Ctrl + Alt + Right\tSkip ahead within track": [
+  "Ctrl + Alt + Right",
+  "Avanzar dentro de la pista"
+ ],
+ "Ctrl + Alt + Left\tSkip back within track": [
+  "Ctrl + Alt + Left",
+  "Retroceder dentro de la pista"
+ ],
+ "Ctrl + Up\tVolume up": [
+  "Ctrl + Up",
+  "Subir el volumen"
+ ],
+ "Ctrl + Down\tVolume down": [
+  "Ctrl + Down",
+  "Bajar el volumen"
+ ],
+ "Ctrl + Shift + Up\tMaximum volume": [
+  "Ctrl + Shift + Up",
+  "Volumen máximo"
+ ],
+ "Ctrl + Alt + Down\tMute / unmute (playback continues)": [
+  "Ctrl + Alt + Down",
+  "Silenciar o reactivar el sonido (la reproducción continúa)"
+ ],
+ "Ctrl + Shift + R\tToggle repeat mode": [
+  "Ctrl + Shift + R",
+  "Cambiar el modo de repetición"
+ ],
+ "Ctrl + Shift + S\tToggle shuffle": [
+  "Ctrl + Shift + S",
+  "Activar o desactivar el modo aleatorio"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + L\tGo to current song in library": [
+  "Ctrl + L",
+  "Ir a la canción actual en la biblioteca"
+ ],
+ "Ctrl + F\tSearch library": [
+  "Ctrl + F",
+  "Buscar en la biblioteca"
+ ],
+ "Alt + Left\tNavigate back": [
+  "Alt + Left",
+  "Ir atrás"
+ ],
+ "Alt + Right\tNavigate forward": [
+  "Alt + Right",
+  "Ir adelante"
+ ],
+ "Ctrl + 1\tGo to Music library": [
+  "Ctrl + 1",
+  "Ir a la biblioteca de música"
+ ],
+ "Ctrl + 2\tGo to Movies": [
+  "Ctrl + 2",
+  "Ir a Películas"
+ ],
+ "Ctrl + 3\tGo to TV Shows": [
+  "Ctrl + 3",
+  "Ir a Programas de TV"
+ ],
+ "Ctrl + 4\tGo to Podcasts": [
+  "Ctrl + 4",
+  "Ir a Podcasts"
+ ],
+ "Ctrl + 5\tGo to Audiobooks": [
+  "Ctrl + 5",
+  "Ir a Audiolibros"
+ ],
+ "Ctrl + 6\tGo to iTunes Store": [
+  "Ctrl + 6",
+  "Ir a iTunes Store"
+ ],
+ "Ctrl + B\tShow / hide Column Browser": [
+  "Ctrl + B",
+  "Mostrar u ocultar el navegador de columnas"
+ ],
+ "Ctrl + Shift + F\tEnter / exit full-screen view": [
+  "Ctrl + Shift + F",
+  "Entrar o salir de la pantalla completa"
+ ],
+ "Ctrl + U\tStream an audio file from a URL": [
+  "Ctrl + U",
+  "Reproducir un archivo de audio desde una URL"
+ ],
+ "Ctrl + Shift + M\tSwitch to MiniPlayer": [
+  "Ctrl + Shift + M",
+  "Cambiar al minirreproductor"
+ ],
+ "-- Library --": "-- Biblioteca --",
+ "Ctrl + N\tNew playlist": [
+  "Ctrl + N",
+  "Lista de reproducción nueva"
+ ],
+ "Ctrl + Shift + N\tNew playlist from selection": [
+  "Ctrl + Shift + N",
+  "Lista de reproducción nueva a partir de la selección"
+ ],
+ "Ctrl + Alt + N\tNew smart playlist": [
+  "Ctrl + Alt + N",
+  "Lista de reproducción inteligente nueva"
+ ],
+ "Ctrl + O\tAdd files to library": [
+  "Ctrl + O",
+  "Añadir archivos a la biblioteca"
+ ],
+ "Ctrl + I\tGet info (file properties)": [
+  "Ctrl + I",
+  "Obtener información (propiedades del archivo)"
+ ],
+ "Ctrl + R\tShow in Windows Explorer": [
+  "Ctrl + R",
+  "Mostrar en el Explorador de Windows"
+ ],
+ "Delete\tRemove from playlist (not library)": [
+  "Delete",
+  "Quitar de la lista de reproducción (no de la biblioteca)"
+ ],
+ "Ctrl + Delete\tRemove from library": [
+  "Ctrl + Delete",
+  "Quitar de la biblioteca"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "-- Window & App --": "-- Ventana y aplicación --",
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + W\tClose the iTunes window": [
+  "Ctrl + W",
+  "Cerrar la ventana de iTunes"
+ ],
+ "Ctrl + E\tEject CD": [
+  "Ctrl + E",
+  "Expulsar el CD"
+ ],
+ "Ctrl + ,\tOpen Preferences": [
+  "Ctrl + ,",
+  "Abrir Preferencias"
+ ],
+ "Ctrl + H\tHide window": [
+  "Ctrl + H",
+  "Ocultar la ventana"
+ ],
+ "Ctrl + Q\tQuit iTunes": [
+  "Ctrl + Q",
+  "Salir de iTunes"
+ ]
+}

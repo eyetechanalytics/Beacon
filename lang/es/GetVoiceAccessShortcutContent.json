@@ -1,0 +1,132 @@
+{
+ "WINDOWS VOICE ACCESS": "ACCESO POR VOZ DE WINDOWS (teclas y comandos de voz de la versión en inglés)",
+ "Windows Voice Access allows you to control your PC and dictate text using your voice.": "El Acceso por voz de Windows permite controlar el PC y dictar texto con la voz. Los comandos hablados de abajo son los de la versión en inglés; en español se dicen de otra forma (diga el equivalente de «What can I say?» para verlos).",
+ "Available in Windows 11 22H2+; substantially enhanced in 23H2, 24H2, and 25H2.": "Disponible desde Windows 11 22H2; muy mejorado en 23H2, 24H2 y 25H2.",
+ "Verified as current 2026 (Microsoft).": "Verificado como vigente en 2026 (Microsoft).",
+ "-- Starting and Stopping Voice Access --": "-- Iniciar y detener el Acceso por voz --",
+ "Turn on/off: Search 'Voice Access' in Windows Settings and toggle it on, or use voice command if wake word is enabled.": "Activar o desactivar: busque «Acceso por voz» en la Configuración de Windows y actívelo, o use el comando de voz si la palabra de activación está habilitada.",
+ "Keyboard Shortcut to wake up or put Voice Access to sleep: Alt + Shift + B": "Atajo de teclado para reactivar el Acceso por voz o ponerlo en reposo: Alt + Mayús + B",
+ "Keyboard Shortcut to turn the microphone off or on: Alt + Shift + C": "Atajo de teclado para apagar o encender el micrófono: Alt + Mayús + C",
+ "-- Basic Voice Commands --": "-- Comandos de voz básicos --",
+ "'Voice access wake up' / 'Unmute'\tStart listening.": [
+  "'Voice access wake up' / 'Unmute'",
+  "Empezar a escuchar."
+ ],
+ "'Voice access sleep' / 'Mute'\tStop listening but keep Voice Access active.": [
+  "'Voice access sleep' / 'Mute'",
+  "Dejar de escuchar con el Acceso por voz activo."
+ ],
+ "'Turn off microphone'\tTurns the microphone off (different from Mute; turn it back on with the Microphone button or Alt + Shift + C).": [
+  "'Turn off microphone'",
+  "Apaga el micrófono (no es lo mismo que silenciar; se vuelve a encender con el botón Micrófono o con Alt + Mayús + C)."
+ ],
+ "'Turn off voice access'\tCloses Voice Access.": [
+  "'Turn off voice access'",
+  "Cierra el Acceso por voz."
+ ],
+ "'What can I say?'\tShows a list of available commands.": [
+  "'What can I say?'",
+  "Muestra la lista de comandos disponibles."
+ ],
+ "'Open voice access guide'\tOpens the interactive guide": [
+  "'Open voice access guide'",
+  "Abre la guía interactiva"
+ ],
+ "'Commands mode' / 'Dictation mode' / 'Default mode'\tSwitch between commands only, dictation only, or both": [
+  "'Commands mode' / 'Dictation mode' / 'Default mode'",
+  "Cambiar entre solo comandos, solo dictado o ambos"
+ ],
+ "-- Mouse and Pointer Control --": "-- Control del mouse y del puntero --",
+ "'Show grid' / 'Mouse grid'\tDisplays a numbered grid to click or move the mouse.": [
+  "'Show grid' / 'Mouse grid'",
+  "Muestra una cuadrícula numerada para hacer clic o mover el mouse."
+ ],
+ "(Then say number(s) to refine, then 'Click' or 'Double click')": "(Después diga uno o varios números para afinar y luego «Click» o «Double click»)",
+ "'Show numbers'\tOverlays numbers on all clickable items.": [
+  "'Show numbers'",
+  "Superpone números sobre todos los elementos en los que se puede hacer clic."
+ ],
+ "(Then say 'Click [number]')": "(Después diga «Click [número]»)",
+ "'Move mouse [direction] [distance]'\te.g., 'Move mouse right 50'": [
+  "'Move mouse [direction] [distance]'",
+  "Por ejemplo, «Move mouse right 50»"
+ ],
+ "'Mark' / 'Mark [number]'\tMarks an object to drag": [
+  "'Mark' / 'Mark [number]'",
+  "Marca un objeto para arrastrarlo"
+ ],
+ "'Drag'\tDrops the marked object at a location": [
+  "'Drag'",
+  "Suelta el objeto marcado en un lugar"
+ ],
+ "'Scroll [direction]'\te.g., 'Scroll down'": [
+  "'Scroll [direction]'",
+  "Por ejemplo, «Scroll down»"
+ ],
+ "-- Text Dictation and Editing --": "-- Dictado y edición de texto --",
+ "(Dictate text naturally when in a text field)": "(Dicte el texto con naturalidad cuando esté en un campo de texto)",
+ "'Select [text]'\tSelects the specified text.": [
+  "'Select [text]'",
+  "Selecciona el texto indicado."
+ ],
+ "'Select previous/next [number] words/characters/lines/paragraphs'.": "«Select previous/next [número] words/characters/lines/paragraphs»: seleccionar palabras, caracteres, líneas o párrafos anteriores o siguientes.",
+ "'Delete that' / 'Scratch that'\tDeletes the last dictated phrase.": [
+  "'Delete that' / 'Scratch that'",
+  "Elimina la última frase dictada."
+ ],
+ "'Delete previous [number] words'.": "«Delete previous [número] words»: eliminar las palabras anteriores.",
+ "'Backspace' / 'Press backspace'.": "«Backspace» / «Press backspace»: retroceso.",
+ "'Press Enter' / 'Newline'.": "«Press Enter» / «Newline»: línea nueva.",
+ "'Correct [text]'\tOpens correction menu for specified text.": [
+  "'Correct [text]'",
+  "Abre el menú de corrección del texto indicado."
+ ],
+ "'Spell that'\tOpens spelling mode for the selected text or last dictation.": [
+  "'Spell that'",
+  "Abre el modo de deletreo para el texto seleccionado o el último dictado."
+ ],
+ "Punctuation: Say 'Period', 'Comma', 'Question mark', 'Exclamation point', 'Open quotes', 'Close quotes', etc.": "Puntuación: diga «Period», «Comma», «Question mark», «Exclamation point», «Open quotes», «Close quotes», etc.",
+ "-- Application and Window Control --": "-- Control de aplicaciones y ventanas --",
+ "'Open [application name]'\te.g., 'Open Word'": [
+  "'Open [application name]'",
+  "Por ejemplo, «Open Word»"
+ ],
+ "'Switch to [application name / window title]'": "«Switch to [nombre de la aplicación o título de la ventana]»: cambiar a esa ventana",
+ "'Close window' / 'Minimize window' / 'Maximize window'": "«Close window» / «Minimize window» / «Maximize window»: cerrar, minimizar o maximizar la ventana",
+ "'Press Windows key' / 'Press Alt Tab', etc.": "«Press Windows key» / «Press Alt Tab», etc.: pulsar teclas",
+ "-- Tips --": "-- Consejos --",
+ "- Requires microphone setup in Windows settings.": "- Requiere configurar el micrófono en la Configuración de Windows.",
+ "- Speak clearly. Performance may vary based on microphone quality and background noise.": "- Hable con claridad. El resultado depende de la calidad del micrófono y del ruido de fondo.",
+ "- Check Windows Accessibility settings for Voice Access options and language support.": "- Consulte la configuración de Accesibilidad de Windows para ver las opciones del Acceso por voz y los idiomas disponibles.",
+ "- For the most current list of commands, use the 'What can I say?' command within Voice Access or refer to Microsoft's official documentation.": "- Para ver la lista de comandos más reciente, use el comando «What can I say?» dentro del Acceso por voz o consulte la documentación oficial de Microsoft.",
+ "-- Voice Access Additions (Windows 11 23H2 / 24H2 / 25H2) --": "-- Novedades del Acceso por voz (Windows 11 23H2, 24H2 y 25H2) --",
+ "'Open voice shortcuts'\tOpens the Voice shortcuts page where you create custom commands": [
+  "'Open voice shortcuts'",
+  "Abre la página de atajos de voz, donde se crean comandos personalizados"
+ ],
+ "'Open voice access settings'\tDirect jump to Voice Access settings": [
+  "'Open voice access settings'",
+  "Va directamente a la configuración del Acceso por voz"
+ ],
+ "'Spell out'\tSpells out text letter by letter": [
+  "'Spell out'",
+  "Deletrea el texto letra por letra"
+ ],
+ "Voice access bar > Settings > Language: Switch the voice access language": "Barra del Acceso por voz > Configuración > Idioma: cambiar el idioma del Acceso por voz",
+ "'Turn on fluid dictation' / 'Turn off fluid dictation'\tSmoother dictation on Copilot+ PCs": [
+  "'Turn on fluid dictation' / 'Turn off fluid dictation'",
+  "Dictado más fluido en los equipos Copilot+"
+ ],
+ "-- Keyboard Shortcuts (Voice Access window) --": "-- Atajos de teclado (ventana del Acceso por voz) --",
+ "Alt + Shift + C\tTurn the microphone off or on": [
+  "Alt + Shift + C",
+  "Apagar o encender el micrófono"
+ ],
+ "Alt + Shift + B\tWake up Voice Access or put it to sleep (listening / sleep)": [
+  "Alt + Shift + B",
+  "Reactivar el Acceso por voz o ponerlo en reposo"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Covers Voice Access in Windows 11 23H2, 24H2, and 25H2, including custom commands,": "Cubre el Acceso por voz de Windows 11 23H2, 24H2 y 25H2, incluidos los comandos personalizados,",
+ "multilingual voice input, and Copilot+ PC accessibility extensions.": "la entrada de voz en varios idiomas y las extensiones de accesibilidad de los equipos Copilot+."
+}

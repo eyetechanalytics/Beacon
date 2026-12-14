@@ -1,0 +1,210 @@
+[
+"SNIPPING TOOL & SNIP & SKETCH SHORTCUTS",
+"-- Windows Screenshot Shortcuts --",
+[
+"Windows + Shift + S",
+"Open the Snipping Tool overlay to capture a region"
+],
+[
+"Print Screen",
+"Copy full screen to clipboard"
+],
+[
+"Alt + Print Screen",
+"Copy active window to clipboard"
+],
+[
+"Windows + Print Screen",
+"Save full screen to Pictures folder"
+],
+"-- Snip & Sketch (Screen Sketch) --",
+"After pressing Windows + Shift + S:",
+[
+"Mouse selection",
+"Drag to select area"
+],
+[
+"Esc",
+"Cancel snipping"
+],
+[
+"Enter",
+"Capture selected area"
+],
+"-- In Snip & Sketch App --",
+[
+"Ctrl + N",
+"New snip"
+],
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + C",
+"Copy to clipboard"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+"-- Annotation Tools --",
+[
+"P",
+"Pen tool"
+],
+[
+"H",
+"Highlighter"
+],
+[
+"E",
+"Eraser"
+],
+[
+"R",
+"Ruler"
+],
+[
+"C",
+"Crop"
+],
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Actual size"
+],
+[
+"F11",
+"Full screen"
+],
+"-- Classic Snipping Tool (if available) --",
+[
+"Alt + M",
+"Choose snip mode"
+],
+[
+"Alt + N",
+"Create new snip"
+],
+[
+"Ctrl + S",
+"Save snip"
+],
+[
+"Ctrl + C",
+"Copy snip to clipboard"
+],
+[
+"Alt + D",
+"Delay snip (1-5 seconds)"
+],
+[
+"Shift + Arrow Keys",
+"Move the cursor to select a snip type"
+],
+[
+"Windows + Shift + R",
+"Open the Snipping Tool overlay to record a screen video"
+],
+"-- Quick Actions --",
+"Windows + Shift + S, then:",
+"1. Select area",
+"2. Click notification to edit",
+"3. Use tools to annotate",
+"4. Save or share",
+"-- Windows 11 Snipping Tool (2023+) New Features --",
+[
+"Ctrl + R",
+"New screen recording (switches to Record mode)"
+],
+[
+"Ctrl + Shift + R",
+"Start / stop recording (in Record mode)"
+],
+[
+"Ctrl + M",
+"Toggle mode (Snip / Record)"
+],
+[
+"Ctrl + T",
+"Text actions / Text extraction (OCR — copy text from image)"
+],
+[
+"Ctrl + Shift + T",
+"Quick redact detected emails / phone numbers (Text actions)"
+],
+[
+"Ctrl + I",
+"Color picker / eyedropper (Windows 11 24H2+)"
+],
+[
+"Ctrl + E",
+"Edit in Paint"
+],
+[
+"Ctrl + L",
+"Annotate with Copilot (where available)"
+],
+[
+"Ctrl + Shift + C",
+"Copy to clipboard"
+],
+[
+"Windows + Print Screen",
+"Save to Screenshots folder"
+],
+[
+"Windows + Alt + R",
+"Start / stop Xbox Game Bar recording (full-screen app)"
+],
+"-- Delay Timer (Alt + D, then) --",
+[
+"Alt + D, 0",
+"No delay"
+],
+[
+"Alt + D, 3",
+"3-second delay"
+],
+[
+"Alt + D, 5",
+"5-second delay"
+],
+[
+"Alt + D, 10",
+"10-second delay"
+],
+"Note: Windows 11 Snipping Tool (2023+) merged Snip & Sketch and the classic Snipping Tool. Screen recording, text extraction (OCR), quick redact, and the color picker are Windows 11 22H2 / 23H2 / 24H2 additions. The classic Snipping Tool was removed from Windows 11 24H2; legacy shortcuts apply only to Windows 10."
+]

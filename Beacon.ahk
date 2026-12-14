@@ -8,6 +8,10 @@
 ;                      (Ease of Access features guide; reorganized Accessibility menu)
 ;                      (Version notes on all major content; LibreOffice full coverage)
 ;
+; Copyright (C) 2026 EyeTech Analytics LLC.
+; Beacon is free software, released under the GNU General Public License,
+; version 2. See the file LICENSE. It comes with no warranty.
+;
 ; Description:
 ;   An accessibility-first tutorial and keyboard shortcuts system for Windows.
 ;   Provides a centralized menu-based interface for organized shortcut reference
@@ -967,7 +971,7 @@ BuildMenuFromStructure(structure) {
             ; Separator
             m.Add()
         } else if (item.Length = 2) {
-            label  := item[1]
+            label  := L10n(item[1])
             action := item[2]
             if IsObject(action) {
                 ; Sub-menu — recurse and attach
@@ -1046,7 +1050,7 @@ Beacon_OnThemeChange() {
 ; Current version — keep this in sync with the file name for compiled releases
 ; (e.g. Beacon.4.5.exe).  The update checker compares this against the value
 ; in Beacon_version.txt hosted on the download server.
-Global Beacon_Version := "4.6"
+Global Beacon_Version := "4.7"
 
 ; Path to the INI file sitting next to the script
 Global Beacon_SettingsFile := A_ScriptDir . "\Beacon_Settings.ini"
@@ -1279,25 +1283,13 @@ Beacon_RemoteFileExists(url) {
 
 ; -----------------------------------------------------------------------
 ; Beacon_GetUpdateTargetPath()
-;   Chooses the stable local EXE path that should be replaced by an update.
-;   Prefer the registered startup target, then Documents\Beacon\Beacon.exe,
-;   then Beacon.exe in the current folder.
+;   The file an update replaces: Beacon.exe in the folder Beacon is running
+;   from.  Updating in place keeps everything that lives beside the program
+;   (Beacon_Settings.ini, the Beacon_Languages folder), so every setting
+;   carries over.  A copy that was started under another name, for example
+;   "Beacon (1).exe", is replaced by Beacon.exe in the same folder.
 ; -----------------------------------------------------------------------
 Beacon_GetUpdateTargetPath() {
-    regKey := "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run"
-    try {
-        runCmd := RegRead(regKey, "Beacon")
-        if RegExMatch(runCmd, 'i)^"?([^"]*\\Beacon\.exe)"?', &m) {
-            if FileExist(m[1])
-                return m[1]
-        }
-    } catch {
-    }
-
-    docExe := A_MyDocuments . "\Beacon\Beacon.exe"
-    if FileExist(docExe)
-        return docExe
-
     return A_ScriptDir . "\Beacon.exe"
 }
 
@@ -1418,7 +1410,10 @@ Beacon_IsRelaunchFlagPresent(flagName) {
 ;   Beacon.  This keeps the installed file name stable while avoiding Windows'
 ;   lock on the running executable.
 ; -----------------------------------------------------------------------
-Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion) {
+Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion, testMode := false) {
+    ; testMode is used only by "Beacon.exe /testupdate" (see the end of this file):
+    ; the "new version" is a local file, nothing is asked, and the helper uses a
+    ; startup entry of its own so the real one is never touched.
     tempDir := A_Temp . "\BeaconUpdate"
     tempExe := tempDir . "\Beacon." . latestVersion . ".download.exe"
     helperPath := tempDir . "\Install-BeaconUpdate.ps1"
@@ -1429,31 +1424,61 @@ Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion) {
         if FileExist(tempExe)
             FileDelete(tempExe)
 
-        Download(downloadURL, tempExe)
+        if (testMode)
+            FileCopy(downloadURL, tempExe, true)
+        else
+            Download(downloadURL, tempExe)
 
         if (!FileExist(tempExe) || FileGetSize(tempExe) < 100000)
             throw Error("The downloaded update file is missing or too small.")
 
+        ; The helper waits for Beacon to close, replaces the program, keeps the
+        ; "Start with Windows" entry pointing at an updated copy, and starts
+        ; Beacon again.  If the program cannot be replaced it starts the version
+        ; that was running, so the user is never left without Beacon.
         scriptText := ""
-        scriptText .= "param([int]$BeaconPid, [string]$Source, [string]$Target, [string]$OldCurrent)`r`n"
+        scriptText .= "param([int]$BeaconPid, [string]$Source, [string]$Target, [string]$OldCurrent, [string]$RunName = 'Beacon', [string]$RestartArg = '')`r`n"
         scriptText .= "$ErrorActionPreference = 'Stop'`r`n"
+        scriptText .= "$q = [string][char]34`r`n"
         scriptText .= "try { Wait-Process -Id $BeaconPid -Timeout 30 -ErrorAction SilentlyContinue } catch { }`r`n"
         scriptText .= "Start-Sleep -Milliseconds 500`r`n"
         scriptText .= "$targetDir = Split-Path -Parent $Target`r`n"
-        scriptText .= "New-Item -ItemType Directory -Path $targetDir -Force | Out-Null`r`n"
         scriptText .= "$backup = $Target + '.previous'`r`n"
+        scriptText .= "$hadTarget = Test-Path -LiteralPath $Target`r`n"
         scriptText .= "$ok = $false`r`n"
         scriptText .= "for ($i = 0; $i -lt 30; $i++) {`r`n"
         scriptText .= "  try {`r`n"
-        scriptText .= "    if (Test-Path -LiteralPath $Target) { Copy-Item -LiteralPath $Target -Destination $backup -Force }`r`n"
+        scriptText .= "    New-Item -ItemType Directory -Path $targetDir -Force | Out-Null`r`n"
+        scriptText .= "    if ($hadTarget -and (Test-Path -LiteralPath $Target)) { Copy-Item -LiteralPath $Target -Destination $backup -Force }`r`n"
         scriptText .= "    Copy-Item -LiteralPath $Source -Destination $Target -Force`r`n"
         scriptText .= "    $ok = $true; break`r`n"
         scriptText .= "  } catch { Start-Sleep -Milliseconds 500 }`r`n"
         scriptText .= "}`r`n"
-        scriptText .= "if (!$ok) { exit 1 }`r`n"
+        scriptText .= "if (!$ok) {`r`n"
+        scriptText .= "  try { if ($hadTarget -and (Test-Path -LiteralPath $backup)) { Copy-Item -LiteralPath $backup -Destination $Target -Force } } catch { }`r`n"
+        scriptText .= "  $again = $Target`r`n"
+        scriptText .= "  if (Test-Path -LiteralPath $OldCurrent) { $again = $OldCurrent }`r`n"
+        scriptText .= "  try { if ($again -like '*.exe') { Start-Process -FilePath $again -ArgumentList '/updatefailed' } else { Start-Process -FilePath $again } } catch { }`r`n"
+        scriptText .= "  exit 1`r`n"
+        scriptText .= "}`r`n"
+        scriptText .= "try {`r`n"
+        scriptText .= "  $runKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'`r`n"
+        scriptText .= "  $run = (Get-ItemProperty -Path $runKey -Name $RunName -ErrorAction Stop).$RunName`r`n"
+        scriptText .= "  if ($run) {`r`n"
+        scriptText .= "    $registered = $run.Trim()`r`n"
+        scriptText .= "    if ($registered.StartsWith($q)) { $registered = ($registered -split $q)[1] }`r`n"
+        scriptText .= "    if ($registered -ne $Target) {`r`n"
+        scriptText .= "      if (($registered -eq $OldCurrent) -or !(Test-Path -LiteralPath $registered)) {`r`n"
+        scriptText .= "        Set-ItemProperty -Path $runKey -Name $RunName -Value ($q + $Target + $q)`r`n"
+        scriptText .= "      } elseif ((Split-Path -Leaf $registered) -eq 'Beacon.exe') {`r`n"
+        scriptText .= "        Copy-Item -LiteralPath $Source -Destination $registered -Force`r`n"
+        scriptText .= "      }`r`n"
+        scriptText .= "    }`r`n"
+        scriptText .= "  }`r`n"
+        scriptText .= "} catch { }`r`n"
         scriptText .= "try { Remove-Item -LiteralPath $Source -Force -ErrorAction SilentlyContinue } catch { }`r`n"
-        scriptText .= "try { if ($OldCurrent -and ($OldCurrent -ne $Target) -and ((Split-Path -Leaf $OldCurrent) -ne 'Beacon.exe') -and (Test-Path -LiteralPath $OldCurrent)) { Remove-Item -LiteralPath $OldCurrent -Force -ErrorAction SilentlyContinue } } catch { }`r`n"
-        scriptText .= "Start-Process -FilePath $Target`r`n"
+        scriptText .= "try { if ($OldCurrent -and ($OldCurrent -ne $Target) -and ((Split-Path -Leaf $OldCurrent) -ne 'Beacon.exe') -and ($OldCurrent -like '*.exe') -and (Test-Path -LiteralPath $OldCurrent)) { Remove-Item -LiteralPath $OldCurrent -Force -ErrorAction SilentlyContinue } } catch { }`r`n"
+        scriptText .= "if ($RestartArg) { Start-Process -FilePath $Target -ArgumentList $RestartArg } else { Start-Process -FilePath $Target }`r`n"
 
         if FileExist(helperPath)
             FileDelete(helperPath)
@@ -1467,16 +1492,21 @@ Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion) {
             . " -Source " . Beacon_QuoteArg(tempExe)
             . " -Target " . Beacon_QuoteArg(targetExe)
             . " -OldCurrent " . Beacon_QuoteArg(A_ScriptFullPath)
+        if (testMode)
+            cmd .= " -RunName BeaconUpdateTest -RestartArg /updatetestdone"
 
-        MsgBox("Beacon has downloaded the update and will now close, replace:`n"
-            . targetExe . "`n`nand restart Beacon using the stable file name Beacon.exe.",
-            "Beacon Update Ready", 64|4096)
+        if (!testMode)
+            MsgBox(L10n("Beacon {1} has been downloaded. Beacon will now close, install the update and start again. Your settings are kept.", latestVersion),
+                L10n("Beacon Update Ready"), 64|4096)
         Run(cmd, , "Hide")
         ExitApp()
     } catch as err {
-        MsgBox("Beacon could not install the update automatically:`n"
-            . err.Message . "`n`nDownload URL:`n" . downloadURL,
-            "Beacon Update Failed", 48|4096)
+        if (testMode) {
+            try FileAppend("FAILED before the helper started: " . err.Message . "`r`n", A_ScriptDir . "\update-test-result.txt", "UTF-8")
+            return
+        }
+        MsgBox(L10n("Beacon could not install the update automatically:`n{1}`n`nDownload URL:`n{2}", err.Message, downloadURL),
+            L10n("Beacon Update Failed"), 48|4096)
     }
 }
 
@@ -1511,14 +1541,14 @@ Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL, testMode := false) {
     global Beacon_Version, Beacon_SettingsFile
     notes := StrReplace(StrReplace(notes, "`r`n", "`n"), "`n", "`r`n")
 
-    updGui := Gui("+AlwaysOnTop", "Beacon Update Available")
+    updGui := Gui("+AlwaysOnTop", L10n("Beacon Update Available"))
     updGui.SetFont("s11")
-    updGui.Add("Text", "w600", "Beacon " . latestVersion . " is available. You are using version " . Beacon_Version . ".")
-    updGui.Add("Text", "w600 y+10", "What is new in version " . latestVersion . ":")
+    updGui.Add("Text", "w600", L10n("Beacon {1} is available. You are using version {2}.", latestVersion, Beacon_Version))
+    updGui.Add("Text", "w600 y+10", L10n("What is new in version {1}:", latestVersion))
     notesEdit := updGui.Add("Edit", "w600 r14 ReadOnly VScroll", notes)
-    btnNow := updGui.Add("Button", "w180 y+12 Default", "&Update Now")
-    btnLater := updGui.Add("Button", "w190 x+10 yp", "&Remind Me Later")
-    btnSkip := updGui.Add("Button", "w210 x+10 yp", "&Skip This Version")
+    btnNow := updGui.Add("Button", "w200 y+12 Default", L10n("&Update Now"))
+    btnLater := updGui.Add("Button", "w190 x+10 yp", L10n("&Remind Me Later"))
+    btnSkip := updGui.Add("Button", "w190 x+10 yp", L10n("&Skip This Version"))
     btnNow.OnEvent("Click", UpdateNow)
     btnLater.OnEvent("Click", RemindLater)
     btnSkip.OnEvent("Click", SkipVersion)
@@ -1531,27 +1561,27 @@ Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL, testMode := false) {
     UpdateNow(*) {
         updGui.Destroy()
         if (testMode)
-            FinishTest("Update Now")
+            FinishTest(L10n("Update Now"))
         else
             Beacon_DownloadAndInstallUpdate(downloadURL, latestVersion)
     }
     RemindLater(*) {
         updGui.Destroy()
         if (testMode)
-            FinishTest("Remind Me Later")
+            FinishTest(L10n("Remind Me Later"))
         else
             try IniWrite(DateAdd(A_Now, 7, "Days"), Beacon_SettingsFile, "Updates", "RemindAfter")
     }
     SkipVersion(*) {
         updGui.Destroy()
         if (testMode)
-            FinishTest("Skip This Version")
+            FinishTest(L10n("Skip This Version"))
         else
             try IniWrite(latestVersion, Beacon_SettingsFile, "Updates", "SkippedVersion")
     }
     FinishTest(choice) {
-        MsgBox("Test mode: you chose " . choice . ". Nothing was downloaded or saved.",
-            "Beacon Update Test", 64|4096)
+        MsgBox(L10n("Test mode: you chose {1}. Nothing was downloaded or saved.", choice),
+            L10n("Beacon Update Test"), 64|4096)
         ExitApp()
     }
 }
@@ -1590,8 +1620,11 @@ Beacon_TestUpdatePrompt() {
 ;   The versioned download URL is built as:
 ;     https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon.X.Y.Z.exe
 ; -----------------------------------------------------------------------
-Beacon_CheckForUpdate() {
+Beacon_CheckForUpdate(manual := false) {
     global Beacon_Version, Beacon_SettingsFile
+    ; manual = true when the user pressed "Check for updates now" in Settings:
+    ; always report the result, and ignore "Skip This Version" / "Remind Me Later".
+    manual := (manual = true)
     versionURL  := "https://eyetechanalytics.com/wp-content/uploads/downloads/Beacon_version.txt"
     downloadBase := "https://eyetechanalytics.com/wp-content/uploads/downloads/"
 
@@ -1601,8 +1634,11 @@ Beacon_CheckForUpdate() {
         http.Open("GET", versionURL . "?t=" . A_TickCount, false)  ; false = synchronous; cache-bust
         http.Send()
 
-        if (http.Status != 200)
-            return  ; Server returned an error — silently ignore
+        if (http.Status != 200) {
+            if (manual)
+                MsgBox(L10n("Beacon could not check for updates right now. Please check your internet connection and try again."), L10n("Beacon Update"), 48|4096)
+            return  ; Server returned an error (silent for the automatic check)
+        }
 
         latestVersion := Trim(http.ResponseText)
 
@@ -1610,25 +1646,25 @@ Beacon_CheckForUpdate() {
         if (!RegExMatch(latestVersion, "^\d+(\.\d+)*$"))
             return
 
-        if (!Beacon_IsNewerVersion(latestVersion, Beacon_Version))
+        if (!Beacon_IsNewerVersion(latestVersion, Beacon_Version)) {
+            if (manual)
+                MsgBox(L10n("Beacon is up to date. You have version {1}.", Beacon_Version), L10n("Beacon Update"), 64|4096)
             return  ; Already up to date
+        }
 
         ; Respect the user's earlier choices: "Skip This Version" and "Remind Me Later".
         skipped := IniRead(Beacon_SettingsFile, "Updates", "SkippedVersion", "")
-        if (skipped = latestVersion)
+        if (!manual && skipped = latestVersion)
             return
         remindAfter := IniRead(Beacon_SettingsFile, "Updates", "RemindAfter", "")
-        if (remindAfter != "" && IsDigit(remindAfter) && A_Now < remindAfter)
+        if (!manual && remindAfter != "" && IsDigit(remindAfter) && A_Now < remindAfter)
             return
 
         ; A newer version is available — prompt the user
         downloadURL := downloadBase . "Beacon." . latestVersion . ".exe"
         if (!Beacon_RemoteFileExists(downloadURL)) {
-            MsgBox("Beacon found version " . latestVersion . " in the update manifest, "
-                . "but the expected download file was not found:`n`n"
-                . downloadURL . "`n`n"
-                . "Please update Beacon_version.txt or upload the matching EXE.",
-                "Beacon Update Not Available", 48|4096)
+            MsgBox(L10n("Beacon found version {1} in the update manifest, but the expected download file was not found:`n`n{2}`n`nPlease update Beacon_version.txt or upload the matching EXE.", latestVersion, downloadURL),
+                L10n("Beacon Update Not Available"), 48|4096)
             return
         }
 
@@ -1641,7 +1677,9 @@ Beacon_CheckForUpdate() {
         Beacon_ShowUpdatePrompt(latestVersion, notes, downloadURL)
 
     } catch {
-        ; Network unavailable or server unreachable — silently ignore
+        ; Network unavailable or server unreachable (silent for the automatic check)
+        if (manual)
+            MsgBox(L10n("Beacon could not check for updates right now. Please check your internet connection and try again."), L10n("Beacon Update"), 48|4096)
     }
 }
 
@@ -1868,9 +1906,11 @@ Beacon_SetStartup(enable) {
                 ; so the user's preferences survive the move.
                 if FileExist(oldIniPath)
                     FileCopy(oldIniPath, destDir . "\Beacon_Settings.ini", 1)
+                ; Downloaded languages move with the program too.
+                if DirExist(A_ScriptDir . "\Beacon_Languages")
+                    DirCopy(A_ScriptDir . "\Beacon_Languages", destDir . "\Beacon_Languages", 1)
             } catch as err {
-                MsgBox("Beacon could not be moved to your Documents folder:`n" . err.Message
-                    . "`n`nStartup registration was not changed.", "Beacon Settings", 48|4096)
+                MsgBox(L10n("Beacon could not be moved to your Documents folder:`n{1}`n`nStartup registration was not changed.", err.Message), L10n("Beacon Settings"), 48|4096)
                 return
             }
 
@@ -1883,8 +1923,8 @@ Beacon_SetStartup(enable) {
             try {
                 RegWrite(runCmd, "REG_SZ", regKey, "Beacon")
             } catch {
-                MsgBox("Unable to write to the registry.`nTry running Beacon as administrator.",
-                    "Beacon Settings", 48|4096)
+                MsgBox(L10n("Unable to write to the registry.`nTry running Beacon as administrator."),
+                    L10n("Beacon Settings"), 48|4096)
                 return
             }
 
@@ -1905,6 +1945,13 @@ Beacon_SetStartup(enable) {
                 } catch {
                     ; Non-critical; ignore
                 }
+                ; The downloaded languages were copied above; remove the old copies.
+                try {
+                    if DirExist(A_ScriptDir . "\Beacon_Languages")
+                        DirDelete(A_ScriptDir . "\Beacon_Languages", true)
+                } catch {
+                    ; Non-critical; ignore
+                }
                 ; Launch Beacon from the new location with a /postmove flag so
                 ; the new instance knows to run cleanup and show a confirmation,
                 ; then exit this (now-replaced) instance.
@@ -1919,13 +1966,14 @@ Beacon_SetStartup(enable) {
                     }
                     if FileExist(oldIniPath)
                         FileDelete(oldIniPath)
-                    cleanupNote := "`n`nThe original script files have been removed from their previous location."
+                    if DirExist(A_ScriptDir . "\Beacon_Languages")
+                        DirDelete(A_ScriptDir . "\Beacon_Languages", true)
+                    cleanupNote := "`n`n" . L10n("The original script files have been removed from their previous location.")
                 } catch {
-                    cleanupNote := "`n`nNote: Some original files could not be removed from their previous location."
+                    cleanupNote := "`n`n" . L10n("Note: Some original files could not be removed from their previous location.")
                 }
-                MsgBox("Beacon has been moved to:`n" . destDir
-                    . "`n`nWindows will launch Beacon from that location at startup."
-                    . cleanupNote, "Beacon Settings", 64|4096)
+                MsgBox(L10n("Beacon has been moved to:`n{1}`n`nWindows will launch Beacon from that location at startup.", destDir)
+                    . cleanupNote, L10n("Beacon Settings"), 64|4096)
             }
         }
 
@@ -1940,8 +1988,8 @@ Beacon_SetStartup(enable) {
             try {
                 RegWrite(runCmd, "REG_SZ", regKey, "Beacon")
             } catch {
-                MsgBox("Unable to write to the registry.`nTry running Beacon as administrator.",
-                    "Beacon Settings", 48|4096)
+                MsgBox(L10n("Unable to write to the registry.`nTry running Beacon as administrator."),
+                    L10n("Beacon Settings"), 48|4096)
             }
         }
     } else {
@@ -2072,9 +2120,8 @@ Beacon_ApplyHotkeys() {
             Hotkey(Beacon_MenuHotkey, (*) => ShowKeyboardMenu())
             Beacon_ActiveMenuHotkey := Beacon_MenuHotkey
         } catch {
-            MsgBox("Could not register menu hotkey: " . Beacon_MenuHotkey
-                . "`nIt may conflict with another application.",
-                "Beacon Settings", 48)
+            MsgBox(L10n("Could not register menu hotkey: {1}`nIt may conflict with another application.", Beacon_MenuHotkey),
+                L10n("Beacon Settings"), 48)
         }
     }
 
@@ -2084,9 +2131,8 @@ Beacon_ApplyHotkeys() {
             Hotkey(Beacon_ContextHotkey, (*) => ShowContextualShortcuts())
             Beacon_ActiveContextHotkey := Beacon_ContextHotkey
         } catch {
-            MsgBox("Could not register contextual hotkey: " . Beacon_ContextHotkey
-                . "`nIt may conflict with another application.",
-                "Beacon Settings", 48)
+            MsgBox(L10n("Could not register contextual hotkey: {1}`nIt may conflict with another application.", Beacon_ContextHotkey),
+                L10n("Beacon Settings"), 48)
         }
     }
 }
@@ -2132,9 +2178,8 @@ Beacon_StartListenAnnounce() {
         Beacon_RegisterHeldShortcutHotkeys()
     } catch as err {
         Beacon_ListenHook := ""
-        MsgBox("Could not start Listen and Announce."
-            . "`n`n" . err.Message,
-            "Beacon Settings", 48)
+        MsgBox(L10n("Could not start Announce Commands.") . "`n`n" . err.Message,
+            L10n("Beacon Settings"), 48)
     }
 }
 
@@ -3019,6 +3064,7 @@ Beacon_GetSpeechVoice(forceNew := false) {
     if (forceNew || !IsObject(Beacon_SpeechVoice)
      || A_TickCount - Beacon_SpeechVoiceCreatedTick > 10000) {
         Beacon_SpeechVoice := ComObject("SAPI.SpVoice")
+        Beacon_SelectVoiceForLanguage(Beacon_SpeechVoice)
         Beacon_SpeechVoiceCreatedTick := A_TickCount
         Beacon_ApplySpeechAudioOutput(Beacon_SpeechVoice)
     }
@@ -3721,7 +3767,7 @@ Beacon_BuildGlobalCommandIndex() {
 Beacon_AddGlobalCommand(commands, command, description) {
     normalized := Beacon_NormalizeShortcutCommand(command)
     if (normalized != "")
-        commands[normalized] := description
+        commands[normalized] := L10n(description)
 }
 
 Beacon_ExtractCommandRows(content) {
@@ -3914,10 +3960,45 @@ Beacon_NormalizeCommandPart(part) {
 }
 
 ; -----------------------------------------------------------------------
-; ShowSettingsDialog()
-;   Displays the Beacon Settings window — startup toggle and hotkey editor.
+; Beacon_SaveWindowPicture(hwnd, file)
+;   Saves a PNG picture of a window (it may be off-screen).  Used only by
+;   the "/testlang" self-test so the Settings window can be checked by eye.
 ; -----------------------------------------------------------------------
-ShowSettingsDialog() {
+Beacon_SaveWindowPicture(hwnd, file) {
+    try {
+        WinGetPos(, , &w, &h, "ahk_id " . hwnd)
+        hdcScreen := DllCall("GetDC", "Ptr", 0, "Ptr")
+        hdcMem := DllCall("CreateCompatibleDC", "Ptr", hdcScreen, "Ptr")
+        hbm := DllCall("CreateCompatibleBitmap", "Ptr", hdcScreen, "Int", w, "Int", h, "Ptr")
+        old := DllCall("SelectObject", "Ptr", hdcMem, "Ptr", hbm, "Ptr")
+        DllCall("PrintWindow", "Ptr", hwnd, "Ptr", hdcMem, "UInt", 2)
+        DllCall("SelectObject", "Ptr", hdcMem, "Ptr", old)
+        hGdip := DllCall("LoadLibrary", "Str", "gdiplus", "Ptr")
+        si := Buffer(24, 0)
+        NumPut("UInt", 1, si)
+        DllCall("gdiplus\GdiplusStartup", "Ptr*", &token := 0, "Ptr", si, "Ptr", 0)
+        DllCall("gdiplus\GdipCreateBitmapFromHBITMAP", "Ptr", hbm, "Ptr", 0, "Ptr*", &bitmap := 0)
+        clsid := Buffer(16)
+        DllCall("ole32\CLSIDFromString", "Str", "{557CF406-1A04-11D3-9A73-0000F81EF32E}", "Ptr", clsid)
+        result := DllCall("gdiplus\GdipSaveImageToFile", "Ptr", bitmap, "WStr", file, "Ptr", clsid, "Ptr", 0)
+        DllCall("gdiplus\GdipDisposeImage", "Ptr", bitmap)
+        DllCall("gdiplus\GdiplusShutdown", "Ptr", token)
+        DllCall("DeleteObject", "Ptr", hbm)
+        DllCall("DeleteDC", "Ptr", hdcMem)
+        DllCall("ReleaseDC", "Ptr", 0, "Ptr", hdcScreen)
+        return (result = 0)
+    } catch {
+        return false
+    }
+}
+
+; -----------------------------------------------------------------------
+; ShowSettingsDialog()
+;   Displays the Beacon Settings window: a list of sections on the left
+;   (General, Keyboard shortcuts, Announce Commands) and that section's
+;   controls on the right.
+; -----------------------------------------------------------------------
+ShowSettingsDialog(testMode := false) {
     colors := Beacon_GetThemeColors()
     themeState := Beacon_GetWindowsThemeState()
     isDark := (themeState = "dark")
@@ -3927,7 +4008,7 @@ ShowSettingsDialog() {
     ; Dialog is 480 px wide; explicit margins keep controls from touching the edges
     W := 440   ; usable content width for controls
 
-    SGui := Gui("+AlwaysOnTop", "Beacon Settings")
+    SGui := Gui("+AlwaysOnTop", L10n("Beacon Settings"))
     SGui.BackColor  := colors["background"]
     SGui.MarginX    := 16
     SGui.MarginY    := 12
@@ -3946,50 +4027,102 @@ ShowSettingsDialog() {
         SGui.SetFont("s10", "Segoe UI")
     }
 
+    ; ── Tabs ─────────────────────────────────────────────────────────
+    ; One tab per section across the top.  A real tab control, so screen
+    ; readers announce "tab" and Ctrl + Tab / Ctrl + Shift + Tab switch pages.
+    PX := SGui.MarginX + 14          ; left edge of the controls inside a tab page
+    PY := SGui.MarginY + 58          ; first row inside a tab page (below the tab strip)
+    sectionNames := [L10n("General"), L10n("Keyboard shortcuts"), L10n("Announce Commands"), L10n("Updates")]
+    panels := [[], [], [], []]
+    Tabs := SGui.Add("Tab3", "xm ym", sectionNames)
+    AddP(idx, ctrlType, opts, text := "") {
+        Tabs.UseTab(idx)
+        c := SGui.Add(ctrlType, opts, text)
+        panels[idx].Push(c)
+        return c
+    }
+
+    ; ── Language ─────────────────────────────────────────────────────
+    AddP(1, "Text", "w" . W . " x" . PX . " y" . PY . "", L10n("Language"))
+    AddP(1, "Text", "x" . PX . " w" . W . " h2 y+4 0x10")      ; divider line
+    langOptions := []
+    langIds := []
+    langChoose := 1
+    BuildLangOptions(selected) {
+        langOptions.Length := 0
+        langIds.Length := 0
+        langOptions.Push(L10n("Match Windows display language"))
+        langIds.Push("auto")
+        langChoose := 1
+        for langCode in Beacon_SupportedLangs {
+            langOptions.Push(Beacon_LangDisplayNames.Get(langCode, langCode))
+            langIds.Push(langCode)
+            if (selected = langCode)
+                langChoose := langOptions.Length
+        }
+    }
+    BuildLangOptions(Beacon_LangSetting)
+    LangDDL := AddP(1, "DropDownList", "w" . W . " x" . PX . " y+8 Choose" . langChoose, langOptions)
+    MoreLangBtn := AddP(1, "Button", "w260 h30 x" . PX . " y+8", L10n("&Get more languages..."))
+    MoreLangBtn.OnEvent("Click", GetMoreLanguages)
+    GetMoreLanguages(*) {
+        selected := langIds[LangDDL.Value]
+        if (!Beacon_ShowLanguagePackDialog(SGui))
+            return
+        BuildLangOptions(selected)
+        LangDDL.Delete()
+        LangDDL.Add(langOptions)
+        LangDDL.Choose(langChoose)
+    }
+    AddP(1, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Beacon's menus, guides and messages use this language. Guides not yet translated stay in English."))
+
     ; ── Windows Startup ──────────────────────────────────────────────
-    SGui.Add("Text", "w" . W . " xm", "Windows Startup")
-    SGui.Add("Text", "w" . W . " h2 y+4 0x10")      ; divider line
-    StartupChk := SGui.Add("Checkbox",
-        "w" . W . " xm y+8 Checked" . (Beacon_IsInStartup() ? 1 : 0),
-        "Start Beacon automatically with Windows")
+    AddP(1, "Text", "w" . W . " x" . PX . " y+20", L10n("Windows Startup"))
+    AddP(1, "Text", "x" . PX . " w" . W . " h2 y+4 0x10")      ; divider line
+    StartupChk := AddP(1, "Checkbox", "w" . W . " x" . PX . " y+8 Checked" . (Beacon_IsInStartup() ? 1 : 0),
+        L10n("Start Beacon automatically with Windows (moves Beacon to your Documents folder)"))
+    AddP(1, "Text", "w" . W . " x" . PX . " y+6 c" . Format("{:06X}", mutedTextColor),
+        L10n("When this is on, Beacon and your settings live in the Beacon folder in Documents, and updates are installed there. When it is off, Beacon stays portable: it runs and updates wherever you keep it."))
+    AddP(1, "Text", "w" . W . " x" . PX . " y+6 c" . Format("{:06X}", mutedTextColor),
+        L10n("Beacon is running from: {1}", A_ScriptDir))
 
     ; ── Custom Keyboard Shortcuts ─────────────────────────────────────
-    SGui.Add("Text", "w" . W . " xm y+20", "Custom Keyboard Shortcuts  (optional)")
-    SGui.Add("Text", "w" . W . " h2 y+4 0x10")      ; divider line
+    AddP(2, "Text", "w" . W . " x" . PX . " y" . PY . "", L10n("Custom Keyboard Shortcuts  (optional)"))
+    AddP(2, "Text", "x" . PX . " w" . W . " h2 y+4 0x10")      ; divider line
 
-    SGui.Add("Text", "w" . W . " xm y+8 c" . Format("{:06X}", mutedTextColor),
-        "Built-in hotkeys: Windows + Shift + H for menu, Windows + Shift + K for current app.")
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Legacy hotkeys: Backtick + 1 for menu, Backtick + 2 for current app.")
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Use the fields below to add an extra hotkey for either action.")
+    AddP(2, "Text", "w" . W . " x" . PX . " y+8 c" . Format("{:06X}", mutedTextColor),
+        L10n("Built-in hotkeys: Windows + Shift + H for menu, Windows + Shift + K for current app."))
+    AddP(2, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Legacy hotkeys: Backtick + 1 for menu, Backtick + 2 for current app."))
+    AddP(2, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Use the fields below to add an extra hotkey for either action."))
 
-    SGui.Add("Text", "w" . W . " xm y+14", "Extra menu shortcut (optional):")
-    MenuHkCtrl := SGui.Add("Hotkey", "w260 xm y+4", Beacon_MenuHotkey)
+    AddP(2, "Text", "w" . W . " x" . PX . " y+14", L10n("Extra menu shortcut (optional):"))
+    MenuHkCtrl := AddP(2, "Hotkey", "w260 x" . PX . " y+4", Beacon_MenuHotkey)
 
-    SGui.Add("Text", "w" . W . " xm y+12", "Extra auto-detect shortcut (optional):")
-    CtxHkCtrl := SGui.Add("Hotkey", "w260 xm y+4", Beacon_ContextHotkey)
+    AddP(2, "Text", "w" . W . " x" . PX . " y+12", L10n("Extra auto-detect shortcut (optional):"))
+    CtxHkCtrl := AddP(2, "Hotkey", "w260 x" . PX . " y+4", Beacon_ContextHotkey)
 
-    SGui.Add("Text", "w" . W . " xm y+8 c" . Format("{:06X}", mutedTextColor),
-        "Click a box, then press a key combination.  Clear a box to remove it.")
+    AddP(2, "Text", "w" . W . " x" . PX . " y+8 c" . Format("{:06X}", mutedTextColor),
+        L10n("Click a box, then press a key combination.  Clear a box to remove it."))
 
     ; Announce Commands
-    SGui.Add("Text", "w" . W . " xm y+20", "Announce Commands")
-    SGui.Add("Text", "w" . W . " h2 y+4 0x10")      ; divider line
-    AnnounceCommandsChk := SGui.Add("Checkbox",
-        "w" . W . " xm y+8 Checked" . (Beacon_ListenAnnounceEnabled ? 1 : 0),
-        "Announce recognized commands as I use applications")
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Press Ctrl to stop Beacon speech. Windows volume and app mixer settings still apply.")
-    SGui.Add("Text", "w" . W . " xm y+10", "Audio output:")
-    audioOutputOptions := ["Follow Windows default output"]
+    AddP(3, "Text", "w" . W . " x" . PX . " y" . PY . "", L10n("Announce Commands"))
+    AddP(3, "Text", "x" . PX . " w" . W . " h2 y+4 0x10")      ; divider line
+    AnnounceCommandsChk := AddP(3, "Checkbox", "w" . W . " x" . PX . " y+8 Checked" . (Beacon_ListenAnnounceEnabled ? 1 : 0),
+        L10n("Announce recognized commands as I use applications"))
+    AddP(3, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Press Ctrl to stop Beacon speech. Windows volume and app mixer settings still apply."))
+    AddP(3, "Text", "w" . W . " x" . PX . " y+10", L10n("Audio output:"))
+    audioOutputOptions := [L10n("Follow Windows default output")]
     audioOutputIds := ["__WINDOWS_DEFAULT__"]
     audioOutputChoose := 1
-    audioOutputOptions.Push("Prefer headphones/headset/Bluetooth")
+    audioOutputOptions.Push(L10n("Prefer headphones/headset/Bluetooth"))
     audioOutputIds.Push("__PREFER_HEADSET__")
     if (Beacon_AnnounceCommandsAudioOutputId = "__PREFER_HEADSET__")
         audioOutputChoose := audioOutputOptions.Length
-    audioOutputOptions.Push("Windows/SAPI default")
+    audioOutputOptions.Push(L10n("Windows/SAPI default"))
     audioOutputIds.Push("")
     if (Beacon_AnnounceCommandsAudioOutputId = "")
         audioOutputChoose := audioOutputOptions.Length
@@ -3999,39 +4132,63 @@ ShowSettingsDialog() {
         if (output["id"] = Beacon_AnnounceCommandsAudioOutputId)
             audioOutputChoose := audioOutputOptions.Length
     }
-    AudioOutputDDL := SGui.Add("DropDownList",
-        "w" . W . " xm y+4 Choose" . audioOutputChoose,
+    AudioOutputDDL := AddP(3, "DropDownList", "w" . W . " x" . PX . " y+4 Choose" . audioOutputChoose,
         audioOutputOptions)
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Automatic follows Windows Sound. Use headset or a specific device if needed.")
-    SGui.Add("Text", "w" . W . " xm y+10", "Timing:")
+    AddP(3, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Automatic follows Windows Sound. Use headset or a specific device if needed."))
+    AddP(3, "Text", "w" . W . " x" . PX . " y+10", L10n("Timing:"))
     timingOptions := []
-    timingOptions.Push("Wait for screen reader audio")
-    timingOptions.Push("Speak before sending shortcut (experimental)")
+    timingOptions.Push(L10n("Wait for screen reader audio"))
+    timingOptions.Push(L10n("Speak before sending shortcut (experimental)"))
     timingIds := []
     timingIds.Push("wait")
     timingIds.Push("speak_first")
     timingChoose := (Beacon_AnnounceCommandsTimingMode = "speak_first") ? 2 : 1
-    TimingDDL := SGui.Add("DropDownList",
-        "w" . W . " xm y+4 Choose" . timingChoose,
+    TimingDDL := AddP(3, "DropDownList", "w" . W . " x" . PX . " y+4 Choose" . timingChoose,
         timingOptions)
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Experimental mode holds recognized modifier shortcuts until Beacon finishes speaking.")
-    SGui.Add("Text", "w" . W . " xm y+10", "Speaking rate:")
+    AddP(3, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Experimental mode holds recognized modifier shortcuts until Beacon finishes speaking."))
+    AddP(3, "Text", "w" . W . " x" . PX . " y+10", L10n("Speaking rate:"))
     rateOptions := []
     loop 21
         rateOptions.Push(String(A_Index - 11))
-    RateDDL := SGui.Add("DropDownList",
-        "w90 xm y+4 Choose" . (Beacon_AnnounceCommandsRate + 11),
+    RateDDL := AddP(3, "DropDownList", "w90 x" . PX . " y+4 Choose" . (Beacon_AnnounceCommandsRate + 11),
         rateOptions)
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "Beacon follows detected NVDA, JAWS, or Narrator rates when available.")
-    SGui.Add("Text", "w" . W . " xm y+4 c" . Format("{:06X}", mutedTextColor),
-        "If no screen reader rate is detected, this setting is used. 0 is normal.")
+    AddP(3, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("Beacon follows detected NVDA, JAWS, or Narrator rates when available."))
+    AddP(3, "Text", "w" . W . " x" . PX . " y+4 c" . Format("{:06X}", mutedTextColor),
+        L10n("If no screen reader rate is detected, this setting is used. 0 is normal."))
+
+    ; ── Updates tab ──────────────────────────────────────────────────
+    AddP(4, "Text", "w" . W . " x" . PX . " y" . PY . " Section", L10n("Updates"))
+    AddP(4, "Text", "x" . PX . " w" . W . " h2 y+4 0x10")
+    AddP(4, "Text", "w" . W . " x" . PX . " y+8", L10n("Installed version: {1}", Beacon_Version))
+    AddP(4, "Text", "w" . W . " x" . PX . " y+8 c" . Format("{:06X}", mutedTextColor),
+        L10n("Beacon looks for a new version each time it starts. Use this button to check right now."))
+    UpdateBtn := AddP(4, "Button", "w260 h30 x" . PX . " y+12", L10n("Check for &updates now"))
+    UpdateBtn.OnEvent("Click", (*) => Beacon_CheckForUpdate(true))
+    Tabs.UseTab()   ; everything added from here on sits below the tabs
+
+    ; Place the buttons under the tab control.  unitScale converts measured
+    ; pixels back to the units Gui.Add expects, so this works at any display scaling.
+    VersionProbe := panels[1][1]
+    VersionProbe.GetPos(&probeX)
+    unitScale := (probeX > 0) ? (probeX / PX) : 1
+    maxBottom := 0
+    for panel in panels {
+        for c in panel {
+            c.GetPos(, &cy, , &ch)
+            if (cy + ch > maxBottom)
+                maxBottom := cy + ch
+        }
+    }
+    Tabs.GetPos(&tabX, &tabY, &tabW, &tabH)
+    tabBottom := Max(tabY + tabH, maxBottom + Round(14 * unitScale))
+    buttonY := Round(tabBottom / unitScale) + 14
 
     ; ── Buttons ───────────────────────────────────────────────────────
-    SaveBtn   := SGui.Add("Button", "w100 h30 xm y+16 Default", "Save")
-    CancelBtn := SGui.Add("Button", "w100 h30 x+12 yp", "Cancel")
+    SaveBtn   := SGui.Add("Button", "w120 h30 xm y" . buttonY . " Default", L10n("Save"))
+    CancelBtn := SGui.Add("Button", "w120 h30 x+12 yp", L10n("Cancel"))
 
     VersionLbl := SGui.Add("Text", "w" . W . " xm y+12 c" . Format("{:06X}", mutedTextColor) . " Right", "Beacon  v" . Beacon_Version)
 
@@ -4040,9 +4197,13 @@ ShowSettingsDialog() {
         SaveBtn.Opt("+Background" . Format("0x{:06X}", colors["buttonBackground"]))
         CancelBtn.SetFont("s10 c" . Format("0x{:06X}", colors["buttonText"]))
         CancelBtn.Opt("+Background" . Format("0x{:06X}", colors["buttonBackground"]))
+        UpdateBtn.SetFont("s10 c" . Format("0x{:06X}", colors["buttonText"]))
+        MoreLangBtn.SetFont("s10 c" . Format("0x{:06X}", colors["buttonText"]))
+        MoreLangBtn.Opt("+Background" . Format("0x{:06X}", colors["buttonBackground"]))
+        UpdateBtn.Opt("+Background" . Format("0x{:06X}", colors["buttonBackground"]))
         if (isDark) {
-            for ctrl in [StartupChk, MenuHkCtrl, CtxHkCtrl, AnnounceCommandsChk,
-                         AudioOutputDDL, TimingDDL, RateDDL, SaveBtn, CancelBtn] {
+            for ctrl in [LangDDL, StartupChk, MenuHkCtrl, CtxHkCtrl, AnnounceCommandsChk,
+                         AudioOutputDDL, TimingDDL, RateDDL, SaveBtn, CancelBtn, UpdateBtn, MoreLangBtn] {
                 try {
                     DllCall("uxtheme\SetWindowTheme", "Ptr", ctrl.Hwnd,
                         "WStr", "DarkMode_Explorer", "Ptr", 0)
@@ -4071,9 +4232,10 @@ ShowSettingsDialog() {
         newAudioOutputId := audioOutputIds[AudioOutputDDL.Value]
         newTimingMode := timingIds[TimingDDL.Value]
         newAnnounceRate := Beacon_ClampInteger(RateDDL.Text, -10, 10, 0)
+        newLangSetting := langIds[LangDDL.Value]
 
         if (newMenu != "" && newCtx != "" && newMenu = newCtx) {
-            MsgBox("The two hotkeys must be different.", "Beacon Settings", 48)
+            MsgBox(L10n("The two hotkeys must be different."), L10n("Beacon Settings"), 48)
             return
         }
 
@@ -4089,13 +4251,57 @@ ShowSettingsDialog() {
             Beacon_AnnounceCommandsRate, Beacon_AnnounceCommandsAudioOutputId,
             Beacon_AnnounceCommandsTimingMode)
         Beacon_ApplyHotkeys()
+        Beacon_SetLanguageSetting(newLangSetting)
         Beacon_ResetSpeechVoice()
         Beacon_ApplyListenAnnounce()
 
         SGui.Destroy()
-        MsgBox("Settings saved successfully.", "Beacon Settings", 64)
+        MsgBox(L10n("Settings saved successfully."), L10n("Beacon Settings"), 64)
     }
     SaveBtn.OnEvent("Click", DoSave)
+
+    if (testMode) {
+        ; Layout check for "/testlang": build the window off-screen, describe where
+        ; everything landed, and save a picture of each tab to test-builds.
+        SGui.Show("NoActivate x-20000 y0 AutoSize")
+        nl := "`r`n"
+        SGui.GetClientPos(, , &gw, &gh)
+        Tabs.GetPos(&tabX, &tabY, &tabW, &tabH)
+        layout := "     settings window: client " . gw . "x" . gh . "   unitScale " . Round(unitScale, 3)
+            . "   tabs " . tabX . "," . tabY . " " . tabW . "x" . tabH . nl
+        problems := 0
+        for i, panel in panels {
+            top := 99999, bottom := 0, right := 0, prevBottom := 0, overlaps := 0
+            for c in panel {
+                c.GetPos(&cx, &cy, &cw, &ch)
+                if (cy < prevBottom)
+                    overlaps++
+                prevBottom := cy + ch
+                top := Min(top, cy), bottom := Max(bottom, cy + ch), right := Max(right, cx + cw)
+                if (cx < tabX || cx + cw > tabX + tabW || cy + ch > tabY + tabH)
+                    overlaps++
+            }
+            problems += overlaps
+            layout .= "     tab " . i . " (" . sectionNames[i] . "): " . panel.Length . " controls, y " . top
+                . " to " . bottom . ", right edge " . right . ", problems " . overlaps . nl
+        }
+        SaveBtn.GetPos(&bx, &by, &bw, &bh)
+        VersionLbl.GetPos(&vx, &vy, &vw, &vh)
+        if (by < tabY + tabH || vy + vh > gh || bx + bw > gw)
+            problems++
+        layout .= "     buttons at y " . by . " (tabs end at " . (tabY + tabH) . "), version label ends at " . (vy + vh)
+            . "   layout problems: " . problems . nl
+        for i, name in sectionNames {
+            Tabs.Value := i
+            Sleep(150)
+            shot := A_ScriptDir . "\test-builds\settings-" . Beacon_Lang . "-tab" . i . ".png"
+            if (!DirExist(A_ScriptDir . "\test-builds"))
+                shot := A_ScriptDir . "\settings-" . Beacon_Lang . "-tab" . i . ".png"
+            layout .= "     picture: " . (Beacon_SaveWindowPicture(SGui.Hwnd, shot) ? shot : "FAILED " . shot) . nl
+        }
+        SGui.Destroy()
+        return layout
+    }
 
     SGui.Show("AutoSize")
 }
@@ -4113,8 +4319,8 @@ ShowShortcutGuide(shortcutType) {
     restoreHwnd := Beacon_CaptureGuideReturnHwnd()
 
     guideData := ShortcutGuides[shortcutType]
-    title := guideData.Get("title", "Keyboard Shortcuts")
-    description := guideData.Get("description", "Keyboard shortcuts reference:")
+    title := L10n(guideData.Get("title", "Keyboard Shortcuts"))
+    description := L10n(guideData.Get("description", "Keyboard shortcuts reference:"))
 
     content := "Error: Content callback could not be executed."
 
@@ -4184,13 +4390,13 @@ ShowShortcutGuide(shortcutType) {
     TextArea := ShortcutGui.Add("Edit", textAreaOptions, content)
 
     ; ── Bottom row: filter label + DDL on the left, buttons on the right ──
-    FilterLabel := ShortcutGui.Add("Text", "xm y+6 w50 h24 +0x200", "Filter")   ; 0x200 = SS_CENTERIMAGE (vertical center)
+    FilterLabel := ShortcutGui.Add("Text", "xm y+6 w60 h24 +0x200", L10n("Filter"))   ; 0x200 = SS_CENTERIMAGE (vertical center)
     FilterDDL := ShortcutGui.Add("DropDownList", "x+6 w210 Choose1 -TabStop", sections)
     ; -TabStop keeps DDL out of the keyboard Tab cycle initially; user
     ; can still click it.  Remove -TabStop below if Tab access is desired.
     FilterDDL.Opt("+TabStop")   ; actually DO include it in tab order — just don't give it initial focus
 
-    SearchLabel := ShortcutGui.Add("Text", "x+10 w50 h24 +0x200", "Search:")
+    SearchLabel := ShortcutGui.Add("Text", "x+10 w60 h24 +0x200", L10n("Search:"))
     searchOptions := "x+6 w150 h24 -WantReturn"
     if (useExplicitThemeColors) {
         searchOptions .= " Background" . Format("0x{:06X}", colors["editBackground"])
@@ -4200,13 +4406,13 @@ ShowShortcutGuide(shortcutType) {
 
     ; Close button. Enter from Search is reserved for jumping to results.
     buttonOptions := "x+16 w100 h30 +0x8000"
-    CloseButton := ShortcutGui.Add("Button", buttonOptions, "Close")
+    CloseButton := ShortcutGui.Add("Button", buttonOptions, L10n("Close"))
 
     ; Optional actionButton (e.g. "Visit Website" on Contact Us)
     ActionButton := ""   ; sentinel so the resize handler can test for it
     if (guideData.Has("actionButton")) {
         btn := guideData["actionButton"]
-        ActionButton := ShortcutGui.Add("Button", "x+10 w130 h30 +0x8000", btn["label"])
+        ActionButton := ShortcutGui.Add("Button", "x+10 w130 h30 +0x8000", L10n(btn["label"]))
         if (useExplicitThemeColors) {
             ActionButton.SetFont("s10 c" . Format("0x{:06X}", colors["buttonText"]))
             ActionButton.Opt("+Background" . Format("0x{:06X}", colors["buttonBackground"]))
@@ -4300,10 +4506,10 @@ ShowShortcutGuide(shortcutType) {
         TextArea.Move(margin, taY, clientW, taH)
 
         ; Bottom row: [Filter] [DDL] [Search] [ActionBtn?] [Close]
-        labelW   := 50
+        labelW   := 60
         btnW     := 100
         actionW  := hasActionBtn ? 130 : 0
-        searchLabelW := 50
+        searchLabelW := 60
         gapSmall := 6
         gapBig   := 16
         gapAct   := hasActionBtn ? 10 : 0
@@ -4379,6 +4585,7 @@ Beacon_FormatShortcutRows(content) {
 }
 
 Beacon_FormatShortcutRow(line) {
+    global Beacon_LiteralRowMark
     if (!RegExMatch(line, "^(\s*)(.{1,100}):\s{2,}(.+)$", &m)) {
         if (!RegExMatch(line, "^(\s*)(.{1,100}):\s*(.+)$", &m))
             return line
@@ -4387,15 +4594,24 @@ Beacon_FormatShortcutRow(line) {
     command := Trim(m[2])
     description := Trim(m[3])
 
+    ; A translated row marked "show as written": no key detection or renaming.
+    if (SubStr(command, 1, 1) = Beacon_LiteralRowMark)
+        return m[1] . Beacon_PadShortcutDescription(description, 48) . SubStr(command, 2)
+
     if (!Beacon_LooksLikeShortcutCommand(command))
         return line
 
     command := Beacon_AddShortcutKeyPronunciations(command)
+    command := Beacon_LocalizeKeyNames(command)
 
     return m[1] . Beacon_PadShortcutDescription(description, 48) . command
 }
 
 Beacon_AddShortcutKeyPronunciations(command) {
+    ; A leading "- " is a list bullet, not the Minus key: keep it out of the naming below.
+    if (RegExMatch(command, "^-\s+(.+)$", &bullet))
+        return "- " . Beacon_AddShortcutKeyPronunciations(bullet[1])
+
     c := command
 
     c := Beacon_AddShortcutSymbolName(c, ".", "\.", "Period")
@@ -4439,6 +4655,19 @@ Beacon_AddShortcutSymbolName(text, symbol, escapedSymbol, spokenName) {
 Beacon_LooksLikeShortcutCommand(command) {
     c := Trim(command)
 
+    ; Section headers ("-- Verified: 2026 --") are never shortcut rows, even with a colon inside.
+    if (SubStr(c, 1, 2) = "--")
+        return false
+
+    ; A bulleted line ("- Arrow keys: ...") is a row only if what follows the bullet is a key.
+    ; "- Vision: Screen reader, magnifier" is a labelled note and keeps its natural order.
+    if (RegExMatch(c, "^-\s+(.+)$", &bulletRest))
+        return Beacon_LooksLikeShortcutCommand(bulletRest[1])
+
+    ; Short label words are notes, not keys ("Tip: ..." must not be laid out as a shortcut row).
+    if (RegExMatch(c, "i)^(Tip|Tips|Note|Use|See|Key|Keys|Ex|eg)$"))
+        return false
+
     if (RegExMatch(c, "i)^(Ctrl|Control|Alt|Shift|Windows key|Windows \+|Win \+|WinKey|Insert|Caps ?Lock|Narrator|NVDA|JAWS|MAGic Key|SN Key|Right Ctrl|Left Ctrl|Numpad|Num Lock|Num [0-9+\-*/.]|F[1-9][0-2]?|PrtScn|Print Screen|AppsKey)(\b|$|[^A-Za-z0-9_])"))
         return true
     if (RegExMatch(c, "i)^(Up|Down|Left|Right|Arrow|Home|End|Page Up|Page Down|Up/Down|Left/Right|Backspace|Delete|Esc|Escape|Enter|Tab|Space|Spacebar|Space bar|Any key|Mouse click|Touch|Click then drag|Scroll wheel|Drag title bar|Drag edge|Click X on OSK window|Microphone button)\b"))
@@ -4480,7 +4709,7 @@ Beacon_PadShortcutDescription(description, width) {
 ;   targets in combined guide windows.
 ; -----------------------------------------------------------------------
 Beacon_ParseSectionHeaders(content) {
-    headers  := ["All"]
+    headers  := [Beacon_AllSectionsLabel()]
     seen     := Map()
     lines    := StrSplit(content, "`n")
     numLines := lines.Length
@@ -4536,7 +4765,7 @@ Beacon_ParseSectionHeaders(content) {
 ;   acts as a hard boundary between app and AT content in combined guides).
 ; -----------------------------------------------------------------------
 Beacon_FilterToSection(content, sectionName) {
-    if (sectionName = "All")
+    if (sectionName = "All" || sectionName = Beacon_AllSectionsLabel())
         return content
 
     lines    := StrSplit(content, "`n")
@@ -4561,14 +4790,14 @@ Beacon_FilterToSection(content, sectionName) {
             ; Stop at next section boundary
             if RegExMatch(t, "^--\s+.+?\s+--$")
                 break
-            if (RegExMatch(t, "^[A-Z][A-Z\s\+]+[A-Z]$") && StrLen(t) > 6)
+            if (RegExMatch(t, "^\p{Lu}[\p{Lu}\s\+]+\p{Lu}$") && StrLen(t) > 6)
                 break
             result .= line . "`n"
         }
     }
     return (result != "")
         ? result
-        : "(No content found for section: " . sectionName . ")"
+        : L10n("(No content found for section: {1})", sectionName)
 }
 
 Beacon_ApplyContentFilters(content, sectionName, query) {
@@ -4744,18 +4973,18 @@ Beacon_GetScreenReaderWebModeNote(appType, atList) {
     if (!hasReaderModeAT)
         return ""
 
-    content := "Beacon can detect that a screen reader is running, but it cannot reliably query the current virtual cursor, browse mode, focus mode, or scan mode from outside that screen reader.`n"
+    content := L10n("Beacon can detect that a screen reader is running, but it cannot reliably query the current virtual cursor, browse mode, focus mode, or scan mode from outside that screen reader.") . "`n"
     content .= "Use the screen-reader reading mode when you want heading, link, form, table, and landmark navigation. Use the website/application mode when you want the website's own single-letter shortcuts such as J, K, L, C, or S to act on posts or messages.`n`n"
 
     for at in atList {
         if (at = "JAWS") {
-            content .= "JAWS: Insert + Z toggles the Virtual PC Cursor. Insert + 3 passes the next keystroke directly to the web page.`n"
+            content .= L10n("JAWS: Insert + Z toggles the Virtual PC Cursor. Insert + 3 passes the next keystroke directly to the web page.") . "`n"
         } else if (at = "NVDA") {
-            content .= "NVDA: NVDA + Space toggles Browse Mode and Focus Mode. NVDA + Shift + Space passes the next keystroke directly to the web page.`n"
+            content .= L10n("NVDA: NVDA + Space toggles Browse Mode and Focus Mode. NVDA + Shift + Space passes the next keystroke directly to the web page.") . "`n"
         } else if (at = "Narrator") {
-            content .= "Narrator: Narrator key + Space toggles Scan Mode. Caps Lock and Insert are the default Narrator keys.`n"
+            content .= L10n("Narrator: Narrator key + Space toggles Scan Mode. Caps Lock and Insert are the default Narrator keys.") . "`n"
         } else if (at = "SuperNova") {
-            content .= "SuperNova: use Dolphin's browse/forms or pass-key command for web apps when single-letter website shortcuts are not reaching the page.`n"
+            content .= L10n("SuperNova: use Dolphin's browse/forms or pass-key command for web apps when single-letter website shortcuts are not reaching the page.") . "`n"
         }
     }
     return content
@@ -4969,8 +5198,8 @@ ShowContextualShortcuts() {
         ShowShortcutGuide(appType)
     } else {
         ; No match at all — tooltip then main menu
-        appDisplay := (processName != "") ? processName : "this application"
-        ToolTip("No specific shortcuts found for: " . appDisplay . "`nOpening main menu...")
+        appDisplay := (processName != "") ? processName : L10n("this application")
+        ToolTip(L10n("No specific shortcuts found for: {1}`nOpening main menu...", appDisplay))
         SetTimer(() => ToolTip(), -1800)
         Sleep(300)
         ShowKeyboardMenu()
@@ -4992,7 +5221,7 @@ ShowCombinedContextualGuide(appType, atList) {
 
     if (appType != "" && ShortcutGuides.Has(appType)) {
         gd := ShortcutGuides[appType]
-        appTitle := gd.Get("title", "Application Shortcuts")
+        appTitle := L10n(gd.Get("title", "Application Shortcuts"))
         cb := gd["contentCallback"]
         appContent := (Type(cb) = "Func" || Type(cb) = "BoundFunc") ? cb() : ""
     }
@@ -5009,7 +5238,7 @@ ShowCombinedContextualGuide(appType, atList) {
         cb := atMap[key]
         if (Type(cb) != "Func" && Type(cb) != "BoundFunc")
             continue
-        atLabel   := at . (appTitle != "" ? " + " . appTitle : " Commands")
+        atLabel   := (appTitle != "") ? at . " + " . appTitle : L10n("{1} Commands", at)
         atContent := cb()
         atSections.Push(Map("label", atLabel, "content", atContent))
     }
@@ -5030,7 +5259,7 @@ ShowCombinedContextualGuide(appType, atList) {
     modeNote := Beacon_GetScreenReaderWebModeNote(appType, atList)
     if (modeNote != "") {
         combinedContent .= divider
-        combinedContent .= "  SCREEN READER MODE NOTE`n"
+        combinedContent .= "  " . StrUpper(L10n("Screen reader mode note")) . "`n"
         combinedContent .= "================================================`n`n"
         combinedContent .= modeNote
     }
@@ -5048,13 +5277,13 @@ ShowCombinedContextualGuide(appType, atList) {
     for at in atList {
         atNames .= (atNames != "" ? " + " : "") . at
     }
-    winTitle := (appTitle != "" ? appTitle : "Application Shortcuts")
+    winTitle := (appTitle != "" ? appTitle : L10n("Application Shortcuts"))
     if (atNames != "")
-        winTitle .= "  [" . atNames . " detected]"
+        winTitle .= "  " . L10n("[{1} detected]", atNames)
 
     description := appTitle != ""
-        ? "Shortcuts for " . appTitle . " — " . atNames . " overlay commands shown below."
-        : atNames . " accessibility commands for the current application."
+        ? L10n("Shortcuts for {1} — {2} overlay commands shown below.", appTitle, atNames)
+        : L10n("{1} accessibility commands for the current application.", atNames)
 
     ; ── Render the guide window ───────────────────────────────────────
     colors := Beacon_GetThemeColors()
@@ -5101,16 +5330,16 @@ ShowCombinedContextualGuide(appType, atList) {
     TextArea := CGui.Add("Edit", taOpts, combinedContent)
 
     ; ── Bottom row: filter label + DDL left, Close right ──────────────
-    FilterLabel := CGui.Add("Text", "xm y+6 w50 h24 +0x200", "Filter")
+    FilterLabel := CGui.Add("Text", "xm y+6 w60 h24 +0x200", L10n("Filter"))
     FilterDDL := CGui.Add("DropDownList", "x+6 w210 Choose1", sections)
-    SearchLabel := CGui.Add("Text", "x+10 w50 h24 +0x200", "Search:")
+    SearchLabel := CGui.Add("Text", "x+10 w60 h24 +0x200", L10n("Search:"))
     cSearchOpts := "x+6 w150 h24 -WantReturn"
     if (useExplicitThemeColors) {
         cSearchOpts .= " Background" . Format("0x{:06X}", colors["editBackground"])
         cSearchOpts .= " c" . Format("0x{:06X}", colors["editText"])
     }
     SearchEdit := CGui.Add("Edit", cSearchOpts)
-    CloseBtn  := CGui.Add("Button", "x+16 w100 h30 +0x8000", "Close")
+    CloseBtn  := CGui.Add("Button", "x+16 w100 h30 +0x8000", L10n("Close"))
 
     if (useExplicitThemeColors) {
         CloseBtn.SetFont("s10 c" . Format("0x{:06X}", colors["buttonText"]))
@@ -5181,9 +5410,9 @@ ShowCombinedContextualGuide(appType, atList) {
             taH := 60
         TextArea.Move(cMargin, taY, clientW, taH)
 
-        labelW   := 50
+        labelW   := 60
         btnW     := 100
-        searchLabelW := 50
+        searchLabelW := 60
         gapSmall := 6
         gapBig   := 16
 
@@ -5463,6 +5692,8 @@ Beacon_DetectAppShortcutType(processName, windowTitle, browserUrl := "") {
 }
 
 #Include %A_ScriptDir%\content.ahk
+#Include %A_ScriptDir%\i18n.ahk
+#Include %A_ScriptDir%\lang_es.ahk
 
 ; =============================================================================
 ;                           INITIALIZATION
@@ -5520,6 +5751,40 @@ if Beacon_IsRelaunchFlagPresent("/testupdateprompt") {
     return
 }
 
+; Test switch: "Beacon.exe /testlang" checks every guide, overlay and menu in
+; every supported language and writes lang-selftest.txt next to the program.
+; Nothing else starts and no hotkeys are registered.
+if Beacon_IsRelaunchFlagPresent("/testlang") {
+    Suspend(true)
+    Beacon_RunLanguageSelfTest()
+    ExitApp()
+}
+
+; Test switches for the updater, used by run-build-test.cmd in a scratch folder.
+;   /testupdate      installs update-source.exe (beside the program) through the
+;                    real update helper, without asking anything.
+;   /updatetestdone  is what the helper starts afterwards: it writes what the
+;                    updated copy can see to update-test-result.txt and exits.
+; Both switches work only inside the build's own scratch folders.
+if (Beacon_IsRelaunchFlagPresent("/testupdate") && InStr(A_ScriptDir, "\test-builds\update-test-")) {
+    Suspend(true)
+    Beacon_DownloadAndInstallUpdate(A_ScriptDir . "\update-source.exe", "9.9", true)
+    ExitApp()
+}
+if (Beacon_IsRelaunchFlagPresent("/updatetestdone") && InStr(A_ScriptDir, "\test-builds\update-test-")) {
+    Suspend(true)
+    Beacon_InitLanguage()   ; finds the language packs beside the program
+    result := "running as: " . A_ScriptFullPath . "`r`n"
+        . "version: " . Beacon_Version . "`r`n"
+        . "settings marker: " . IniRead(Beacon_SettingsFile, "UpdateTest", "Marker", "MISSING") . "`r`n"
+        . "language pack zz still listed: " . (Beacon_IsSupportedLang("zz") ? "yes" : "NO") . "`r`n"
+    try result .= "startup entry: " . RegRead("HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run", "BeaconUpdateTest") . "`r`n"
+    catch
+        result .= "startup entry: MISSING`r`n"
+    try FileAppend(result, A_ScriptDir . "\update-test-result.txt", "UTF-8")
+    ExitApp()
+}
+
 ; Use AutoHotkey's UIAccess runtime for the source version when available.
 ; This improves legacy hotkey reliability while focus is inside assistive
 ; technology windows that also run with UIAccess, such as JAWS.
@@ -5540,11 +5805,17 @@ Beacon_CleanupPendingFile(Beacon_IsRelaunchFlagPresent("/postmove"))
 ; created by InitBeaconMenu() is born under the correct uxtheme context
 Beacon_EnableDarkModeForApp()
 
+; Pick the interface language before any menu or window is built
+Beacon_InitLanguage()
+
 ; Build the native Menu() tree from MenuStructure
 InitBeaconMenu()
 
 ; Build the AT+App combination content map
 InitATAppCombos()
+
+; Route every guide's text through the translation layer
+Beacon_WrapContentCallbacks()
 
 ; Load saved hotkey preferences from Beacon_Settings.ini (creates defaults if absent)
 Beacon_LoadSettings()
@@ -5560,6 +5831,14 @@ Beacon_SetupThemeMonitoring()
 
 ; Register for theme change notifications
 OnMessage(0x001A, (*) => Beacon_OnThemeChange()) ; WM_WININICHANGE
+
+; Started by the update helper when it could not replace the program: say so,
+; and do not ask about the same update again until tomorrow.
+if Beacon_IsRelaunchFlagPresent("/updatefailed") {
+    try IniWrite(DateAdd(A_Now, 1, "Days"), Beacon_SettingsFile, "Updates", "RemindAfter")
+    SetTimer(() => MsgBox(L10n("Beacon could not install the update, so the version you had is still running. Nothing was changed. If Beacon is in a protected folder, move it somewhere like Documents and use Check for updates in Settings to try again."),
+        L10n("Beacon Update Failed"), 48|4096), -1500)
+}
 
 ; Check for a newer version after a short delay so startup is not held up.
 ; The timer fires once (-5000 = one-shot after 5 seconds) and does nothing

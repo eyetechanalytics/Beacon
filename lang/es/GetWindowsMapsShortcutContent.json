@@ -1,0 +1,188 @@
+{
+ "WINDOWS MAPS APP SHORTCUTS": "ATAJOS DE TECLADO DE LA APLICACIÓN MAPAS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Arrow Keys\tPan map in direction": [
+  "Arrow Keys",
+  "Desplazar el mapa en esa dirección"
+ ],
+ "Page Up/Page Down\tZoom in/out": [
+  "Page Up/Page Down",
+  "Acercar / alejar"
+ ],
+ "Plus (+) / Minus (-)\tZoom in/out": [
+  "Plus (+) / Minus (-)",
+  "Acercar / alejar"
+ ],
+ "Ctrl + Plus (+)\tZoom in": [
+  "Ctrl + Plus (+)",
+  "Acercar"
+ ],
+ "Ctrl + Minus (-)\tZoom out": [
+  "Ctrl + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + 0\tReset zoom to default": [
+  "Ctrl + 0",
+  "Restablecer el zoom predeterminado"
+ ],
+ "Home\tGo to current location": [
+  "Home",
+  "Ir a la ubicación actual"
+ ],
+ "Ctrl + H\tGo to home location": [
+  "Ctrl + H",
+  "Ir a la ubicación de casa"
+ ],
+ "Ctrl + L\tGo to current location": [
+  "Ctrl + L",
+  "Ir a la ubicación actual"
+ ],
+ "-- Search and Directions --": "-- Búsqueda e indicaciones --",
+ "Ctrl + F\tSearch for places": [
+  "Ctrl + F",
+  "Buscar lugares"
+ ],
+ "Ctrl + D\tGet directions": [
+  "Ctrl + D",
+  "Obtener indicaciones"
+ ],
+ "Ctrl + Shift + D\tClear directions": [
+  "Ctrl + Shift + D",
+  "Borrar las indicaciones"
+ ],
+ "Enter\tStart navigation/search": [
+  "Enter",
+  "Iniciar la navegación o la búsqueda"
+ ],
+ "Esc\tClose search or cancel operation": [
+  "Esc",
+  "Cerrar la búsqueda o cancelar la operación"
+ ],
+ "Ctrl + R\tReverse directions": [
+  "Ctrl + R",
+  "Invertir las indicaciones"
+ ],
+ "-- Views --": "-- Vistas --",
+ "Ctrl + 1\tRoad view": [
+  "Ctrl + 1",
+  "Vista de carretera"
+ ],
+ "Ctrl + 2\tAerial view": [
+  "Ctrl + 2",
+  "Vista aérea"
+ ],
+ "Ctrl + 3\tStreetside view (if available)": [
+  "Ctrl + 3",
+  "Vista a pie de calle (si existe)"
+ ],
+ "Ctrl + 4\t3D view": [
+  "Ctrl + 4",
+  "Vista 3D"
+ ],
+ "V\tToggle between road and aerial view": [
+  "V",
+  "Alternar entre la vista de carretera y la aérea"
+ ],
+ "Ctrl + M\tMap styles": [
+  "Ctrl + M",
+  "Estilos de mapa"
+ ],
+ "F11\tFull screen mode": [
+  "F11",
+  "Modo de pantalla completa"
+ ],
+ "Esc\tExit full screen": [
+  "Esc",
+  "Salir de la pantalla completa"
+ ],
+ "-- Favorites and Collections --": "-- Favoritos y colecciones --",
+ "Ctrl + B\tAdd to favorites": [
+  "Ctrl + B",
+  "Añadir a favoritos"
+ ],
+ "Ctrl + Shift + B\tShow favorites": [
+  "Ctrl + Shift + B",
+  "Mostrar los favoritos"
+ ],
+ "Ctrl + K\tAdd to collection": [
+  "Ctrl + K",
+  "Añadir a una colección"
+ ],
+ "Ctrl + Shift + K\tShow collections": [
+  "Ctrl + Shift + K",
+  "Mostrar las colecciones"
+ ],
+ "Delete\tRemove from favorites/collection": [
+  "Delete",
+  "Quitar de favoritos o de la colección"
+ ],
+ "-- Sharing and Printing --": "-- Compartir e imprimir --",
+ "Ctrl + S\tShare location": [
+  "Ctrl + S",
+  "Compartir la ubicación"
+ ],
+ "Ctrl + P\tPrint map": [
+  "Ctrl + P",
+  "Imprimir el mapa"
+ ],
+ "Ctrl + C\tCopy link to location": [
+  "Ctrl + C",
+  "Copiar el vínculo de la ubicación"
+ ],
+ "-- Traffic and Information --": "-- Tráfico e información --",
+ "Ctrl + T\tToggle traffic information": [
+  "Ctrl + T",
+  "Mostrar u ocultar la información de tráfico"
+ ],
+ "Ctrl + I\tShow/hide map information": [
+  "Ctrl + I",
+  "Mostrar u ocultar la información del mapa"
+ ],
+ "I\tShow information about location": [
+  "I",
+  "Mostrar información sobre la ubicación"
+ ],
+ "-- General --": "-- General --",
+ "F5\tRefresh map": [
+  "F5",
+  "Actualizar el mapa"
+ ],
+ "Ctrl + ,\tOpen settings": [
+  "Ctrl + ,",
+  "Abrir la configuración"
+ ],
+ "Alt + Left Arrow\tGo back to previous view": [
+  "Alt + Left Arrow",
+  "Volver a la vista anterior"
+ ],
+ "Alt + Right Arrow\tGo forward": [
+  "Alt + Right Arrow",
+  "Ir adelante"
+ ],
+ "Ctrl + N\tNew route": [
+  "Ctrl + N",
+  "Ruta nueva"
+ ],
+ "Ctrl + W\tClose current operation": [
+  "Ctrl + W",
+  "Cerrar la operación actual"
+ ],
+ "-- Mouse Alternatives --": "-- Alternativas al mouse --",
+ "Spacebar\tCenter map on current location": [
+  "Spacebar",
+  "Centrar el mapa en la ubicación actual"
+ ],
+ "Enter\tSelect highlighted location": [
+  "Enter",
+  "Seleccionar la ubicación resaltada"
+ ],
+ "Tab\tMove between UI elements": [
+  "Tab",
+  "Moverse entre los elementos de la interfaz"
+ ],
+ "Shift + Tab\tMove backward between UI elements": [
+  "Shift + Tab",
+  "Moverse hacia atrás entre los elementos de la interfaz"
+ ],
+ "Note: The Windows Maps app is retired. It was removed from the Microsoft Store in July 2025, is no longer preinstalled from Windows 11 24H2, and the final update made it nonfunctional. Microsoft points users to https://www.bing.com/maps. The shortcuts above are unverified legacy information.": "Nota: la aplicación Mapas de Windows está retirada. Se quitó de Microsoft Store en julio de 2025, ya no viene instalada desde Windows 11 24H2 y la última actualización la dejó sin funcionar. Microsoft remite a https://www.bing.com/maps. Los atajos anteriores son información antigua sin comprobar."
+}

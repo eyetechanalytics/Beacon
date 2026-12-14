@@ -1,0 +1,271 @@
+{
+ "WINDOWS TASK MANAGER SHORTCUTS": "ATAJOS DE TECLADO DEL ADMINISTRADOR DE TAREAS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Opening Task Manager --": "-- Abrir el Administrador de tareas --",
+ "Ctrl + Shift + Esc\tOpen Task Manager directly": [
+  "Ctrl + Shift + Esc",
+  "Abrir el Administrador de tareas directamente"
+ ],
+ "Ctrl + Alt + Delete\tSecurity screen (choose Task Manager)": [
+  "Ctrl + Alt + Delete",
+  "Pantalla de seguridad (elija Administrador de tareas)"
+ ],
+ "Windows + X, then T\tOpen via Quick Link menu": [
+  "Windows + X, then T",
+  "Abrirlo desde el menú de vínculos rápidos"
+ ],
+ "-- Navigation Between Tabs --": "-- Navegación entre pestañas --",
+ "Ctrl + Tab\tNext tab": [
+  "Ctrl + Tab",
+  "Pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tPrevious tab": [
+  "Ctrl + Shift + Tab",
+  "Pestaña anterior"
+ ],
+ "Ctrl + 1\tProcesses tab": [
+  "Ctrl + 1",
+  "Pestaña Procesos"
+ ],
+ "Ctrl + 2\tPerformance tab": [
+  "Ctrl + 2",
+  "Pestaña Rendimiento"
+ ],
+ "Ctrl + 3\tApp history tab": [
+  "Ctrl + 3",
+  "Pestaña Historial de aplicaciones"
+ ],
+ "Ctrl + 4\tStartup tab": [
+  "Ctrl + 4",
+  "Pestaña Inicio"
+ ],
+ "Ctrl + 5\tUsers tab": [
+  "Ctrl + 5",
+  "Pestaña Usuarios"
+ ],
+ "Ctrl + 6\tDetails tab": [
+  "Ctrl + 6",
+  "Pestaña Detalles"
+ ],
+ "Ctrl + 7\tServices tab": [
+  "Ctrl + 7",
+  "Pestaña Servicios"
+ ],
+ "-- Process Management --": "-- Gestión de procesos --",
+ "Delete or End\tEnd selected task/process": [
+  "Delete or End",
+  "Finalizar la tarea o el proceso seleccionado"
+ ],
+ "Shift + Delete\tForce end process tree": [
+  "Shift + Delete",
+  "Forzar el fin del árbol de procesos"
+ ],
+ "Alt + E\tEnd task (via menu)": [
+  "Alt + E",
+  "Finalizar tarea (por el menú)"
+ ],
+ "Ctrl + Shift + N\tCreate new task (Run new task)": [
+  "Ctrl + Shift + N",
+  "Crear una tarea nueva (Ejecutar nueva tarea)"
+ ],
+ "F5\tRefresh/update view": [
+  "F5",
+  "Actualizar la vista"
+ ],
+ "Spacebar\tPause/resume updates": [
+  "Spacebar",
+  "Pausar o reanudar las actualizaciones"
+ ],
+ "-- View Options --": "-- Opciones de vista --",
+ "Alt + V\tView menu": [
+  "Alt + V",
+  "Menú Ver"
+ ],
+ "Ctrl + R\tRefresh now": [
+  "Ctrl + R",
+  "Actualizar ahora"
+ ],
+ "Ctrl + U\tUpdate speed (via Options menu)": [
+  "Ctrl + U",
+  "Velocidad de actualización (por el menú Opciones)"
+ ],
+ "Enter\tProperties of selected item": [
+  "Enter",
+  "Propiedades del elemento seleccionado"
+ ],
+ "Alt + Enter\tProperties of selected item": [
+  "Alt + Enter",
+  "Propiedades del elemento seleccionado"
+ ],
+ "-- Navigation Within Tabs --": "-- Navegación dentro de las pestañas --",
+ "Up/Down Arrow\tNavigate through list items": [
+  "Up/Down Arrow",
+  "Moverse por los elementos de la lista"
+ ],
+ "Page Up/Page Down\tNavigate by page": [
+  "Page Up/Page Down",
+  "Moverse página por página"
+ ],
+ "Home\tGo to first item": [
+  "Home",
+  "Ir al primer elemento"
+ ],
+ "End\tGo to last item": [
+  "End",
+  "Ir al último elemento"
+ ],
+ "Tab\tMove between sections/panes": [
+  "Tab",
+  "Moverse entre secciones o paneles"
+ ],
+ "Shift + Tab\tMove backward between sections": [
+  "Shift + Tab",
+  "Moverse hacia atrás entre secciones"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all items": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos"
+ ],
+ "Ctrl + Click\tMulti-select items": [
+  "Ctrl + Click",
+  "Seleccionar varios elementos"
+ ],
+ "Shift + Click\tSelect range of items": [
+  "Shift + Click",
+  "Seleccionar un rango de elementos"
+ ],
+ "Shift + Arrow Keys\tExtend selection": [
+  "Shift + Arrow Keys",
+  "Ampliar la selección"
+ ],
+ "-- Detailed View Options --": "-- Opciones de la vista detallada --",
+ "Right-click header\tColumn options": [
+  "Right-click header",
+  "Opciones de columnas"
+ ],
+ "Click column header\tSort by that column": [
+  "Click column header",
+  "Ordenar por esa columna"
+ ],
+ "Shift + Click header\tSecondary sort": [
+  "Shift + Click header",
+  "Orden secundario"
+ ],
+ "-- Performance Tab --": "-- Pestaña Rendimiento --",
+ "C\tCPU graph": [
+  "C",
+  "Gráfico de CPU"
+ ],
+ "M\tMemory graph": [
+  "M",
+  "Gráfico de memoria"
+ ],
+ "D\tDisk graph": [
+  "D",
+  "Gráfico de disco"
+ ],
+ "N\tNetwork graph": [
+  "N",
+  "Gráfico de red"
+ ],
+ "G\tGPU graph (if available)": [
+  "G",
+  "Gráfico de GPU (si existe)"
+ ],
+ "-- Services Tab --": "-- Pestaña Servicios --",
+ "S\tStart service": [
+  "S",
+  "Iniciar el servicio"
+ ],
+ "T\tStop service": [
+  "T",
+  "Detener el servicio"
+ ],
+ "R\tRestart service": [
+  "R",
+  "Reiniciar el servicio"
+ ],
+ "Enter\tService properties": [
+  "Enter",
+  "Propiedades del servicio"
+ ],
+ "-- General --": "-- General --",
+ "F1\tHelp": [
+  "F1",
+  "Ayuda"
+ ],
+ "Alt + F4\tClose Task Manager": [
+  "Alt + F4",
+  "Cerrar el Administrador de tareas"
+ ],
+ "Esc\tClose or cancel": [
+  "Esc",
+  "Cerrar o cancelar"
+ ],
+ "Ctrl + F\tFind process (in some versions)": [
+  "Ctrl + F",
+  "Buscar un proceso (en algunas versiones)"
+ ],
+ "-- Windows 11 Task Manager (22H2+) Redesigned Navigation --": "-- Navegación rediseñada del Administrador de tareas de Windows 11 (22H2 y posteriores) --",
+ "The Windows 11 Task Manager uses a left-hand side-nav pane (hamburger menu) instead of tabs. Ctrl+1..Ctrl+7 still work to jump to the equivalent pages:": "El Administrador de tareas de Windows 11 usa un panel de navegación a la izquierda (menú de hamburguesa) en lugar de pestañas. Ctrl+1 a Ctrl+7 siguen llevando a las páginas equivalentes:",
+ "Ctrl + 1\tProcesses page": [
+  "Ctrl + 1",
+  "Página Procesos"
+ ],
+ "Ctrl + 2\tPerformance page": [
+  "Ctrl + 2",
+  "Página Rendimiento"
+ ],
+ "Ctrl + 3\tApp history page": [
+  "Ctrl + 3",
+  "Página Historial de aplicaciones"
+ ],
+ "Ctrl + 4\tStartup apps page": [
+  "Ctrl + 4",
+  "Página Aplicaciones de inicio"
+ ],
+ "Ctrl + 5\tUsers page": [
+  "Ctrl + 5",
+  "Página Usuarios"
+ ],
+ "Ctrl + 6\tDetails page": [
+  "Ctrl + 6",
+  "Página Detalles"
+ ],
+ "Ctrl + 7\tServices page": [
+  "Ctrl + 7",
+  "Página Servicios"
+ ],
+ "Ctrl + K\tOpen Settings (gear icon)": [
+  "Ctrl + K",
+  "Abrir Configuración (icono del engranaje)"
+ ],
+ "Ctrl + N\tRun new task (replaces the old File menu)": [
+  "Ctrl + N",
+  "Ejecutar nueva tarea (sustituye al antiguo menú Archivo)"
+ ],
+ "Alt + E\tEnd task on selected process": [
+  "Alt + E",
+  "Finalizar la tarea del proceso seleccionado"
+ ],
+ "Alt + N\tRun new task (keyboard equivalent of button)": [
+  "Alt + N",
+  "Ejecutar nueva tarea (equivalente al botón)"
+ ],
+ "Ctrl + F (22H2+)\tFilter processes (search box at top)": [
+  "Ctrl + F (22H2+)",
+  "Filtrar procesos (cuadro de búsqueda de arriba)"
+ ],
+ "Esc\tClear filter / close search": [
+  "Esc",
+  "Quitar el filtro / cerrar la búsqueda"
+ ],
+ "-- Efficiency Mode (Windows 11 22H2+) --": "-- Modo de eficiencia (Windows 11 22H2 y posteriores) --",
+ "With a process selected on the Processes page:": "Con un proceso seleccionado en la página Procesos:",
+ "Alt + V, then F\tEfficiency mode toggle (throttle app CPU / EcoQoS)": [
+  "Alt + V, then F",
+  "Activar o desactivar el modo de eficiencia (limita la CPU de la aplicación)"
+ ],
+ "(Or right-click > Efficiency mode)": "(O clic derecho > Modo de eficiencia)",
+ "Note: Task Manager in Windows 11 22H2 was redesigned with a hamburger-nav side pane, dark mode, an efficiency mode, and a heatmap for the Processes list; 23H2 added live kernel memory dump. Windows 10 Task Manager retains the classic tab layout. Ctrl+Alt+Delete > Task Manager is the only way to launch it with no interactive desktop (e.g. from lock screen).": "Nota: el Administrador de tareas de Windows 11 22H2 se rediseñó con un panel de navegación lateral, modo oscuro, modo de eficiencia y un mapa de calor en la lista de procesos; la 23H2 añadió el volcado de memoria del kernel en vivo. En Windows 10 conserva las pestañas clásicas. Ctrl+Alt+Supr > Administrador de tareas es la única forma de abrirlo sin escritorio interactivo (por ejemplo, desde la pantalla de bloqueo)."
+}

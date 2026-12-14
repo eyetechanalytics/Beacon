@@ -1,0 +1,355 @@
+[
+"-- Cell Reading --",
+[
+"Insert + Numpad 5",
+"Read current cell contents"
+],
+[
+"Insert + C",
+"Say the coordinates of the current cell"
+],
+[
+"Insert + Shift + Up Arrow",
+"Read current row"
+],
+[
+"Insert + Ctrl + Up Arrow",
+"Read current column"
+],
+[
+"Insert + Tab",
+"Read cell address and coordinates"
+],
+[
+"Insert + Shift + Page Up",
+"Read to end of row from current cell"
+],
+[
+"Insert + Shift + Home",
+"Read from start of row to current cell"
+],
+[
+"Insert + Ctrl + Home",
+"Read from top of column to current cell"
+],
+[
+"Insert + Ctrl + Page Up",
+"Read to bottom of column from current cell"
+],
+[
+"Insert + W",
+"Say a list of common Excel shortcuts"
+],
+[
+"Numpad 5",
+"Read character at cursor in edit mode"
+],
+"JAWS automatically announces cell address and content when",
+"navigating with arrow keys (column header + row number + value).",
+"-- Formula Reading --",
+[
+"F2",
+"Enter cell edit mode; JAWS reads formula in formula bar"
+],
+[
+"Insert + Ctrl + F2",
+"Say a cell's formula"
+],
+[
+"Insert + Ctrl + F2 (x2)",
+"Put the cell's formula in the Virtual Viewer"
+],
+[
+"Insert + Numpad 5",
+"While in edit mode: read the full formula"
+],
+[
+"Insert + F",
+"Report cell formatting (number format, font, borders)"
+],
+[
+"Escape",
+"Exit edit mode; JAWS announces calculated result"
+],
+"-- Row/Column Title Reading --",
+[
+"Insert + Alt + Shift + R",
+"Say the row title for the current cell"
+],
+[
+"Insert + Alt + Shift + C",
+"Say the column title for the current cell"
+],
+[
+"Insert + Delete",
+"Say the row total"
+],
+[
+"Insert + NumPad Enter",
+"Say the column total"
+],
+"-- Setting Row/Column Title Ranges --",
+[
+"Insert + Ctrl + Alt + R",
+"Set the Row Titles Range"
+],
+"Defines selected columns as containing row titles for the current region.",
+[
+"Insert + Ctrl + Alt + C",
+"Set the Column Titles Range"
+],
+"Defines selected rows as containing column titles for the current region.",
+"-- Range & Sheet Navigation --",
+[
+"Ctrl + G / F5",
+"Go To dialog; JAWS announces destination cell"
+],
+[
+"Insert + F3",
+"JAWS Find within spreadsheet"
+],
+[
+"Ctrl + Page Down",
+"Move to next worksheet; JAWS announces sheet name"
+],
+[
+"Ctrl + Page Up",
+"Move to previous worksheet; JAWS announces sheet name"
+],
+[
+"Ctrl + Shift + S",
+"Move to a particular worksheet by name"
+],
+[
+"Ctrl + Shift + Page Down",
+"Select next worksheet (extends sheet selection)"
+],
+[
+"Ctrl + Shift + Page Up",
+"Select prior worksheet"
+],
+[
+"Ctrl + Home",
+"Move to cell A1; JAWS announces position"
+],
+[
+"Ctrl + End",
+"Move to last used cell; JAWS announces position"
+],
+[
+"Ctrl + Arrow Key",
+"Jump to edge of data region; JAWS announces cell"
+],
+"-- Worksheet Management --",
+[
+"Insert + Shift + S",
+"Manage worksheets (rename, add, delete, reorder)"
+],
+"-- AutoFilter & Dropdowns --",
+[
+"Alt + Down Arrow",
+"Open AutoFilter dropdown or data validation list"
+],
+[
+"Arrow Keys",
+"Navigate filter options (JAWS reads each item)"
+],
+[
+"Space",
+"Check/uncheck item in AutoFilter list"
+],
+[
+"Enter",
+"Apply filter selection"
+],
+[
+"Alt + Up Arrow",
+"Close filter dropdown without changing"
+],
+[
+"Ctrl + Shift + L",
+"Toggle AutoFilter on/off; JAWS announces state"
+],
+"-- Comments & Notes --",
+"JAWS announces 'Contains note' when navigating to a cell with a note",
+[
+"Shift + F2",
+"Insert or edit cell note; JAWS reads note text"
+],
+[
+"Ctrl + Shift + Apostrophe",
+"List all cells with notes on the current worksheet"
+],
+[
+"Alt + Shift + Apostrophe",
+"Say a cell's note or comment if visible"
+],
+[
+"Insert + Numpad 5",
+"Read note content when note cell is selected"
+],
+"-- List Dialogs --",
+[
+"Insert + Shift + F",
+"List cells with formulas in the worksheet"
+],
+[
+"Ctrl + Shift + D",
+"List cells with data visible in the active window"
+],
+[
+"Insert + Shift + R",
+"List cells with data in the current row"
+],
+[
+"Insert + Shift + C",
+"List cells with data in the current column"
+],
+[
+"Ctrl + Shift + B",
+"List cells at horizontal and vertical page breaks"
+],
+[
+"Ctrl + Shift + O",
+"Select an object on the worksheet"
+],
+[
+"Ctrl + Shift + T",
+"Show the content of a text box on the worksheet"
+],
+"-- Charts & Objects --",
+[
+"Insert + Alt + C",
+"Select the active chart on the current worksheet"
+],
+[
+"Ctrl + Insert + C",
+"Display the active selected chart in the Virtual Viewer"
+],
+[
+"F6 (when chart selected)",
+"Enter chart; JAWS announces chart title and type"
+],
+[
+"Arrow Keys (in chart)",
+"Navigate chart elements; JAWS reads series and values"
+],
+[
+"Enter (on chart element)",
+"Get detailed reading of selected element"
+],
+[
+"Escape",
+"Exit chart navigation"
+],
+"-- Hyperlinks & Cell Info --",
+[
+"Insert + F7",
+"Spell check"
+],
+[
+"Alt + Shift + H",
+"Say the hyperlink address for a cell containing a hyperlink"
+],
+[
+"Alt + Shift + B",
+"Describe the border of the active cell"
+],
+[
+"Alt + Shift + V",
+"Announce coordinates of the range of cells visible in the active window"
+],
+[
+"Alt + Shift + G",
+"Say the status of gridlines in the active window"
+],
+"-- Monitor Cells --",
+[
+"Insert + Shift + 1 through 0",
+"Set up to 10 monitor cells for the current worksheet"
+],
+"(Number row keys 1-0, not numpad)",
+[
+"Alt + Shift + 1 through 0",
+"Say any of the 10 monitor cells for this sheet"
+],
+[
+"Ctrl + Shift + M",
+"Move to a monitor cell"
+],
+[
+"Ctrl + Shift + Grave Accent",
+"Return to the last cell with focus before moving to a monitor cell"
+],
+"-- Cell Markers / Place Markers --",
+[
+"Ctrl + Windows + K",
+"Set a Cell Marker / Place Marker"
+],
+[
+"Insert + Space, M",
+"Select cells between existing Cell Marker and current cell"
+],
+[
+"Shift + Insert + Down Arrow",
+"Review selected cells"
+],
+[
+"Shift + Alt + Windows + K",
+"Move to Cell Marker location in current sheet"
+],
+[
+"Alt + Shift + K",
+"Move to next available Cell Marker in a subsequent sheet"
+],
+[
+"Ctrl + Windows + Shift + K",
+"Move to previous available Cell Marker in a prior sheet"
+],
+[
+"Ctrl + Alt + Windows + K",
+"List all Cell Markers in current workbook"
+],
+"-- Status Bar & Selection Reading --",
+[
+"Insert + Page Down",
+"Read status bar (Sum, Average, Count of selection)"
+],
+[
+"Insert + Shift + Down Arrow",
+"Read current selection"
+],
+[
+"Ctrl + Shift + End",
+"Extend selection to last used cell"
+],
+[
+"Ctrl + Shift + Home",
+"Extend selection to cell A1"
+],
+"-- Verbosity & Settings --",
+[
+"Insert + V",
+"Open JAWS Quick Settings (cell verbosity, headers)"
+],
+[
+"Insert + Shift + V",
+"Virtualize the current control"
+],
+[
+"Ctrl + Shift + V",
+"Say the data validation input message for the current cell"
+],
+[
+"Insert + 2",
+"Cycle typing echo (characters, words, both, none)"
+],
+[
+"Insert + 3",
+"Pass the next key through to the application"
+],
+[
+"Insert + Space, F1",
+"Ask Vispero Companion for help (named FSCompanion before JAWS 2027)"
+]
+]

@@ -1,0 +1,165 @@
+{
+ "-- Scan Mode (navigate document structure) --": "-- Modo de examen (moverse por la estructura del documento) --",
+ "CapsLock + Space\tToggle Scan Mode on/off": [
+  "CapsLock + Space",
+  "Activar o desactivar el modo de examen"
+ ],
+ "H / Shift + H\tNext/Previous heading (Scan Mode)": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior (modo de examen)"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading level 1-6 (Scan Mode)": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6 (modo de examen)"
+ ],
+ "K / Shift + K\tNext/Previous link (Scan Mode)": [
+  "K / Shift + K",
+  "Enlace siguiente/anterior (modo de examen)"
+ ],
+ "T / Shift + T\tNext/Previous table (Scan Mode)": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior (modo de examen)"
+ ],
+ "B / Shift + B\tNext/Previous button (Scan Mode)": [
+  "B / Shift + B",
+  "Botón siguiente/anterior (modo de examen)"
+ ],
+ "F / Shift + F\tNext/Previous form field (Scan Mode)": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior (modo de examen)"
+ ],
+ "G / Shift + G\tNext/Previous graphic (Scan Mode)": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior (modo de examen)"
+ ],
+ "Enter\tExit Scan Mode and interact with selected element": [
+  "Enter",
+  "Salir del modo de examen e interactuar con el elemento seleccionado"
+ ],
+ "Escape\tExit Scan Mode": [
+  "Escape",
+  "Salir del modo de examen"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "CapsLock + Down Arrow\tStart reading document": [
+  "CapsLock + Down Arrow",
+  "Empezar a leer el documento"
+ ],
+ "CapsLock + I\tRead current line": [
+  "CapsLock + I",
+  "Leer la línea actual"
+ ],
+ "CapsLock + Ctrl + Comma\tRead current sentence": [
+  "CapsLock + Ctrl + Comma",
+  "Leer la oración actual"
+ ],
+ "CapsLock + Ctrl + Period\tRead next sentence": [
+  "CapsLock + Ctrl + Period",
+  "Leer la oración siguiente"
+ ],
+ "Ctrl + CapsLock + K\tRead current paragraph": [
+  "Ctrl + CapsLock + K",
+  "Leer el párrafo actual"
+ ],
+ "CapsLock + K\tRead current word": [
+  "CapsLock + K",
+  "Leer la palabra actual"
+ ],
+ "CapsLock + L\tRead next word": [
+  "CapsLock + L",
+  "Leer la palabra siguiente"
+ ],
+ "CapsLock + J\tRead previous word": [
+  "CapsLock + J",
+  "Leer la palabra anterior"
+ ],
+ "CapsLock + Comma\tRead current character": [
+  "CapsLock + Comma",
+  "Leer el carácter actual"
+ ],
+ "CapsLock + Tab\tRead item (press twice to spell it)": [
+  "CapsLock + Tab",
+  "Leer el elemento (púlselo dos veces para deletrearlo)"
+ ],
+ "CapsLock + R\tRead from cursor to end of page/section": [
+  "CapsLock + R",
+  "Leer desde el cursor hasta el final de la página o sección"
+ ],
+ "CapsLock + 0\tRead item extended description / alt text": [
+  "CapsLock + 0",
+  "Leer la descripción ampliada o el texto alternativo del elemento"
+ ],
+ "Ctrl\tStop Narrator reading": [
+  "Ctrl",
+  "Detener la lectura del Narrador"
+ ],
+ "-- Formatting & Document Information --": "-- Formato e información del documento --",
+ "CapsLock + F\tRead next group of formatting information": [
+  "CapsLock + F",
+  "Leer el siguiente grupo de información de formato"
+ ],
+ "CapsLock + T\tRead window title": [
+  "CapsLock + T",
+  "Leer el título de la ventana"
+ ],
+ "CapsLock + F2\tShow Narrator commands available for current item": [
+  "CapsLock + F2",
+  "Mostrar los comandos del Narrador disponibles para el elemento actual"
+ ],
+ "CapsLock + Backslash\tRead the status bar (Windows 11)": [
+  "CapsLock + Backslash",
+  "Leer la barra de estado (Windows 11)"
+ ],
+ "CapsLock + Enter\tDo primary action on current item": [
+  "CapsLock + Enter",
+  "Realizar la acción principal en el elemento actual"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Ctrl + Alt + Arrow\tNavigate table cells (Narrator reads cell contents)": [
+  "Ctrl + Alt + Arrow",
+  "Moverse por las celdas de la tabla (el Narrador lee el contenido de cada celda)"
+ ],
+ "Ctrl + Shift + Alt + Right Arrow\tRead current row": [
+  "Ctrl + Shift + Alt + Right Arrow",
+  "Leer la fila actual"
+ ],
+ "Ctrl + Shift + Alt + Down Arrow\tRead current column": [
+  "Ctrl + Shift + Alt + Down Arrow",
+  "Leer la columna actual"
+ ],
+ "Narrator announces table row and column positions when navigating cells": "El Narrador anuncia la posición de fila y de columna al moverse por las celdas de una tabla",
+ "-- Spell Check & Grammar --": "-- Ortografía y gramática --",
+ "F7\tOpen spell check; Narrator reads misspelled word": [
+  "F7",
+  "Abrir la revisión ortográfica; el Narrador lee la palabra mal escrita"
+ ],
+ "Alt + F7\tJump to next spelling or grammar error": [
+  "Alt + F7",
+  "Ir al siguiente error de ortografía o gramática"
+ ],
+ "Narrator reads 'Spelling Error' or 'Grammar Error' on flagged text": "El Narrador anuncia el error de ortografía o de gramática en el texto marcado",
+ "In Spelling dialog: Narrator reads suggestions; use arrow keys to select": "En el cuadro de ortografía: el Narrador lee las sugerencias; use las teclas de flecha para elegir",
+ "-- Track Changes & Comments --": "-- Control de cambios y comentarios --",
+ "Ctrl + ]\tMove to next tracked change": [
+  "Ctrl + ]",
+  "Ir al siguiente cambio registrado (tecla no comprobada en Word en español)"
+ ],
+ "Ctrl + [\tMove to previous tracked change": [
+  "Ctrl + [",
+  "Ir al cambio registrado anterior (tecla no comprobada en Word en español)"
+ ],
+ "Narrator reads comment text automatically when cursor is near a comment": "El Narrador lee automáticamente el texto del comentario cuando el cursor está cerca de un comentario",
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "CapsLock + V\tIncrease verbosity (Shift + CapsLock + V decreases)": [
+  "CapsLock + V",
+  "Aumentar el nivel de detalle (Mayús + Bloq Mayús + V lo disminuye)"
+ ],
+ "CapsLock + Z\tLock Narrator key (CapsLock stays active for Narrator)": [
+  "CapsLock + Z",
+  "Bloquear la tecla Narrador (Bloq Mayús queda activa para el Narrador)"
+ ],
+ "Windows + Ctrl + N\tOpen Narrator settings": [
+  "Windows + Ctrl + N",
+  "Abrir la configuración del Narrador"
+ ]
+}

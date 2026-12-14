@@ -1,0 +1,39 @@
+[
+"-- General NVDA + Office Application Commands --",
+[
+"NVDA + Space",
+"Toggle Browse Mode / Focus Mode"
+],
+[
+"NVDA + Down Arrow",
+"Read from cursor to end"
+],
+[
+"NVDA + Up Arrow",
+"Read current line"
+],
+[
+"NVDA + F7",
+"Elements List (headings, links, annotations)"
+],
+[
+"NVDA + Ctrl + F",
+"NVDA Find dialog"
+],
+[
+"NVDA + F",
+"Report font/formatting at cursor"
+],
+[
+"NVDA + Alt + C",
+"Report comment in Word or note in Excel at the cursor"
+],
+[
+"NVDA + Shift + C / NVDA + Shift + R",
+"Set column / row headers in Word and Excel tables"
+],
+[
+"Ctrl + Alt + Arrows",
+"Navigate table cells with header announcements"
+]
+]

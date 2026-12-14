@@ -1,0 +1,203 @@
+[
+"COMMON CTRL KEYBOARD SHORTCUTS",
+"-- General Application / Document Control --",
+[
+"Ctrl + A",
+"Select all content"
+],
+[
+"Ctrl + C",
+"Copy selected item(s)"
+],
+[
+"Ctrl + X",
+"Cut selected item(s)"
+],
+[
+"Ctrl + V",
+"Paste item(s) from clipboard"
+],
+[
+"Ctrl + Shift + V",
+"Paste as plain text (may not work in all applications)"
+],
+[
+"Ctrl + Insert",
+"Copy the selected item(s) (same as Ctrl + C)"
+],
+[
+"Ctrl + Esc",
+"Open the Start menu"
+],
+[
+"Ctrl + Alt + Tab",
+"View thumbnails of all open apps; use the arrow keys to switch"
+],
+[
+"Ctrl + Shift + Esc",
+"Open Task Manager"
+],
+[
+"Ctrl + Z",
+"Undo an action"
+],
+[
+"Ctrl + Y",
+"Redo an action"
+],
+[
+"Ctrl + S",
+"Save the current file"
+],
+[
+"Ctrl + O",
+"Open a file"
+],
+[
+"Ctrl + N",
+"Open a new document, window, or file"
+],
+[
+"Ctrl + P",
+"Print the current document"
+],
+[
+"Ctrl + F",
+"Open a Find dialog (search within document/page)"
+],
+[
+"Ctrl + H",
+"Open Find and Replace dialog"
+],
+[
+"Ctrl + W",
+"Close the current window or tab"
+],
+[
+"Ctrl + F4",
+"Close the active document (in apps that allow multiple documents to be open simultaneously)"
+],
+"-- Text Editing & Navigation --",
+[
+"Ctrl + Right Arrow",
+"Move the cursor to the beginning of the next word"
+],
+[
+"Ctrl + Left Arrow",
+"Move the cursor to the beginning of the previous word"
+],
+[
+"Ctrl + Down Arrow",
+"Move the cursor to the beginning of the next paragraph"
+],
+[
+"Ctrl + Up Arrow",
+"Move the cursor to the beginning of the previous paragraph"
+],
+[
+"Ctrl + Home",
+"Move the cursor to the beginning of a document"
+],
+[
+"Ctrl + End",
+"Move the cursor to the end of a document"
+],
+[
+"Ctrl + Backspace",
+"Delete the previous word"
+],
+[
+"Ctrl + Delete",
+"Delete the next word"
+],
+[
+"Ctrl + Shift + Arrow key",
+"Select a block of text"
+],
+[
+"Ctrl + B",
+"Bold selected text (common in rich text editors)"
+],
+[
+"Ctrl + I",
+"Italicize selected text (common in rich text editors)"
+],
+[
+"Ctrl + U",
+"Underline selected text (common in rich text editors)"
+],
+"-- Web Browser Specific --",
+[
+"Ctrl + T",
+"Open a new tab"
+],
+[
+"Ctrl + Shift + T",
+"Reopen the last closed tab"
+],
+[
+"Ctrl + Tab",
+"Switch to the next tab"
+],
+[
+"Ctrl + Shift + Tab",
+"Switch to the previous tab"
+],
+[
+"Ctrl + [Number (1-8)]",
+"Switch to a specific tab number"
+],
+[
+"Ctrl + 9",
+"Switch to the last tab"
+],
+[
+"Ctrl + L or Alt + D",
+"Focus the address bar"
+],
+[
+"Ctrl + R or F5",
+"Refresh the current page"
+],
+[
+"Ctrl + Shift + R or Ctrl + F5",
+"Hard refresh (bypass cache)"
+],
+[
+"Ctrl + D",
+"Bookmark the current page"
+],
+[
+"Ctrl + J",
+"Open Downloads page/panel"
+],
+[
+"Ctrl + H",
+"Open History page/panel"
+],
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0 (zero)",
+"Reset zoom to default"
+],
+[
+"Ctrl + Shift + Delete",
+"Open Clear Browse Data dialog"
+],
+"-- File Explorer --",
+[
+"Ctrl + Shift + N",
+"Create a new folder"
+],
+[
+"Ctrl + Mouse scroll wheel",
+"Change the size and appearance of file and folder icons"
+]
+]

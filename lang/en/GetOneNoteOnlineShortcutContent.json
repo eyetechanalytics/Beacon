@@ -1,0 +1,491 @@
+[
+"MICROSOFT ONENOTE ONLINE SHORTCUTS",
+"-- Version Note --",
+"Applicable to: OneNote for the Web (browser-based, Microsoft 365).",
+"For the OneNote desktop app, some shortcuts may differ.",
+"-- General --",
+[
+"Ctrl + N",
+"New page"
+],
+[
+"Ctrl + Alt + N",
+"New section"
+],
+[
+"Ctrl + Alt + G",
+"New section group"
+],
+[
+"Ctrl + S",
+"Save (auto-saves, but forces sync)"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + F",
+"Search"
+],
+[
+"Ctrl + O",
+"Open different notebook"
+],
+"-- Text Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + H",
+"Highlight text"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + Shift + -",
+"Strikethrough"
+],
+[
+"Ctrl + Spacebar",
+"Clear formatting"
+],
+"-- Lists and Structure --",
+[
+"Ctrl + .",
+"Bulleted list"
+],
+[
+"Ctrl + /",
+"Numbered list"
+],
+[
+"Tab",
+"Increase indent"
+],
+[
+"Shift + Tab",
+"Decrease indent"
+],
+[
+"Enter",
+"New line or list item"
+],
+[
+"Shift + Enter",
+"Line break without new list item"
+],
+"-- Tags --",
+[
+"Ctrl + 1",
+"To Do tag"
+],
+[
+"Ctrl + 2",
+"Important tag"
+],
+[
+"Ctrl + 3",
+"Question tag"
+],
+[
+"Ctrl + 4",
+"Remember for later tag"
+],
+[
+"Ctrl + 5",
+"Definition tag"
+],
+[
+"Ctrl + 6",
+"Highlight tag"
+],
+[
+"Ctrl + 7",
+"Contact tag"
+],
+[
+"Ctrl + 8",
+"Address tag"
+],
+[
+"Ctrl + 9",
+"Phone Number tag"
+],
+[
+"Ctrl + 0",
+"Remove tags"
+],
+"-- Tables --",
+[
+"Tab",
+"Next cell (creates table if not in one)"
+],
+[
+"Shift + Tab",
+"Previous cell"
+],
+[
+"Enter",
+"New row"
+],
+[
+"Ctrl + Enter",
+"Insert row below"
+],
+[
+"Alt + Home/End",
+"First/last cell in row"
+],
+[
+"Alt + Page Up/Down",
+"Go to first/last page in a section"
+],
+"-- Navigation --",
+[
+"Ctrl + Home",
+"Go to beginning of page"
+],
+[
+"Ctrl + End",
+"Go to end of page"
+],
+[
+"Page Up/Page Down",
+"Scroll up/down"
+],
+[
+"Ctrl + Page Up",
+"Go to previous page in the notebook"
+],
+[
+"Ctrl + Page Down",
+"Go to next page in the notebook"
+],
+[
+"Ctrl + G",
+"Go to page"
+],
+[
+"Ctrl + Alt + H",
+"Go to Home"
+],
+"-- Editing --",
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + K",
+"Insert hyperlink"
+],
+[
+"Alt + F7",
+"Move to next misspelled word"
+],
+[
+"Alt + Shift + Up/Down Arrow",
+"Move current page up/down"
+],
+[
+"Delete",
+"Delete selected content"
+],
+[
+"F2",
+"Rename page/section"
+],
+"-- Insert --",
+[
+"Alt + Shift + D",
+"Insert date"
+],
+[
+"Alt + Shift + T",
+"Insert time"
+],
+[
+"Alt + Shift + F",
+"Insert date and time"
+],
+[
+"Ctrl + Alt + 1",
+"Insert header 1"
+],
+[
+"Ctrl + Alt + 2",
+"Insert header 2"
+],
+[
+"Ctrl + Alt + 3",
+"Insert header 3"
+],
+"-- Ribbon Key Tips (OneNote for the Web) --",
+"Press Alt + Windows key (or F10) to display Key Tips on the simplified ribbon.",
+"Then press the letter for the tab, followed by the letter(s) for the command.",
+"Press Esc to cancel Key Tips.",
+"-- Top-Level Tabs --",
+[
+"Alt + WinKey, F",
+"File"
+],
+[
+"Alt + WinKey, H",
+"Home"
+],
+[
+"Alt + WinKey, N",
+"Insert"
+],
+[
+"Alt + WinKey, D",
+"Draw (when enabled)"
+],
+[
+"Alt + WinKey, W",
+"View"
+],
+[
+"Alt + WinKey, Y",
+"Help"
+],
+[
+"Alt + WinKey, Q",
+"Search / Tell Me"
+],
+"-- Home Tab (Alt + WinKey, H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"FF",
+"Font"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"4",
+"Strikethrough"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"H",
+"Highlight"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"AO",
+"Decrease Indent"
+],
+[
+"AI",
+"Increase Indent"
+],
+[
+"S",
+"Styles"
+],
+"T1..T9:                 Tags (To Do, Important, Question, etc.)",
+[
+"D",
+"Dictate (M365)"
+],
+[
+"LO",
+"Immersive Reader"
+],
+"-- Insert Tab (Alt + WinKey, N, then) --",
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures (then PD=This Device, PO=Online Pictures)"
+],
+[
+"F",
+"File Attachment"
+],
+[
+"I",
+"Link"
+],
+[
+"K",
+"Sticker"
+],
+[
+"E",
+"Emoji"
+],
+[
+"X",
+"Symbol"
+],
+[
+"Q",
+"Equation"
+],
+[
+"PT",
+"Print-out / PDF printout"
+],
+[
+"M",
+"Meeting details (Outlook meeting paste)"
+],
+"-- Draw Tab (Alt + WinKey, D, then) --",
+[
+"SE",
+"Select"
+],
+[
+"EE",
+"Eraser"
+],
+"P1..P4:                 Pens 1-4",
+"H1..H2:                 Highlighters",
+[
+"C",
+"Color"
+],
+[
+"TK",
+"Thickness"
+],
+[
+"I",
+"Ink to Text / Ink to Math"
+],
+"-- View Tab (Alt + WinKey, W, then) --",
+[
+"R",
+"Ruled lines / Grid"
+],
+[
+"PC",
+"Page Color"
+],
+[
+"Z",
+"Zoom In / Out / 100%"
+],
+[
+"N",
+"Show/Hide Navigation"
+],
+[
+"I",
+"Immersive Reader"
+],
+[
+"M",
+"Always on top / Mini-view (M365)"
+],
+[
+"D",
+"Dark mode toggle"
+],
+"-- Help Tab (Alt + WinKey, Y, then) --",
+[
+"H",
+"Help"
+],
+[
+"T",
+"Training"
+],
+[
+"N",
+"What's New"
+],
+[
+"F",
+"Feedback"
+],
+"-- Verified: 2026 --",
+"Note: OneNote for the Web uses the simplified (tabbed) ribbon. Some tags and",
+"advanced insert options (e.g., Recording audio, Embed) are only available in the",
+"desktop OneNote app. Draw tab appears only when a compatible device or pen is in use."
+]

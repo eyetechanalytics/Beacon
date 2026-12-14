@@ -1,0 +1,659 @@
+[
+"JAWS SCREEN READER KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: JAWS 2019 through 2027 (Freedom Scientific / Vispero). Checked against the key map files installed with JAWS 2027, November 2026.",
+"Default JAWS key is Insert (desktop layout). Caps Lock is the JAWS key in laptop layout.",
+"-- Basic Commands --",
+[
+"Insert + J",
+"Open JAWS application window"
+],
+[
+"Insert + F4",
+"Quit JAWS"
+],
+[
+"Insert + F2",
+"Open JAWS Manager / Utilities dialog"
+],
+[
+"Ctrl",
+"Silence speech"
+],
+[
+"Insert + Esc",
+"Refresh screen and restore muted audio"
+],
+[
+"Insert + T",
+"Read title bar of active window"
+],
+[
+"Insert + B",
+"Read contents of active window"
+],
+[
+"Insert + Q",
+"Say active configuration name"
+],
+[
+"Insert + F1",
+"Context-sensitive help (current control or application)"
+],
+[
+"Insert + 1",
+"Keyboard Help (describes keys as you press them)"
+],
+[
+"Insert + H",
+"Hot key help for current application"
+],
+[
+"Insert + W",
+"Window key help"
+],
+[
+"Insert + Tab",
+"Say label/prompt of current control or field"
+],
+[
+"Insert + E",
+"Say default button in current dialog"
+],
+"-- Reading Text --",
+[
+"Insert + Down Arrow",
+"Say All — read from cursor to end of document"
+],
+[
+"Insert + Up Arrow",
+"Read current line"
+],
+[
+"Insert + Up Arrow (x2)",
+"Spell current line"
+],
+[
+"Insert + Left Arrow",
+"Read previous word"
+],
+[
+"Insert + Right Arrow",
+"Read next word"
+],
+[
+"Insert + Numpad 5",
+"Read current word"
+],
+[
+"Insert + Numpad 5 (x2)",
+"Spell current word"
+],
+[
+"Numpad 5",
+"Read current character"
+],
+[
+"Numpad 5 (x2)",
+"Say character phonetically"
+],
+[
+"Numpad 5 (x3)",
+"Say ASCII/hex value of character"
+],
+[
+"Insert + Home",
+"Say to cursor (read from start of line to cursor)"
+],
+[
+"Insert + Page Up",
+"Say from cursor (read from cursor to end of line)"
+],
+[
+"Alt + Numpad Minus",
+"Say previous sentence"
+],
+[
+"Alt + Numpad 5",
+"Say current sentence"
+],
+[
+"Alt + Numpad Plus",
+"Say next sentence"
+],
+[
+"Ctrl + Numpad 5",
+"Say current paragraph"
+],
+[
+"Insert + End",
+"Say top line of window"
+],
+[
+"Insert + Page Down",
+"Say bottom line of window"
+],
+[
+"Insert + Shift + Down Arrow",
+"Say selected text"
+],
+[
+"Insert + F",
+"Say font name, size, and attributes at cursor"
+],
+[
+"Insert + 5",
+"Say color at cursor"
+],
+[
+"Insert + C",
+"Read word in context"
+],
+"-- Navigation & Information --",
+[
+"Insert + F12",
+"Say current time"
+],
+[
+"Insert + F12 (x2)",
+"Say current date"
+],
+[
+"Ctrl + Insert + F12",
+"Say current time including seconds"
+],
+[
+"Insert + F10",
+"Window list — list all open windows"
+],
+[
+"Insert + F11",
+"List System Tray icons"
+],
+[
+"Ctrl + Shift + F11",
+"View System Tray contents"
+],
+[
+"Ctrl + Insert + V",
+"Say application version number"
+],
+"-- Voice Rate --",
+[
+"Alt + Ctrl + Page Down",
+"Temporarily decrease voice rate"
+],
+[
+"Alt + Ctrl + Page Up",
+"Temporarily increase voice rate"
+],
+[
+"Alt + Win + Ctrl + Page Down",
+"Permanently decrease voice rate"
+],
+[
+"Alt + Win + Ctrl + Page Up",
+"Permanently increase voice rate"
+],
+"-- Layered Keystrokes (Insert + Spacebar, then press:) --",
+[
+"?",
+"Help for layered commands"
+],
+[
+"F1",
+"Open Vispero Companion (named FSCompanion before JAWS 2027)"
+],
+[
+"J",
+"JAWS Command Search"
+],
+[
+"S",
+"Toggle Full Speech / Speech On Demand / Mute"
+],
+[
+"Shift + S",
+"Toggle Speech On Demand / Mute"
+],
+[
+"H",
+"Review speech history"
+],
+[
+"Shift + H",
+"Clear speech history"
+],
+[
+"Ctrl + H",
+"Copy speech history to clipboard"
+],
+[
+"F11",
+"Toggle Screen Shade (privacy)"
+],
+[
+"D",
+"Toggle audio ducking"
+],
+[
+"L",
+"Toggle keyboard lock"
+],
+[
+"C",
+"Review clipboard contents"
+],
+[
+"N",
+"Open notification history"
+],
+[
+"A",
+"Toggle Text Analyzer"
+],
+[
+"Shift + M",
+"Open Message Center"
+],
+[
+"R",
+"Launch Research It"
+],
+[
+"T",
+"Activate Table Layer (when inside a table)"
+],
+[
+"V",
+"Activate Volume Layer"
+],
+[
+"O",
+"Activate Convenient OCR Layer"
+],
+[
+"P",
+"Activate Picture Smart Layer"
+],
+[
+"E",
+"Activate Mouse Echo Layer"
+],
+[
+"X",
+"Open Flexible Web wizard"
+],
+[
+"M",
+"Select text from PlaceMarker to cursor"
+],
+[
+"Z",
+"Toggle Default Mode (troubleshooting)"
+],
+[
+"B",
+"Activate Braille and Text Viewer Layer"
+],
+"-- Web & Document Navigation (Virtual PC Cursor) --",
+[
+"Insert + Z",
+"Toggle Virtual PC Cursor on/off"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading level 1-6"
+],
+[
+"Tab / Shift + Tab",
+"Next/Previous link"
+],
+[
+"U / Shift + U",
+"Next/Previous unvisited link"
+],
+[
+"V / Shift + V",
+"Next/Previous visited link"
+],
+[
+"K / Shift + K",
+"Next/Previous PlaceMarker"
+],
+[
+"L / Shift + L",
+"Next/Previous list"
+],
+[
+"I / Shift + I",
+"Next/Previous list item"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form control"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"X / Shift + X",
+"Next/Previous checkbox"
+],
+[
+"A / Shift + A",
+"Next/Previous radio button"
+],
+[
+"C / Shift + C",
+"Next/Previous combo box, list box, or tree view"
+],
+[
+"E / Shift + E",
+"Next/Previous edit box"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"R / Shift + R",
+"Next/Previous region (landmark)"
+],
+[
+"Q",
+"Move to main region"
+],
+[
+"M / Shift + M",
+"Next/Previous frame"
+],
+[
+"O / Shift + O",
+"Next/Previous article"
+],
+[
+"P / Shift + P",
+"Next/Previous paragraph"
+],
+[
+"S / Shift + S",
+"Next/Previous element of the same type"
+],
+[
+"D / Shift + D",
+"Next/Previous element of a different type"
+],
+[
+"Z / Shift + Z",
+"Next/Previous division"
+],
+"Slash / Shift + Slash:  Next/Previous clickable element",
+"Dash / Shift + Dash:    Next/Previous separator",
+[
+"J",
+"Jump to line"
+],
+[
+"N / Shift + N",
+"Skip past links to the next/previous non-link text"
+],
+[
+"Insert + F3",
+"List page elements (headings, links, graphics, etc.)"
+],
+[
+"Insert + F5",
+"List form fields"
+],
+[
+"Insert + F6",
+"List headings"
+],
+[
+"Insert + F7",
+"List links"
+],
+[
+"Insert + F9",
+"List frames"
+],
+[
+"Ctrl + Insert + quick key",
+"List all elements of that type, for example Ctrl + Insert + B lists buttons"
+],
+[
+"Insert + A",
+"Read address bar"
+],
+[
+"Insert + Shift + E",
+"Page Explorer - AI summary of the current web page (JAWS 2026+)"
+],
+"-- Cursor Modes & Mouse Simulation --",
+[
+"Numpad Plus",
+"Activate PC Cursor"
+],
+[
+"Numpad Minus",
+"Activate JAWS Cursor"
+],
+[
+"Numpad Minus (x2)",
+"Activate Invisible Cursor"
+],
+[
+"Shift + Numpad Plus",
+"Activate Touch Cursor"
+],
+[
+"Insert + Numpad Plus",
+"Route PC Cursor to JAWS Cursor"
+],
+[
+"Insert + Numpad Minus",
+"Route JAWS Cursor to PC Cursor"
+],
+[
+"Numpad Slash",
+"Left mouse button click (x2 = double-click)"
+],
+[
+"Numpad Star",
+"Right mouse button click"
+],
+[
+"Insert + Numpad Slash",
+"Left mouse button lock (for dragging)"
+],
+[
+"Ctrl + Insert + Numpad Slash",
+"Drag and drop"
+],
+[
+"Insert + R",
+"Restrict/unrestrict JAWS cursor"
+],
+[
+"Alt + Delete",
+"Say active cursor name and position"
+],
+"-- Table Navigation --",
+[
+"Alt + Ctrl + Numpad 5",
+"Say current table cell"
+],
+[
+"Alt + Ctrl + Arrow Key",
+"Move to adjacent table cell"
+],
+[
+"Alt + Ctrl + Home",
+"Jump to first table cell"
+],
+[
+"Alt + Ctrl + End",
+"Jump to last table cell"
+],
+[
+"Alt + Windows + Comma",
+"Read current row (also Alt + Windows + Numpad 5)"
+],
+[
+"Alt + Windows + Period",
+"Read current column"
+],
+[
+"Windows + Alt + Arrow Key",
+"Move to next or prior row or column"
+],
+[
+"Insert + Shift + Home",
+"Read from start of current row"
+],
+[
+"Insert + Shift + Page Up",
+"Read to end of current row"
+],
+[
+"Insert + Shift + End",
+"Read from top of current column"
+],
+[
+"Insert + Shift + Page Down",
+"Read to bottom of current column"
+],
+"-- Utilities & Settings --",
+[
+"Insert + Ctrl + F",
+"JAWS Find"
+],
+[
+"Insert + F3",
+"JAWS Find Next (outside web/doc navigation)"
+],
+[
+"Insert + Shift + F3",
+"JAWS Find Previous"
+],
+[
+"Insert + D",
+"Dictionary Manager"
+],
+[
+"Insert + 6",
+"Settings Center"
+],
+[
+"Insert + V",
+"Quick Settings (verbosity options)"
+],
+[
+"Insert + Ctrl + S",
+"Select a voice profile"
+],
+[
+"Insert + 2",
+"Toggle speak typed characters"
+],
+[
+"Insert + 3",
+"Pass next key through to application"
+],
+[
+"Insert + S",
+"Toggle screen echo verbosity"
+],
+[
+"Insert + G",
+"Graphics Labeler"
+],
+[
+"Insert + 8",
+"Keyboard Manager"
+],
+[
+"Insert + 0",
+"Script Manager"
+],
+"-- AI, Picture Smart and OCR (JAWS 2024 through 2027) --",
+[
+"Insert + Space, F1",
+"Vispero Companion AI assistant (named FSCompanion in JAWS 2025 and 2026)"
+],
+[
+"Insert + Space, P",
+"Open the Picture Smart layer, then press one of the keys below"
+],
+[
+"Insert + Space, P, Enter",
+"Picture Smart - describe an image based on the current context"
+],
+[
+"Insert + Space, P, F",
+"Picture Smart - describe the selected image file in File Explorer"
+],
+[
+"Insert + Space, P, C",
+"Picture Smart - describe the current control, such as a picture in a document"
+],
+[
+"Insert + Space, P, A",
+"Picture Smart - acquire an image from a scanner or camera"
+],
+[
+"Insert + Space, P, W",
+"Picture Smart - describe the current application window"
+],
+[
+"Insert + Space, P, S",
+"Picture Smart - describe the entire screen"
+],
+[
+"Insert + Space, P, Question Mark",
+"Picture Smart - help for this layer"
+],
+[
+"Insert + Space, O, A",
+"OCR - acquire an image from a camera or scanner"
+],
+[
+"Insert + Space, O, W",
+"OCR the current application window"
+],
+[
+"Insert + Space, O, S",
+"OCR the entire screen"
+],
+[
+"Insert + Space, O, F",
+"OCR the selected image file"
+],
+[
+"Insert + Space, O, D",
+"OCR the current PDF document"
+],
+[
+"Insert + Space, O, C",
+"OCR the selected control"
+],
+[
+"Insert + Space, O, Q",
+"Cancel recognition in progress"
+],
+"-- Verified: November 2026 --",
+"Covers JAWS 2024 (Picture Smart AI image descriptions, Voice Assistant),",
+"JAWS 2025 (FSCompanion AI chatbot, ElevenLabs neural voices),",
+"JAWS 2026 (Vispero Account sign-in, Page Explorer),",
+"and JAWS 2027 (Vispero Companion brings AI help together in one place, MuseScore support)."
+]

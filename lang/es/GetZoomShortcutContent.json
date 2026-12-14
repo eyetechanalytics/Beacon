@@ -1,0 +1,156 @@
+{
+ "ZOOM KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE ZOOM",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Zoom Desktop Client version 5.x and 6.x (Windows).": "Se aplica a: cliente de escritorio de Zoom, versiones 5.x y 6.x (Windows). Teclas no comprobadas con Zoom en español.",
+ "Some shortcuts require 'Enable keyboard shortcuts' in Zoom Accessibility settings.": "Algunos atajos requieren activar los atajos de teclado en la configuración de Accesibilidad de Zoom.",
+ "-- Meeting Controls (General) --": "-- Controles de la reunión (generales) --",
+ "Alt + A\tMute/unmute audio": [
+  "Alt + A",
+  "Silenciar o reactivar el audio"
+ ],
+ "Alt + V\tStart/stop video": [
+  "Alt + V",
+  "Iniciar o detener el vídeo"
+ ],
+ "Alt + S\tOpen the share screen window, or stop sharing (toolbar focus required)": [
+  "Alt + S",
+  "Abrir la ventana para compartir pantalla o dejar de compartir (el foco debe estar en la barra de herramientas)"
+ ],
+ "Alt + Shift + S\tShow/hide windows and applications available to share": [
+  "Alt + Shift + S",
+  "Mostrar u ocultar las ventanas y aplicaciones que se pueden compartir"
+ ],
+ "Alt + T\tPause/resume screen sharing (Host)": [
+  "Alt + T",
+  "Pausar o reanudar el uso compartido de la pantalla (anfitrión)"
+ ],
+ "Alt + Shift + R\tBegin remote control": [
+  "Alt + Shift + R",
+  "Iniciar el control remoto"
+ ],
+ "Alt + R\tStart/stop local recording": [
+  "Alt + R",
+  "Iniciar o detener la grabación local"
+ ],
+ "Alt + C\tStart/stop cloud recording": [
+  "Alt + C",
+  "Iniciar o detener la grabación en la nube"
+ ],
+ "Alt + P\tPause/resume recording": [
+  "Alt + P",
+  "Pausar o reanudar la grabación"
+ ],
+ "Alt + F\tEnter or exit full screen": [
+  "Alt + F",
+  "Entrar o salir de la pantalla completa"
+ ],
+ "Alt + U\tDisplay/hide participants panel": [
+  "Alt + U",
+  "Mostrar u ocultar el panel de participantes"
+ ],
+ "Alt + I\tOpen invite window": [
+  "Alt + I",
+  "Abrir la ventana de invitación"
+ ],
+ "Alt + Shift + I\tCopy the invitation link": [
+  "Alt + Shift + I",
+  "Copiar el enlace de invitación"
+ ],
+ "Alt + Y\tRaise/lower hand": [
+  "Alt + Y",
+  "Levantar o bajar la mano"
+ ],
+ "Alt + Q\tEnd meeting (Host) or Leave meeting": [
+  "Alt + Q",
+  "Finalizar la reunión (anfitrión) o salir de la reunión"
+ ],
+ "Alt + M\tMute/unmute audio for everyone except host (Host only)": [
+  "Alt + M",
+  "Silenciar o reactivar el audio de todos menos el anfitrión (solo el anfitrión)"
+ ],
+ "-- Chat --": "-- Chat --",
+ "Alt + H\tShow/hide in-meeting chat panel": [
+  "Alt + H",
+  "Mostrar u ocultar el panel de chat de la reunión"
+ ],
+ "Alt + Shift + T\tScreenshot (within Zoom chat)": [
+  "Alt + Shift + T",
+  "Captura de pantalla (dentro del chat de Zoom)"
+ ],
+ "-- View Navigation --": "-- Vistas y navegación --",
+ "Alt + F1\tSwitch to active speaker view in video meeting": [
+  "Alt + F1",
+  "Cambiar a la vista del orador activo"
+ ],
+ "Alt + F2\tSwitch to gallery video view in video meeting": [
+  "Alt + F2",
+  "Cambiar a la vista de galería"
+ ],
+ "PageUp:             View previous 25 video participants in gallery view": "Re Pág:             Ver los 25 participantes anteriores en la vista de galería",
+ "PageDown:           View next 25 video participants in gallery view": "Av Pág:             Ver los 25 participantes siguientes en la vista de galería",
+ "-- Other --": "-- Otros --",
+ "Ctrl + 2\tRead active speaker name": [
+  "Ctrl + 2",
+  "Leer el nombre del orador activo"
+ ],
+ "Ctrl + Shift + O\tOpen the AI chat panel": [
+  "Ctrl + Shift + O",
+  "Abrir el panel de chat de IA"
+ ],
+ "Ctrl + Alt + Shift\tMove focus to Zoom's meeting controls": [
+  "Ctrl + Alt + Shift",
+  "Llevar el foco a los controles de la reunión de Zoom"
+ ],
+ "Alt + N\tSwitch camera": [
+  "Alt + N",
+  "Cambiar de cámara"
+ ],
+ "Space\tPush to talk (temporary unmute when muted)": [
+  "Space",
+  "Pulsar para hablar (reactiva el audio mientras se mantiene pulsada)"
+ ],
+ "Check Zoom settings for latest reaction shortcuts as they can be customized.": "Consulte la configuración de Zoom para ver los atajos de reacciones actuales, porque se pueden personalizar.",
+ "-- Reactions and Nonverbal Feedback --": "-- Reacciones y comentarios no verbales --",
+ "Ctrl + Shift + Y\tOpen the Reactions panel": [
+  "Ctrl + Shift + Y",
+  "Abrir el panel de reacciones"
+ ],
+ "(Reaction emoji hotkeys can be customized in Settings > Keyboard Shortcuts.)": "(Las teclas de los emojis de reacción se pueden personalizar en Configuración > Atajos de teclado.)",
+ "-- Zoom Desktop App (Outside a Meeting) --": "-- Aplicación de escritorio de Zoom (fuera de una reunión) --",
+ "Ctrl + Alt + Shift + H\tShow/hide floating meeting controls": [
+  "Ctrl + Alt + Shift + H",
+  "Mostrar u ocultar los controles flotantes de la reunión"
+ ],
+ "Ctrl + F\tSearch contacts or Meetings tab": [
+  "Ctrl + F",
+  "Buscar en los contactos o en la pestaña Reuniones"
+ ],
+ "Ctrl + N\tStart new chat (Chat tab)": [
+  "Ctrl + N",
+  "Iniciar un chat nuevo (pestaña Chat)"
+ ],
+ "Ctrl + T\tJump to a chat with someone": [
+  "Ctrl + T",
+  "Ir a un chat con alguien"
+ ],
+ "Ctrl + J\tJoin a meeting": [
+  "Ctrl + J",
+  "Unirse a una reunión"
+ ],
+ "Ctrl + Shift + J\tOpen the Calendar panel": [
+  "Ctrl + Shift + J",
+  "Abrir el panel Calendario"
+ ],
+ "Ctrl + Tab\tNext tab": [
+  "Ctrl + Tab",
+  "Pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab\tPrevious tab": [
+  "Ctrl + Shift + Tab",
+  "Pestaña anterior"
+ ],
+ "-- Zoom AI Companion (2024+) --": "-- Zoom AI Companion (2024 y posteriores) --",
+ "(Zoom AI Companion summaries, meeting recap, and smart compose are accessed through on-screen buttons; no default keyboard shortcuts. Requires a paid license and host enabling.)": "(Los resúmenes, la recapitulación de la reunión y la redacción inteligente de Zoom AI Companion se usan con los botones de la pantalla; no tienen atajos predeterminados. Requieren una licencia de pago y que el anfitrión los active.)",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Zoom Workplace (rebranded from Zoom One in 2024) unifies meetings, chat, mail, calendar, whiteboard, and AI Companion under one app. Shortcuts above apply to the Meetings/Chat tabs; Zoom Mail/Calendar use standard Outlook-style navigation (Ctrl+1..Ctrl+5 for list switching).": "Zoom Workplace (antes Zoom One, renombrado en 2024) reúne reuniones, chat, correo, calendario, pizarra y AI Companion en una sola aplicación. Los atajos anteriores valen para las pestañas Reuniones y Chat; el correo y el calendario de Zoom usan la navegación habitual al estilo de Outlook (Ctrl+1 a Ctrl+5 para cambiar de lista)."
+}

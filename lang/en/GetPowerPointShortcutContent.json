@@ -1,0 +1,1131 @@
+[
+"MICROSOFT POWERPOINT KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft PowerPoint 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).",
+"Verified against Microsoft 365 documentation current as of 2026.",
+"Most shortcuts also apply to PowerPoint 2013. PowerPoint Online shortcuts may differ.",
+"-- Presentation Creation & Management --",
+[
+"Ctrl + N",
+"Create a new presentation"
+],
+[
+"Ctrl + O",
+"Open an existing presentation"
+],
+[
+"Ctrl + S",
+"Save the presentation"
+],
+[
+"F12",
+"Open the Save As dialog box"
+],
+[
+"Ctrl + W or Ctrl + F4",
+"Close the presentation"
+],
+[
+"Ctrl + P",
+"Print the presentation"
+],
+[
+"Ctrl + Z",
+"Undo an action"
+],
+[
+"Ctrl + Y",
+"Redo an action"
+],
+[
+"F1",
+"Open Help"
+],
+[
+"F7",
+"Check spelling"
+],
+"-- Working with Slides (Normal View) --",
+[
+"Ctrl + M",
+"Insert a new slide"
+],
+[
+"Ctrl + D",
+"Duplicate the selected slide(s) or object(s)"
+],
+[
+"Ctrl + Alt + M",
+"Insert a new comment"
+],
+[
+"Page Up / Page Down",
+"Go to the previous / next slide"
+],
+[
+"Home / End",
+"Go to the first / last slide in the slide pane"
+],
+[
+"Ctrl + Up/Down Arrow (in slide sorter or outline)",
+"Move selected slide(s) up/down"
+],
+"-- Text Formatting (when text is selected) --",
+[
+"Ctrl + B",
+"Apply or remove bold formatting"
+],
+[
+"Ctrl + I",
+"Apply or remove italic formatting"
+],
+[
+"Ctrl + U",
+"Apply or remove underlining"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + ]",
+"Increase font size by one point"
+],
+[
+"Ctrl + [",
+"Decrease font size by one point"
+],
+[
+"Ctrl + L",
+"Left align text"
+],
+[
+"Ctrl + E",
+"Center align text"
+],
+[
+"Ctrl + R",
+"Right align text"
+],
+[
+"Ctrl + J",
+"Justify text"
+],
+[
+"Ctrl + T",
+"Open the Font dialog box"
+],
+[
+"Shift + F3",
+"Change case of selected text"
+],
+"-- Working with Objects --",
+[
+"Ctrl + G",
+"Group selected objects"
+],
+[
+"Ctrl + Shift + G",
+"Ungroup selected objects"
+],
+[
+"Ctrl + Shift + J",
+"Regroup selected objects"
+],
+[
+"Ctrl + Shift + C",
+"Copy attributes of selected object"
+],
+[
+"Ctrl + Shift + V",
+"Paste attributes to selected object"
+],
+[
+"Tab / Shift + Tab",
+"Select next / previous object on the slide"
+],
+[
+"Arrow Keys",
+"Nudge selected object"
+],
+[
+"Ctrl + Arrow Keys",
+"Nudge selected object more finely"
+],
+[
+"Shift + Arrow Keys",
+"Resize selected object"
+],
+[
+"Alt + H, G, A",
+"Align objects (opens Align menu)"
+],
+[
+"Alt + H, S, H",
+"Select Shape (opens Shape Format tab)"
+],
+"-- Slide Show Presentation --",
+[
+"F5",
+"Start the slide show from the beginning"
+],
+[
+"Shift + F5",
+"Start the slide show from the current slide"
+],
+[
+"Alt + F5",
+"Start the slide show in Presenter View"
+],
+[
+"Esc",
+"End the slide show"
+],
+[
+"N, Enter, Page Down, Right Arrow, Down Arrow, or Spacebar",
+"Perform the next animation or advance to the next slide"
+],
+[
+"P, Page Up, Left Arrow, Up Arrow, or Backspace",
+"Perform the previous animation or return to the previous slide"
+],
+[
+"[Number] + Enter",
+"Go to slide number [Number]"
+],
+[
+"B or . (period)",
+"Display a black screen, or return to the slide show from a black screen"
+],
+[
+"W or , (comma)",
+"Display a white screen, or return to the slide show from a white screen"
+],
+[
+"S",
+"Stop or restart an automatic slide show"
+],
+[
+"Ctrl + P",
+"Change the pointer to a pen"
+],
+[
+"Ctrl + A",
+"Change the pointer to an arrow"
+],
+[
+"Ctrl + L",
+"Change the pointer to a laser pointer"
+],
+[
+"Ctrl + E",
+"Change the pointer to an eraser"
+],
+[
+"Ctrl + M",
+"Show or hide ink markup"
+],
+[
+"E",
+"Erase drawing on screen"
+],
+[
+"Ctrl + H",
+"Hide pointer and navigation button temporarily"
+],
+[
+"Ctrl + S",
+"View the All Slides dialog box (during the show)"
+],
+[
+"Ctrl + T",
+"View the computer taskbar (during the show)"
+],
+[
+"Alt + X",
+"Change the camera source for cameo (during the show, Microsoft 365)"
+],
+[
+"Shift + F10 or Right-click",
+"Show the shortcut menu"
+],
+"-- Outline View --",
+[
+"Alt + Shift + Left Arrow",
+"Promote a paragraph"
+],
+[
+"Alt + Shift + Right Arrow",
+"Demote a paragraph"
+],
+[
+"Alt + Shift + Up Arrow",
+"Move selected paragraphs up"
+],
+[
+"Alt + Shift + Down Arrow",
+"Move selected paragraphs down"
+],
+[
+"Alt + Shift + 1",
+"Show heading level 1"
+],
+[
+"Alt + Shift + Plus (+)",
+"Expand text below a heading"
+],
+[
+"Alt + Shift + Minus (-)",
+"Collapse text below a heading"
+],
+"-- Ribbon Key Tips (Alt Key Access) --",
+"Press and release Alt (or F10) to show Key Tips. Then press the letter(s) for your command.",
+"Press Esc or Alt again to cancel Key Tips.",
+"-- Top-Level Tabs --",
+[
+"Alt + F",
+"File (Backstage view)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + N",
+"Insert tab"
+],
+[
+"Alt + JI",
+"Draw tab (when enabled)"
+],
+[
+"Alt + G",
+"Design tab"
+],
+[
+"Alt + K",
+"Transitions tab"
+],
+[
+"Alt + A",
+"Animations tab"
+],
+[
+"Alt + S",
+"Slide Show tab"
+],
+[
+"Alt + E",
+"Recording tab"
+],
+[
+"Alt + R",
+"Review tab"
+],
+[
+"Alt + W",
+"View tab"
+],
+[
+"Alt + JT",
+"Table Tools Design (contextual)"
+],
+[
+"Alt + JL",
+"Table Tools Layout (contextual)"
+],
+[
+"Alt + JD",
+"Shape / Drawing Format (contextual)"
+],
+[
+"Alt + JP",
+"Picture Format (contextual)"
+],
+[
+"Alt + Y, 2",
+"Help tab"
+],
+[
+"Alt + Q",
+"Search / Tell Me what you want to do"
+],
+"-- File (Backstage) Menu (Alt + F, then) --",
+[
+"H",
+"Home"
+],
+[
+"N",
+"New"
+],
+[
+"O",
+"Open"
+],
+[
+"I",
+"Info"
+],
+[
+"S",
+"Save"
+],
+[
+"A",
+"Save As"
+],
+[
+"P",
+"Print"
+],
+[
+"D",
+"Share"
+],
+[
+"E",
+"Export"
+],
+[
+"T",
+"Options"
+],
+[
+"C",
+"Close"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"VS",
+"Paste Special"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"I",
+"New Slide"
+],
+[
+"L",
+"Layout"
+],
+[
+"G",
+"Reset slide"
+],
+[
+"O",
+"Section (menu)"
+],
+[
+"FF",
+"Font Name"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"FG",
+"Increase Font Size"
+],
+[
+"FK",
+"Decrease Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"4",
+"Strikethrough"
+],
+[
+"5",
+"Text Shadow"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"6",
+"Character Spacing"
+],
+[
+"7",
+"Change Case"
+],
+[
+"E",
+"Clear Formatting"
+],
+[
+"U",
+"Bullets"
+],
+[
+"N",
+"Numbering"
+],
+[
+"AO",
+"Decrease List Level"
+],
+[
+"AI",
+"Increase List Level"
+],
+[
+"K",
+"Line Spacing"
+],
+[
+"T",
+"Text Direction"
+],
+[
+"AT",
+"Align Text (Top/Middle/Bottom)"
+],
+[
+"M",
+"Convert to SmartArt"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"AJ",
+"Justify"
+],
+[
+"S1",
+"Columns"
+],
+[
+"SH",
+"Shapes gallery"
+],
+[
+"A",
+"Arrange menu (Bring Forward, Send Back, Group, Align, Rotate, Selection Pane)"
+],
+[
+"SG",
+"Shape Style"
+],
+[
+"SF",
+"Shape Fill"
+],
+[
+"SO",
+"Shape Outline"
+],
+[
+"SE",
+"Shape Effects"
+],
+[
+"D",
+"Designer pane (M365)"
+],
+[
+"FD",
+"Find"
+],
+[
+"R",
+"Replace"
+],
+[
+"SL",
+"Select menu"
+],
+"-- Insert Tab (Alt + N, then) --",
+[
+"NS",
+"New Slide"
+],
+[
+"T",
+"Table"
+],
+[
+"P",
+"Pictures (PD=This Device, PS=Stock Images, PO=Online Pictures)"
+],
+[
+"SC",
+"Screenshot"
+],
+[
+"PH",
+"Photo Album"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"I1",
+"Icons"
+],
+[
+"3D",
+"3D Models"
+],
+[
+"M",
+"SmartArt"
+],
+[
+"C",
+"Chart"
+],
+[
+"Z",
+"Zoom (Summary/Section/Slide Zoom)"
+],
+[
+"I",
+"Link / Hyperlink"
+],
+[
+"ZA",
+"Action (action button links)"
+],
+[
+"L",
+"New Comment"
+],
+[
+"X",
+"Text Box"
+],
+[
+"H",
+"Header & Footer"
+],
+[
+"W",
+"WordArt"
+],
+[
+"D",
+"Date & Time"
+],
+[
+"SN",
+"Slide Number"
+],
+[
+"J",
+"Object"
+],
+[
+"E",
+"Equation"
+],
+[
+"U",
+"Symbol"
+],
+[
+"V",
+"Video (VE=Stock Videos, VO=Online Video, VP=This Device, VR=Screen Recording)"
+],
+[
+"AU",
+"Audio (A=This PC, AO=Online Audio, AR=Record Audio)"
+],
+[
+"R",
+"Screen Recording"
+],
+"-- Design Tab (Alt + G, then) --",
+[
+"H",
+"Themes gallery"
+],
+[
+"V",
+"Variants"
+],
+[
+"S",
+"Slide Size (S=Standard 4:3, W=Widescreen 16:9, C=Custom)"
+],
+[
+"F",
+"Format Background"
+],
+[
+"D",
+"Designer / Design Ideas (M365)"
+],
+"-- Transitions Tab (Alt + K, then) --",
+[
+"P",
+"Preview"
+],
+[
+"T",
+"Transitions gallery"
+],
+[
+"O",
+"Effect Options"
+],
+[
+"S",
+"Sound"
+],
+[
+"E",
+"Duration"
+],
+[
+"A",
+"Apply to All"
+],
+[
+"M",
+"On Mouse Click (toggle)"
+],
+[
+"I",
+"After (auto-advance) timing"
+],
+"-- Animations Tab (Alt + A, then) --",
+[
+"S",
+"Animation Styles gallery"
+],
+[
+"AA",
+"Add Animation"
+],
+[
+"PP",
+"Animation Pane"
+],
+[
+"T",
+"Trigger (T=On Click, B=On Bookmark)"
+],
+[
+"FP",
+"Animation Painter"
+],
+[
+"C",
+"Start (options)"
+],
+[
+"D",
+"Duration"
+],
+[
+"Y",
+"Delay"
+],
+[
+"R",
+"Reorder (U=Earlier, W=Later)"
+],
+"-- Slide Show Tab (Alt + S, then) --",
+[
+"B",
+"From Beginning (F5)"
+],
+[
+"C",
+"From Current Slide (Shift+F5)"
+],
+[
+"P",
+"Presenter View (toggle in show)"
+],
+[
+"N",
+"Present Online / Live Presentations (M365)"
+],
+[
+"U",
+"Custom Slide Show"
+],
+[
+"S",
+"Set Up Slide Show"
+],
+[
+"H",
+"Hide Slide"
+],
+[
+"R",
+"Rehearse Timings"
+],
+[
+"Y",
+"Record (then F=From Beginning, R=From Current)"
+],
+[
+"V",
+"Play Narrations (toggle)"
+],
+[
+"T",
+"Use Timings (toggle)"
+],
+[
+"SC",
+"Show Media Controls"
+],
+[
+"M",
+"Monitor (for multi-display)"
+],
+"-- Record Tab (Alt + E, then) --",
+[
+"R",
+"Record"
+],
+[
+"B",
+"Record from Beginning"
+],
+[
+"S",
+"Save as Show"
+],
+[
+"E",
+"Export to Video"
+],
+[
+"K",
+"Cameo (camera object, M365)"
+],
+[
+"Z",
+"Screenshot"
+],
+"-- Review Tab (Alt + R, then) --",
+[
+"S",
+"Spelling (F7)"
+],
+[
+"TH",
+"Thesaurus"
+],
+[
+"A",
+"Check Accessibility"
+],
+[
+"SL",
+"Smart Lookup"
+],
+[
+"T",
+"Translate"
+],
+[
+"L",
+"Language"
+],
+[
+"NC",
+"New Comment"
+],
+[
+"DC",
+"Delete Comment"
+],
+[
+"PC",
+"Previous Comment"
+],
+[
+"NE",
+"Next Comment"
+],
+[
+"SC",
+"Show Comments"
+],
+[
+"C",
+"Compare"
+],
+[
+"Z",
+"End Review"
+],
+[
+"H",
+"Hide/Show Ink"
+],
+"-- View Tab (Alt + W, then) --",
+[
+"L",
+"Normal view"
+],
+[
+"O",
+"Outline view"
+],
+[
+"I",
+"Slide Sorter"
+],
+[
+"P",
+"Notes Page"
+],
+[
+"R",
+"Reading View"
+],
+[
+"M",
+"Slide Master"
+],
+[
+"H",
+"Handout Master"
+],
+[
+"N",
+"Notes Master"
+],
+[
+"R2",
+"Ruler (toggle)"
+],
+[
+"VG",
+"Gridlines (toggle)"
+],
+[
+"VS",
+"Guides (toggle)"
+],
+[
+"Q",
+"Zoom dialog"
+],
+[
+"FW",
+"Fit to Window"
+],
+[
+"CG",
+"Color"
+],
+[
+"CS",
+"Grayscale"
+],
+[
+"CB",
+"Black and White"
+],
+[
+"N2",
+"New Window"
+],
+[
+"A",
+"Arrange All"
+],
+[
+"C",
+"Cascade"
+],
+[
+"MD",
+"Move Split"
+],
+[
+"W",
+"Switch Windows"
+],
+[
+"MM",
+"Macros"
+],
+"-- Help Tab (Alt + Y, then) --",
+[
+"H",
+"Help"
+],
+[
+"T",
+"Contact Support"
+],
+[
+"V",
+"Show Training"
+],
+[
+"N",
+"What's New"
+],
+"-- Draw Tab (Alt + JI, then, when enabled) --",
+[
+"SE",
+"Select"
+],
+[
+"LE",
+"Lasso Select"
+],
+[
+"EE",
+"Eraser"
+],
+"P1..P4:                 Pen tools 1-4",
+"H1..H2:                 Highlighters",
+[
+"C",
+"Color"
+],
+[
+"TK",
+"Thickness"
+],
+[
+"IR",
+"Ink Replay"
+],
+[
+"D",
+"Draw with Touch (toggle)"
+],
+[
+"K",
+"Ink to Shape"
+],
+[
+"I",
+"Ink to Math"
+],
+[
+"RI",
+"Ruler"
+],
+"-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --",
+[
+"V",
+"Visual Basic Editor (Alt + F11 equivalent)"
+],
+[
+"PM",
+"Macros (Alt + F8)"
+],
+[
+"PS",
+"Macro Security"
+],
+[
+"P",
+"Add-ins"
+],
+[
+"O",
+"COM Add-ins"
+],
+"A1..A9:                 Insert ActiveX Controls",
+"-- Contextual Tabs (appear when an object is selected) --",
+[
+"Alt + JT",
+"Table Design (when inside a table)"
+],
+[
+"Alt + JL",
+"Table Layout (when inside a table)"
+],
+[
+"Alt + JP",
+"Picture Format (when picture selected)"
+],
+[
+"Alt + JD",
+"Shape Format (when shape / text box selected)"
+],
+[
+"Alt + JC",
+"Chart Design (when chart selected)"
+],
+[
+"Alt + JA",
+"Chart Format (when chart selected)"
+],
+[
+"Alt + JN",
+"SmartArt Design (when SmartArt selected)"
+],
+[
+"Alt + JB",
+"SmartArt Format (when SmartArt selected)"
+],
+[
+"Alt + JV",
+"Video / Playback (when video selected)"
+],
+[
+"Alt + JR",
+"Recording tools (when recording)"
+],
+"-- Quick Access Toolbar --",
+[
+"Alt + 1..9",
+"Activate QAT button 1-9"
+],
+[
+"Alt + 01..09",
+"Activate QAT buttons 10-18"
+]
+]

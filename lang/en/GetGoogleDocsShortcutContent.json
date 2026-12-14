@@ -1,0 +1,276 @@
+[
+"GOOGLE DOCS KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Docs (web-based, browser version, 2022–present).",
+"Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.",
+"-- Navigation and Search --",
+[
+"Ctrl + Home",
+"Go to beginning of document"
+],
+[
+"Ctrl + End",
+"Go to end of document"
+],
+[
+"Ctrl + F",
+"Find"
+],
+[
+"Ctrl + H",
+"Find and replace"
+],
+[
+"Ctrl + G",
+"Find again"
+],
+[
+"Ctrl + Shift + G",
+"Find previous"
+],
+[
+"Enter (in Find box)",
+"Find next"
+],
+[
+"Shift + Enter (in Find box)",
+"Find previous"
+],
+[
+"Alt + Ctrl + N, then H",
+"Move to next heading"
+],
+[
+"Alt + Ctrl + P, then H",
+"Move to previous heading"
+],
+[
+"Alt + Ctrl + N, then [1-6]",
+"Move to next heading of level [1-6]"
+],
+[
+"Ctrl + Enter",
+"Insert page break"
+],
+[
+"Ctrl + Alt + C",
+"Copy selected text formatting"
+],
+[
+"Ctrl + Alt + V",
+"Paste text formatting"
+],
+[
+"Ctrl + /",
+"Open shortcut help menu"
+],
+[
+"Alt + /",
+"Tool finder (formerly Search the menus)"
+],
+"-- Basic Editing --",
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + Y",
+"Repeat last action"
+],
+[
+"Ctrl + K",
+"Insert or edit link"
+],
+[
+"Ctrl + Shift + V",
+"Paste without formatting"
+],
+[
+"Ctrl + \\\\",
+"Clear formatting"
+],
+[
+"Ctrl + Backspace",
+"Delete previous word"
+],
+[
+"Ctrl + Delete",
+"Delete next word"
+],
+"-- Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Alt + Shift + 5",
+"Strikethrough"
+],
+[
+"Ctrl + .",
+"Superscript"
+],
+[
+"Ctrl + ,",
+"Subscript"
+],
+[
+"Ctrl + Shift + L",
+"Left align"
+],
+[
+"Ctrl + Shift + E",
+"Center align"
+],
+[
+"Ctrl + Shift + R",
+"Right align"
+],
+[
+"Ctrl + Shift + J",
+"Justify"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + Shift + K",
+"Small caps"
+],
+[
+"Ctrl + Alt + 0",
+"Apply normal text style"
+],
+[
+"Ctrl + Alt + [1-6]",
+"Apply heading [1-6]"
+],
+[
+"Ctrl + ]",
+"Increase indent"
+],
+[
+"Ctrl + [",
+"Decrease indent"
+],
+"Line spacing: no default keyboard shortcut; use Format menu > Line & paragraph spacing",
+"-- Comments and Collaboration --",
+[
+"Ctrl + Alt + M",
+"Insert comment"
+],
+[
+"Ctrl + Alt + F",
+"Insert footnote"
+],
+[
+"Ctrl + Alt + Shift + A",
+"Open comment history"
+],
+[
+"Ctrl + Enter (in comment)",
+"Post comment"
+],
+[
+"J/K (in comment thread)",
+"Next/Previous comment"
+],
+"-- Lists and Tables --",
+[
+"Ctrl + Shift + 7",
+"Numbered list"
+],
+[
+"Ctrl + Shift + 8",
+"Bulleted list"
+],
+[
+"Ctrl + Shift + 9",
+"Checklist"
+],
+[
+"Ctrl + Alt + Enter",
+"Toggle a checkbox"
+],
+[
+"Tab",
+"Indent list item / Move to next table cell"
+],
+[
+"Shift + Tab",
+"Outdent list item / Move to previous table cell"
+],
+[
+"Ctrl + Shift + Up/Down Arrow",
+"Move paragraph up/down"
+],
+"-- Menu Access Keys (Google Docs Menu Bar) --",
+"Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)",
+[
+"Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+"File menu (New, Open, Make a copy, Share, Download, Email, Version history, Rename, Move, Add shortcut, Move to trash, Page setup, Print)"
+],
+[
+"Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+"Edit menu (Undo, Redo, Cut, Copy, Paste, Paste without formatting, Select all, Find and replace)"
+],
+[
+"Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+"View menu (Print layout, Mode, Show ruler, Show document outline, Show equation toolbar, Full screen)"
+],
+[
+"Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+"Insert menu (Image, Table, Drawing, Chart, Horizontal line, Footnote, Building blocks, Smart chips, Emoji, Special characters, Equation, Headers & footers, Page numbers, Break, Link, Comment, Bookmark, Table of contents)"
+],
+[
+"Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+"Format menu (Text, Paragraph styles, Align & indent, Line & paragraph spacing, Columns, Bullets & numbering, Headers & footers, Page numbers, Page orientation, Table, Image, Clear formatting)"
+],
+[
+"Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+"Tools menu (Spelling and grammar, Word count, Review suggested edits, Compare documents, Citations, Dictionary, Translate, Voice typing - Ctrl+Shift+S, Notifications, Accessibility, Preferences)"
+],
+[
+"Alt + A (Chrome) / Alt + Shift + A (other browsers)",
+"Accessibility menu (present when screen reader support is enabled)"
+],
+[
+"Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+"Help menu (Help, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)"
+],
+"-- Verified: 2026 --",
+"Google Docs gained AI-assisted features (Help me write, Smart compose, Grammar suggestions). Ctrl+Alt+Z opens the screen reader toggle. Some shortcuts require 'Screen reader support' enabled via Ctrl+Alt+Z."
+]

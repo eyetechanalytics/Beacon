@@ -1,0 +1,98 @@
+{
+ "KEYBOARD MODIFIER KEYS": "TECLAS MODIFICADORAS DEL TECLADO",
+ "-- Standard Modifier Keys --": "-- Teclas modificadoras estándar --",
+ "Ctrl\tControl key - used for common commands": [
+  "Ctrl",
+  "Tecla Control: se usa en los comandos más habituales"
+ ],
+ "Alt\tAlternate key - activates menu commands": [
+  "Alt",
+  "Tecla Alt: activa los comandos de los menús"
+ ],
+ "Shift\tUsed to type uppercase or alternate characters": [
+  "Shift",
+  "Se usa para escribir mayúsculas o los caracteres alternativos de una tecla"
+ ],
+ "Windows\tOpens Start menu or activates Windows commands": [
+  "Windows",
+  "Abre el menú Inicio o activa comandos de Windows"
+ ],
+ "Apps/Menu:  Activates context menu (same as right-click)": "Aplicaciones/Menú:  Abre el menú contextual (igual que el clic con el botón derecho)",
+ "-- Special Keys --": "-- Teclas especiales --",
+ "Esc\tEscape - cancels operations or closes dialogs": [
+  "Esc",
+  "Escape: cancela operaciones o cierra cuadros de diálogo"
+ ],
+ "Tab\tTabulation - moves between fields or indents text": [
+  "Tab",
+  "Tabulador: pasa de un campo a otro o aplica sangría al texto"
+ ],
+ "Caps Lock\tToggles all letters to uppercase when typing": [
+  "Caps Lock",
+  "Activa o desactiva la escritura de todas las letras en mayúsculas"
+ ],
+ "Num Lock\tToggles number pad between numbers and navigation": [
+  "Num Lock",
+  "Alterna el teclado numérico entre números y teclas de navegación"
+ ],
+ "Scroll Lock:  Rarely used legacy function, changes arrow key behavior in some programs": "Bloq Despl:  Función heredada que rara vez se usa; cambia el comportamiento de las teclas de flecha en algunos programas",
+ "Insert\tToggles between insert and overwrite mode": [
+  "Insert",
+  "Alterna entre el modo de inserción y el de sobrescritura"
+ ],
+ "Delete\tRemoves character after cursor or selected content": [
+  "Delete",
+  "Elimina el carácter que sigue al cursor o el contenido seleccionado"
+ ],
+ "Backspace\tRemoves character before cursor": [
+  "Backspace",
+  "Elimina el carácter anterior al cursor"
+ ],
+ "Enter\tConfirms action or creates new line": [
+  "Enter",
+  "Confirma una acción o crea una línea nueva"
+ ],
+ "-- Function Keys --": "-- Teclas de función --",
+ "F1\tHelp": [
+  "F1",
+  "Ayuda"
+ ],
+ "F2\tRename selected item (in Windows)": [
+  "F2",
+  "Cambiar el nombre del elemento seleccionado (en Windows)"
+ ],
+ "F3\tSearch": [
+  "F3",
+  "Buscar"
+ ],
+ "F4\tRepeat last action (in some applications)": [
+  "F4",
+  "Repetir la última acción (en algunas aplicaciones)"
+ ],
+ "F5\tRefresh or Run": [
+  "F5",
+  "Actualizar o ejecutar"
+ ],
+ "F6\tMove to address bar (in browsers)": [
+  "F6",
+  "Ir a la barra de direcciones (en navegadores)"
+ ],
+ "F10\tActivate menu bar": [
+  "F10",
+  "Activar la barra de menús"
+ ],
+ "F11\tFull screen mode (in browsers)": [
+  "F11",
+  "Modo de pantalla completa (en navegadores)"
+ ],
+ "F12\tDeveloper tools (in browsers) or Save As (in MS Office)": [
+  "F12",
+  "Herramientas para desarrolladores (en navegadores) o Guardar como (en Microsoft Office)"
+ ],
+ "-- Key Combinations in AutoHotkey --": "-- Combinaciones de teclas en AutoHotkey --",
+ "^  Represents the Ctrl key": "^  Representa la tecla Ctrl",
+ "!  Represents the Alt key": "!  Representa la tecla Alt",
+ "+  Represents the Shift key": "+  Representa la tecla Mayús",
+ "#  Represents the Windows key": "#  Representa la tecla Windows",
+ "&  Used to combine two keys for a custom hotkey": "&  Se usa para combinar dos teclas en un atajo personalizado"
+}

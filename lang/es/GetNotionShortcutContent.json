@@ -1,0 +1,320 @@
+{
+ "NOTION KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE NOTION (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Notion web and desktop on Windows/Linux unless noted. Notion uses Cmd/Ctrl in its docs, meaning Command on Mac and Control on Windows/Linux.": "Se aplica a: Notion en la web y en el escritorio para Windows y Linux, salvo que se indique otra cosa. La documentación de Notion usa Cmd/Ctrl: Comando en Mac y Control en Windows y Linux.",
+ "Notion notes that its shortcuts are documented for English/QWERTY keyboards.": "Notion advierte de que sus atajos están documentados para teclados QWERTY en inglés.",
+ "-- Search and Navigation --": "-- Búsqueda y navegación --",
+ "Ctrl + F\tSearch within the current page": [
+  "Ctrl + F",
+  "Buscar en la página actual"
+ ],
+ "Ctrl + P\tOpen search / jump to a recently viewed page": [
+  "Ctrl + P",
+  "Abrir la búsqueda / ir a una página vista recientemente"
+ ],
+ "Ctrl + K\tOpen search / jump to a recently viewed page": [
+  "Ctrl + K",
+  "Abrir la búsqueda / ir a una página vista recientemente"
+ ],
+ "Ctrl + L\tCopy current page URL": [
+  "Ctrl + L",
+  "Copiar la URL de la página actual"
+ ],
+ "Ctrl + [\tGo back one page": [
+  "Ctrl + [",
+  "Retroceder una página"
+ ],
+ "Ctrl + ]\tGo forward one page": [
+  "Ctrl + ]",
+  "Avanzar una página"
+ ],
+ "Ctrl + Shift + L\tToggle dark mode / light mode": [
+  "Ctrl + Shift + L",
+  "Alternar entre el modo oscuro y el claro"
+ ],
+ "Ctrl + Shift + U\tGo up one level in the page hierarchy": [
+  "Ctrl + Shift + U",
+  "Subir un nivel en la jerarquía de páginas"
+ ],
+ "Ctrl + K\tPrevious database page while in database peek view": [
+  "Ctrl + K",
+  "Página anterior de la base de datos en la vista previa"
+ ],
+ "Ctrl + J\tNext database page while in database peek view": [
+  "Ctrl + J",
+  "Página siguiente de la base de datos en la vista previa"
+ ],
+ "-- Desktop and Tabs --": "-- Escritorio y pestañas --",
+ "Ctrl + N\tCreate a new page": [
+  "Ctrl + N",
+  "Crear una página nueva"
+ ],
+ "Ctrl + Shift + N\tOpen a new Notion window": [
+  "Ctrl + Shift + N",
+  "Abrir una ventana nueva de Notion"
+ ],
+ "Ctrl + T\tCreate a new Notion tab": [
+  "Ctrl + T",
+  "Crear una pestaña nueva de Notion"
+ ],
+ "Ctrl + Shift + T\tReopen the last closed tab": [
+  "Ctrl + Shift + T",
+  "Volver a abrir la última pestaña cerrada"
+ ],
+ "Ctrl + Click\tOpen a link as a new Notion tab": [
+  "Ctrl + Click",
+  "Abrir un enlace en una pestaña nueva de Notion"
+ ],
+ "Windows + . or Windows + ;\tOpen the emoji picker": [
+  "Windows + . or Windows + ;",
+  "Abrir el selector de emojis"
+ ],
+ "-- Text and Inline Editing --": "-- Texto y edición en línea --",
+ "Enter\tInsert a line of text": [
+  "Enter",
+  "Insertar una línea de texto"
+ ],
+ "Shift + Enter\tInsert a line break within a block": [
+  "Shift + Enter",
+  "Insertar un salto de línea dentro de un bloque"
+ ],
+ "Ctrl + Shift + M\tCreate a comment": [
+  "Ctrl + Shift + M",
+  "Crear un comentario"
+ ],
+ "Ctrl + B\tBold selected text": [
+  "=Ctrl + N",
+  "Poner en negrita el texto seleccionado"
+ ],
+ "Ctrl + I\tItalic selected text": [
+  "Ctrl + I",
+  "Poner en cursiva el texto seleccionado"
+ ],
+ "Ctrl + U\tUnderline selected text": [
+  "=Ctrl + S",
+  "Subrayar el texto seleccionado"
+ ],
+ "Ctrl + Shift + S\tStrikethrough selected text": [
+  "Ctrl + Shift + S",
+  "Tachar el texto seleccionado"
+ ],
+ "Ctrl + K\tAdd a link to selected text": [
+  "Ctrl + K",
+  "Añadir un enlace al texto seleccionado"
+ ],
+ "Ctrl + E\tFormat selected text as inline code": [
+  "Ctrl + E",
+  "Dar formato de código en línea al texto seleccionado"
+ ],
+ "Tab\tIndent / nest a block": [
+  "Tab",
+  "Aumentar la sangría de un bloque o anidarlo"
+ ],
+ "Shift + Tab\tUn-indent / un-nest a block": [
+  "Shift + Tab",
+  "Reducir la sangría de un bloque o desanidarlo"
+ ],
+ "-- Create Content Blocks --": "-- Crear bloques de contenido --",
+ "Ctrl + Shift + 0\tCreate text": [
+  "Ctrl + Shift + 0",
+  "Crear texto"
+ ],
+ "Ctrl + Shift + 1\tCreate heading 1": [
+  "Ctrl + Shift + 1",
+  "Crear un título 1"
+ ],
+ "Ctrl + Shift + 2\tCreate heading 2": [
+  "Ctrl + Shift + 2",
+  "Crear un título 2"
+ ],
+ "Ctrl + Shift + 3\tCreate heading 3": [
+  "Ctrl + Shift + 3",
+  "Crear un título 3"
+ ],
+ "Ctrl + Shift + 4\tCreate to-do checkbox": [
+  "Ctrl + Shift + 4",
+  "Crear una casilla de tarea pendiente"
+ ],
+ "Ctrl + Shift + 5\tCreate bulleted list": [
+  "Ctrl + Shift + 5",
+  "Crear una lista con viñetas"
+ ],
+ "Ctrl + Shift + 6\tCreate numbered list": [
+  "Ctrl + Shift + 6",
+  "Crear una lista numerada"
+ ],
+ "Ctrl + Shift + 7\tCreate toggle list": [
+  "Ctrl + Shift + 7",
+  "Crear una lista desplegable"
+ ],
+ "Ctrl + Shift + 8\tCreate code block": [
+  "Ctrl + Shift + 8",
+  "Crear un bloque de código"
+ ],
+ "Ctrl + Shift + 9\tCreate or convert line to page": [
+  "Ctrl + Shift + 9",
+  "Crear una página o convertir la línea en página"
+ ],
+ "Ctrl + Plus\tZoom in": [
+  "Ctrl + Plus",
+  "Acercar"
+ ],
+ "Ctrl + Minus\tZoom out": [
+  "Ctrl + Minus",
+  "Alejar"
+ ],
+ "Ctrl + R\tFill table/database cells right": [
+  "Ctrl + R",
+  "Rellenar hacia la derecha las celdas de la tabla o base de datos"
+ ],
+ "Ctrl + D\tFill table/database cells down": [
+  "Ctrl + D",
+  "Rellenar hacia abajo las celdas de la tabla o base de datos"
+ ],
+ "-- Select, Edit, and Move Blocks --": "-- Seleccionar, editar y mover bloques --",
+ "Esc\tSelect current block or clear selected blocks": [
+  "Esc",
+  "Seleccionar el bloque actual o anular la selección de bloques"
+ ],
+ "Ctrl + A once\tSelect the block where the cursor is located": [
+  "Ctrl + A once",
+  "Seleccionar el bloque en el que está el cursor"
+ ],
+ "Space\tOpen selected image full screen, or exit full screen": [
+  "Space",
+  "Abrir la imagen seleccionada a pantalla completa, o salir"
+ ],
+ "Arrow Keys\tSelect a different block": [
+  "Arrow Keys",
+  "Seleccionar otro bloque"
+ ],
+ "Shift + Up/Down\tExpand selection up or down": [
+  "Shift + Up/Down",
+  "Ampliar la selección hacia arriba o hacia abajo"
+ ],
+ "Alt + Shift + Click\tSelect or deselect an entire block": [
+  "Alt + Shift + Click",
+  "Seleccionar un bloque entero o anular su selección"
+ ],
+ "Shift + Click\tSelect a block and all blocks between it and the previous selection": [
+  "Shift + Click",
+  "Seleccionar un bloque y todos los que hay hasta la selección anterior"
+ ],
+ "Backspace/Delete\tDelete selected blocks": [
+  "Backspace/Delete",
+  "Eliminar los bloques seleccionados"
+ ],
+ "Ctrl + D\tDuplicate selected blocks": [
+  "Ctrl + D",
+  "Duplicar los bloques seleccionados"
+ ],
+ "Enter\tEdit selected text block or open selected page": [
+  "Enter",
+  "Editar el bloque de texto seleccionado o abrir la página seleccionada"
+ ],
+ "Ctrl + /\tEdit or change selected block type, color, duplicate, or move": [
+  "Ctrl + /",
+  "Editar o cambiar el tipo o el color del bloque seleccionado, duplicarlo o moverlo"
+ ],
+ "Ctrl + Shift + Arrow\tMove selected block": [
+  "Ctrl + Shift + Arrow",
+  "Mover el bloque seleccionado"
+ ],
+ "Ctrl + Alt + T\tExpand or close all toggles in a toggle list": [
+  "Ctrl + Alt + T",
+  "Expandir o contraer todos los elementos de una lista desplegable"
+ ],
+ "Ctrl + Shift + H\tApply last used text or highlight color": [
+  "Ctrl + Shift + H",
+  "Aplicar el último color de texto o de resaltado usado"
+ ],
+ "Ctrl + Enter\tModify current block: open page, check item, toggle item, or full-screen media": [
+  "Ctrl + Enter",
+  "Modificar el bloque actual: abrir la página, marcar la casilla, desplegar o ver a pantalla completa"
+ ],
+ "-- Markdown While Typing --": "-- Markdown mientras escribe --",
+ "Two asterisks around text: Bold": "Dos asteriscos alrededor del texto: Negrita",
+ "One asterisk around text:  Italic": "Un asterisco alrededor del texto: Cursiva",
+ "Backtick around text:      Inline code": "Acento grave alrededor del texto: Código en línea",
+ "Tilde around text:         Strikethrough": "Virgulilla alrededor del texto: Tachado",
+ "Asterisk, dash, or plus then Space: Create bulleted list": "Asterisco, guion o signo más y luego Espacio: Crear una lista con viñetas",
+ "Open bracket plus close bracket then Space: Create to-do checkbox": "Corchete de apertura y de cierre y luego Espacio: Crear una casilla de tarea",
+ "1., a., or i. then Space: Create numbered list": "1., a. o i. y luego Espacio: Crear una lista numerada",
+ "# then Space\tCreate heading 1": [
+  "# then Space",
+  "Crear un título 1"
+ ],
+ "## then Space\tCreate heading 2": [
+  "## then Space",
+  "Crear un título 2"
+ ],
+ "### then Space\tCreate heading 3": [
+  "### then Space",
+  "Crear un título 3"
+ ],
+ "> then Space:         Create toggle list": "> y luego Espacio:    Crear una lista desplegable",
+ "Quote mark then Space: Create quote block": "Comillas y luego Espacio: Crear un bloque de cita",
+ "---:                   Create divider": "---:                   Crear un divisor",
+ "-- Commands While Typing --": "-- Comandos mientras escribe --",
+ "/\tOpen slash command menu": [
+  "/",
+  "Abrir el menú de comandos de barra"
+ ],
+ "/text or /plain\tCreate text block": [
+  "/text or /plain",
+  "Crear un bloque de texto"
+ ],
+ "/page\tCreate a new page": [
+  "/page",
+  "Crear una página nueva"
+ ],
+ "/bullet\tCreate bulleted list": [
+  "/bullet",
+  "Crear una lista con viñetas"
+ ],
+ "/num\tCreate numbered list": [
+  "/num",
+  "Crear una lista numerada"
+ ],
+ "/todo\tCreate to-do list": [
+  "/todo",
+  "Crear una lista de tareas"
+ ],
+ "/toggle\tCreate toggle list": [
+  "/toggle",
+  "Crear una lista desplegable"
+ ],
+ "/div\tCreate divider": [
+  "/div",
+  "Crear un divisor"
+ ],
+ "/quote\tCreate quote block": [
+  "/quote",
+  "Crear un bloque de cita"
+ ],
+ "/h1, /h2, /h3\tCreate headings": [
+  "/h1, /h2, /h3",
+  "Crear títulos"
+ ],
+ "/link\tLink to another page": [
+  "/link",
+  "Enlazar a otra página"
+ ],
+ "/image, /pdf, /book, /video, /audio\tInsert media or embeds": [
+  "/image, /pdf, /book, /video, /audio",
+  "Insertar contenido multimedia o incrustado"
+ ],
+ "@:                     Mention person, page, date, or reminder": "@:                     Mencionar a una persona, una página, una fecha o un recordatorio",
+ "[[\tLink a page or create a sub-page": [
+  "[[",
+  "Enlazar una página o crear una subpágina"
+ ],
+ "+\tCreate a sub-page, create another page, or link a page": [
+  "+",
+  "Crear una subpágina, crear otra página o enlazar una página"
+ ],
+ "Esc\tDismiss slash, mention, or page-linking command menus": [
+  "Esc",
+  "Cerrar los menús de comandos de barra, de menciones o de enlace a páginas"
+ ]
+}

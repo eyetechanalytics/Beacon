@@ -1,0 +1,172 @@
+{
+ "DRAGON NATURALLYSPEAKING / DRAGON PROFESSIONAL": "DRAGON NATURALLYSPEAKING / DRAGON PROFESSIONAL (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Dragon Professional v15/v16 (desktop), Dragon Home v15,": "Se aplica a: Dragon Professional v15/v16 (escritorio), Dragon Home v15,",
+ "Dragon Professional Anywhere (cloud), Dragon Legal Anywhere, and": "Dragon Professional Anywhere (nube), Dragon Legal Anywhere y",
+ "Dragon Professional v16.x (Nuance / Microsoft, 2024-2026).": "Dragon Professional v16.x (Nuance / Microsoft, 2024-2026).",
+ "Voice commands shown in [brackets]. Keyboard shortcuts shown normally.": "Los comandos de voz van entre [corchetes] y son los de la versión en inglés de Dragon; con Dragon en español se dicen de otra forma. Los atajos de teclado se muestran normalmente.",
+ "Verified as current 2026.": "Comprobado como vigente en 2026.",
+ "-- Microphone Control --": "-- Control del micrófono --",
+ "Plus (+) on numpad\tToggle microphone on/off": [
+  "Plus (+) on numpad",
+  "Activar o desactivar el micrófono"
+ ],
+ "Slash (/) on numpad: Put the microphone to sleep or wake it": "Barra (/) del teclado numérico: poner el micrófono en reposo o reactivarlo",
+ "Minus (-) on numpad\tOpen the Correction menu": [
+  "Minus (-) on numpad",
+  "Abrir el menú de corrección"
+ ],
+ "Asterisk (*) on numpad: Open the DragonBar Profile menu": "Asterisco (*) del teclado numérico: abrir el menú Perfil de la DragonBar",
+ "[Microphone off]\tTurn microphone off by voice": [
+  "[Microphone off]",
+  "Apagar el micrófono con la voz"
+ ],
+ "[Go to sleep]\tPut microphone in sleep mode": [
+  "[Go to sleep]",
+  "Poner el micrófono en reposo"
+ ],
+ "[Wake up]\tWake microphone from sleep": [
+  "[Wake up]",
+  "Reactivar el micrófono"
+ ],
+ "-- Basic Dictation --": "-- Dictado básico --",
+ "[New line]\tInsert a new line (like pressing Enter)": [
+  "[New line]",
+  "Insertar una línea nueva (como pulsar Intro)"
+ ],
+ "[New paragraph]\tInsert a new paragraph": [
+  "[New paragraph]",
+  "Insertar un párrafo nuevo"
+ ],
+ "[Cap <word>]\tCapitalize the next dictated word": [
+  "[Cap <word>]",
+  "Poner en mayúscula inicial la siguiente palabra dictada"
+ ],
+ "[All caps on/off]\tToggle all-caps mode": [
+  "[All caps on/off]",
+  "Activar o desactivar el modo todo en mayúsculas"
+ ],
+ "[No space on/off]\tToggle automatic spacing": [
+  "[No space on/off]",
+  "Activar o desactivar los espacios automáticos"
+ ],
+ "[Scratch that]\tUndo the last utterance": [
+  "[Scratch that]",
+  "Deshacer lo último que se dijo"
+ ],
+ "[Undo that]\tUndo the last action": [
+  "[Undo that]",
+  "Deshacer la última acción"
+ ],
+ "[Delete that]\tDelete the last dictated phrase": [
+  "[Delete that]",
+  "Eliminar la última frase dictada"
+ ],
+ "[Resume with]\tDelete from last phrase to point of resume": [
+  "[Resume with]",
+  "Eliminar desde la última frase hasta el punto de reanudación"
+ ],
+ "-- Correction & Editing --": "-- Corrección y edición --",
+ "[Correct that]\tOpen correction dialog for last phrase": [
+  "[Correct that]",
+  "Abrir el cuadro de corrección de la última frase"
+ ],
+ "Ctrl + Shift + N\tSelect the next variable field (Voice field) in an auto-text": [
+  "Ctrl + Shift + N",
+  "Seleccionar el siguiente campo variable de un texto automático"
+ ],
+ "[Correct <phrase>]\tOpen correction dialog for a specific phrase": [
+  "[Correct <phrase>]",
+  "Abrir el cuadro de corrección de una frase concreta"
+ ],
+ "[Select <phrase>]\tSelect a specific word or phrase in text": [
+  "[Select <phrase>]",
+  "Seleccionar una palabra o frase concreta del texto"
+ ],
+ "[Select again]\tSelect the previous occurrence of last selection": [
+  "[Select again]",
+  "Seleccionar la aparición anterior de la última selección"
+ ],
+ "[Unselect that]\tDeselect without moving cursor": [
+  "[Unselect that]",
+  "Anular la selección sin mover el cursor"
+ ],
+ "[Delete <phrase>]\tDelete a specific phrase in the document": [
+  "[Delete <phrase>]",
+  "Eliminar una frase concreta del documento"
+ ],
+ "[Bold / Italicize / Underline] that\tFormat the selected text": [
+  "[Bold / Italicize / Underline] that",
+  "Dar formato al texto seleccionado (negrita, cursiva, subrayado)"
+ ],
+ "Ctrl + Z\tUndo (keyboard shortcut, always works)": [
+  "Ctrl + Z",
+  "Deshacer (atajo de teclado, funciona siempre)"
+ ],
+ "-- Navigation by Voice --": "-- Navegación con la voz --",
+ "[Go to top / bottom]\tMove cursor to beginning or end of document": [
+  "[Go to top / bottom]",
+  "Mover el cursor al principio o al final del documento"
+ ],
+ "[Go to beginning/end of line]\tMove to start/end of current line": [
+  "[Go to beginning/end of line]",
+  "Ir al principio o al final de la línea actual"
+ ],
+ "[Move up/down <N> lines]\tMove cursor up or down N lines": [
+  "[Move up/down <N> lines]",
+  "Mover el cursor N líneas hacia arriba o hacia abajo"
+ ],
+ "[Go to next/previous paragraph]\tJump by paragraph": [
+  "[Go to next/previous paragraph]",
+  "Saltar de párrafo en párrafo"
+ ],
+ "[Insert before/after <phrase>]\tPlace cursor before or after a phrase": [
+  "[Insert before/after <phrase>]",
+  "Colocar el cursor antes o después de una frase"
+ ],
+ "-- DragonBar & Settings --": "-- DragonBar y configuración --",
+ "Ctrl + Shift + D\tOpen the Dictation Box (default hot key)": [
+  "Ctrl + Shift + D",
+  "Abrir el Cuadro de dictado (tecla predeterminada)"
+ ],
+ "[Open DragonPad]\tOpen Dragon's built-in notepad": [
+  "[Open DragonPad]",
+  "Abrir el bloc de notas integrado de Dragon"
+ ],
+ "[Show Dragon sidebar]\tShow the sidebar panel": [
+  "[Show Dragon sidebar]",
+  "Mostrar el panel lateral"
+ ],
+ "[What can I say]\tOpen Dragon command reference help": [
+  "[What can I say]",
+  "Abrir la ayuda de comandos de Dragon"
+ ],
+ "-- Dragon Professional v16.x / Anywhere 2024-2026 Additions --": "-- Novedades de Dragon Professional v16.x / Anywhere 2024-2026 --",
+ "[Transcribe <source>]\tTranscribe recorded audio (Dragon Anywhere / Pro v16)": [
+  "[Transcribe <source>]",
+  "Transcribir audio grabado (Dragon Anywhere / Pro v16)"
+ ],
+ "[Open vocabulary editor]\tManage user vocabulary (Pro v16)": [
+  "[Open vocabulary editor]",
+  "Administrar el vocabulario del usuario (Pro v16)"
+ ],
+ "[Train word]\tAdapt recognition for specific word": [
+  "[Train word]",
+  "Adaptar el reconocimiento de una palabra concreta"
+ ],
+ "[Add new command]\tOpen MyCommands / Auto-Transcription editor": [
+  "[Add new command]",
+  "Abrir el editor de MyCommands / transcripción automática"
+ ],
+ "[Summarize this]\tSummarize focused text (Dragon + Copilot, 2025+)": [
+  "[Summarize this]",
+  "Resumir el texto que tiene el foco (Dragon + Copilot, 2025 y posteriores)"
+ ],
+ "[Format that]\tApply formatting menu by voice": [
+  "[Format that]",
+  "Abrir el menú de formato con la voz"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Covers Dragon Professional v15/v16, Dragon Home v15, Dragon Professional Anywhere,": "Cubre las ediciones Dragon Professional v15/v16, Dragon Home v15, Dragon Professional Anywhere",
+ "and Dragon Legal Anywhere editions active through 2026.": "y Dragon Legal Anywhere vigentes hasta 2026."
+}

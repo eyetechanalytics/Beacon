@@ -1,0 +1,65 @@
+{
+ "-- Dictating in Word --": "-- Dictar en Word (comandos de Dragon en inglés) --",
+ "[New line]\tInsert line break (Enter)": [
+  "[New line]",
+  "Insertar un salto de línea (Intro)"
+ ],
+ "[New paragraph]\tInsert paragraph break": [
+  "[New paragraph]",
+  "Insertar un salto de párrafo"
+ ],
+ "[Scratch that]\tDelete last utterance": [
+  "[Scratch that]",
+  "Eliminar lo último que se dijo"
+ ],
+ "[Select <word/phrase>]\tSelect text to correct or format": [
+  "[Select <word/phrase>]",
+  "Seleccionar texto para corregirlo o darle formato"
+ ],
+ "[Bold/Italicize/Underline] that\tFormat selected text": [
+  "[Bold/Italicize/Underline] that",
+  "Dar formato al texto seleccionado"
+ ],
+ "[Correct that]\tOpen correction window for last phrase": [
+  "[Correct that]",
+  "Abrir la ventana de corrección de la última frase"
+ ],
+ "-- Navigation in Word --": "-- Navegación en Word --",
+ "[Go to top / bottom]\tMove to document beginning or end": [
+  "[Go to top / bottom]",
+  "Ir al principio o al final del documento"
+ ],
+ "[Go to next/previous paragraph]\tJump by paragraph": [
+  "[Go to next/previous paragraph]",
+  "Saltar de párrafo en párrafo"
+ ],
+ "[Insert before/after <phrase>]\tPlace cursor near a phrase": [
+  "[Insert before/after <phrase>]",
+  "Colocar el cursor cerca de una frase"
+ ],
+ "[Go to beginning/end of line]\tMove to line start/end": [
+  "[Go to beginning/end of line]",
+  "Ir al principio o al final de la línea"
+ ],
+ "-- Formatting by Voice --": "-- Formato con la voz --",
+ "[Set font size <N>]\tChange font size to N points": [
+  "[Set font size <N>]",
+  "Cambiar el tamaño de fuente a N puntos"
+ ],
+ "[Set font <name>]\tChange the current font": [
+  "[Set font <name>]",
+  "Cambiar la fuente actual"
+ ],
+ "[Center / Left / Right align that]\tAlign selected paragraph": [
+  "[Center / Left / Right align that]",
+  "Alinear el párrafo seleccionado"
+ ],
+ "[Indent that]\tIndent the current paragraph": [
+  "[Indent that]",
+  "Aplicar sangría al párrafo actual"
+ ],
+ "[Bullet that / Number that]\tApply list formatting": [
+  "[Bullet that / Number that]",
+  "Aplicar formato de lista"
+ ]
+}

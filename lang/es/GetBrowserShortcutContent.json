@@ -1,0 +1,315 @@
+{
+ "COMMON WEB BROWSER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO HABITUALES DE LOS NAVEGADORES WEB",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Google Chrome 100+, Microsoft Edge 100+ (Chromium-based),": "Se aplica a: Google Chrome 100 y posteriores, Microsoft Edge 100 y posteriores (basado en Chromium)",
+ "and Mozilla Firefox 100+. Most shortcuts are consistent across all three browsers.": "y Mozilla Firefox 100 y posteriores. La mayoría de los atajos son iguales en los tres navegadores.",
+ "Browser-specific shortcuts are noted where they differ.": "Los atajos propios de cada navegador se indican donde son distintos.",
+ "-- Tab and Window Management --": "-- Pestañas y ventanas --",
+ "Ctrl + T\tOpen a new tab": [
+  "Ctrl + T",
+  "Abrir una pestaña nueva"
+ ],
+ "Ctrl + N\tOpen a new window": [
+  "Ctrl + N",
+  "Abrir una ventana nueva"
+ ],
+ "Ctrl + Shift + N\tOpen a new window in Incognito/Private mode": [
+  "Ctrl + Shift + N",
+  "Abrir una ventana nueva en modo incógnito o privado"
+ ],
+ "Ctrl + W or Ctrl + F4\tClose the current tab": [
+  "Ctrl + W or Ctrl + F4",
+  "Cerrar la pestaña actual"
+ ],
+ "Ctrl + Shift + W\tClose the current window": [
+  "Ctrl + Shift + W",
+  "Cerrar la ventana actual"
+ ],
+ "Ctrl + Shift + T\tReopen the last closed tab": [
+  "Ctrl + Shift + T",
+  "Volver a abrir la última pestaña cerrada"
+ ],
+ "Ctrl + Tab or Ctrl + Page Down\tSwitch to the next tab": [
+  "Ctrl + Tab or Ctrl + Page Down",
+  "Cambiar a la pestaña siguiente"
+ ],
+ "Ctrl + Shift + Tab or Ctrl + Page Up\tSwitch to the previous tab": [
+  "Ctrl + Shift + Tab or Ctrl + Page Up",
+  "Cambiar a la pestaña anterior"
+ ],
+ "Ctrl + [1-8]\tSwitch to a specific tab (1st to 8th tab)": [
+  "=Ctrl + 1 a 8",
+  "Cambiar a una pestaña concreta (de la primera a la octava)"
+ ],
+ "Ctrl + 9\tSwitch to the last tab": [
+  "Ctrl + 9",
+  "Cambiar a la última pestaña"
+ ],
+ "Alt + F4\tClose browser window (or active application)": [
+  "Alt + F4",
+  "Cerrar la ventana del navegador (o la aplicación activa)"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Alt + Left Arrow\tGo back one page": [
+  "Alt + Left Arrow",
+  "Retroceder una página"
+ ],
+ "Alt + Right Arrow\tGo forward one page": [
+  "Alt + Right Arrow",
+  "Avanzar una página"
+ ],
+ "F5 or Ctrl + R\tRefresh the current page": [
+  "F5 or Ctrl + R",
+  "Actualizar la página actual"
+ ],
+ "Ctrl + F5 or Ctrl + Shift + R\tHard refresh (reload bypassing cache)": [
+  "Ctrl + F5 or Ctrl + Shift + R",
+  "Actualización forzada (recargar sin usar la caché)"
+ ],
+ "Esc\tStop loading the page": [
+  "Esc",
+  "Detener la carga de la página"
+ ],
+ "Alt + Home\tOpen your home page": [
+  "Alt + Home",
+  "Abrir la página de inicio"
+ ],
+ "Ctrl + L or Alt + D or F6\tFocus the address bar (select URL)": [
+  "Ctrl + L or Alt + D or F6",
+  "Llevar el foco a la barra de direcciones (selecciona la dirección)"
+ ],
+ "-- Zooming and Page Display --": "-- Zoom y visualización de la página --",
+ "Ctrl + + (plus)\tZoom in": [
+  "=Ctrl + + (más)",
+  "Acercar"
+ ],
+ "Ctrl + - (minus)\tZoom out": [
+  "=Ctrl + - (menos)",
+  "Alejar"
+ ],
+ "Ctrl + 0 (zero)\tReset zoom to 100%": [
+  "=Ctrl + 0 (cero)",
+  "Restablecer el zoom al 100 %"
+ ],
+ "F11\tToggle full-screen mode": [
+  "F11",
+  "Activar o desactivar el modo de pantalla completa"
+ ],
+ "Spacebar or Page Down\tScroll down one screen": [
+  "Spacebar or Page Down",
+  "Desplazarse una pantalla hacia abajo"
+ ],
+ "Shift + Spacebar or Page Up\tScroll up one screen": [
+  "Shift + Spacebar or Page Up",
+  "Desplazarse una pantalla hacia arriba"
+ ],
+ "Home\tGo to the top of the page": [
+  "Home",
+  "Ir al principio de la página"
+ ],
+ "End\tGo to the bottom of the page": [
+  "End",
+  "Ir al final de la página"
+ ],
+ "-- Search and Find --": "-- Búsqueda --",
+ "Ctrl + F\tFind text on the current page": [
+  "Ctrl + F",
+  "Buscar texto en la página actual"
+ ],
+ "Ctrl + G or F3\tFind the next match for your search on the page": [
+  "Ctrl + G or F3",
+  "Buscar la siguiente coincidencia en la página"
+ ],
+ "Ctrl + Shift + G or Shift + F3\tFind the previous match for your search on the page": [
+  "Ctrl + Shift + G or Shift + F3",
+  "Buscar la coincidencia anterior en la página"
+ ],
+ "Ctrl + K or Ctrl + E\tFocus the search bar (if browser has one separate from address bar) or address bar for search": [
+  "Ctrl + K or Ctrl + E",
+  "Llevar el foco a la barra de búsqueda (si el navegador tiene una aparte) o a la barra de direcciones para buscar"
+ ],
+ "-- Bookmarks, History, and Downloads --": "-- Favoritos, historial y descargas --",
+ "Ctrl + D\tBookmark the current page": [
+  "Ctrl + D",
+  "Agregar la página actual a favoritos"
+ ],
+ "Ctrl + Shift + D\tBookmark all open tabs in a new folder": [
+  "Ctrl + Shift + D",
+  "Guardar en favoritos todas las pestañas abiertas en una carpeta nueva"
+ ],
+ "Ctrl + H\tOpen the History page": [
+  "Ctrl + H",
+  "Abrir la página del historial"
+ ],
+ "Ctrl + J\tOpen the Downloads page": [
+  "Ctrl + J",
+  "Abrir la página de descargas"
+ ],
+ "Ctrl + Shift + B\tShow or hide the bookmarks bar": [
+  "Ctrl + Shift + B",
+  "Mostrar u ocultar la barra de favoritos"
+ ],
+ "Ctrl + Shift + O\tOpen the Bookmark Manager": [
+  "Ctrl + Shift + O",
+  "Abrir el administrador de favoritos"
+ ],
+ "-- Developer Tools --": "-- Herramientas para desarrolladores --",
+ "Ctrl + Shift + I or F12\tOpen Developer Tools": [
+  "Ctrl + Shift + I or F12",
+  "Abrir las herramientas para desarrolladores"
+ ],
+ "Ctrl + Shift + J\tOpen the Developer Tools Console tab (Chrome, Edge); Browser Console (Firefox)": [
+  "Ctrl + Shift + J",
+  "Abrir la pestaña Consola de las herramientas para desarrolladores (Chrome, Edge); consola del navegador (Firefox)"
+ ],
+ "Ctrl + U\tView page source": [
+  "Ctrl + U",
+  "Ver el código fuente de la página"
+ ],
+ "Ctrl + Shift + C\tInspect Element (opens dev tools with element inspector)": [
+  "Ctrl + Shift + C",
+  "Inspeccionar elemento (abre las herramientas para desarrolladores con el inspector)"
+ ],
+ "-- Other --": "-- Otros --",
+ "Ctrl + P\tPrint the current page": [
+  "Ctrl + P",
+  "Imprimir la página actual"
+ ],
+ "Ctrl + S\tSave the current page": [
+  "Ctrl + S",
+  "Guardar la página actual"
+ ],
+ "Ctrl + O\tOpen a file from your computer": [
+  "Ctrl + O",
+  "Abrir un archivo del equipo"
+ ],
+ "Ctrl + Click link\tOpen link in a new background tab": [
+  "=Ctrl + clic en el enlace",
+  "Abrir el enlace en una pestaña nueva en segundo plano"
+ ],
+ "Ctrl + Shift + Click link\tOpen link in a new foreground tab": [
+  "=Ctrl + Mayús + clic en el enlace",
+  "Abrir el enlace en una pestaña nueva en primer plano"
+ ],
+ "Shift + Click link\tOpen link in a new window": [
+  "=Mayús + clic en el enlace",
+  "Abrir el enlace en una ventana nueva"
+ ],
+ "Middle-click link (mouse wheel)\tOpen link in new background tab": [
+  "=Clic con el botón central (rueda del ratón) en el enlace",
+  "Abrir el enlace en una pestaña nueva en segundo plano"
+ ],
+ "Ctrl + Shift + Delete\tOpen the Clear Browse Data dialog": [
+  "Ctrl + Shift + Delete",
+  "Abrir el cuadro para borrar los datos de navegación"
+ ],
+ "F7\tTurn caret browsing on or off": [
+  "F7",
+  "Activar o desactivar la navegación con cursor"
+ ],
+ "Shift + Esc\tOpen the Task Manager (Chrome, Firefox)": [
+  "Shift + Esc",
+  "Abrir el administrador de tareas del navegador (Chrome, Firefox)"
+ ],
+ "Ctrl + Shift + K\tDuplicate current tab (Edge)": [
+  "Ctrl + Shift + K",
+  "Duplicar la pestaña actual (Edge)"
+ ],
+ "Alt + Shift + N\tOpen split view in the active tab (Chrome)": [
+  "Alt + Shift + N",
+  "Abrir la vista dividida en la pestaña activa (Chrome)"
+ ],
+ "Ctrl + Shift + V\tPaste without formatting": [
+  "Ctrl + Shift + V",
+  "Pegar sin formato"
+ ],
+ "-- Tab Groups & Organization (Chrome, Edge 2024+) --": "-- Grupos de pestañas y organización (Chrome y Edge, 2024 y posteriores) --",
+ "Right-click a tab > Add tab to group (no default shortcut, but supports menu-key access)": "Clic con el botón derecho en una pestaña > Agregar pestaña a un grupo (no tiene atajo predeterminado, pero se puede usar con la tecla Aplicaciones)",
+ "Ctrl + Shift + A\tSearch all open tabs (Chrome, Edge)": [
+  "Ctrl + Shift + A",
+  "Buscar en todas las pestañas abiertas (Chrome, Edge)"
+ ],
+ "Ctrl + M\tMute/unmute current tab (Firefox, Edge)": [
+  "Ctrl + M",
+  "Silenciar o reactivar el sonido de la pestaña actual (Firefox, Edge)"
+ ],
+ "Ctrl + Shift + M\tManage profiles (Chrome, Edge)": [
+  "Ctrl + Shift + M",
+  "Administrar perfiles (Chrome, Edge)"
+ ],
+ "-- Browser-Specific Shortcuts --": "-- Atajos propios de cada navegador --",
+ "Microsoft Edge:": "Microsoft Edge:",
+ "Ctrl + Shift + \\\\\tSplit-screen view (toggle)": [
+  "Ctrl + Shift + \\\\",
+  "Vista de pantalla dividida (activar o desactivar)"
+ ],
+ "Ctrl + Shift + .\tToggle vertical tabs": [
+  "Ctrl + Shift + .",
+  "Activar o desactivar las pestañas verticales"
+ ],
+ "Ctrl + Shift + O\tFavorites pane": [
+  "Ctrl + Shift + O",
+  "Panel de favoritos"
+ ],
+ "Ctrl + Shift + Y\tCollections pane": [
+  "Ctrl + Shift + Y",
+  "Panel de colecciones"
+ ],
+ "Ctrl + Shift + /\tToggle Copilot sidebar (where available)": [
+  "Ctrl + Shift + /",
+  "Activar o desactivar la barra lateral de Copilot (donde esté disponible)"
+ ],
+ "Ctrl + Shift + U\tRead aloud current page": [
+  "Ctrl + Shift + U",
+  "Leer en voz alta la página actual"
+ ],
+ "F9\tImmersive Reader (on supported pages)": [
+  "F9",
+  "Lector inmersivo (en las páginas compatibles)"
+ ],
+ "Ctrl + Shift + E\tOpen sidebar search": [
+  "Ctrl + Shift + E",
+  "Abrir la búsqueda en la barra lateral"
+ ],
+ "Alt + Shift + B\tFocus first item on the favorites bar": [
+  "Alt + Shift + B",
+  "Llevar el foco al primer elemento de la barra de favoritos"
+ ],
+ "Ctrl + Shift + X\tWeb Capture (screenshot)": [
+  "Ctrl + Shift + X",
+  "Captura web (captura de pantalla)"
+ ],
+ "Google Chrome:": "Google Chrome:",
+ "Alt + Shift + T\tFocus the first item on the browser toolbar (helpful for keyboard users)": [
+  "Alt + Shift + T",
+  "Llevar el foco al primer elemento de la barra de herramientas del navegador (útil para quienes usan el teclado)"
+ ],
+ "Mozilla Firefox:": "Mozilla Firefox:",
+ "F6 / Shift + F6\tRotate focus between main frames (content / toolbar / find bar)": [
+  "F6 / Shift + F6",
+  "Pasar el foco entre las zonas principales (contenido, barra de herramientas, barra de búsqueda)"
+ ],
+ "Ctrl + Shift + P\tOpen a new Private Window (same as Ctrl+Shift+N in Chrome/Edge)": [
+  "Ctrl + Shift + P",
+  "Abrir una ventana privada nueva (igual que Ctrl + Mayús + N en Chrome y Edge)"
+ ],
+ "Ctrl + Shift + K\tOpen Web Console (DevTools)": [
+  "Ctrl + Shift + K",
+  "Abrir la consola web (herramientas para desarrolladores)"
+ ],
+ "Ctrl + Shift + M\tToggle Responsive Design Mode (DevTools)": [
+  "Ctrl + Shift + M",
+  "Activar o desactivar el modo de diseño adaptable (herramientas para desarrolladores)"
+ ],
+ "Ctrl + Shift + Y\tToggle Downloads library": [
+  "Ctrl + Shift + Y",
+  "Abrir o cerrar la biblioteca de descargas"
+ ],
+ "-- Reader Mode / Reading View --": "-- Modo de lectura --",
+ "Edge: F9 (Immersive Reader where eligible)": "Edge: F9 (Lector inmersivo, donde esté disponible)",
+ "Firefox: Ctrl + Alt + R (when the reader icon appears in the URL bar)": "Firefox: Ctrl + Alt + R (cuando aparece el icono de lectura en la barra de direcciones)",
+ "-- Page Actions and Sharing (2024+) --": "-- Acciones de página y uso compartido (2024 y posteriores) --",
+ "Firefox:   Ctrl + Shift + S  Screenshot tool (Firefox Screenshot)": "Firefox:   Ctrl + Mayús + S  Herramienta de captura de pantalla (Firefox Screenshot)",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Chrome 120+ added tab organizer AI, Chrome for Windows supports native PWA installation (Alt+File menu > Install <site> as app). Edge 120+ added the Copilot sidebar, workspaces (collaborative tab groups), and drop-zone file sharing. Firefox 120+ added built-in AI Chatbot sidebar (Ctrl+Shift+;, in Labs).": "Chrome 120 y posteriores añadieron el organizador de pestañas con IA; Chrome para Windows permite instalar sitios como aplicaciones (menú > Instalar <sitio> como aplicación). Edge 120 y posteriores añadieron la barra lateral de Copilot, las áreas de trabajo (grupos de pestañas colaborativos) y el uso compartido de archivos con Drop. Firefox 120 y posteriores añadieron una barra lateral de chatbot de IA integrada (en Labs). En los teclados españoles las teclas de símbolos están en otro lugar; los atajos que las usan no se han comprobado con un teclado español."
+}

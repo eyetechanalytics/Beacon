@@ -1,0 +1,39 @@
+[
+"-- General JAWS + Office Application Commands --",
+[
+"Insert + Down Arrow",
+"Read from cursor to end of document"
+],
+[
+"Insert + Up Arrow",
+"Read current line"
+],
+[
+"Insert + Numpad 5",
+"Read current word"
+],
+[
+"Insert + F3",
+"Open Elements List"
+],
+[
+"Insert + F5",
+"Open form fields list"
+],
+[
+"Insert + F",
+"Report font and formatting at cursor"
+],
+[
+"Insert + Tab",
+"Read label/prompt of current control"
+],
+[
+"Insert + V",
+"JAWS Quick Settings (adjust verbosity)"
+],
+[
+"Insert + Z",
+"Toggle Virtual PC Cursor on/off"
+]
+]

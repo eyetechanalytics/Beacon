@@ -1,0 +1,138 @@
+[
+"-- Virtual Cursor Navigation --",
+[
+"Insert + Z",
+"Toggle Virtual PC Cursor on/off"
+],
+[
+"H / Shift + H",
+"Next/Previous heading"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"Tab / Shift + Tab",
+"Next/Previous link"
+],
+[
+"K / Shift + K",
+"Next/Previous PlaceMarker"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"F / Shift + F",
+"Next/Previous form control"
+],
+[
+"B / Shift + B",
+"Next/Previous button"
+],
+[
+"E / Shift + E",
+"Next/Previous edit field"
+],
+[
+"X / Shift + X",
+"Next/Previous checkbox"
+],
+[
+"C / Shift + C",
+"Next/Previous combo box"
+],
+[
+"A / Shift + A",
+"Next/Previous radio button"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"L / Shift + L",
+"Next/Previous list"
+],
+[
+"I / Shift + I",
+"Next/Previous list item"
+],
+[
+"N / Shift + N",
+"Skip past links to the next/previous non-link text"
+],
+[
+"R / Shift + R",
+"Next/Previous region (landmark)"
+],
+[
+"Q",
+"Move to main region"
+],
+"-- Element Lists --",
+[
+"Insert + F6",
+"Open headings list"
+],
+[
+"Insert + F7",
+"Open links list"
+],
+[
+"Insert + F5",
+"Open form fields list"
+],
+[
+"Insert + F3",
+"Open Elements List (all page features)"
+],
+[
+"Insert + F9",
+"Open frames list"
+],
+[
+"Insert + A",
+"Read address bar"
+],
+[
+"Ctrl + Insert + R",
+"List regions (Ctrl + Insert + B, E, T and other quick key letters list those elements)"
+],
+"-- Forms & Interaction --",
+[
+"Enter",
+"Enter Forms Mode (activate form field)"
+],
+[
+"Numpad Plus",
+"Exit Forms Mode"
+],
+[
+"Escape",
+"Exit Forms Mode / return to Virtual Cursor"
+],
+"-- Reading & Misc --",
+[
+"Insert + Down Arrow",
+"Read page from current position"
+],
+[
+"Insert + Space, P, C",
+"Picture Smart - describe the current graphic"
+],
+[
+"Insert + Shift + E",
+"Page Explorer - AI summary of the current web page (JAWS 2026+)"
+],
+[
+"Insert + V",
+"JAWS Quick Settings (adjust verbosity for web)"
+],
+[
+"Insert + F2",
+"Run JAWS Manager dialog"
+]
+]

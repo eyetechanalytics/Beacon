@@ -1,0 +1,116 @@
+[
+"FACEBOOK KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Facebook desktop website. Facebook says keyboard shortcuts are available on desktop, and single-character shortcuts can be turned on or off under Display & Accessibility > Keyboard.",
+"Tip: Press ? or Shift + / on Facebook to open the site's current keyboard shortcut help.",
+"-- Feed Navigation --",
+[
+"J",
+"Move to next Feed story"
+],
+[
+"K",
+"Move to previous Feed story"
+],
+[
+"Enter",
+"See more of the selected story"
+],
+[
+"O",
+"Open attachment for the selected story"
+],
+[
+"/",
+"Search Facebook"
+],
+[
+"Q",
+"Search Messenger contacts"
+],
+"-- Feed Actions --",
+[
+"P",
+"Create a new post"
+],
+[
+"L",
+"Like or unlike selected story"
+],
+[
+"C",
+"Comment on selected story"
+],
+[
+"S",
+"Share selected story"
+],
+"-- Facebook Access Keys --",
+"Windows Chrome/Edge:   Alt + access key",
+"Windows Firefox:       Shift + Alt + access key",
+"Mac browsers:          Control + Option + access key",
+[
+"0",
+"Help Center"
+],
+[
+"1",
+"Home"
+],
+[
+"2",
+"Profile / timeline"
+],
+[
+"3",
+"Friends / friend requests"
+],
+[
+"4",
+"Messages, if available in your Facebook layout"
+],
+[
+"5",
+"Notifications"
+],
+[
+"6",
+"General account settings"
+],
+[
+"7",
+"Privacy settings or activity log, depending on layout"
+],
+[
+"8",
+"Facebook page / About Facebook"
+],
+[
+"9",
+"Terms and policies"
+],
+[
+"M",
+"Compose a new message, where supported"
+],
+[
+"?",
+"Search / keyboard help, depending on browser and layout"
+],
+"-- Photos and Media --",
+[
+"Left / Right Arrow",
+"Previous or next photo in photo viewer"
+],
+[
+"L",
+"Like or unlike photo in photo viewer"
+],
+[
+"Esc",
+"Close photo viewer or dialog"
+],
+"-- Screen Reader Notes --",
+"Facebook shortcuts work best when focus is in Facebook and not in a text field. If JAWS, NVDA, or Narrator is using its web reading mode, single-letter Facebook shortcuts may be intercepted by the screen reader.",
+"Use the combined Beacon guide for the focused app to see the relevant screen-reader mode reminders below the Facebook section."
+]

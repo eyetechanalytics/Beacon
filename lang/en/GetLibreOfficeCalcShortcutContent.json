@@ -1,0 +1,334 @@
+[
+"LIBREOFFICE CALC KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: LibreOffice Calc 7.x and 24.x (The Document Foundation, free).",
+"Shortcuts match OpenOffice Calc. Windows defaults shown.",
+"-- Navigation --",
+[
+"Arrow Keys",
+"Move one cell in direction of arrow"
+],
+[
+"Tab / Shift + Tab",
+"Move one cell right / left"
+],
+[
+"Enter / Shift + Enter",
+"Move one cell down / up"
+],
+[
+"Ctrl + Home",
+"Go to cell A1"
+],
+[
+"Ctrl + End",
+"Go to last used cell"
+],
+[
+"Ctrl + Arrow Key",
+"Jump to edge of data region"
+],
+[
+"Page Up / Page Down",
+"Move one screen up/down"
+],
+[
+"Alt + Page Down/Up",
+"Move one screen right/left"
+],
+[
+"F5",
+"Open Navigator"
+],
+[
+"Ctrl + Page Down/Up",
+"Move to next/previous sheet tab"
+],
+"-- Cell Entry & Editing --",
+[
+"F2",
+"Enter cell edit mode (edit formula/content)"
+],
+[
+"Escape",
+"Cancel cell entry"
+],
+[
+"Delete",
+"Clear cell contents"
+],
+[
+"Ctrl + Delete",
+"Delete from cursor to end of cell content"
+],
+[
+"Ctrl + D",
+"Fill down (copy top cell to selection below)"
+],
+[
+"Ctrl + R",
+"Fill right (copy leftmost cell to selection right)"
+],
+[
+"Ctrl + Shift + Semicolon",
+"Enter current date"
+],
+[
+"Ctrl + Shift + :",
+"Enter current time"
+],
+[
+"Ctrl + '",
+"Copy formula from cell above (without adjusting references)"
+],
+[
+"Ctrl + ` (grave)",
+"Toggle display of cell formulas"
+],
+"-- Formulas --",
+"= :                     Begin entering a formula",
+[
+"Ctrl + Shift + Enter",
+"Enter array formula"
+],
+[
+"Ctrl + F3",
+"Open Define Names dialog"
+],
+[
+"F3",
+"Open Name Box / paste named range"
+],
+[
+"Shift + Ctrl + F3",
+"Define name for selection"
+],
+[
+"F4",
+"Cycle through absolute/relative cell references"
+],
+[
+"Ctrl + F2",
+"Open Function Wizard"
+],
+[
+"Ctrl + F7",
+"Open Thesaurus (cell contains text)"
+],
+[
+"Ctrl + Shift + F9",
+"Recalculate all formulas"
+],
+[
+"F9",
+"Recalculate changed formulas in the current sheet"
+],
+[
+"Shift + Ctrl + F2",
+"Move cursor to the Input line"
+],
+[
+"Ctrl + F1",
+"Display the comment attached to the current cell"
+],
+[
+"Ctrl + F8",
+"Highlight cells containing values"
+],
+"-- Formatting --",
+[
+"Ctrl + 1",
+"Open Format Cells dialog"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + 1",
+"Apply number format (two decimal places)"
+],
+[
+"Ctrl + Shift + 2",
+"Apply standard exponential format"
+],
+[
+"Ctrl + Shift + 3",
+"Apply date format"
+],
+[
+"Ctrl + Shift + 4",
+"Apply currency format"
+],
+[
+"Ctrl + Shift + 5",
+"Apply percentage format"
+],
+[
+"Ctrl + Shift + 6",
+"Apply standard format"
+],
+"-- Selection --",
+[
+"Ctrl + A",
+"Select all cells"
+],
+[
+"Ctrl + Shift + End",
+"Extend selection to last used cell"
+],
+[
+"Ctrl + Shift + Home",
+"Extend selection to A1"
+],
+[
+"Ctrl + Space",
+"Select entire column"
+],
+[
+"Shift + Space",
+"Select entire row"
+],
+[
+"Ctrl + Shift + Space",
+"Select all cells in the sheet"
+],
+[
+"F8",
+"Toggle Extended Selection mode"
+],
+[
+"Shift + F8",
+"Toggle Additional Selection mode (add ranges)"
+],
+"-- Rows, Columns & Sheets --",
+[
+"Ctrl + + (plus)",
+"Insert rows/columns (after selecting them)"
+],
+[
+"Ctrl + - (minus)",
+"Delete rows/columns"
+],
+[
+"Insert sheet",
+"No official default shortcut found; use Sheet > Insert Sheet or the sheet tab plus button"
+],
+[
+"Ctrl + Shift + Page Down",
+"Select current and next sheet"
+],
+[
+"F11",
+"Open Styles and Formatting sidebar"
+],
+"-- Find & AutoFilter --",
+[
+"Ctrl + F",
+"Open Find toolbar"
+],
+[
+"Ctrl + H",
+"Find & Replace"
+],
+[
+"Ctrl + Shift + L",
+"Toggle AutoFilter"
+],
+[
+"Ctrl + Shift + R",
+"Redraw the document view"
+],
+"-- Miscellaneous --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Ctrl + S",
+"Save"
+],
+[
+"F7",
+"Spellcheck in cell text"
+],
+"-- Menu Mnemonics (Alt Menu Access) --",
+"Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name.",
+[
+"Alt + F",
+"File menu (N New, O Open, C Recent, W Close, S Save, A Save As, V Save a Copy, R Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)"
+],
+[
+"Alt + E",
+"Edit menu (U Undo, R Redo, T Repeat, X Cut, C Copy, P Paste, S Paste Special, A Select All, M Mode, F Find, H Find & Replace, O Track Changes, E External Links, O Object, H Headers and Footers)"
+],
+[
+"Alt + V",
+"View menu (N Normal, V Value Highlighting, S Show Formula, K Column & Row Headers, G Gridlines, F Formatting Marks, E Page Break, L Navigator, T Toolbars, S Status Bar, Z Zoom, F Full Screen)"
+],
+[
+"Alt + I",
+"Insert menu (I Image, C Chart, O Object, M Media, T Text Box, H Hyperlink, S Special Character, F Function, N Named Ranges and Expressions, H Sheet from File, P Page Break, A Cell Comment, E Header and Footer, D Date, T Time)"
+],
+[
+"Alt + O",
+"Format menu (H Character, P Paragraph, C Cells - Ctrl+1, R Rows submenu, C Columns submenu, M Merge Cells, A AutoFormat Styles, C Conditional, L Print Ranges, S Styles, I Image, T Text, N Spacing, A Align, W Wrap, R Anchor, G Group, F Flip, O Rotate, X Clear Direct Formatting)"
+],
+[
+"Alt + Y",
+"Styles menu (E Edit Style, U Update Selected, N New Style, M Manage Styles - F11)"
+],
+[
+"Alt + S",
+"Sheet menu (I Insert Sheet, V Insert Sheet from File, L Link External Data, R Insert Rows, U Insert Columns, A Insert Cells, N Cell Comment, D Delete Cells, D Delete Rows, D Delete Columns, D Delete Sheet, H Clear Cells, F Fill Cells, M Move or Copy Sheet, R Rename Sheet, V Visibility, S Sheet Events, C Cycle Cell Reference Types, Y Named Ranges)"
+],
+[
+"Alt + D",
+"Data menu (F Define Range, S Select Range, R Sort, F AutoFilter, S Standard Filter, A Advanced Filter, M More Filters, O Reset Filter, P Pivot Table, U Subtotals, V Validity, O Consolidate, G Group and Outline submenu, S Statistics submenu, T Text to Columns, R Refresh Range, C Calculate)"
+],
+[
+"Alt + T",
+"Tools menu (S Spelling - F7, A AutoInput, U AutoCorrect Options, L Language, W Word Count, Y Cell Contents, G Goal Seek, R Solver, M Macros, N Extensions, C Customize, O Options)"
+],
+[
+"Alt + W",
+"Window menu (W New Window, C Close Window, list of open documents)"
+],
+[
+"Alt + H",
+"Help menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, L License Information, C Check for Updates, A About)"
+],
+"-- Notebookbar (Optional Tabbed UI / Ribbon-style) --",
+"Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).",
+"The Tabbed mode presents File / Home / Insert / Layout / Data / Review / View tabs in Calc.",
+"Access keys: the classic Alt menu mnemonics above still work in all UI modes.",
+[
+"Ctrl + Alt + Shift + Home",
+"Toggle main menu bar visibility"
+],
+[
+"F10",
+"Activate the menu bar (move focus to File menu)"
+],
+[
+"Esc",
+"Return focus to the spreadsheet from the menu or toolbar"
+],
+"-- Verified: 2026 --"
+]

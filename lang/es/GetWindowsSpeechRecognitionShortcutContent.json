@@ -1,0 +1,150 @@
+{
+ "WINDOWS SPEECH RECOGNITION SHORTCUTS": "ATAJOS DEL RECONOCIMIENTO DE VOZ DE WINDOWS (teclas y comandos de voz de la versión en inglés)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows Speech Recognition (WSR), the classic voice": "Se aplica a: Reconocimiento de voz de Windows (WSR), el sistema clásico de entrada",
+ "input system included with Windows 10 and Windows 11. Note:": "por voz incluido en Windows 10 y Windows 11. Los comandos hablados de abajo son los de la versión en inglés. Nota:",
+ "Windows 11 22H2+ also includes the newer, recommended 'Voice Access'": "Windows 11 22H2 y posteriores incluyen además la función más nueva y recomendada, Acceso por voz",
+ "feature (see the Voice Access guide). Microsoft states Voice Access replaced WSR in Windows 11 22H2 and later (September 2024); WSR remains in older versions.": "(vea la guía de Acceso por voz). Según Microsoft, el Acceso por voz sustituyó a WSR en Windows 11 22H2 y posteriores (septiembre de 2024); WSR sigue en las versiones anteriores.",
+ "Verified as current 2026. Microsoft recommends Voice Access for new setups.": "Comprobado como vigente en 2026. Microsoft recomienda el Acceso por voz para las instalaciones nuevas.",
+ "-- Opening Windows Speech Recognition --": "-- Abrir el Reconocimiento de voz de Windows --",
+ "Windows + Ctrl + S\tStart Windows Speech Recognition": [
+  "Windows + Ctrl + S",
+  "Iniciar el Reconocimiento de voz de Windows"
+ ],
+ "Start menu > Windows Speech Recognition (first-time setup required)": "Menú Inicio > Reconocimiento de voz de Windows (requiere una configuración inicial)",
+ "-- Listening Control --": "-- Control de la escucha --",
+ "Say 'Start listening'\tSwitch microphone on": [
+  "Say 'Start listening'",
+  "Encender el micrófono"
+ ],
+ "Say 'Stop listening'\tSwitch microphone off (WSR stays open)": [
+  "Say 'Stop listening'",
+  "Apagar el micrófono (WSR sigue abierto)"
+ ],
+ "Say 'What can I say?'\tShow a list of applicable commands": [
+  "Say 'What can I say?'",
+  "Mostrar la lista de comandos aplicables"
+ ],
+ "Say 'Cancel'\tDismiss the last instruction": [
+  "Say 'Cancel'",
+  "Descartar la última instrucción"
+ ],
+ "-- Dictation --": "-- Dictado --",
+ "Say any text\tTypes the spoken text at cursor position": [
+  "Say any text",
+  "Escribe el texto hablado en la posición del cursor"
+ ],
+ "Say 'New line'\tEquivalent to pressing Enter": [
+  "Say 'New line'",
+  "Equivale a pulsar Intro"
+ ],
+ "Say 'New paragraph'\tInsert double line break": [
+  "Say 'New paragraph'",
+  "Insertar un salto de línea doble"
+ ],
+ "Say 'Tab'\tInsert a tab": [
+  "Say 'Tab'",
+  "Insertar un tabulador"
+ ],
+ "Say 'Press [key name]'\tSimulate a keyboard key (e.g. 'press Escape')": [
+  "Say 'Press [key name]'",
+  "Simular una tecla (por ejemplo, «press Escape»)"
+ ],
+ "-- Correction & Editing --": "-- Corrección y edición --",
+ "Say 'Correct [word]'\tOpen correction panel for specified word": [
+  "Say 'Correct [word]'",
+  "Abrir el panel de corrección de la palabra indicada"
+ ],
+ "Say 'Delete that'\tDelete the last dictated text": [
+  "Say 'Delete that'",
+  "Eliminar el último texto dictado"
+ ],
+ "Say 'Undo that'\tUndo last action": [
+  "Say 'Undo that'",
+  "Deshacer la última acción"
+ ],
+ "Say 'Select [word]'\tSelect a specific word in the document": [
+  "Say 'Select [word]'",
+  "Seleccionar una palabra concreta del documento"
+ ],
+ "Say 'Select all'\tSelect all text (Ctrl+A equivalent)": [
+  "Say 'Select all'",
+  "Seleccionar todo el texto (equivale a Ctrl+A)"
+ ],
+ "Say 'Scratch that'\tDelete last phrase and try again": [
+  "Say 'Scratch that'",
+  "Eliminar la última frase para repetirla"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Say 'Go to start of document'\tMove cursor to beginning of document": [
+  "Say 'Go to start of document'",
+  "Mover el cursor al principio del documento"
+ ],
+ "Say 'Go to end of document'\tMove cursor to end of document": [
+  "Say 'Go to end of document'",
+  "Mover el cursor al final del documento"
+ ],
+ "Say 'Move up/down [#] lines'\tMove cursor by line count": [
+  "Say 'Move up/down [#] lines'",
+  "Mover el cursor ese número de líneas"
+ ],
+ "Say 'Move right/left [#] words'\tMove cursor by word count": [
+  "Say 'Move right/left [#] words'",
+  "Mover el cursor ese número de palabras"
+ ],
+ "-- UI Interaction --": "-- Interacción con la interfaz --",
+ "Say 'Show numbers'\tOverlay numbers on clickable items": [
+  "Say 'Show numbers'",
+  "Superponer números sobre los elementos en los que se puede hacer clic"
+ ],
+ "Say '[number] OK'\tActivate the numbered item (for example 19 OK)": [
+  "Say '[number] OK'",
+  "Activar el elemento con ese número (por ejemplo, «19 OK»)"
+ ],
+ "Say 'OK' or 'Cancel'\tConfirm or dismiss dialogs": [
+  "Say 'OK' or 'Cancel'",
+  "Confirmar o descartar cuadros de diálogo"
+ ],
+ "Say 'Click [item name]'\tClick a visible UI control": [
+  "Say 'Click [item name]'",
+  "Hacer clic en un control visible"
+ ],
+ "Say 'Double-click [name]'\tDouble-click a control": [
+  "Say 'Double-click [name]'",
+  "Hacer doble clic en un control"
+ ],
+ "Say 'Right-click [name]'\tRight-click a control": [
+  "Say 'Right-click [name]'",
+  "Hacer clic derecho en un control"
+ ],
+ "Say 'Mousegrid'\tShow the mouse grid; say a square number to move there, or 'Click [number]' to select it": [
+  "Say 'Mousegrid'",
+  "Mostrar la cuadrícula del mouse; diga el número de un cuadro para ir a él, o «Click [número]» para seleccionarlo"
+ ],
+ "-- Formatting --": "-- Formato --",
+ "Say 'Bold that'\tBold selected/last dictated text": [
+  "Say 'Bold that'",
+  "Poner en negrita el texto seleccionado o el último dictado"
+ ],
+ "Say 'Italicize that'\tItalicize selected text": [
+  "Say 'Italicize that'",
+  "Poner en cursiva el texto seleccionado"
+ ],
+ "Say 'Underline that'\tUnderline selected text": [
+  "Say 'Underline that'",
+  "Subrayar el texto seleccionado"
+ ],
+ "Say 'All caps [word]'\tDictate word in capitals": [
+  "Say 'All caps [word]'",
+  "Dictar la palabra en mayúsculas"
+ ],
+ "-- Speech Recognition Panel --": "-- Panel del Reconocimiento de voz --",
+ "Microphone button\tToggle listening (click with mouse/keyboard)": [
+  "Microphone button",
+  "Activar o desactivar la escucha (clic con el mouse o el teclado)"
+ ],
+ "Say 'Open Speech Dictionary'\tManage custom words and pronunciations": [
+  "Say 'Open Speech Dictionary'",
+  "Administrar palabras y pronunciaciones personalizadas"
+ ]
+}

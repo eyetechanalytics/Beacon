@@ -1,0 +1,117 @@
+{
+ "-- Cell Reading --": "-- Lectura de celdas --",
+ "Insert + Numpad 5\tRead current cell contents": [
+  "Insert + Numpad 5",
+  "Leer el contenido de la celda actual"
+ ],
+ "Insert + Up Arrow\tRead all cells in current row": [
+  "Insert + Up Arrow",
+  "Leer todas las celdas de la fila actual"
+ ],
+ "Insert + Left Arrow\tRead column designation for current column": [
+  "Insert + Left Arrow",
+  "Leer la designación de la columna actual"
+ ],
+ "Insert + Tab\tRead cell address and coordinates": [
+  "Insert + Tab",
+  "Leer la dirección y las coordenadas de la celda"
+ ],
+ "Insert + F\tReport cell formatting (font, number format)": [
+  "Insert + F",
+  "Decir el formato de la celda (fuente, formato de número)"
+ ],
+ "JAWS announces cell address and value automatically when": "JAWS anuncia automáticamente la dirección y el valor de la celda al",
+ "navigating with arrow keys.": "moverse con las teclas de flecha.",
+ "-- Formula Reading --": "-- Lectura de fórmulas --",
+ "F2\tEnter cell edit mode; JAWS reads formula": [
+  "F2",
+  "Entrar en el modo de edición de la celda; JAWS lee la fórmula"
+ ],
+ "Insert + Numpad 5\tWhile in edit mode: read full formula": [
+  "Insert + Numpad 5",
+  "En el modo de edición: leer la fórmula completa"
+ ],
+ "Escape\tExit edit mode; JAWS announces result": [
+  "Escape",
+  "Salir del modo de edición; JAWS anuncia el resultado"
+ ],
+ "-- Row/Column Header Announcements --": "-- Anuncio de encabezados de fila y columna --",
+ "Insert + Shift + H\tToggle automatic row/column header announcement": [
+  "Insert + Shift + H",
+  "Activar o desactivar el anuncio automático de los encabezados de fila y columna"
+ ],
+ "JAWS reads defined headers when navigating; auto-detects row 1 / column A": "JAWS lee los encabezados definidos al moverse; detecta automáticamente la fila 1 y la columna A",
+ "-- Sheet & Range Navigation --": "-- Navegación por hojas y rangos --",
+ "Ctrl + Page Down\tMove to next sheet; JAWS announces sheet name": [
+  "Ctrl + Page Down",
+  "Ir a la hoja siguiente; JAWS anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Page Up\tMove to previous sheet; JAWS announces sheet name": [
+  "Ctrl + Page Up",
+  "Ir a la hoja anterior; JAWS anuncia el nombre de la hoja"
+ ],
+ "Ctrl + Home\tGo to cell A1; JAWS announces position": [
+  "Ctrl + Home",
+  "Ir a la celda A1; JAWS anuncia la posición"
+ ],
+ "Ctrl + End\tGo to last used cell": [
+  "Ctrl + End",
+  "Ir a la última celda usada"
+ ],
+ "F5 / Ctrl + F5\tOpen Navigator; JAWS reads named ranges": [
+  "F5 / Ctrl + F5",
+  "Abrir el Navegador; JAWS lee los rangos con nombre"
+ ],
+ "Insert + F3\tJAWS search within spreadsheet": [
+  "Insert + F3",
+  "Buscar de JAWS en la hoja de cálculo"
+ ],
+ "Ctrl + G\tGo To dialog; JAWS announces destination": [
+  "Ctrl + G",
+  "Cuadro Ir a; JAWS anuncia el destino (tecla de la versión en inglés)"
+ ],
+ "-- AutoFilter & Dropdowns --": "-- Autofiltro y listas desplegables --",
+ "Ctrl + Shift + L\tToggle AutoFilter; JAWS announces state": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar el filtro automático; JAWS anuncia el estado"
+ ],
+ "Alt + Down Arrow\tOpen filter dropdown; JAWS reads options": [
+  "Alt + Down Arrow",
+  "Abrir la lista desplegable del filtro; JAWS lee las opciones"
+ ],
+ "Arrow Keys\tNavigate filter items; JAWS reads each": [
+  "Arrow Keys",
+  "Moverse por los elementos del filtro; JAWS lee cada uno"
+ ],
+ "Space\tCheck/uncheck filter item": [
+  "Space",
+  "Marcar o desmarcar un elemento del filtro"
+ ],
+ "Enter\tApply filter": [
+  "Enter",
+  "Aplicar el filtro"
+ ],
+ "-- Comments & Notes --": "-- Comentarios y notas --",
+ "JAWS announces 'Contains note' for cells with comments/notes": "JAWS anuncia que la celda contiene una nota en las celdas con comentarios o notas",
+ "Shift + F2\tInsert or edit cell note; JAWS reads text": [
+  "Shift + F2",
+  "Insertar o editar la nota de la celda; JAWS lee el texto"
+ ],
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "Insert + V\tOpen JAWS Quick Settings": [
+  "Insert + V",
+  "Abrir las opciones rápidas de JAWS"
+ ],
+ "Insert + Shift + V\tVirtualize the current control": [
+  "Insert + Shift + V",
+  "Virtualizar el control actual"
+ ],
+ "Insert + 2\tCycle typing echo (characters, words, both, none)": [
+  "Insert + 2",
+  "Recorrer el eco de escritura (caracteres, palabras, ambos, ninguno)"
+ ],
+ "Insert + 3\tPass the next key through to the application": [
+  "Insert + 3",
+  "Pasar la siguiente tecla a la aplicación"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "WINDOWS MAGNIFIER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE LA LUPA DE WINDOWS",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Windows Magnifier in Windows 10 (1903+) and Windows 11 (21H2 - 25H2).": "Se aplica a: Lupa de Windows en Windows 10 (1903 y posteriores) y Windows 11 (21H2 a 25H2).",
+ "Built-in Windows accessibility tool; no separate installation required.": "Herramienta de accesibilidad integrada en Windows; no requiere instalación aparte.",
+ "Verified as current 2026 (Microsoft).": "Verificado como vigente en 2026 (Microsoft).",
+ "-- Starting and Closing --": "-- Iniciar y cerrar --",
+ "Windows key + Plus (+)\tTurn on Magnifier and zoom in": [
+  "Windows key + Plus (+)",
+  "Activar la Lupa y acercar"
+ ],
+ "Windows key + Esc\tTurn off Magnifier / Exit": [
+  "Windows key + Esc",
+  "Desactivar la Lupa y salir"
+ ],
+ "-- Zoom Level Controls --": "-- Controles del nivel de zoom --",
+ "Windows key + Plus (+)\tZoom in": [
+  "Windows key + Plus (+)",
+  "Acercar"
+ ],
+ "Windows key + Minus (-)\tZoom out": [
+  "Windows key + Minus (-)",
+  "Alejar"
+ ],
+ "Ctrl + Alt + Mouse scroll wheel\tZoom in and out": [
+  "Ctrl + Alt + Mouse scroll wheel",
+  "Acercar y alejar"
+ ],
+ "Ctrl + Alt + Minus (-)\tToggle between current zoom level and 1x": [
+  "Ctrl + Alt + Minus (-)",
+  "Alternar entre el nivel de zoom actual y 1x"
+ ],
+ "-- Magnifier Views --": "-- Vistas de la Lupa --",
+ "Ctrl + Alt + F\tSwitch to full-screen view": [
+  "Ctrl + Alt + F",
+  "Cambiar a la vista de pantalla completa"
+ ],
+ "Ctrl + Alt + L\tSwitch to lens view": [
+  "Ctrl + Alt + L",
+  "Cambiar a la vista de lente"
+ ],
+ "Ctrl + Alt + D\tSwitch to docked view": [
+  "Ctrl + Alt + D",
+  "Cambiar a la vista acoplada"
+ ],
+ "Ctrl + Alt + M\tCycle through views": [
+  "Ctrl + Alt + M",
+  "Recorrer las vistas"
+ ],
+ "-- Navigation (in Full Screen or Lens view) --": "-- Navegación (en la vista de pantalla completa o de lente) --",
+ "Ctrl + Alt + Arrow keys\tPan in the direction of the arrow keys": [
+  "Ctrl + Alt + Arrow keys",
+  "Desplazar la vista en la dirección de las teclas de flecha"
+ ],
+ "-- Lens View Specific --": "-- Específicos de la vista de lente --",
+ "Ctrl + Alt + R\tResize the lens with the mouse": [
+  "Ctrl + Alt + R",
+  "Cambiar el tamaño de la lente con el ratón"
+ ],
+ "Shift + Alt + Arrow keys\tResize the lens with the keyboard": [
+  "Shift + Alt + Arrow keys",
+  "Cambiar el tamaño de la lente con el teclado"
+ ],
+ "-- Other --": "-- Otros --",
+ "Ctrl + Alt + I\tInvert colors": [
+  "Ctrl + Alt + I",
+  "Invertir los colores"
+ ],
+ "Windows key + Ctrl + M\tOpen Magnifier settings": [
+  "Windows key + Ctrl + M",
+  "Abrir la configuración de la Lupa"
+ ],
+ "Ctrl + Alt + Spacebar\tTemporarily show entire desktop when in full-screen view": [
+  "Ctrl + Alt + Spacebar",
+  "Mostrar temporalmente todo el escritorio en la vista de pantalla completa"
+ ],
+ "-- Reading with Magnifier --": "-- Lectura con la Lupa --",
+ "Reading modifier key:     Ctrl + Alt by default; change it in Magnifier settings": "Tecla modificadora de lectura:     Ctrl + Alt de forma predeterminada; se cambia en la configuración de la Lupa",
+ "Ctrl + Alt + Enter\tStart, pause, or resume reading": [
+  "Ctrl + Alt + Enter",
+  "Iniciar, pausar o reanudar la lectura"
+ ],
+ "Ctrl + Alt + Left Mouse Click\tRead from mouse pointer": [
+  "Ctrl + Alt + Left Mouse Click",
+  "Leer desde el puntero del ratón"
+ ],
+ "Ctrl + Alt + H\tRead previous sentence": [
+  "Ctrl + Alt + H",
+  "Leer la oración anterior"
+ ],
+ "Ctrl + Alt + K\tRead next sentence": [
+  "Ctrl + Alt + K",
+  "Leer la oración siguiente"
+ ],
+ "Any key\tStop reading": [
+  "Any key",
+  "Detener la lectura"
+ ],
+ "(Note: If you change the reading modifier key, replace Ctrl + Alt in the reading shortcuts above with your selected modifier.)": "(Nota: si cambia la tecla modificadora de lectura, sustituya Ctrl + Alt en los atajos de lectura anteriores por la modificadora que haya elegido.)"
+}

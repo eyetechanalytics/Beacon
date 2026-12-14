@@ -1,0 +1,36 @@
+{
+ "-- Dictating Email --": "-- Dictar correo (comandos de Dragon en inglés) --",
+ "[New line] / [New paragraph]\tLine and paragraph breaks in compose": [
+  "[New line] / [New paragraph]",
+  "Saltos de línea y de párrafo al redactar"
+ ],
+ "[Scratch that]\tDelete last utterance in email body": [
+  "[Scratch that]",
+  "Eliminar lo último que se dijo en el cuerpo del correo"
+ ],
+ "[Correct that]\tCorrect last phrase in email": [
+  "[Correct that]",
+  "Corregir la última frase del correo"
+ ],
+ "[Send email / Send message]\tSend the composed email": [
+  "[Send email / Send message]",
+  "Enviar el correo redactado"
+ ],
+ "-- Navigating Outlook --": "-- Moverse por Outlook --",
+ "[Click Inbox / Sent / Drafts]\tSwitch Outlook folders by voice": [
+  "[Click Inbox / Sent / Drafts]",
+  "Cambiar de carpeta de Outlook con la voz"
+ ],
+ "[Open email from <name>]\tOpen a message from a specific sender": [
+  "[Open email from <name>]",
+  "Abrir un mensaje de un remitente concreto"
+ ],
+ "[Reply / Reply all / Forward]\tReply or forward current message": [
+  "[Reply / Reply all / Forward]",
+  "Responder o reenviar el mensaje actual"
+ ],
+ "[Delete email]\tDelete the selected message": [
+  "[Delete email]",
+  "Eliminar el mensaje seleccionado"
+ ]
+}

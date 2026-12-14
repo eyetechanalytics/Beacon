@@ -1,0 +1,196 @@
+[
+"MONDAY.COM KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: monday.com web app on PC/Windows unless noted. monday.com splits its shortcut menu into System navigation and Board navigation. WorkCanvas has its own related shortcut set.",
+"Tip: Press Shift + ? in monday.com to open the in-app shortcut menu.",
+"-- System Navigation --",
+[
+"Shift + ?",
+"Open keyboard shortcut menu"
+],
+[
+"Ctrl + B",
+"Quick Search / switch between boards, dashboards, workdocs, and more"
+],
+[
+"Esc",
+"Close item page"
+],
+[
+"Esc",
+"Close dialogs"
+],
+[
+"Esc",
+"Close search"
+],
+[
+"Ctrl + .",
+"Open or close navigation"
+],
+"-- Board Navigation --",
+[
+"Down Arrow",
+"Navigate down"
+],
+[
+"Up Arrow",
+"Navigate up"
+],
+[
+"Left Arrow",
+"Navigate left"
+],
+[
+"Right Arrow",
+"Navigate right"
+],
+[
+"Tab",
+"Navigate to next cell"
+],
+[
+"Shift + Tab",
+"Navigate to previous cell"
+],
+[
+"Enter",
+"Edit cell content"
+],
+[
+"Backspace",
+"Clear cell content"
+],
+[
+"Space",
+"Open column view"
+],
+[
+"Ctrl + F",
+"Search board"
+],
+"-- Board Editing and Selection --",
+[
+"Ctrl + C",
+"Copy cell content"
+],
+[
+"Ctrl + V",
+"Paste cell content"
+],
+[
+"Ctrl + X",
+"Cut cell content"
+],
+[
+"Ctrl + Enter",
+"Select item"
+],
+[
+"Shift + Enter",
+"Select range of items"
+],
+[
+"Ctrl + Shift + G",
+"Create new group"
+],
+[
+"Ctrl + Shift + C",
+"Create new column"
+],
+[
+"Ctrl + Shift + L",
+"Open activity log"
+],
+[
+"Ctrl + Left Click",
+"Sort another column"
+],
+[
+"Ctrl + Shift + E",
+"Export to Excel"
+],
+[
+"Ctrl + G",
+"Collapse or expand all groups"
+],
+"-- WorkCanvas Shortcuts --",
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + D",
+"Duplicate"
+],
+[
+"Shift + Click",
+"Select multiple items"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Enter",
+"Edit selected items"
+],
+[
+"Esc",
+"Deselect, quit edit, or switch to cursor"
+],
+[
+"Backspace/Delete",
+"Delete selected item"
+],
+[
+"Space + Drag",
+"Move canvas"
+],
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Shift + Arrow Keys",
+"Extended move of items"
+],
+[
+"Alt + Drag",
+"Duplicate item"
+],
+[
+"Alt + 1",
+"Fit to screen"
+],
+[
+"Alt + 2",
+"Zoom to selected item"
+],
+"-- Notes --",
+"The main monday.com table and WorkCanvas use different shortcut sets. If a command does not work, check whether focus is in a board/table, item page, search dialog, or WorkCanvas."
+]

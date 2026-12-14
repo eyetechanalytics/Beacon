@@ -1,0 +1,277 @@
+[
+"-- Document Structure Navigation --",
+[
+"Insert + F6",
+"Open Headings List dialog"
+],
+[
+"Insert + F7",
+"Read spelling or grammar mistake and suggestion at the cursor"
+],
+[
+"Insert + F5",
+"Open Form Fields list"
+],
+[
+"Insert + F3",
+"Open Elements List (headings, links, graphics, etc.)"
+],
+[
+"Insert + F9",
+"Open Frames List"
+],
+[
+"H / Shift + H",
+"Next/Previous heading (Virtual PC Cursor on)"
+],
+[
+"1-6 / Shift + 1-6",
+"Next/Previous heading at level 1-6"
+],
+[
+"T / Shift + T",
+"Next/Previous table"
+],
+[
+"K / Shift + K",
+"Next/Previous PlaceMarker"
+],
+[
+"F / Shift + F",
+"Next/Previous form field"
+],
+[
+"G / Shift + G",
+"Next/Previous graphic"
+],
+[
+"Insert + Z",
+"Toggle Virtual PC Cursor on/off"
+],
+"-- Reading Commands --",
+[
+"Insert + Down Arrow",
+"Say All — read from cursor to end of document"
+],
+[
+"Insert + Up Arrow",
+"Read current line"
+],
+[
+"Insert + Left Arrow",
+"Read previous word"
+],
+[
+"Insert + Right Arrow",
+"Read next word"
+],
+[
+"Insert + Numpad 5",
+"Read current word"
+],
+[
+"Alt + Numpad 5",
+"Read current sentence"
+],
+[
+"Ctrl + Numpad 5",
+"Read current paragraph"
+],
+[
+"Ctrl + Up Arrow",
+"Move to and read previous paragraph"
+],
+[
+"Insert + Home",
+"Read from start of line to cursor"
+],
+[
+"Insert + Page Up",
+"Read from cursor to end of line"
+],
+[
+"Numpad 5",
+"Read current character"
+],
+[
+"Left Arrow / Right Arrow",
+"Read previous/next character"
+],
+[
+"Insert + Shift + Down Arrow",
+"Read selected text"
+],
+[
+"Insert + T",
+"Read title bar"
+],
+"-- Formatting & Style Commands --",
+[
+"Insert + F",
+"Report font name, size, and attributes at cursor"
+],
+[
+"Insert + Shift + F",
+"List footnotes"
+],
+[
+"Insert + Shift + E",
+"List endnotes"
+],
+[
+"Alt + Insert + B",
+"List bookmarks"
+],
+[
+"Ctrl + Insert + T",
+"List tables"
+],
+[
+"Insert + Tab",
+"Read label/prompt of current field or control"
+],
+[
+"Insert + Space, P, C",
+"Picture Smart - describe the selected picture"
+],
+"-- Table Navigation --",
+[
+"Tab / Shift + Tab",
+"Move to next/previous cell"
+],
+[
+"Alt + Windows + Comma",
+"Read current table row"
+],
+[
+"Alt + Windows + Period",
+"Read current table column"
+],
+[
+"Windows + Alt + Arrow Keys",
+"Move to and read the next or prior row or column"
+],
+[
+"Alt + Ctrl + Home",
+"Jump to first cell in table"
+],
+[
+"Alt + Ctrl + End",
+"Jump to last cell in table"
+],
+[
+"Alt + Ctrl + Shift + Up Arrow",
+"Move to top of column"
+],
+[
+"Alt + Ctrl + Shift + Down Arrow",
+"Move to bottom of column"
+],
+[
+"Insert + Alt + Shift + C",
+"Say column title for current cell"
+],
+[
+"Insert + Alt + Shift + R",
+"Say row title for current cell"
+],
+"-- Spell Check & Grammar --",
+[
+"F7",
+"Open spell check (JAWS reads misspelled word & suggestions)"
+],
+[
+"Alt + F7",
+"Move to next spelling or grammar error in document"
+],
+[
+"Alt + Shift + L",
+"List spelling errors"
+],
+[
+"Insert + Shift + G",
+"List grammatical errors"
+],
+"JAWS reads 'Spelling Error' or 'Grammar Error' when cursor is on flagged text",
+[
+"Alt + I",
+"Ignore Once (in Spelling dialog)"
+],
+[
+"Alt + A",
+"Ignore All (in Spelling dialog)"
+],
+[
+"Alt + C",
+"Change (accept first suggestion in Spelling dialog)"
+],
+[
+"Alt + L",
+"Change All (in Spelling dialog)"
+],
+[
+"Alt + D",
+"Add to dictionary (in Spelling dialog)"
+],
+"-- Track Changes, Comments & Review --",
+[
+"Insert + Shift + R",
+"List revisions (tracked changes)"
+],
+[
+"Ctrl + Insert + R",
+"Announce the revision at the cursor"
+],
+[
+"Ctrl + Shift + Apostrophe",
+"List comments"
+],
+[
+"Alt + Shift + Apostrophe",
+"Announce the comment at the cursor"
+],
+[
+"Ctrl + Shift + E",
+"Toggle Track Changes"
+],
+"JAWS reads 'Comment' automatically when cursor lands on a comment mark",
+[
+"Alt + Numpad Plus",
+"Read next sentence"
+],
+[
+"Alt + Numpad Minus",
+"Read previous sentence"
+],
+"-- Footnotes & Endnotes --",
+[
+"Alt + Ctrl + F",
+"Insert footnote (JAWS announces footnote number)"
+],
+[
+"Alt + Ctrl + D",
+"Insert endnote (JAWS announces endnote number)"
+],
+"JAWS reads footnote reference marks as 'Footnote N' when cursor passes over them",
+"-- Verbosity & Settings --",
+[
+"Insert + V",
+"Open JAWS Quick Settings (verbosity, punctuation level)"
+],
+[
+"Insert + Shift + V",
+"Virtualize the current control"
+],
+[
+"Insert + 2",
+"Cycle typing echo (characters, words, both, none)"
+],
+[
+"Insert + 3",
+"Pass the next key through to the application"
+],
+[
+"Insert + S",
+"Cycle screen echo"
+]
+]

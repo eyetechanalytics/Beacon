@@ -1,0 +1,277 @@
+{
+ "-- Document Structure Navigation --": "-- Navegación por la estructura del documento --",
+ "Insert + F6\tOpen Headings List dialog": [
+  "Insert + F6",
+  "Abrir la lista de encabezados"
+ ],
+ "Insert + F7\tRead spelling or grammar mistake and suggestion at the cursor": [
+  "Insert + F7",
+  "Leer el error de ortografía o de gramática y la sugerencia en el cursor"
+ ],
+ "Insert + F5\tOpen Form Fields list": [
+  "Insert + F5",
+  "Abrir la lista de campos de formulario"
+ ],
+ "Insert + F3\tOpen Elements List (headings, links, graphics, etc.)": [
+  "Insert + F3",
+  "Abrir la lista de elementos (encabezados, enlaces, gráficos, etc.)"
+ ],
+ "Insert + F9\tOpen Frames List": [
+  "Insert + F9",
+  "Abrir la lista de marcos"
+ ],
+ "H / Shift + H\tNext/Previous heading (Virtual PC Cursor on)": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior (con el Cursor del PC Virtual activado)"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading at level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "K / Shift + K\tNext/Previous PlaceMarker": [
+  "K / Shift + K",
+  "Marcador siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form field": [
+  "F / Shift + F",
+  "Campo de formulario siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "Insert + Z\tToggle Virtual PC Cursor on/off": [
+  "Insert + Z",
+  "Activar o desactivar el Cursor del PC Virtual"
+ ],
+ "-- Reading Commands --": "-- Órdenes de lectura --",
+ "Insert + Down Arrow\tSay All — read from cursor to end of document": [
+  "Insert + Down Arrow",
+  "Leer todo: leer desde el cursor hasta el final del documento"
+ ],
+ "Insert + Up Arrow\tRead current line": [
+  "Insert + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "Insert + Left Arrow\tRead previous word": [
+  "Insert + Left Arrow",
+  "Leer la palabra anterior"
+ ],
+ "Insert + Right Arrow\tRead next word": [
+  "Insert + Right Arrow",
+  "Leer la palabra siguiente"
+ ],
+ "Insert + Numpad 5\tRead current word": [
+  "Insert + Numpad 5",
+  "Leer la palabra actual"
+ ],
+ "Alt + Numpad 5\tRead current sentence": [
+  "Alt + Numpad 5",
+  "Leer la oración actual"
+ ],
+ "Ctrl + Numpad 5\tRead current paragraph": [
+  "Ctrl + Numpad 5",
+  "Leer el párrafo actual"
+ ],
+ "Ctrl + Up Arrow\tMove to and read previous paragraph": [
+  "Ctrl + Up Arrow",
+  "Ir al párrafo anterior y leerlo"
+ ],
+ "Insert + Home\tRead from start of line to cursor": [
+  "Insert + Home",
+  "Leer desde el principio de la línea hasta el cursor"
+ ],
+ "Insert + Page Up\tRead from cursor to end of line": [
+  "Insert + Page Up",
+  "Leer desde el cursor hasta el final de la línea"
+ ],
+ "Numpad 5\tRead current character": [
+  "Numpad 5",
+  "Leer el carácter actual"
+ ],
+ "Left Arrow / Right Arrow\tRead previous/next character": [
+  "Left Arrow / Right Arrow",
+  "Leer el carácter anterior/siguiente"
+ ],
+ "Insert + Shift + Down Arrow\tRead selected text": [
+  "Insert + Shift + Down Arrow",
+  "Leer el texto seleccionado"
+ ],
+ "Insert + T\tRead title bar": [
+  "Insert + T",
+  "Leer la barra de título"
+ ],
+ "-- Formatting & Style Commands --": "-- Comandos de formato y estilo --",
+ "Insert + F\tReport font name, size, and attributes at cursor": [
+  "Insert + F",
+  "Decir el nombre, el tamaño y los atributos de la fuente en el cursor"
+ ],
+ "Insert + Shift + F\tList footnotes": [
+  "Insert + Shift + F",
+  "Lista de notas al pie"
+ ],
+ "Insert + Shift + E\tList endnotes": [
+  "Insert + Shift + E",
+  "Lista de notas al final"
+ ],
+ "Alt + Insert + B\tList bookmarks": [
+  "Alt + Insert + B",
+  "Lista de marcadores"
+ ],
+ "Ctrl + Insert + T\tList tables": [
+  "Ctrl + Insert + T",
+  "Lista de tablas"
+ ],
+ "Insert + Tab\tRead label/prompt of current field or control": [
+  "Insert + Tab",
+  "Leer la etiqueta o el indicador del campo o control actual"
+ ],
+ "Insert + Space, P, C\tPicture Smart - describe the selected picture": [
+  "Insert + Space, P, C",
+  "Picture Smart: describir la imagen seleccionada"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Tab / Shift + Tab\tMove to next/previous cell": [
+  "Tab / Shift + Tab",
+  "Ir a la celda siguiente/anterior"
+ ],
+ "Alt + Windows + Comma\tRead current table row": [
+  "Alt + Windows + Comma",
+  "Leer la fila actual de la tabla"
+ ],
+ "Alt + Windows + Period\tRead current table column": [
+  "Alt + Windows + Period",
+  "Leer la columna actual de la tabla"
+ ],
+ "Windows + Alt + Arrow Keys\tMove to and read the next or prior row or column": [
+  "Windows + Alt + Arrow Keys",
+  "Ir a la fila o columna siguiente o anterior y leerla"
+ ],
+ "Alt + Ctrl + Home\tJump to first cell in table": [
+  "Alt + Ctrl + Home",
+  "Ir a la primera celda de la tabla"
+ ],
+ "Alt + Ctrl + End\tJump to last cell in table": [
+  "Alt + Ctrl + End",
+  "Ir a la última celda de la tabla"
+ ],
+ "Alt + Ctrl + Shift + Up Arrow\tMove to top of column": [
+  "Alt + Ctrl + Shift + Up Arrow",
+  "Ir al principio de la columna"
+ ],
+ "Alt + Ctrl + Shift + Down Arrow\tMove to bottom of column": [
+  "Alt + Ctrl + Shift + Down Arrow",
+  "Ir al final de la columna"
+ ],
+ "Insert + Alt + Shift + C\tSay column title for current cell": [
+  "Insert + Alt + Shift + C",
+  "Decir el título de la columna de la celda actual"
+ ],
+ "Insert + Alt + Shift + R\tSay row title for current cell": [
+  "Insert + Alt + Shift + R",
+  "Decir el título de la fila de la celda actual"
+ ],
+ "-- Spell Check & Grammar --": "-- Ortografía y gramática --",
+ "F7\tOpen spell check (JAWS reads misspelled word & suggestions)": [
+  "F7",
+  "Abrir la revisión ortográfica (JAWS lee la palabra mal escrita y las sugerencias)"
+ ],
+ "Alt + F7\tMove to next spelling or grammar error in document": [
+  "Alt + F7",
+  "Ir al siguiente error de ortografía o gramática del documento"
+ ],
+ "Alt + Shift + L\tList spelling errors": [
+  "Alt + Shift + L",
+  "Lista de errores de ortografía"
+ ],
+ "Insert + Shift + G\tList grammatical errors": [
+  "Insert + Shift + G",
+  "Lista de errores gramaticales"
+ ],
+ "JAWS reads 'Spelling Error' or 'Grammar Error' when cursor is on flagged text": "JAWS anuncia el error de ortografía o de gramática cuando el cursor está sobre texto marcado",
+ "Alt + I\tIgnore Once (in Spelling dialog)": [
+  "Alt + I",
+  "Omitir una vez (en el cuadro de ortografía; tecla de Word en inglés, no comprobada en español)"
+ ],
+ "Alt + A\tIgnore All (in Spelling dialog)": [
+  "Alt + A",
+  "Omitir todas (en el cuadro de ortografía; tecla de Word en inglés, no comprobada en español)"
+ ],
+ "Alt + C\tChange (accept first suggestion in Spelling dialog)": [
+  "Alt + C",
+  "Cambiar (aceptar la primera sugerencia en el cuadro de ortografía; tecla de Word en inglés, no comprobada en español)"
+ ],
+ "Alt + L\tChange All (in Spelling dialog)": [
+  "Alt + L",
+  "Cambiar todas (en el cuadro de ortografía; tecla de Word en inglés, no comprobada en español)"
+ ],
+ "Alt + D\tAdd to dictionary (in Spelling dialog)": [
+  "Alt + D",
+  "Agregar al diccionario (en el cuadro de ortografía; tecla de Word en inglés, no comprobada en español)"
+ ],
+ "-- Track Changes, Comments & Review --": "-- Control de cambios, comentarios y revisión --",
+ "Insert + Shift + R\tList revisions (tracked changes)": [
+  "Insert + Shift + R",
+  "Lista de revisiones (cambios registrados)"
+ ],
+ "Ctrl + Insert + R\tAnnounce the revision at the cursor": [
+  "Ctrl + Insert + R",
+  "Anunciar la revisión en el cursor"
+ ],
+ "Ctrl + Shift + Apostrophe\tList comments": [
+  "Ctrl + Shift + Apostrophe",
+  "Lista de comentarios"
+ ],
+ "Alt + Shift + Apostrophe\tAnnounce the comment at the cursor": [
+  "Alt + Shift + Apostrophe",
+  "Anunciar el comentario en el cursor"
+ ],
+ "Ctrl + Shift + E\tToggle Track Changes": [
+  "Ctrl + Shift + E",
+  "Activar o desactivar el control de cambios"
+ ],
+ "JAWS reads 'Comment' automatically when cursor lands on a comment mark": "JAWS anuncia automáticamente el comentario cuando el cursor llega a una marca de comentario",
+ "Alt + Numpad Plus\tRead next sentence": [
+  "Alt + Numpad Plus",
+  "Leer la oración siguiente"
+ ],
+ "Alt + Numpad Minus\tRead previous sentence": [
+  "Alt + Numpad Minus",
+  "Leer la oración anterior"
+ ],
+ "-- Footnotes & Endnotes --": "-- Notas al pie y notas al final --",
+ "Alt + Ctrl + F\tInsert footnote (JAWS announces footnote number)": [
+  "=Ctrl + Alt + O",
+  "Insertar una nota al pie (JAWS anuncia el número de la nota)"
+ ],
+ "Alt + Ctrl + D\tInsert endnote (JAWS announces endnote number)": [
+  "=Ctrl + Alt + L",
+  "Insertar una nota al final (JAWS anuncia el número de la nota)"
+ ],
+ "JAWS reads footnote reference marks as 'Footnote N' when cursor passes over them": "JAWS anuncia las marcas de referencia de las notas al pie, con su número, cuando el cursor pasa por ellas",
+ "-- Verbosity & Settings --": "-- Verbosidad y opciones --",
+ "Insert + V\tOpen JAWS Quick Settings (verbosity, punctuation level)": [
+  "Insert + V",
+  "Abrir las opciones rápidas de JAWS (verbosidad, nivel de puntuación)"
+ ],
+ "Insert + Shift + V\tVirtualize the current control": [
+  "Insert + Shift + V",
+  "Virtualizar el control actual"
+ ],
+ "Insert + 2\tCycle typing echo (characters, words, both, none)": [
+  "Insert + 2",
+  "Recorrer el eco de escritura (caracteres, palabras, ambos, ninguno)"
+ ],
+ "Insert + 3\tPass the next key through to the application": [
+  "Insert + 3",
+  "Pasar la siguiente tecla a la aplicación"
+ ],
+ "Insert + S\tCycle screen echo": [
+  "Insert + S",
+  "Recorrer el eco de pantalla"
+ ]
+}

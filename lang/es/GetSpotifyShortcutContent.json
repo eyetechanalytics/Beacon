@@ -1,0 +1,141 @@
+{
+ "SPOTIFY KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE SPOTIFY",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Spotify desktop app for Windows (2022–present).": "Se aplica a: aplicación de escritorio de Spotify para Windows (2022 hasta hoy). Teclas no comprobadas con Spotify en español.",
+ "Web player shortcuts may differ; Mac uses Cmd instead of Ctrl.": "Los atajos del reproductor web pueden ser distintos; en Mac se usa Cmd en lugar de Ctrl.",
+ "Note: Windows desktop app defaults.": "Nota: valores predeterminados de la aplicación de escritorio para Windows.",
+ "-- Playback --": "-- Reproducción --",
+ "Spacebar\tPlay / Pause": [
+  "Spacebar",
+  "Reproducir / Pausar"
+ ],
+ "M\tMute / unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "Alt + Shift + B\tLike / dislike current song": [
+  "Alt + Shift + B",
+  "Marcar o desmarcar Me gusta en la canción actual"
+ ],
+ "Ctrl + Right\tNext track": [
+  "Ctrl + Right",
+  "Pista siguiente"
+ ],
+ "Ctrl + Left\tPrevious track": [
+  "Ctrl + Left",
+  "Pista anterior"
+ ],
+ "Ctrl + Shift + Right\tSeek forward": [
+  "Ctrl + Shift + Right",
+  "Avanzar en la pista"
+ ],
+ "Ctrl + Shift + Left\tSeek backward": [
+  "Ctrl + Shift + Left",
+  "Retroceder en la pista"
+ ],
+ "Ctrl + Up\tVolume up": [
+  "Ctrl + Up",
+  "Subir el volumen"
+ ],
+ "Ctrl + Down\tVolume down": [
+  "Ctrl + Down",
+  "Bajar el volumen"
+ ],
+ "Ctrl + Shift + Up\tMaximum volume": [
+  "Ctrl + Shift + Up",
+  "Volumen máximo"
+ ],
+ "Ctrl + Shift + Down\tMute": [
+  "Ctrl + Shift + Down",
+  "Silenciar"
+ ],
+ "Ctrl + R\tToggle repeat mode (off / context / track)": [
+  "Ctrl + R",
+  "Cambiar el modo de repetición (desactivado, lista, pista)"
+ ],
+ "Ctrl + S\tToggle shuffle": [
+  "Ctrl + S",
+  "Activar o desactivar el modo aleatorio"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + L\tFocus search bar": [
+  "Ctrl + L",
+  "Llevar el foco a la barra de búsqueda"
+ ],
+ "Ctrl + K\tOpen Search": [
+  "Ctrl + K",
+  "Abrir la búsqueda"
+ ],
+ "Alt + Shift + Q\tGo to Queue": [
+  "Alt + Shift + Q",
+  "Ir a la cola"
+ ],
+ "Ctrl + /\tOpen Help": [
+  "Ctrl + /",
+  "Abrir la Ayuda"
+ ],
+ "Ctrl + F\tFilter the current list": [
+  "Ctrl + F",
+  "Filtrar la lista actual"
+ ],
+ "Alt + Left\tNavigate back": [
+  "Alt + Left",
+  "Ir atrás"
+ ],
+ "Alt + Right\tNavigate forward": [
+  "Alt + Right",
+  "Ir adelante"
+ ],
+ "Alt + Shift + J\tGo to Now Playing": [
+  "Alt + Shift + J",
+  "Ir a Reproduciendo ahora"
+ ],
+ "Alt + Shift + H\tGo to Home": [
+  "Alt + Shift + H",
+  "Ir a Inicio"
+ ],
+ "Alt + Shift + 0\tGo to Your Library": [
+  "Alt + Shift + 0",
+  "Ir a Tu biblioteca"
+ ],
+ "Alt + Shift + S\tGo to Liked Songs": [
+  "Alt + Shift + S",
+  "Ir a Canciones que te gustan"
+ ],
+ "-- Library --": "-- Biblioteca --",
+ "Ctrl + N\tCreate new playlist": [
+  "Ctrl + N",
+  "Crear una lista de reproducción nueva"
+ ],
+ "Ctrl + Shift + N\tCreate new playlist folder": [
+  "Ctrl + Shift + N",
+  "Crear una carpeta de listas nueva"
+ ],
+ "Delete\tRemove from playlist / library": [
+  "Delete",
+  "Quitar de la lista o de la biblioteca"
+ ],
+ "Ctrl + E\tOpen current artist page": [
+  "Ctrl + E",
+  "Abrir la página del artista actual"
+ ],
+ "-- Window --": "-- Ventana --",
+ "Ctrl + ,\tOpen Preferences": [
+  "Ctrl + ,",
+  "Abrir Preferencias"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + M\tMinimize to taskbar": [
+  "Ctrl + M",
+  "Minimizar a la barra de tareas"
+ ],
+ "Ctrl + Q\tQuit Spotify": [
+  "Ctrl + Q",
+  "Salir de Spotify"
+ ],
+ "Note: Many Spotify actions are also controllable via media keys on": "Nota: muchas acciones de Spotify también se pueden controlar con las teclas multimedia",
+ "keyboards that support them (Play/Pause, Next, Previous, Volume).": "de los teclados que las tienen (Reproducir/Pausar, Siguiente, Anterior, Volumen)."
+}

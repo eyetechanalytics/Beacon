@@ -1,0 +1,659 @@
+{
+ "JAWS SCREEN READER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL LECTOR DE PANTALLA JAWS",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: JAWS 2019 through 2027 (Freedom Scientific / Vispero). Checked against the key map files installed with JAWS 2027, November 2026.": "Se aplica a: JAWS 2019 a 2027 (Freedom Scientific / Vispero). Comprobado con los mapas de teclas instalados con JAWS 2027 en inglés, noviembre de 2026. Las teclas y los nombres de las funciones aún no se han comprobado con la versión en español de JAWS, que puede usar otras teclas en algunos casos.",
+ "Default JAWS key is Insert (desktop layout). Caps Lock is the JAWS key in laptop layout.": "La tecla JAWS predeterminada es Insert (distribución de escritorio). En la distribución de portátil, la tecla JAWS es Bloq Mayús.",
+ "-- Basic Commands --": "-- Comandos básicos --",
+ "Insert + J\tOpen JAWS application window": [
+  "Insert + J",
+  "Abrir la ventana de la aplicación JAWS"
+ ],
+ "Insert + F4\tQuit JAWS": [
+  "Insert + F4",
+  "Salir de JAWS"
+ ],
+ "Insert + F2\tOpen JAWS Manager / Utilities dialog": [
+  "Insert + F2",
+  "Abrir el cuadro de gestores y utilidades de JAWS"
+ ],
+ "Ctrl\tSilence speech": [
+  "Ctrl",
+  "Silenciar la voz"
+ ],
+ "Insert + Esc\tRefresh screen and restore muted audio": [
+  "Insert + Esc",
+  "Actualizar la pantalla y restaurar el audio silenciado"
+ ],
+ "Insert + T\tRead title bar of active window": [
+  "Insert + T",
+  "Leer la barra de título de la ventana activa"
+ ],
+ "Insert + B\tRead contents of active window": [
+  "Insert + B",
+  "Leer el contenido de la ventana activa"
+ ],
+ "Insert + Q\tSay active configuration name": [
+  "Insert + Q",
+  "Decir el nombre de la configuración activa"
+ ],
+ "Insert + F1\tContext-sensitive help (current control or application)": [
+  "Insert + F1",
+  "Ayuda contextual (control o aplicación actual)"
+ ],
+ "Insert + 1\tKeyboard Help (describes keys as you press them)": [
+  "Insert + 1",
+  "Ayuda de teclado (describe las teclas al pulsarlas)"
+ ],
+ "Insert + H\tHot key help for current application": [
+  "Insert + H",
+  "Ayuda de teclas rápidas de la aplicación actual"
+ ],
+ "Insert + W\tWindow key help": [
+  "Insert + W",
+  "Ayuda de las teclas de Windows"
+ ],
+ "Insert + Tab\tSay label/prompt of current control or field": [
+  "Insert + Tab",
+  "Decir la etiqueta o el indicador del control o campo actual"
+ ],
+ "Insert + E\tSay default button in current dialog": [
+  "Insert + E",
+  "Decir el botón predeterminado del cuadro de diálogo actual"
+ ],
+ "-- Reading Text --": "-- Lectura de texto --",
+ "Insert + Down Arrow\tSay All — read from cursor to end of document": [
+  "Insert + Down Arrow",
+  "Leer todo: leer desde el cursor hasta el final del documento"
+ ],
+ "Insert + Up Arrow\tRead current line": [
+  "Insert + Up Arrow",
+  "Leer la línea actual"
+ ],
+ "Insert + Up Arrow (x2)\tSpell current line": [
+  "Insert + Up Arrow (x2)",
+  "Deletrear la línea actual"
+ ],
+ "Insert + Left Arrow\tRead previous word": [
+  "Insert + Left Arrow",
+  "Leer la palabra anterior"
+ ],
+ "Insert + Right Arrow\tRead next word": [
+  "Insert + Right Arrow",
+  "Leer la palabra siguiente"
+ ],
+ "Insert + Numpad 5\tRead current word": [
+  "Insert + Numpad 5",
+  "Leer la palabra actual"
+ ],
+ "Insert + Numpad 5 (x2)\tSpell current word": [
+  "Insert + Numpad 5 (x2)",
+  "Deletrear la palabra actual"
+ ],
+ "Numpad 5\tRead current character": [
+  "Numpad 5",
+  "Leer el carácter actual"
+ ],
+ "Numpad 5 (x2)\tSay character phonetically": [
+  "Numpad 5 (x2)",
+  "Decir el carácter fonéticamente"
+ ],
+ "Numpad 5 (x3)\tSay ASCII/hex value of character": [
+  "Numpad 5 (x3)",
+  "Decir el valor ASCII o hexadecimal del carácter"
+ ],
+ "Insert + Home\tSay to cursor (read from start of line to cursor)": [
+  "Insert + Home",
+  "Leer hasta el cursor (desde el principio de la línea hasta el cursor)"
+ ],
+ "Insert + Page Up\tSay from cursor (read from cursor to end of line)": [
+  "Insert + Page Up",
+  "Leer desde el cursor (desde el cursor hasta el final de la línea)"
+ ],
+ "Alt + Numpad Minus\tSay previous sentence": [
+  "Alt + Numpad Minus",
+  "Leer la oración anterior"
+ ],
+ "Alt + Numpad 5\tSay current sentence": [
+  "Alt + Numpad 5",
+  "Leer la oración actual"
+ ],
+ "Alt + Numpad Plus\tSay next sentence": [
+  "Alt + Numpad Plus",
+  "Leer la oración siguiente"
+ ],
+ "Ctrl + Numpad 5\tSay current paragraph": [
+  "Ctrl + Numpad 5",
+  "Leer el párrafo actual"
+ ],
+ "Insert + End\tSay top line of window": [
+  "Insert + End",
+  "Leer la línea superior de la ventana"
+ ],
+ "Insert + Page Down\tSay bottom line of window": [
+  "Insert + Page Down",
+  "Leer la línea inferior de la ventana"
+ ],
+ "Insert + Shift + Down Arrow\tSay selected text": [
+  "Insert + Shift + Down Arrow",
+  "Leer el texto seleccionado"
+ ],
+ "Insert + F\tSay font name, size, and attributes at cursor": [
+  "Insert + F",
+  "Decir el nombre, el tamaño y los atributos de la fuente en el cursor"
+ ],
+ "Insert + 5\tSay color at cursor": [
+  "Insert + 5",
+  "Decir el color en el cursor"
+ ],
+ "Insert + C\tRead word in context": [
+  "Insert + C",
+  "Leer la palabra en su contexto"
+ ],
+ "-- Navigation & Information --": "-- Navegación e información --",
+ "Insert + F12\tSay current time": [
+  "Insert + F12",
+  "Decir la hora actual"
+ ],
+ "Insert + F12 (x2)\tSay current date": [
+  "Insert + F12 (x2)",
+  "Decir la fecha actual"
+ ],
+ "Ctrl + Insert + F12\tSay current time including seconds": [
+  "Ctrl + Insert + F12",
+  "Decir la hora actual con segundos"
+ ],
+ "Insert + F10\tWindow list — list all open windows": [
+  "Insert + F10",
+  "Lista de ventanas: muestra todas las ventanas abiertas"
+ ],
+ "Insert + F11\tList System Tray icons": [
+  "Insert + F11",
+  "Lista de iconos de la bandeja del sistema"
+ ],
+ "Ctrl + Shift + F11\tView System Tray contents": [
+  "Ctrl + Shift + F11",
+  "Ver el contenido de la bandeja del sistema"
+ ],
+ "Ctrl + Insert + V\tSay application version number": [
+  "Ctrl + Insert + V",
+  "Decir el número de versión de la aplicación"
+ ],
+ "-- Voice Rate --": "-- Velocidad de la voz --",
+ "Alt + Ctrl + Page Down\tTemporarily decrease voice rate": [
+  "Alt + Ctrl + Page Down",
+  "Disminuir temporalmente la velocidad de la voz"
+ ],
+ "Alt + Ctrl + Page Up\tTemporarily increase voice rate": [
+  "Alt + Ctrl + Page Up",
+  "Aumentar temporalmente la velocidad de la voz"
+ ],
+ "Alt + Win + Ctrl + Page Down\tPermanently decrease voice rate": [
+  "Alt + Win + Ctrl + Page Down",
+  "Disminuir de forma permanente la velocidad de la voz"
+ ],
+ "Alt + Win + Ctrl + Page Up\tPermanently increase voice rate": [
+  "Alt + Win + Ctrl + Page Up",
+  "Aumentar de forma permanente la velocidad de la voz"
+ ],
+ "-- Layered Keystrokes (Insert + Spacebar, then press:) --": "-- Teclas por capas (Insert + Espacio y, después, pulse:) --",
+ "?\tHelp for layered commands": [
+  "?",
+  "Ayuda de los comandos por capas"
+ ],
+ "F1\tOpen Vispero Companion (named FSCompanion before JAWS 2027)": [
+  "F1",
+  "Abrir Vispero Companion (llamado FSCompanion antes de JAWS 2027)"
+ ],
+ "J\tJAWS Command Search": [
+  "J",
+  "Búsqueda de comandos de JAWS"
+ ],
+ "S\tToggle Full Speech / Speech On Demand / Mute": [
+  "S",
+  "Alternar entre voz completa, voz a petición y silencio"
+ ],
+ "Shift + S\tToggle Speech On Demand / Mute": [
+  "Shift + S",
+  "Alternar entre voz a petición y silencio"
+ ],
+ "H\tReview speech history": [
+  "H",
+  "Revisar el historial de voz"
+ ],
+ "Shift + H\tClear speech history": [
+  "Shift + H",
+  "Borrar el historial de voz"
+ ],
+ "Ctrl + H\tCopy speech history to clipboard": [
+  "Ctrl + H",
+  "Copiar el historial de voz al Portapapeles"
+ ],
+ "F11\tToggle Screen Shade (privacy)": [
+  "F11",
+  "Activar o desactivar la cortina de pantalla (privacidad)"
+ ],
+ "D\tToggle audio ducking": [
+  "D",
+  "Activar o desactivar la atenuación de audio"
+ ],
+ "L\tToggle keyboard lock": [
+  "L",
+  "Activar o desactivar el bloqueo del teclado"
+ ],
+ "C\tReview clipboard contents": [
+  "C",
+  "Revisar el contenido del Portapapeles"
+ ],
+ "N\tOpen notification history": [
+  "N",
+  "Abrir el historial de notificaciones"
+ ],
+ "A\tToggle Text Analyzer": [
+  "A",
+  "Activar o desactivar el Analizador de texto"
+ ],
+ "Shift + M\tOpen Message Center": [
+  "Shift + M",
+  "Abrir el Centro de mensajes"
+ ],
+ "R\tLaunch Research It": [
+  "R",
+  "Iniciar Research It"
+ ],
+ "T\tActivate Table Layer (when inside a table)": [
+  "T",
+  "Activar la capa de tablas (dentro de una tabla)"
+ ],
+ "V\tActivate Volume Layer": [
+  "V",
+  "Activar la capa de volumen"
+ ],
+ "O\tActivate Convenient OCR Layer": [
+  "O",
+  "Activar la capa de OCR"
+ ],
+ "P\tActivate Picture Smart Layer": [
+  "P",
+  "Activar la capa de Picture Smart"
+ ],
+ "E\tActivate Mouse Echo Layer": [
+  "E",
+  "Activar la capa de eco del ratón"
+ ],
+ "X\tOpen Flexible Web wizard": [
+  "X",
+  "Abrir el asistente de Web Flexible"
+ ],
+ "M\tSelect text from PlaceMarker to cursor": [
+  "M",
+  "Seleccionar el texto desde el marcador hasta el cursor"
+ ],
+ "Z\tToggle Default Mode (troubleshooting)": [
+  "Z",
+  "Activar o desactivar el modo predeterminado (solución de problemas)"
+ ],
+ "B\tActivate Braille and Text Viewer Layer": [
+  "B",
+  "Activar la capa del visor de braille y de texto"
+ ],
+ "-- Web & Document Navigation (Virtual PC Cursor) --": "-- Navegación por la web y los documentos (Cursor del PC Virtual) --",
+ "Insert + Z\tToggle Virtual PC Cursor on/off": [
+  "Insert + Z",
+  "Activar o desactivar el Cursor del PC Virtual"
+ ],
+ "H / Shift + H\tNext/Previous heading": [
+  "H / Shift + H",
+  "Encabezado siguiente/anterior"
+ ],
+ "1-6 / Shift + 1-6\tNext/Previous heading level 1-6": [
+  "1-6 / Shift + 1-6",
+  "Encabezado siguiente/anterior de nivel 1 a 6"
+ ],
+ "Tab / Shift + Tab\tNext/Previous link": [
+  "Tab / Shift + Tab",
+  "Enlace siguiente/anterior"
+ ],
+ "U / Shift + U\tNext/Previous unvisited link": [
+  "U / Shift + U",
+  "Enlace no visitado siguiente/anterior"
+ ],
+ "V / Shift + V\tNext/Previous visited link": [
+  "V / Shift + V",
+  "Enlace visitado siguiente/anterior"
+ ],
+ "K / Shift + K\tNext/Previous PlaceMarker": [
+  "K / Shift + K",
+  "Marcador siguiente/anterior"
+ ],
+ "L / Shift + L\tNext/Previous list": [
+  "L / Shift + L",
+  "Lista siguiente/anterior"
+ ],
+ "I / Shift + I\tNext/Previous list item": [
+  "I / Shift + I",
+  "Elemento de lista siguiente/anterior"
+ ],
+ "T / Shift + T\tNext/Previous table": [
+  "T / Shift + T",
+  "Tabla siguiente/anterior"
+ ],
+ "F / Shift + F\tNext/Previous form control": [
+  "F / Shift + F",
+  "Control de formulario siguiente/anterior"
+ ],
+ "B / Shift + B\tNext/Previous button": [
+  "B / Shift + B",
+  "Botón siguiente/anterior"
+ ],
+ "X / Shift + X\tNext/Previous checkbox": [
+  "X / Shift + X",
+  "Casilla de verificación siguiente/anterior"
+ ],
+ "A / Shift + A\tNext/Previous radio button": [
+  "A / Shift + A",
+  "Botón de opción siguiente/anterior"
+ ],
+ "C / Shift + C\tNext/Previous combo box, list box, or tree view": [
+  "C / Shift + C",
+  "Cuadro combinado, cuadro de lista o vista de árbol siguiente/anterior"
+ ],
+ "E / Shift + E\tNext/Previous edit box": [
+  "E / Shift + E",
+  "Cuadro de edición siguiente/anterior"
+ ],
+ "G / Shift + G\tNext/Previous graphic": [
+  "G / Shift + G",
+  "Gráfico siguiente/anterior"
+ ],
+ "R / Shift + R\tNext/Previous region (landmark)": [
+  "R / Shift + R",
+  "Región siguiente/anterior"
+ ],
+ "Q\tMove to main region": [
+  "Q",
+  "Ir a la región principal"
+ ],
+ "M / Shift + M\tNext/Previous frame": [
+  "M / Shift + M",
+  "Marco siguiente/anterior"
+ ],
+ "O / Shift + O\tNext/Previous article": [
+  "O / Shift + O",
+  "Artículo siguiente/anterior"
+ ],
+ "P / Shift + P\tNext/Previous paragraph": [
+  "P / Shift + P",
+  "Párrafo siguiente/anterior"
+ ],
+ "S / Shift + S\tNext/Previous element of the same type": [
+  "S / Shift + S",
+  "Elemento siguiente/anterior del mismo tipo"
+ ],
+ "D / Shift + D\tNext/Previous element of a different type": [
+  "D / Shift + D",
+  "Elemento siguiente/anterior de otro tipo"
+ ],
+ "Z / Shift + Z\tNext/Previous division": [
+  "Z / Shift + Z",
+  "División siguiente/anterior"
+ ],
+ "Slash / Shift + Slash:  Next/Previous clickable element": "Barra / Mayús + Barra:  Elemento siguiente/anterior en el que se puede hacer clic",
+ "Dash / Shift + Dash:    Next/Previous separator": "Guion / Mayús + Guion:    Separador siguiente/anterior",
+ "J\tJump to line": [
+  "J",
+  "Ir a una línea"
+ ],
+ "N / Shift + N\tSkip past links to the next/previous non-link text": [
+  "N / Shift + N",
+  "Saltar los enlaces hasta el texto sin enlaces siguiente/anterior"
+ ],
+ "Insert + F3\tList page elements (headings, links, graphics, etc.)": [
+  "Insert + F3",
+  "Lista de elementos de la página (encabezados, enlaces, gráficos, etc.)"
+ ],
+ "Insert + F5\tList form fields": [
+  "Insert + F5",
+  "Lista de campos de formulario"
+ ],
+ "Insert + F6\tList headings": [
+  "Insert + F6",
+  "Lista de encabezados"
+ ],
+ "Insert + F7\tList links": [
+  "Insert + F7",
+  "Lista de enlaces"
+ ],
+ "Insert + F9\tList frames": [
+  "Insert + F9",
+  "Lista de marcos"
+ ],
+ "Ctrl + Insert + quick key\tList all elements of that type, for example Ctrl + Insert + B lists buttons": [
+  "=Ctrl + Insert + tecla rápida de navegación",
+  "Lista de todos los elementos de ese tipo; por ejemplo, Ctrl + Insert + B muestra los botones"
+ ],
+ "Insert + A\tRead address bar": [
+  "Insert + A",
+  "Leer la barra de direcciones"
+ ],
+ "Insert + Shift + E\tPage Explorer - AI summary of the current web page (JAWS 2026+)": [
+  "Insert + Shift + E",
+  "Page Explorer: resumen con IA de la página web actual (JAWS 2026 y posteriores)"
+ ],
+ "-- Cursor Modes & Mouse Simulation --": "-- Modos de cursor y simulación del ratón --",
+ "Numpad Plus\tActivate PC Cursor": [
+  "Numpad Plus",
+  "Activar el Cursor del PC"
+ ],
+ "Numpad Minus\tActivate JAWS Cursor": [
+  "Numpad Minus",
+  "Activar el Cursor de JAWS"
+ ],
+ "Numpad Minus (x2)\tActivate Invisible Cursor": [
+  "Numpad Minus (x2)",
+  "Activar el Cursor Invisible"
+ ],
+ "Shift + Numpad Plus\tActivate Touch Cursor": [
+  "Shift + Numpad Plus",
+  "Activar el Cursor Táctil"
+ ],
+ "Insert + Numpad Plus\tRoute PC Cursor to JAWS Cursor": [
+  "Insert + Numpad Plus",
+  "Llevar el Cursor del PC al Cursor de JAWS"
+ ],
+ "Insert + Numpad Minus\tRoute JAWS Cursor to PC Cursor": [
+  "Insert + Numpad Minus",
+  "Llevar el Cursor de JAWS al Cursor del PC"
+ ],
+ "Numpad Slash\tLeft mouse button click (x2 = double-click)": [
+  "Numpad Slash",
+  "Clic con el botón izquierdo del ratón (dos veces = doble clic)"
+ ],
+ "Numpad Star\tRight mouse button click": [
+  "Numpad Star",
+  "Clic con el botón derecho del ratón"
+ ],
+ "Insert + Numpad Slash\tLeft mouse button lock (for dragging)": [
+  "Insert + Numpad Slash",
+  "Bloquear el botón izquierdo del ratón (para arrastrar)"
+ ],
+ "Ctrl + Insert + Numpad Slash\tDrag and drop": [
+  "Ctrl + Insert + Numpad Slash",
+  "Arrastrar y colocar"
+ ],
+ "Insert + R\tRestrict/unrestrict JAWS cursor": [
+  "Insert + R",
+  "Restringir o dejar de restringir el Cursor de JAWS"
+ ],
+ "Alt + Delete\tSay active cursor name and position": [
+  "Alt + Delete",
+  "Decir el nombre y la posición del cursor activo"
+ ],
+ "-- Table Navigation --": "-- Navegación por tablas --",
+ "Alt + Ctrl + Numpad 5\tSay current table cell": [
+  "Alt + Ctrl + Numpad 5",
+  "Leer la celda actual de la tabla"
+ ],
+ "Alt + Ctrl + Arrow Key\tMove to adjacent table cell": [
+  "Alt + Ctrl + Arrow Key",
+  "Ir a la celda contigua de la tabla"
+ ],
+ "Alt + Ctrl + Home\tJump to first table cell": [
+  "Alt + Ctrl + Home",
+  "Ir a la primera celda de la tabla"
+ ],
+ "Alt + Ctrl + End\tJump to last table cell": [
+  "Alt + Ctrl + End",
+  "Ir a la última celda de la tabla"
+ ],
+ "Alt + Windows + Comma\tRead current row (also Alt + Windows + Numpad 5)": [
+  "Alt + Windows + Comma",
+  "Leer la fila actual (también Alt + Windows + 5 del teclado numérico)"
+ ],
+ "Alt + Windows + Period\tRead current column": [
+  "Alt + Windows + Period",
+  "Leer la columna actual"
+ ],
+ "Windows + Alt + Arrow Key\tMove to next or prior row or column": [
+  "Windows + Alt + Arrow Key",
+  "Ir a la fila o columna siguiente o anterior"
+ ],
+ "Insert + Shift + Home\tRead from start of current row": [
+  "Insert + Shift + Home",
+  "Leer desde el principio de la fila actual"
+ ],
+ "Insert + Shift + Page Up\tRead to end of current row": [
+  "Insert + Shift + Page Up",
+  "Leer hasta el final de la fila actual"
+ ],
+ "Insert + Shift + End\tRead from top of current column": [
+  "Insert + Shift + End",
+  "Leer desde el principio de la columna actual"
+ ],
+ "Insert + Shift + Page Down\tRead to bottom of current column": [
+  "Insert + Shift + Page Down",
+  "Leer hasta el final de la columna actual"
+ ],
+ "-- Utilities & Settings --": "-- Utilidades y configuración --",
+ "Insert + Ctrl + F\tJAWS Find": [
+  "Insert + Ctrl + F",
+  "Buscar de JAWS"
+ ],
+ "Insert + F3\tJAWS Find Next (outside web/doc navigation)": [
+  "Insert + F3",
+  "Buscar siguiente de JAWS (fuera de la navegación por la web o los documentos)"
+ ],
+ "Insert + Shift + F3\tJAWS Find Previous": [
+  "Insert + Shift + F3",
+  "Buscar anterior de JAWS"
+ ],
+ "Insert + D\tDictionary Manager": [
+  "Insert + D",
+  "Gestor de diccionarios"
+ ],
+ "Insert + 6\tSettings Center": [
+  "Insert + 6",
+  "Centro de configuración"
+ ],
+ "Insert + V\tQuick Settings (verbosity options)": [
+  "Insert + V",
+  "Opciones rápidas (opciones de verbosidad)"
+ ],
+ "Insert + Ctrl + S\tSelect a voice profile": [
+  "Insert + Ctrl + S",
+  "Seleccionar un perfil de voz"
+ ],
+ "Insert + 2\tToggle speak typed characters": [
+  "Insert + 2",
+  "Activar o desactivar el eco de caracteres al escribir"
+ ],
+ "Insert + 3\tPass next key through to application": [
+  "Insert + 3",
+  "Pasar la siguiente tecla a la aplicación"
+ ],
+ "Insert + S\tToggle screen echo verbosity": [
+  "Insert + S",
+  "Cambiar el eco de pantalla"
+ ],
+ "Insert + G\tGraphics Labeler": [
+  "Insert + G",
+  "Etiquetador de gráficos"
+ ],
+ "Insert + 8\tKeyboard Manager": [
+  "Insert + 8",
+  "Gestor de teclado"
+ ],
+ "Insert + 0\tScript Manager": [
+  "Insert + 0",
+  "Gestor de scripts"
+ ],
+ "-- AI, Picture Smart and OCR (JAWS 2024 through 2027) --": "-- IA, Picture Smart y OCR (JAWS 2024 a 2027) --",
+ "Insert + Space, F1\tVispero Companion AI assistant (named FSCompanion in JAWS 2025 and 2026)": [
+  "Insert + Space, F1",
+  "Asistente de IA Vispero Companion (llamado FSCompanion en JAWS 2025 y 2026)"
+ ],
+ "Insert + Space, P\tOpen the Picture Smart layer, then press one of the keys below": [
+  "Insert + Space, P",
+  "Abrir la capa de Picture Smart; después, pulse una de las teclas siguientes"
+ ],
+ "Insert + Space, P, Enter\tPicture Smart - describe an image based on the current context": [
+  "Insert + Space, P, Enter",
+  "Picture Smart: describir una imagen según el contexto actual"
+ ],
+ "Insert + Space, P, F\tPicture Smart - describe the selected image file in File Explorer": [
+  "Insert + Space, P, F",
+  "Picture Smart: describir el archivo de imagen seleccionado en el Explorador de archivos"
+ ],
+ "Insert + Space, P, C\tPicture Smart - describe the current control, such as a picture in a document": [
+  "Insert + Space, P, C",
+  "Picture Smart: describir el control actual, por ejemplo una imagen de un documento"
+ ],
+ "Insert + Space, P, A\tPicture Smart - acquire an image from a scanner or camera": [
+  "Insert + Space, P, A",
+  "Picture Smart: obtener una imagen de un escáner o una cámara"
+ ],
+ "Insert + Space, P, W\tPicture Smart - describe the current application window": [
+  "Insert + Space, P, W",
+  "Picture Smart: describir la ventana de la aplicación actual"
+ ],
+ "Insert + Space, P, S\tPicture Smart - describe the entire screen": [
+  "Insert + Space, P, S",
+  "Picture Smart: describir toda la pantalla"
+ ],
+ "Insert + Space, P, Question Mark\tPicture Smart - help for this layer": [
+  "Insert + Space, P, Question Mark",
+  "Picture Smart: ayuda de esta capa"
+ ],
+ "Insert + Space, O, A\tOCR - acquire an image from a camera or scanner": [
+  "Insert + Space, O, A",
+  "OCR: obtener una imagen de una cámara o un escáner"
+ ],
+ "Insert + Space, O, W\tOCR the current application window": [
+  "Insert + Space, O, W",
+  "OCR de la ventana de la aplicación actual"
+ ],
+ "Insert + Space, O, S\tOCR the entire screen": [
+  "Insert + Space, O, S",
+  "OCR de toda la pantalla"
+ ],
+ "Insert + Space, O, F\tOCR the selected image file": [
+  "Insert + Space, O, F",
+  "OCR del archivo de imagen seleccionado"
+ ],
+ "Insert + Space, O, D\tOCR the current PDF document": [
+  "Insert + Space, O, D",
+  "OCR del documento PDF actual"
+ ],
+ "Insert + Space, O, C\tOCR the selected control": [
+  "Insert + Space, O, C",
+  "OCR del control seleccionado"
+ ],
+ "Insert + Space, O, Q\tCancel recognition in progress": [
+  "Insert + Space, O, Q",
+  "Cancelar el reconocimiento en curso"
+ ],
+ "-- Verified: November 2026 --": "-- Verificado: noviembre de 2026 --",
+ "Covers JAWS 2024 (Picture Smart AI image descriptions, Voice Assistant),": "Incluye JAWS 2024 (descripciones de imágenes con IA de Picture Smart, Asistente de voz),",
+ "JAWS 2025 (FSCompanion AI chatbot, ElevenLabs neural voices),": "JAWS 2025 (asistente de IA FSCompanion, voces neuronales de ElevenLabs),",
+ "JAWS 2026 (Vispero Account sign-in, Page Explorer),": "JAWS 2026 (inicio de sesión con la cuenta de Vispero, Page Explorer),",
+ "and JAWS 2027 (Vispero Companion brings AI help together in one place, MuseScore support).": "y JAWS 2027 (Vispero Companion reúne la ayuda con IA en un solo lugar, compatibilidad con MuseScore)."
+}

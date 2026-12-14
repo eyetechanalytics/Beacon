@@ -1,0 +1,71 @@
+{
+ "YOUTUBE MUSIC KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE YOUTUBE MUSIC (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Playback Controls --": "-- Controles de reproducción --",
+ "Spacebar or K\tToggle Play/Pause": [
+  "Spacebar or K",
+  "Reproducir o pausar"
+ ],
+ "J\tPrevious track": [
+  "J",
+  "Pista anterior"
+ ],
+ "L\tNext track": [
+  "L",
+  "Pista siguiente"
+ ],
+ "Left Arrow\tSeek backward 5 seconds": [
+  "Left Arrow",
+  "Retroceder 5 segundos"
+ ],
+ "Right Arrow\tSeek forward 5 seconds": [
+  "Right Arrow",
+  "Avanzar 5 segundos"
+ ],
+ "Shift + Left Arrow\tRestart current track (or previous track if near start)": [
+  "Shift + Left Arrow",
+  "Volver a empezar la pista actual (o ir a la anterior si está cerca del principio)"
+ ],
+ "Shift + Right Arrow\tNext track": [
+  "Shift + Right Arrow",
+  "Pista siguiente"
+ ],
+ "-- Volume and Like/Dislike --": "-- Volumen y Me gusta / No me gusta --",
+ "M\tToggle Mute/Unmute": [
+  "M",
+  "Silenciar o reactivar el sonido"
+ ],
+ "Up Arrow\tIncrease volume": [
+  "Up Arrow",
+  "Subir el volumen"
+ ],
+ "Down Arrow\tDecrease volume": [
+  "Down Arrow",
+  "Bajar el volumen"
+ ],
+ "Shift + = (or +)\tLike the current track": [
+  "Shift + = (or +)",
+  "Marcar Me gusta en la pista actual"
+ ],
+ "Shift + -\tDislike the current track (Remove like if already disliked)": [
+  "Shift + -",
+  "Marcar No me gusta en la pista actual (lo quita si ya estaba marcado)"
+ ],
+ "-- Other Controls --": "-- Otros controles --",
+ "R\tToggle Repeat mode (Off, Repeat All, Repeat One)": [
+  "R",
+  "Cambiar el modo de repetición (desactivado, repetir todo, repetir una)"
+ ],
+ "S\tToggle Shuffle On/Off": [
+  "S",
+  "Activar o desactivar el modo aleatorio"
+ ],
+ "/ (slash)\tFocus the search bar": [
+  "/ (slash)",
+  "Llevar el foco a la barra de búsqueda"
+ ],
+ "Esc\tClose search overlay or miniplayer": [
+  "Esc",
+  "Cerrar la búsqueda o el minirreproductor"
+ ],
+ "Note: Shortcuts primarily work when the YouTube Music web player has focus in your browser. Some shortcuts might overlap with browser shortcuts if focus is elsewhere.": "Nota: los atajos funcionan sobre todo cuando el reproductor web de YouTube Music tiene el foco en el navegador. Algunos pueden coincidir con atajos del navegador si el foco está en otro sitio."
+}

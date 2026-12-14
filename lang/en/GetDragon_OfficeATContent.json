@@ -1,0 +1,35 @@
+[
+"-- General Dragon in Office Applications --",
+[
+"[New line] / [New paragraph]",
+"Insert line/paragraph breaks"
+],
+[
+"[Scratch that]",
+"Delete last utterance"
+],
+[
+"[Correct that]",
+"Correct the last dictated phrase"
+],
+[
+"[Select <phrase>]",
+"Select text to edit or format"
+],
+[
+"[Bold/Italicize/Underline] that",
+"Format selected text"
+],
+[
+"[Undo that]",
+"Undo last action"
+],
+[
+"[Click <menu/button>]",
+"Activate UI elements by name"
+],
+[
+"[What can I say]",
+"Open Dragon command reference"
+]
+]

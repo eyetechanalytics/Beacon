@@ -1,0 +1,29 @@
+[
+"-- Kurzweil 3000 is running --",
+"Kurzweil 3000's read-aloud and word prediction features can assist",
+"in many applications. Global K3000 shortcuts:",
+[
+"F3",
+"Read / Pause reading aloud"
+],
+[
+"F6",
+"Shift keyboard focus from one group of controls to another"
+],
+[
+"Shift + F11",
+"Open the Word Prediction dialog"
+],
+[
+"Ctrl + F5",
+"Open the Zone Editor (image documents)"
+],
+[
+"Ctrl + F6",
+"Read current sentence"
+],
+[
+"Ctrl + D",
+"Show the definition of the selected word"
+]
+]

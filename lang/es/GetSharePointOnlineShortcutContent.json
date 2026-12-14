@@ -1,0 +1,237 @@
+{
+ "MICROSOFT SHAREPOINT ONLINE SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT SHAREPOINT ONLINE (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- General Navigation --": "-- Navegación general --",
+ "Tab\tMove to next element": [
+  "Tab",
+  "Ir al elemento siguiente"
+ ],
+ "Shift + Tab\tMove to previous element": [
+  "Shift + Tab",
+  "Ir al elemento anterior"
+ ],
+ "Enter\tActivate link or button": [
+  "Enter",
+  "Activar el vínculo o el botón"
+ ],
+ "Space\tSelect checkbox or activate button": [
+  "Space",
+  "Marcar la casilla o activar el botón"
+ ],
+ "Arrow Keys\tNavigate through lists and menus": [
+  "Arrow Keys",
+  "Moverse por las listas y los menús"
+ ],
+ "Esc\tClose dialog or cancel operation": [
+  "Esc",
+  "Cerrar el cuadro de diálogo o cancelar la operación"
+ ],
+ "F5\tRefresh page": [
+  "F5",
+  "Actualizar la página"
+ ],
+ "-- Document Libraries --": "-- Bibliotecas de documentos --",
+ "Ctrl + N\tNew document/folder": [
+  "Ctrl + N",
+  "Documento o carpeta nuevos"
+ ],
+ "Ctrl + Shift + U\tUpload files": [
+  "Ctrl + Shift + U",
+  "Subir archivos"
+ ],
+ "F2\tRename selected item": [
+  "F2",
+  "Cambiar el nombre del elemento seleccionado"
+ ],
+ "Delete\tDelete selected items": [
+  "Delete",
+  "Eliminar los elementos seleccionados"
+ ],
+ "Ctrl + A\tSelect all items": [
+  "Ctrl + A",
+  "Seleccionar todos los elementos"
+ ],
+ "Ctrl + Click\tSelect multiple items": [
+  "Ctrl + Click",
+  "Seleccionar varios elementos"
+ ],
+ "Shift + Click\tSelect range of items": [
+  "Shift + Click",
+  "Seleccionar un rango de elementos"
+ ],
+ "Enter\tOpen selected file or folder": [
+  "Enter",
+  "Abrir el archivo o la carpeta seleccionados"
+ ],
+ "Alt + N\tCreate a document (classic experience)": [
+  "Alt + N",
+  "Crear un documento (experiencia clásica)"
+ ],
+ "Alt + U\tUpload a document (classic experience)": [
+  "Alt + U",
+  "Cargar un documento (experiencia clásica)"
+ ],
+ "I\tOpen/close the Information/Details pane": [
+  "I",
+  "Abrir o cerrar el panel de información o detalles"
+ ],
+ "Backspace\tGo to parent folder": [
+  "Backspace",
+  "Ir a la carpeta principal"
+ ],
+ "-- File Management --": "-- Archivos --",
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + S\tSave (when editing)": [
+  "Ctrl + S",
+  "Guardar (al editar)"
+ ],
+ "Shift + F10\tShow context menu": [
+  "Shift + F10",
+  "Mostrar el menú contextual"
+ ],
+ "Alt + Enter\tShow properties": [
+  "Alt + Enter",
+  "Mostrar las propiedades"
+ ],
+ "-- Lists --": "-- Listas --",
+ "Ctrl + N\tNew list item": [
+  "Ctrl + N",
+  "Elemento de lista nuevo"
+ ],
+ "Ctrl + E\tEdit selected item": [
+  "Ctrl + E",
+  "Editar el elemento seleccionado"
+ ],
+ "F2\tEdit in quick edit mode": [
+  "F2",
+  "Editar en el modo de edición rápida"
+ ],
+ "Enter\tOpen item form": [
+  "Enter",
+  "Abrir el formulario del elemento"
+ ],
+ "Space\tSelect/deselect item": [
+  "Space",
+  "Seleccionar el elemento o anular su selección"
+ ],
+ "Ctrl + Shift + V\tView item": [
+  "Ctrl + Shift + V",
+  "Ver el elemento"
+ ],
+ "-- Pages --": "-- Páginas --",
+ "Ctrl + E\tEdit page": [
+  "Ctrl + E",
+  "Página Edición"
+ ],
+ "Ctrl + S\tSave page": [
+  "Ctrl + S",
+  "Guardar la página"
+ ],
+ "Ctrl + Shift + S\tSave and close": [
+  "Ctrl + Shift + S",
+  "Guardar y cerrar"
+ ],
+ "Ctrl + Shift + C\tCancel editing": [
+  "Ctrl + Shift + C",
+  "Cancelar la edición"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "-- Search --": "-- Búsqueda --",
+ "Alt + S\tGo to search box": [
+  "Alt + S",
+  "Ir al cuadro de búsqueda"
+ ],
+ "Ctrl + K\tInsert a link (in a text web part; or type [[ )": [
+  "Ctrl + K",
+  "Insertar un vínculo (en un elemento web de texto; o escriba [[ )"
+ ],
+ "/\tQuick search": [
+  "/",
+  "Búsqueda rápida"
+ ],
+ "Enter\tExecute search": [
+  "Enter",
+  "Ejecutar la búsqueda"
+ ],
+ "Esc\tClear search": [
+  "Esc",
+  "Borrar la búsqueda"
+ ],
+ "-- Web Parts (when editing pages) --": "-- Elementos web (al editar páginas) --",
+ "Ctrl + M\tAdd web part": [
+  "Ctrl + M",
+  "Agregar un elemento web"
+ ],
+ "Arrow Keys\tNavigate between web parts": [
+  "Arrow Keys",
+  "Moverse entre los elementos web"
+ ],
+ "Enter\tEdit selected web part": [
+  "Enter",
+  "Editar el elemento web seleccionado"
+ ],
+ "Delete\tDelete selected web part": [
+  "Delete",
+  "Eliminar el elemento web seleccionado"
+ ],
+ "-- Site Navigation --": "-- Navegación por el sitio --",
+ "Alt + 1\tSkip to main content": [
+  "Alt + 1",
+  "Saltar al contenido principal"
+ ],
+ "Alt + 2\tSite navigation": [
+  "Alt + 2",
+  "Navegación del sitio"
+ ],
+ "Alt + 3\tPage content": [
+  "Alt + 3",
+  "Contenido de la página"
+ ],
+ "Shift + F11\tJump to the Toolbox (page editing)": [
+  "Shift + F11",
+  "Ir al cuadro de herramientas (edición de páginas)"
+ ],
+ "Alt + P\tJump to Properties (page editing)": [
+  "Alt + P",
+  "Ir a Propiedades (edición de páginas)"
+ ],
+ "Ctrl + F6\tNavigate between page sections": [
+  "Ctrl + F6",
+  "Moverse entre las secciones de la página"
+ ],
+ "-- Collaboration --": "-- Colaboración --",
+ "Ctrl + Shift + S\tShare": [
+  "Ctrl + Shift + S",
+  "Compartir"
+ ],
+ "Ctrl + Shift + C\tCopy link": [
+  "Ctrl + Shift + C",
+  "Copiar el vínculo"
+ ],
+ "Ctrl + Shift + A\tShow activity": [
+  "Ctrl + Shift + A",
+  "Mostrar la actividad"
+ ],
+ "Ctrl + Alt + C\tCreate alert": [
+  "Ctrl + Alt + C",
+  "Crear una alerta"
+ ],
+ "Note: SharePoint Online shortcuts can vary based on the specific view and features enabled.": "Nota: los atajos de SharePoint Online pueden variar según la vista y las funciones activadas."
+}

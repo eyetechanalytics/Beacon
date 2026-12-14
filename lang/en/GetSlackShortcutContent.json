@@ -1,0 +1,192 @@
+[
+"SLACK KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Slack desktop app for Windows/Linux (2022–present).",
+"Mac uses Cmd instead of Ctrl. Web app shortcuts are largely the same.",
+"Note: Windows/Linux desktop app defaults.",
+"-- Navigation --",
+[
+"Ctrl + K",
+"Jump to a conversation (quick switcher)"
+],
+[
+"Ctrl + Shift + T",
+"Open Threads view"
+],
+[
+"Ctrl + Shift + 2",
+"Browse direct messages"
+],
+[
+"Ctrl + Shift + L",
+"Browse all channels"
+],
+[
+"Ctrl + Shift + A",
+"All unreads view"
+],
+[
+"Ctrl + Shift + S",
+"Expand or collapse the workspace switcher"
+],
+[
+"Ctrl + Shift + M",
+"Activity (mentions & reactions)"
+],
+[
+"Ctrl + Shift + I",
+"Channel info pane"
+],
+[
+"Ctrl + Shift + E",
+"Open the People view"
+],
+[
+"F6",
+"Move focus to next section"
+],
+[
+"Shift + F6",
+"Move focus to previous section"
+],
+[
+"Alt + Up",
+"Previous channel or DM"
+],
+[
+"Alt + Down",
+"Next channel or DM"
+],
+[
+"Alt + Shift + Up",
+"Previous unread channel or DM"
+],
+[
+"Alt + Shift + Down",
+"Next unread channel or DM"
+],
+[
+"Alt + Left",
+"Go back in history"
+],
+[
+"Alt + Right",
+"Go forward in history"
+],
+[
+"Ctrl + Shift + 1",
+"Open the Home view"
+],
+"-- Messaging --",
+[
+"Ctrl + N",
+"Compose new message"
+],
+[
+"Ctrl + Shift + K",
+"Compose new message (alternative)"
+],
+[
+"Ctrl + Shift + N",
+"Create a new canvas"
+],
+[
+"Enter",
+"Send message"
+],
+[
+"Shift + Enter",
+"New line in message"
+],
+[
+"Up Arrow",
+"Edit your last message (when input is empty)"
+],
+[
+"Ctrl + Shift + Enter",
+"Create a code snippet"
+],
+[
+"Escape",
+"Cancel / dismiss"
+],
+"-- Message Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + Shift + X",
+"Strikethrough"
+],
+[
+"Ctrl + Shift + C",
+"Inline code"
+],
+[
+"Ctrl + Shift + 7",
+"Numbered list"
+],
+[
+"Ctrl + Shift + 8",
+"Bulleted list"
+],
+[
+"Ctrl + Shift + 9",
+"Block quote"
+],
+[
+"Ctrl + Shift + F",
+"Apply markdown formatting"
+],
+"-- Calls & Huddles --",
+[
+"Ctrl + Shift + H",
+"Start or join a huddle"
+],
+[
+"Ctrl + Shift + Space",
+"Toggle mute on a huddle"
+],
+[
+"V",
+"Toggle video in call"
+],
+[
+"Escape",
+"Leave huddle"
+],
+"-- Search & Other --",
+[
+"Ctrl + F",
+"Search current conversation"
+],
+[
+"Ctrl + G",
+"Start a search"
+],
+[
+"Ctrl + /",
+"Show all keyboard shortcuts"
+],
+[
+"Ctrl + ,",
+"Open Preferences"
+],
+[
+"Ctrl + Shift + Y",
+"Set your status"
+],
+[
+"Ctrl + Shift + P",
+"Open your profile"
+],
+[
+"Ctrl + Q",
+"Quit Slack"
+]
+]

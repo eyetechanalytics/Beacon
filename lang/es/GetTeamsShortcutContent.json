@@ -1,0 +1,200 @@
+{
+ "MICROSOFT TEAMS KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT TEAMS",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: Microsoft Teams desktop app (Windows), version 1.x (Classic) and": "Se aplica a: aplicación de escritorio de Microsoft Teams (Windows), versión 1.x (clásica) y",
+ "Teams 2.0 (new Teams, 2023+). Most shortcuts are consistent between versions.": "Teams 2.0 (nuevo Teams, 2023 y posteriores). La mayoría de los atajos coincide entre versiones. Teclas no comprobadas con Teams en español.",
+ "-- General --": "-- General --",
+ "Ctrl + E\tGo to Search": [
+  "Ctrl + E",
+  "Ir a la búsqueda"
+ ],
+ "Ctrl + Shift + X\tExpand compose box": [
+  "Ctrl + Shift + X",
+  "Expandir el cuadro de redacción"
+ ],
+ "Ctrl + .\tShow keyboard shortcuts": [
+  "Ctrl + .",
+  "Mostrar los atajos de teclado"
+ ],
+ "Alt + /\tShow keyboard shortcuts (alternate)": [
+  "Alt + /",
+  "Mostrar los atajos de teclado (alternativa)"
+ ],
+ "Ctrl + ,\tOpen Settings": [
+  "Ctrl + ,",
+  "Abrir Configuración"
+ ],
+ "Ctrl + Shift + P\tToggle background blur (in meeting)": [
+  "Ctrl + Shift + P",
+  "Activar o desactivar el desenfoque del fondo (en una reunión)"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + 1\tGo to Activity": [
+  "Ctrl + 1",
+  "Ir a Actividad"
+ ],
+ "Ctrl + 2\tGo to Chat": [
+  "Ctrl + 2",
+  "Ir a Chat"
+ ],
+ "Ctrl + 3\tGo to Teams": [
+  "Ctrl + 3",
+  "Ir a Equipos"
+ ],
+ "Ctrl + 4\tGo to Calendar": [
+  "Ctrl + 4",
+  "Ir a Calendario"
+ ],
+ "Ctrl + 5\tGo to Calls": [
+  "Ctrl + 5",
+  "Ir a Llamadas"
+ ],
+ "Ctrl + 6\tGo to Files": [
+  "Ctrl + 6",
+  "Ir a Archivos"
+ ],
+ "Alt + Up Arrow\tGo to previous list item": [
+  "Alt + Up Arrow",
+  "Ir al elemento anterior de la lista"
+ ],
+ "Alt + Down Arrow\tGo to next list item": [
+  "Alt + Down Arrow",
+  "Ir al elemento siguiente de la lista"
+ ],
+ "Ctrl + G\tGo to... (e.g., a team or channel)": [
+  "Ctrl + G",
+  "Ir a... (por ejemplo, un equipo o un canal)"
+ ],
+ "-- Messaging --": "-- Mensajes --",
+ "C\tCompose new message (in Chat or Channel where applicable)": [
+  "C",
+  "Redactar un mensaje nuevo (en un chat o canal, donde corresponda)"
+ ],
+ "R\tReply to message (focus on message first)": [
+  "R",
+  "Responder al mensaje (primero lleve el foco al mensaje)"
+ ],
+ "Ctrl + N\tStart new chat (from Chat section)": [
+  "Ctrl + N",
+  "Iniciar un chat nuevo (desde la sección Chat)"
+ ],
+ "Alt + Shift + O\tAttach file": [
+  "Alt + Shift + O",
+  "Adjuntar un archivo"
+ ],
+ "Ctrl + O\tOpen existing conversation in new window": [
+  "Ctrl + O",
+  "Abrir una conversación existente en una ventana nueva"
+ ],
+ "Shift + Enter\tStart new line in compose box": [
+  "Shift + Enter",
+  "Empezar una línea nueva en el cuadro de redacción"
+ ],
+ "Ctrl + Enter\tSend message (when compose box is expanded)": [
+  "Ctrl + Enter",
+  "Enviar el mensaje (con el cuadro de redacción expandido)"
+ ],
+ "-- Meetings and Calls --": "-- Reuniones y llamadas --",
+ "Ctrl + Shift + A\tAccept video call / audio call (if video off)": [
+  "Ctrl + Shift + A",
+  "Aceptar una videollamada / llamada de audio (si el vídeo está desactivado)"
+ ],
+ "Ctrl + Shift + S\tAccept audio call": [
+  "Ctrl + Shift + S",
+  "Aceptar una llamada de audio"
+ ],
+ "Ctrl + Shift + E\tToggle share content tray": [
+  "Ctrl + Shift + E",
+  "Abrir o cerrar la bandeja para compartir contenido"
+ ],
+ "Ctrl + Shift + D\tDecline call": [
+  "Ctrl + Shift + D",
+  "Rechazar la llamada"
+ ],
+ "Ctrl + Shift + M\tMute/unmute yourself": [
+  "Ctrl + Shift + M",
+  "Silenciar o reactivar su micrófono"
+ ],
+ "Ctrl + Shift + O\tTurn camera on/off": [
+  "Ctrl + Shift + O",
+  "Activar o desactivar la cámara"
+ ],
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Shift + F\tOpen filter": [
+  "Ctrl + Shift + F",
+  "Abrir el filtro"
+ ],
+ "Ctrl + Shift + K\tRaise or lower hand": [
+  "Ctrl + Shift + K",
+  "Levantar o bajar la mano"
+ ],
+ "Ctrl + Shift + Y\tAdmit people from lobby notification": [
+  "Ctrl + Shift + Y",
+  "Admitir a las personas desde la notificación de la sala de espera"
+ ],
+ "Ctrl + Shift + L\tAnnounce raised hands (screen reader)": [
+  "Ctrl + Shift + L",
+  "Anunciar las manos levantadas (lector de pantalla)"
+ ],
+ "Ctrl + Spacebar\tTemporarily unmute (push to talk; enable in Settings > Privacy)": [
+  "Ctrl + Spacebar",
+  "Reactivar el micrófono temporalmente (pulsar para hablar; se activa en Configuración > Privacidad)"
+ ],
+ "Ctrl + Shift + U\tToggle speaker": [
+  "Ctrl + Shift + U",
+  "Activar o desactivar el altavoz"
+ ],
+ "Ctrl + Shift + H\tEnd call/meeting": [
+  "Ctrl + Shift + H",
+  "Finalizar la llamada o la reunión"
+ ],
+ "-- Additional 'New Teams' (2.0) Shortcuts --": "-- Otros atajos del nuevo Teams (2.0) --",
+ "Ctrl + Shift + I\tMark message as important (read receipts / follow-ups)": [
+  "Ctrl + Shift + I",
+  "Marcar el mensaje como importante"
+ ],
+ "Ctrl + F\tSearch within current chat / channel": [
+  "Ctrl + F",
+  "Buscar en el chat o canal actual"
+ ],
+ "Ctrl + Shift + T\tPin a window on top": [
+  "Ctrl + Shift + T",
+  "Mantener una ventana siempre visible"
+ ],
+ "-- Channel and Team Management --": "-- Canales y equipos --",
+ "Ctrl + K\tAdd a link to your message (compose box)": [
+  "Ctrl + K",
+  "Añadir un vínculo al mensaje (cuadro de redacción)"
+ ],
+ "Ctrl + Shift + B\tInsert code block": [
+  "Ctrl + Shift + B",
+  "Insertar un bloque de código"
+ ],
+ "Ctrl + Shift + X\tExpand / collapse rich compose": [
+  "Ctrl + Shift + X",
+  "Expandir o contraer el cuadro de redacción con formato"
+ ],
+ "Alt + Shift + R\tReply to last message in channel": [
+  "Alt + Shift + R",
+  "Responder al último mensaje del canal"
+ ],
+ "Ctrl + Alt + R\tReact to the last message": [
+  "Ctrl + Alt + R",
+  "Reaccionar al último mensaje"
+ ],
+ "Alt + Shift + V\tStart video call": [
+  "Alt + Shift + V",
+  "Iniciar una videollamada"
+ ],
+ "Ctrl + Shift + V\tPaste as plain text": [
+  "Ctrl + Shift + V",
+  "Pegar como texto sin formato"
+ ],
+ "-- Copilot in Teams Meetings (2024+) --": "-- Copilot en las reuniones de Teams (2024 y posteriores) --",
+ "(Access Copilot summary, action items, and meeting recap via the on-screen Copilot button during and after meetings. Requires Microsoft 365 Copilot license. No default keyboard shortcut.)": "(El resumen, las tareas pendientes y la recapitulación de Copilot se abren con el botón Copilot de la pantalla durante y después de las reuniones. Requiere licencia de Microsoft 365 Copilot. No tiene atajo predeterminado.)",
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Classic Teams was retired for most customers in July 2024. Shortcuts above apply to 'new Teams' (Teams 2.0) on Windows 10/11. Microsoft Places integration (office location sharing) was added in 2024.": "El Teams clásico se retiró para la mayoría de los clientes en julio de 2024. Los atajos anteriores valen para el nuevo Teams (Teams 2.0) en Windows 10 y 11. En 2024 se añadió la integración con Microsoft Places (compartir la ubicación de trabajo)."
+}

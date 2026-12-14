@@ -1,0 +1,239 @@
+[
+"WINDOWS CALCULATOR SHORTCUTS",
+"-- Basic Operations --",
+"Number keys (0-9):     Enter numbers",
+[
+"+ / - / * / /",
+"Addition, Subtraction, Multiplication, Division"
+],
+[
+"Enter or =",
+"Calculate result"
+],
+". (period):            Decimal point",
+[
+"Backspace",
+"Delete last entered digit"
+],
+[
+"Delete",
+"Clear current entry (CE)"
+],
+[
+"Esc",
+"Clear (C)"
+],
+[
+"Ctrl + Shift + D",
+"Clear history"
+],
+[
+"+/- or F9",
+"Change sign (positive/negative)"
+],
+"-- Memory Functions --",
+[
+"Ctrl + M or M",
+"Store in memory"
+],
+[
+"Ctrl + P or Ctrl + +",
+"Add to memory"
+],
+[
+"Ctrl + Q or Ctrl + -",
+"Subtract from memory"
+],
+[
+"Ctrl + R",
+"Recall from memory"
+],
+[
+"Ctrl + L",
+"Clear memory"
+],
+[
+"Ctrl + Shift + M",
+"Memory dropdown menu"
+],
+"-- Advanced Functions --",
+[
+"% (Shift + 5)",
+"Percentage"
+],
+[
+"R",
+"Reciprocal (1/x)"
+],
+"Sqrt or @:             Square root",
+"x^2 or Q:              Square",
+"x^y or ^:              Power (x to the y)",
+[
+"F2",
+"QWORD (Programmer mode)"
+],
+[
+"F3",
+"Gradians (Scientific) / DWORD (Programmer)"
+],
+[
+"F4",
+"Degrees (Scientific) / WORD (Programmer)"
+],
+[
+"F5",
+"Radians (Scientific) / Hex (Programmer)"
+],
+[
+"F6",
+"Dec (Programmer mode)"
+],
+[
+"F7",
+"Oct (Programmer mode)"
+],
+[
+"F8",
+"Bin (Programmer mode)"
+],
+[
+"F12",
+"BYTE (Programmer mode)"
+],
+"-- Calculator Modes (Windows 11) --",
+[
+"Alt + 1",
+"Standard calculator"
+],
+[
+"Alt + 2",
+"Scientific calculator"
+],
+[
+"Alt + 3",
+"Graphing calculator (Windows 10 v1903+ / Windows 11)"
+],
+[
+"Alt + 4",
+"Programmer calculator"
+],
+[
+"Alt + 5",
+"Date calculation"
+],
+[
+"Ctrl + E",
+"Date calculation (same as Alt + 5)"
+],
+"-- History and View --",
+[
+"Ctrl + H",
+"View calculation history"
+],
+[
+"Up/Down arrows",
+"Navigate through history"
+],
+[
+"Alt + Up Arrow",
+"Enter keep-on-top (always on top) mode"
+],
+[
+"Alt + Down Arrow",
+"Return to full view from keep-on-top mode"
+],
+"-- Scientific Mode (when in scientific mode) --",
+[
+"S",
+"Sin"
+],
+[
+"O",
+"Cos"
+],
+[
+"T",
+"Tan"
+],
+[
+"P",
+"Pi"
+],
+[
+"Ctrl + D",
+"Toggle Degrees / Radians / Gradians (Deg button)"
+],
+[
+"G",
+"2^x"
+],
+[
+"B",
+"Cube root"
+],
+[
+"L",
+"Log"
+],
+[
+"N",
+"Natural log (ln)"
+],
+[
+"Ctrl + S",
+"Sinh (hyperbolic sine); Shift + S is inverse sine"
+],
+[
+"Ctrl + O",
+"Cosh (hyperbolic cosine); Shift + O is inverse cosine"
+],
+[
+"Ctrl + T",
+"Tanh (hyperbolic tangent); Shift + T is inverse tangent"
+],
+[
+"Ctrl + Y",
+"y-th root of x"
+],
+[
+"Y",
+"x^y (power)"
+],
+[
+"Ctrl + G",
+"10^x"
+],
+[
+"V",
+"F-E (toggle between fixed and scientific notation)"
+],
+"-- Graphing Mode (Alt + 3) --",
+[
+"Ctrl + G",
+"Focus the graphing area"
+],
+[
+"Ctrl + T",
+"Trace points on graph"
+],
+[
+"Ctrl + Shift + G",
+"Graph options"
+],
+[
+"Tab / Shift + Tab",
+"Move between equation rows"
+],
+"-- Date Calculation Mode (Alt + 5) --",
+[
+"Alt + 1 (within)",
+"Difference between dates"
+],
+[
+"Alt + 2 (within)",
+"Add or subtract days"
+],
+"-- Converter Modes (Currency, Volume, Length, etc.) --",
+"Windows 11 Calculator includes Currency, Volume, Length, Weight and Mass, Temperature, Energy, Area, Speed, Time, Power, Data, Pressure and Angle converters. These have no keyboard shortcut; open them from the navigation menu (hamburger button).",
+"Note: Windows 11 Calculator uses a hamburger-menu navigation; Alt+1 to Alt+5 select Standard, Scientific, Graphing, Programmer and Date calculation. Keep-on-top is Alt+Up Arrow."
+]

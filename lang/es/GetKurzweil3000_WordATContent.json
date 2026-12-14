@@ -1,0 +1,59 @@
+{
+ "-- Kurzweil 3000 in Word --": "-- Kurzweil 3000 en Word --",
+ "K3000 can read Word documents directly via its Read the Web feature": "K3000 puede leer documentos de Word directamente con su función Leer la Web",
+ "or when a document is opened inside Kurzweil 3000.": "o cuando el documento se abre dentro de Kurzweil 3000.",
+ "-- Reading Word Documents in K3000 --": "-- Leer documentos de Word en K3000 --",
+ "F3\tRead / Pause reading aloud": [
+  "F3",
+  "Leer en voz alta / pausar"
+ ],
+ "F2\tRead back (move backward by the selected reading unit)": [
+  "F2",
+  "Leer hacia atrás (retrocede una unidad de lectura)"
+ ],
+ "F4\tRead forward (move forward by the selected reading unit)": [
+  "F4",
+  "Leer hacia delante (avanza una unidad de lectura)"
+ ],
+ "F6\tShift keyboard focus from one group of controls to another": [
+  "F6",
+  "Pasar el foco del teclado de un grupo de controles a otro"
+ ],
+ "Ctrl + F5\tOpen the Zone Editor (image documents)": [
+  "Ctrl + F5",
+  "Abrir el Editor de zonas (documentos de imagen)"
+ ],
+ "Ctrl + F6\tRead current sentence": [
+  "Ctrl + F6",
+  "Leer la oración actual"
+ ],
+ "Ctrl + Shift + F5\tRead current paragraph": [
+  "Ctrl + Shift + F5",
+  "Leer el párrafo actual"
+ ],
+ "-- Writing Support --": "-- Ayuda para la escritura --",
+ "Shift + F11\tOpen Word Prediction": [
+  "Shift + F11",
+  "Abrir la Predicción de palabras"
+ ],
+ "F9\tStart a new scan (Shift + F9 cancels)": [
+  "F9",
+  "Iniciar un escaneo nuevo (Mayús + F9 lo cancela)"
+ ],
+ "Ctrl + D\tShow the definition of the selected word": [
+  "Ctrl + D",
+  "Mostrar la definición de la palabra seleccionada"
+ ],
+ "Shift + F8\tOpen the Spell Check dialog": [
+  "Shift + F8",
+  "Abrir el cuadro de revisión ortográfica"
+ ],
+ "Ctrl + 1 through 4\tHighlight with K3000 color 1-4": [
+  "Ctrl + 1 through 4",
+  "Resaltar con el color 1 a 4 de K3000"
+ ],
+ "Ctrl + Shift + X\tExtract K3000 highlights to new doc": [
+  "Ctrl + Shift + X",
+  "Extraer los resaltados de K3000 a un documento nuevo"
+ ]
+}

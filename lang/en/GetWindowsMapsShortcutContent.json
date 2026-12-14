@@ -1,0 +1,188 @@
+[
+"WINDOWS MAPS APP SHORTCUTS",
+"-- Navigation --",
+[
+"Arrow Keys",
+"Pan map in direction"
+],
+[
+"Page Up/Page Down",
+"Zoom in/out"
+],
+[
+"Plus (+) / Minus (-)",
+"Zoom in/out"
+],
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Reset zoom to default"
+],
+[
+"Home",
+"Go to current location"
+],
+[
+"Ctrl + H",
+"Go to home location"
+],
+[
+"Ctrl + L",
+"Go to current location"
+],
+"-- Search and Directions --",
+[
+"Ctrl + F",
+"Search for places"
+],
+[
+"Ctrl + D",
+"Get directions"
+],
+[
+"Ctrl + Shift + D",
+"Clear directions"
+],
+[
+"Enter",
+"Start navigation/search"
+],
+[
+"Esc",
+"Close search or cancel operation"
+],
+[
+"Ctrl + R",
+"Reverse directions"
+],
+"-- Views --",
+[
+"Ctrl + 1",
+"Road view"
+],
+[
+"Ctrl + 2",
+"Aerial view"
+],
+[
+"Ctrl + 3",
+"Streetside view (if available)"
+],
+[
+"Ctrl + 4",
+"3D view"
+],
+[
+"V",
+"Toggle between road and aerial view"
+],
+[
+"Ctrl + M",
+"Map styles"
+],
+[
+"F11",
+"Full screen mode"
+],
+[
+"Esc",
+"Exit full screen"
+],
+"-- Favorites and Collections --",
+[
+"Ctrl + B",
+"Add to favorites"
+],
+[
+"Ctrl + Shift + B",
+"Show favorites"
+],
+[
+"Ctrl + K",
+"Add to collection"
+],
+[
+"Ctrl + Shift + K",
+"Show collections"
+],
+[
+"Delete",
+"Remove from favorites/collection"
+],
+"-- Sharing and Printing --",
+[
+"Ctrl + S",
+"Share location"
+],
+[
+"Ctrl + P",
+"Print map"
+],
+[
+"Ctrl + C",
+"Copy link to location"
+],
+"-- Traffic and Information --",
+[
+"Ctrl + T",
+"Toggle traffic information"
+],
+[
+"Ctrl + I",
+"Show/hide map information"
+],
+[
+"I",
+"Show information about location"
+],
+"-- General --",
+[
+"F5",
+"Refresh map"
+],
+[
+"Ctrl + ,",
+"Open settings"
+],
+[
+"Alt + Left Arrow",
+"Go back to previous view"
+],
+[
+"Alt + Right Arrow",
+"Go forward"
+],
+[
+"Ctrl + N",
+"New route"
+],
+[
+"Ctrl + W",
+"Close current operation"
+],
+"-- Mouse Alternatives --",
+[
+"Spacebar",
+"Center map on current location"
+],
+[
+"Enter",
+"Select highlighted location"
+],
+[
+"Tab",
+"Move between UI elements"
+],
+[
+"Shift + Tab",
+"Move backward between UI elements"
+],
+"Note: The Windows Maps app is retired. It was removed from the Microsoft Store in July 2025, is no longer preinstalled from Windows 11 24H2, and the final update made it nonfunctional. Microsoft points users to https://www.bing.com/maps. The shortcuts above are unverified legacy information."
+]

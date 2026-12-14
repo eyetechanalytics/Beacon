@@ -1,0 +1,111 @@
+{
+ "WINDOWS STICKY NOTES SHORTCUTS": "ATAJOS DE TECLADO DE NOTAS RÁPIDAS DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Creating and Managing Notes --": "-- Crear y administrar notas --",
+ "Ctrl + N\tCreate new note": [
+  "Ctrl + N",
+  "Crear una nota nueva"
+ ],
+ "Ctrl + W\tClose current note": [
+  "Ctrl + W",
+  "Cerrar la nota actual"
+ ],
+ "Ctrl + D\tDelete current note": [
+  "Ctrl + D",
+  "Eliminar la nota actual"
+ ],
+ "Ctrl + H\tMove focus to the list of all notes": [
+  "Ctrl + H",
+  "Llevar el foco a la lista de todas las notas"
+ ],
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold text": [
+  "Ctrl + B",
+  "Texto en negrita"
+ ],
+ "Ctrl + I\tItalic text": [
+  "Ctrl + I",
+  "Texto en cursiva"
+ ],
+ "Ctrl + U\tUnderline text": [
+  "Ctrl + U",
+  "Texto subrayado"
+ ],
+ "Ctrl + Shift + L\tCreate bulleted list": [
+  "Ctrl + Shift + L",
+  "Crear una lista con viñetas"
+ ],
+ "Ctrl + T\tApply or remove strikethrough": [
+  "Ctrl + T",
+  "Aplicar o quitar tachado"
+ ],
+ "-- Text Editing --": "-- Edición de texto --",
+ "Ctrl + A\tSelect all text": [
+  "Ctrl + A",
+  "Seleccionar todo el texto"
+ ],
+ "Ctrl + X\tCut text": [
+  "Ctrl + X",
+  "Cortar texto"
+ ],
+ "Ctrl + C\tCopy text": [
+  "Ctrl + C",
+  "Copiar texto"
+ ],
+ "Ctrl + V\tPaste text": [
+  "Ctrl + V",
+  "Pegar texto"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + Shift + Tab\tCycle backward between open notes and the notes list": [
+  "Ctrl + Shift + Tab",
+  "Recorrer hacia atrás las notas abiertas y la lista de notas"
+ ],
+ "Ctrl + Home / Ctrl + End\tMove to the beginning / end of the note": [
+  "Ctrl + Home / Ctrl + End",
+  "Ir al principio / final de la nota"
+ ],
+ "Ctrl + Backspace\tDelete the previous word": [
+  "Ctrl + Backspace",
+  "Eliminar la palabra anterior"
+ ],
+ "Ctrl + Delete\tDelete the next word": [
+  "Ctrl + Delete",
+  "Eliminar la palabra siguiente"
+ ],
+ "Alt + F4\tClose Sticky Notes": [
+  "Alt + F4",
+  "Cerrar Notas rápidas"
+ ],
+ "Ctrl + F\tSearch in any sticky note (when in the notes list)": [
+  "Ctrl + F",
+  "Buscar en todas las notas (desde la lista de notas)"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Tab\tCycle forward between open notes and the notes list": [
+  "Ctrl + Tab",
+  "Recorrer hacia delante las notas abiertas y la lista de notas"
+ ],
+ "Escape\tWhen in the search box, remove the search term and return to the notes list": [
+  "Escape",
+  "En el cuadro de búsqueda, borrar el término y volver a la lista de notas"
+ ],
+ "-- Special Features --": "-- Funciones especiales --",
+ "-- Colors and Themes --": "-- Colores y temas --",
+ "Right-click note\tAccess color options": [
+  "Right-click note",
+  "Abrir las opciones de color"
+ ],
+ "-- Synchronization --": "-- Sincronización --",
+ "-- Special Recognition --": "-- Reconocimiento especial --",
+ "Type dates, times, phone numbers, addresses: Sticky Notes will recognize and highlight these for quick actions": "Escriba fechas, horas, teléfonos o direcciones: Notas rápidas los reconoce y los resalta para ofrecer acciones rápidas",
+ "Type '@' followed by a name: Creates a mention/reminder": "Escriba «@» seguido de un nombre: crea una mención o un recordatorio",
+ "Type website URLs: Automatically creates clickable links": "Escriba direcciones web: se convierten automáticamente en vínculos",
+ "Note: Features may vary based on Windows version and whether you're signed in with a Microsoft account for sync.": "Nota: las funciones pueden variar según la versión de Windows y si ha iniciado sesión con una cuenta de Microsoft para sincronizar."
+}

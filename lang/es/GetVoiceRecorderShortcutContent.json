@@ -1,0 +1,226 @@
+{
+ "WINDOWS VOICE RECORDER SHORTCUTS": "ATAJOS DE TECLADO DE LA GRABADORA DE VOZ DE WINDOWS (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Recording Controls --": "-- Controles de grabación --",
+ "Ctrl + R\tStart recording": [
+  "Ctrl + R",
+  "Iniciar la grabación"
+ ],
+ "Spacebar\tPause/resume recording": [
+  "Spacebar",
+  "Pausar o reanudar la grabación"
+ ],
+ "Esc\tStop recording and save it to the list": [
+  "Esc",
+  "Detener la grabación y guardarla en la lista"
+ ],
+ "Ctrl + S\tStop recording and save": [
+  "Ctrl + S",
+  "Detener la grabación y guardar"
+ ],
+ "Enter\tStop recording": [
+  "Enter",
+  "Detener la grabación"
+ ],
+ "Backspace\tCancel recording (if not saved)": [
+  "Backspace",
+  "Cancelar la grabación (si no se ha guardado)"
+ ],
+ "-- Playback Controls --": "-- Controles de reproducción --",
+ "Spacebar\tPlay/pause recording": [
+  "Spacebar",
+  "Reproducir o pausar la grabación"
+ ],
+ "Enter\tPlay/pause recording": [
+  "Enter",
+  "Reproducir o pausar la grabación"
+ ],
+ "Left Arrow\tRewind/skip backward": [
+  "Left Arrow",
+  "Retroceder"
+ ],
+ "Right Arrow\tFast forward/skip forward": [
+  "Right Arrow",
+  "Avanzar"
+ ],
+ "Ctrl + Left Arrow\tSkip to beginning": [
+  "Ctrl + Left Arrow",
+  "Ir al principio"
+ ],
+ "Ctrl + Right Arrow\tSkip to end": [
+  "Ctrl + Right Arrow",
+  "Ir al final"
+ ],
+ "Home\tGo to beginning of recording": [
+  "Home",
+  "Ir al principio de la grabación"
+ ],
+ "End\tGo to end of recording": [
+  "End",
+  "Ir al final de la grabación"
+ ],
+ "M\tMute/unmute playback": [
+  "M",
+  "Silenciar o reactivar la reproducción"
+ ],
+ "-- File Management --": "-- Archivos --",
+ "Ctrl + O\tOpen recording file": [
+  "Ctrl + O",
+  "Abrir un archivo de grabación"
+ ],
+ "Ctrl + S\tSave recording": [
+  "Ctrl + S",
+  "Guardar la grabación"
+ ],
+ "Ctrl + Shift + S\tSave recording as...": [
+  "Ctrl + Shift + S",
+  "Guardar la grabación como..."
+ ],
+ "Delete\tDelete selected recording": [
+  "Delete",
+  "Eliminar la grabación seleccionada"
+ ],
+ "F2\tRename selected recording": [
+  "F2",
+  "Cambiar el nombre de la grabación seleccionada"
+ ],
+ "Ctrl + D\tDuplicate recording": [
+  "Ctrl + D",
+  "Duplicar la grabación"
+ ],
+ "Ctrl + A\tSelect all recordings": [
+  "Ctrl + A",
+  "Seleccionar todas las grabaciones"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Up/Down Arrow\tNavigate through recording list": [
+  "Up/Down Arrow",
+  "Moverse por la lista de grabaciones"
+ ],
+ "Page Up/Page Down\tNavigate through recording list by page": [
+  "Page Up/Page Down",
+  "Moverse por la lista de grabaciones página por página"
+ ],
+ "Home\tGo to first recording in list": [
+  "Home",
+  "Ir a la primera grabación de la lista"
+ ],
+ "End\tGo to last recording in list": [
+  "End",
+  "Ir a la última grabación de la lista"
+ ],
+ "Tab\tMove between different sections of the app": [
+  "Tab",
+  "Moverse entre las secciones de la aplicación"
+ ],
+ "Shift + Tab\tMove backward between sections": [
+  "Shift + Tab",
+  "Moverse hacia atrás entre secciones"
+ ],
+ "Enter\tSelect/open highlighted recording": [
+  "Enter",
+  "Seleccionar o abrir la grabación resaltada"
+ ],
+ "-- Volume and Quality --": "-- Volumen y calidad --",
+ "Ctrl + Up Arrow\tIncrease recording volume (if adjustable)": [
+  "Ctrl + Up Arrow",
+  "Subir el volumen de grabación (si se puede ajustar)"
+ ],
+ "Ctrl + Down Arrow\tDecrease recording volume (if adjustable)": [
+  "Ctrl + Down Arrow",
+  "Bajar el volumen de grabación (si se puede ajustar)"
+ ],
+ "Ctrl + M\tMute microphone": [
+  "Ctrl + M",
+  "Silenciar el micrófono"
+ ],
+ "-- Editing and Trimming --": "-- Edición y recorte --",
+ "Ctrl + T\tTrim recording": [
+  "Ctrl + T",
+  "Recortar la grabación"
+ ],
+ "Ctrl + X\tCut selected portion": [
+  "Ctrl + X",
+  "Cortar la parte seleccionada"
+ ],
+ "Ctrl + C\tCopy selected portion": [
+  "Ctrl + C",
+  "Copiar la parte seleccionada"
+ ],
+ "Ctrl + V\tPaste audio": [
+  "Ctrl + V",
+  "Pegar audio"
+ ],
+ "Ctrl + Z\tUndo last action": [
+  "Ctrl + Z",
+  "Deshacer la última acción"
+ ],
+ "Ctrl + Y\tRedo last action": [
+  "Ctrl + Y",
+  "Rehacer la última acción"
+ ],
+ "Shift + Left/Right\tSelect audio for editing": [
+  "Shift + Left/Right",
+  "Seleccionar audio para editarlo"
+ ],
+ "-- Sharing --": "-- Uso compartido --",
+ "Ctrl + Shift + E\tShare recording": [
+  "Ctrl + Shift + E",
+  "Compartir la grabación"
+ ],
+ "Ctrl + E\tExport recording": [
+  "Ctrl + E",
+  "Exportar la grabación"
+ ],
+ "Ctrl + Shift + C\tCopy recording to clipboard": [
+  "Ctrl + Shift + C",
+  "Copiar la grabación al portapapeles"
+ ],
+ "-- View Options --": "-- Opciones de vista --",
+ "F11\tToggle full screen": [
+  "F11",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + Plus (+)\tZoom in on waveform": [
+  "Ctrl + Plus (+)",
+  "Acercar la forma de onda"
+ ],
+ "Ctrl + Minus (-)\tZoom out on waveform": [
+  "Ctrl + Minus (-)",
+  "Alejar la forma de onda"
+ ],
+ "Ctrl + 0\tReset zoom to default": [
+  "Ctrl + 0",
+  "Restablecer el zoom predeterminado"
+ ],
+ "F5\tRefresh recording list": [
+  "F5",
+  "Actualizar la lista de grabaciones"
+ ],
+ "-- General App Controls --": "-- Controles generales de la aplicación --",
+ "Alt + F4\tClose Voice Recorder": [
+  "Alt + F4",
+  "Cerrar la Grabadora de voz"
+ ],
+ "F1\tOpen help": [
+  "F1",
+  "Abrir la ayuda"
+ ],
+ "Ctrl + ,\tOpen settings (if available)": [
+  "Ctrl + ,",
+  "Abrir la configuración (si existe)"
+ ],
+ "Esc\tCancel current operation or close dialog": [
+  "Esc",
+  "Cancelar la operación actual o cerrar el cuadro de diálogo"
+ ],
+ "-- Quick Actions --": "-- Acciones rápidas --",
+ "Windows + Alt + R\tStart recording globally (if supported)": [
+  "Windows + Alt + R",
+  "Iniciar una grabación desde cualquier sitio (si es compatible)"
+ ],
+ "Windows + H\tUse Windows Voice Typing instead": [
+  "Windows + H",
+  "Usar la escritura por voz de Windows en su lugar"
+ ],
+ "Note: Voice Recorder features and shortcuts may vary between Windows versions. Some advanced features may require Windows 10/11 version updates.": "Nota: las funciones y los atajos de la Grabadora de voz pueden variar entre versiones de Windows. Algunas funciones avanzadas requieren actualizaciones de Windows 10 u 11."
+}

@@ -1,17 +1,22 @@
-Beacon 4.6
+Beacon 4.7
 
-Accuracy fixes
-- NVDA guide rewritten and checked against the NVDA 2026.3.1 command reference.
-- JAWS guide corrected: navigation quick keys, sentence reading, table reading, Picture Smart and OCR layers.
-- Narrator guide rewritten for the Standard keyboard layout in Windows 11, including scan mode.
-- ZoomText and Fusion guide rewritten from the current ZoomText command list.
-- Screen reader tips shown with Word, Excel, Outlook, browsers and LibreOffice corrected.
-- More than 600 corrections across the other guides after checking them against vendor documentation, including Voice Access, Read&Write, Kurzweil, SuperNova, Dragon, Microsoft 365, Teams, Google Workspace, Windows Terminal, Calculator, Slack, Spotify, Discord and Zoom.
+Spanish
+- Beacon is now available in Spanish: menus, windows, messages and every guide. Choose it in Settings, General, Language, or let Beacon follow the Windows display language.
+- Shortcut letters for Word, Excel and PowerPoint were checked in the Spanish version of Microsoft 365. Other guides show the keys of the English version and say so in their title line.
+- The Spanish text has not yet been reviewed by a native speaker. Corrections are welcome at beacon@eyetechanalytics.com.
 
-New commands added
-- NVDA 2026: repeat and copy last spoken text, built-in Magnifier, braille automatic scroll, Remote Access.
-- JAWS 2026 and 2027: Page Explorer and Vispero Companion (formerly FSCompanion).
-- Narrator: speech recap, copy last spoken phrase, status bar, voice and punctuation switching.
+More languages
+- Settings, General has a new "Get more languages" button. Languages added later can be downloaded there without updating Beacon.
+
+Settings
+- Settings is now organized in tabs: General, Keyboard shortcuts, Announce Commands and Updates.
+- New "Check for updates now" button on the Updates tab.
+- The "Start Beacon automatically with Windows" option now says that it moves Beacon to your Documents folder, and Settings shows where Beacon is running from.
 
 Updates
-- This update window now lists what is new and lets you update now, be reminded in a week, or skip a version.
+- An update now replaces the copy of Beacon you are running and keeps your settings and downloaded languages.
+- If an update cannot be installed, Beacon starts the version you had and tells you.
+
+Other
+- Beacon is now free software under the GNU General Public License, version 2.
+- Beacon is also available as an add-on for the NVDA screen reader. See eyetechanalytics.com/beacon.

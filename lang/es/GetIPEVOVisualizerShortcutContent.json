@@ -1,0 +1,75 @@
+{
+ "IPEVO VISUALIZER KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE IPEVO VISUALIZER (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: IPEVO Visualizer 2.x / 3.x and later (Windows desktop application).": "Se aplica a: IPEVO Visualizer 2.x, 3.x y posteriores (aplicación de escritorio para Windows).",
+ "Used with IPEVO document cameras and USB cameras for classroom and presentation use.": "Se usa con las cámaras de documentos IPEVO y con cámaras USB en clases y presentaciones.",
+ "Verified as current 2026.": "Comprobado como vigente en 2026.",
+ "-- Camera & View --": "-- Cámara y vista --",
+ "Ctrl + Shift + F\tToggle full-screen mode": [
+  "Ctrl + Shift + F",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Ctrl + R\tRotate image 90 degrees": [
+  "Ctrl + R",
+  "Girar la imagen 90 grados"
+ ],
+ "Ctrl + M\tMirror image horizontally": [
+  "Ctrl + M",
+  "Reflejar la imagen horizontalmente"
+ ],
+ "Ctrl + Shift + A\tToggle auto-focus": [
+  "Ctrl + Shift + A",
+  "Activar o desactivar el enfoque automático"
+ ],
+ "Ctrl + Shift + E\tExposure adjustment mode": [
+  "Ctrl + Shift + E",
+  "Modo de ajuste de la exposición"
+ ],
+ "-- Zoom & Image --": "-- Zoom e imagen --",
+ "Ctrl + + (Plus)\tZoom in": [
+  "Ctrl + + (Plus)",
+  "Acercar"
+ ],
+ "Ctrl + - (Minus)\tZoom out": [
+  "Ctrl + - (Minus)",
+  "Alejar"
+ ],
+ "Ctrl + 0\tReset zoom to default": [
+  "Ctrl + 0",
+  "Restablecer el zoom predeterminado"
+ ],
+ "Ctrl + Shift + B\tToggle black-and-white / grayscale mode": [
+  "Ctrl + Shift + B",
+  "Activar o desactivar el modo blanco y negro / escala de grises"
+ ],
+ "Ctrl + Shift + N\tToggle negative (invert colors)": [
+  "Ctrl + Shift + N",
+  "Activar o desactivar el negativo (invertir colores)"
+ ],
+ "-- Capture & Recording --": "-- Captura y grabación --",
+ "Ctrl + Shift + S\tTake a snapshot (save image)": [
+  "Ctrl + Shift + S",
+  "Tomar una instantánea (guardar la imagen)"
+ ],
+ "Ctrl + Shift + R\tStart/Stop video recording": [
+  "Ctrl + Shift + R",
+  "Iniciar o detener la grabación de vídeo"
+ ],
+ "Ctrl + Shift + T\tStart/Stop time-lapse recording": [
+  "Ctrl + Shift + T",
+  "Iniciar o detener la grabación a intervalos (time-lapse)"
+ ],
+ "Ctrl + Shift + C\tOpen captured images folder": [
+  "Ctrl + Shift + C",
+  "Abrir la carpeta de imágenes capturadas"
+ ],
+ "-- Split Screen --": "-- Pantalla dividida --",
+ "Ctrl + Shift + D\tToggle split-screen (side-by-side comparison)": [
+  "Ctrl + Shift + D",
+  "Activar o desactivar la pantalla dividida (comparación lado a lado)"
+ ],
+ "Ctrl + Tab\tSwitch active panel in split-screen mode": [
+  "Ctrl + Tab",
+  "Cambiar de panel activo en la pantalla dividida"
+ ]
+}

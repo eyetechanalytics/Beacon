@@ -1,0 +1,125 @@
+{
+ "7-ZIP KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE 7-ZIP (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Enter\tOpen folder or archive": [
+  "Enter",
+  "Abrir la carpeta o el archivo comprimido"
+ ],
+ "Backspace\tGo up one folder level": [
+  "Backspace",
+  "Subir un nivel de carpeta"
+ ],
+ "Alt + Left\tNavigate back": [
+  "Alt + Left",
+  "Ir atrás"
+ ],
+ "Alt + Right\tNavigate forward": [
+  "Alt + Right",
+  "Ir adelante"
+ ],
+ "Tab\tSwitch between panes (dual pane view)": [
+  "Tab",
+  "Cambiar de panel (vista de dos paneles)"
+ ],
+ "Alt + F1\tOpen left panel drive/path selection": [
+  "Alt + F1",
+  "Abrir la selección de unidad o ruta del panel izquierdo"
+ ],
+ "Alt + F2\tOpen right panel drive/path selection": [
+  "Alt + F2",
+  "Abrir la selección de unidad o ruta del panel derecho"
+ ],
+ "-- File Operations --": "-- Operaciones con archivos --",
+ "F5\tCopy selected files": [
+  "F5",
+  "Copiar los archivos seleccionados"
+ ],
+ "F6\tMove selected files": [
+  "F6",
+  "Mover los archivos seleccionados"
+ ],
+ "F7\tCreate new folder": [
+  "F7",
+  "Crear una carpeta nueva"
+ ],
+ "F8 / Delete\tDelete to Recycle Bin": [
+  "F8 / Delete",
+  "Eliminar a la Papelera de reciclaje"
+ ],
+ "Shift + Delete\tDelete permanently": [
+  "Shift + Delete",
+  "Eliminar definitivamente"
+ ],
+ "F2\tRename file or archive": [
+  "F2",
+  "Cambiar el nombre del archivo"
+ ],
+ "Alt + Enter\tOpen file Properties dialog": [
+  "Alt + Enter",
+  "Abrir el cuadro de propiedades del archivo"
+ ],
+ "Ctrl + C\tCopy file path to clipboard": [
+  "Ctrl + C",
+  "Copiar la ruta del archivo al portapapeles"
+ ],
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "F9\tToggle flat view (show all files in subfolders)": [
+  "F9",
+  "Activar o desactivar la vista plana (muestra todos los archivos de las subcarpetas)"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Space / Insert\tSelect item and move down": [
+  "Space / Insert",
+  "Seleccionar el elemento y bajar"
+ ],
+ "+ (Plus key)\tSelect files by mask (wildcard)": [
+  "+ (Plus key)",
+  "Seleccionar archivos por máscara (comodines)"
+ ],
+ "- (Minus key):              Deselect files by mask": "- (tecla Menos):            Anular la selección de archivos por máscara",
+ "* (Asterisk)\tInvert current selection": [
+  "* (Asterisk)",
+  "Invertir la selección actual"
+ ],
+ "Ctrl + I\tInvert selection": [
+  "Ctrl + I",
+  "Invertir la selección"
+ ],
+ "-- Archive Operations --": "-- Operaciones con archivos comprimidos --",
+ "Alt + Enter\tOpen archive properties / info": [
+  "Alt + Enter",
+  "Abrir las propiedades o la información del archivo comprimido"
+ ],
+ "Ctrl + F\tFind file within archive": [
+  "Ctrl + F",
+  "Buscar un archivo dentro del archivo comprimido"
+ ],
+ "Ctrl + P\tOpen archive test / properties": [
+  "Ctrl + P",
+  "Abrir la prueba o las propiedades del archivo comprimido"
+ ],
+ "F12\tOpen Options / Settings": [
+  "F12",
+  "Abrir las opciones"
+ ],
+ "-- Sorting (click column headers or use View menu) --": "-- Ordenación (haga clic en las cabeceras de columna o use el menú Ver) --",
+ "Ctrl + F3\tSort by name": [
+  "Ctrl + F3",
+  "Ordenar por nombre"
+ ],
+ "Ctrl + F4\tSort by type": [
+  "Ctrl + F4",
+  "Ordenar por tipo"
+ ],
+ "Ctrl + F5\tSort by date modified": [
+  "Ctrl + F5",
+  "Ordenar por fecha de modificación"
+ ],
+ "Ctrl + F6\tSort by size": [
+  "Ctrl + F6",
+  "Ordenar por tamaño"
+ ]
+}

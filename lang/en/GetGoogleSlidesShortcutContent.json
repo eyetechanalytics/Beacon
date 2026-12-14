@@ -1,0 +1,268 @@
+[
+"GOOGLE SLIDES KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Google Slides (web-based, browser version, 2022–present).",
+"Shortcuts shown are for Windows/Chromebook. Mac users substitute Cmd for Ctrl.",
+"-- Slide Navigation (Edit Mode) --",
+[
+"Page Down / Down Arrow",
+"Next slide"
+],
+[
+"Page Up / Up Arrow",
+"Previous slide"
+],
+[
+"Home",
+"First slide"
+],
+[
+"End",
+"Last slide"
+],
+[
+"Ctrl + Shift + Down Arrow",
+"Move slide to end"
+],
+[
+"Ctrl + Shift + Up Arrow",
+"Move slide to beginning"
+],
+[
+"Ctrl + Up/Down Arrow",
+"Move slide up/down"
+],
+"-- Presentation Mode --",
+[
+"Ctrl + F5",
+"Start presentation from beginning (plain F5 reloads the browser page, so it's not usable as a slideshow trigger)"
+],
+[
+"Ctrl + Shift + F5",
+"Start presentation from current slide"
+],
+[
+"Esc",
+"Exit presentation mode"
+],
+[
+"Spacebar, N, Right Arrow, Down Arrow, Page Down",
+"Next slide/animation"
+],
+[
+"Backspace, P, Left Arrow, Up Arrow, Page Up",
+"Previous slide/animation"
+],
+[
+"Number + Enter",
+"Go to specific slide number"
+],
+[
+"B or .",
+"Black screen"
+],
+[
+"W or ,",
+"White screen"
+],
+[
+"S",
+"Show/hide speaker notes"
+],
+[
+"L",
+"Toggle laser pointer"
+],
+[
+"Ctrl + Shift + C",
+"Toggle closed captions while presenting (English only)"
+],
+"-- Slide Editing --",
+[
+"Ctrl + M",
+"Insert new slide"
+],
+[
+"Ctrl + D",
+"Duplicate selected slide(s) or object(s)"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y or Ctrl + Shift + Z",
+"Redo"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+[
+"Ctrl + Shift + V",
+"Paste without formatting"
+],
+[
+"Delete or Backspace",
+"Delete selected slide(s) or object(s)"
+],
+[
+"Ctrl + Alt + M",
+"Add comment"
+],
+[
+"Ctrl + Alt + C",
+"Copy formatting of the selected text or shape"
+],
+[
+"Ctrl + Alt + V",
+"Paste formatting of the selected text or shape"
+],
+[
+"Ctrl + K",
+"Insert link"
+],
+[
+"Ctrl + /",
+"Shortcut help menu"
+],
+[
+"Ctrl + Alt + Shift + S",
+"Open speaker notes panel"
+],
+[
+"Ctrl + Alt + Shift + F",
+"Move focus to filmstrip"
+],
+[
+"Ctrl + Alt + Shift + C",
+"Move focus to canvas"
+],
+"-- Formatting Text --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Alt + Shift + 5",
+"Strikethrough"
+],
+[
+"Ctrl + Shift + L",
+"Left align"
+],
+[
+"Ctrl + Shift + E",
+"Center align"
+],
+[
+"Ctrl + Shift + R",
+"Right align"
+],
+[
+"Ctrl + Shift + J",
+"Justify"
+],
+[
+"Ctrl + Shift + >",
+"Increase font size"
+],
+[
+"Ctrl + Shift + <",
+"Decrease font size"
+],
+[
+"Ctrl + \\\\",
+"Clear formatting"
+],
+"-- Objects and Images --",
+[
+"Ctrl + Alt + G",
+"Group selected objects"
+],
+[
+"Ctrl + Alt + Shift + G",
+"Ungroup objects"
+],
+[
+"Arrow keys",
+"Move selected object slightly"
+],
+[
+"Shift + Arrow keys",
+"Move selected object more"
+],
+[
+"Ctrl + Alt + K / Ctrl + Alt + J",
+"Resize selected object larger / smaller"
+],
+[
+"Ctrl + Up/Down Arrow",
+"Bring forward / Send backward (with object selected)"
+],
+[
+"Ctrl + Shift + Up/Down Arrow",
+"Bring to front / Send to back (with object selected)"
+],
+"(Distribute horizontally/vertically: use Arrange menu > Distribute — no default keyboard shortcut)",
+"-- Menu Access Keys (Google Slides Menu Bar) --",
+"Menu access keys: in Google Chrome use Alt + <letter>; in other browsers (Edge, Firefox) use Alt + Shift + <letter>; on Mac use Ctrl + Option + <letter>. (Below, the first form is Chrome, the second is other browsers.)",
+[
+"Alt + F (Chrome) / Alt + Shift + F (other browsers)",
+"File menu (New, Open, Import slides, Make a copy, Share, Download - pptx/pdf/png, Email, Version history, Rename, Move, Move to trash, Page setup, Print)"
+],
+[
+"Alt + E (Chrome) / Alt + Shift + E (other browsers)",
+"Edit menu (Undo, Redo, Cut, Copy, Paste, Paste without formatting, Duplicate, Delete, Find and replace, Select all)"
+],
+[
+"Alt + V (Chrome) / Alt + Shift + V (other browsers)",
+"View menu (Filmstrip, Animations, Presenter view, Present slideshow - Ctrl+F5, Full screen, Show speaker notes, Zoom, Snap to submenu, Theme builder, Show master, Show ruler, HTML view)"
+],
+[
+"Alt + I (Chrome) / Alt + Shift + I (other browsers)",
+"Insert menu (Image, Text box, Audio, Video, Shape submenu, Table, Chart submenu, Diagram, Word art, Line submenu, Special characters, Animation, Link, Comment, New slide, Slide numbers, Placeholder)"
+],
+[
+"Alt + O (Chrome) / Alt + Shift + O (other browsers)",
+"Format menu (Text, Align & indent, Line spacing, Bullets & numbering, Columns, Borders & lines, Format options, Image options, Clear formatting)"
+],
+[
+"Alt + S (Chrome) / Alt + Shift + S (other browsers)",
+"Slide menu (New slide - Ctrl+M, Duplicate slide, Delete slide, Skip slide, Move submenu, Change background, Apply layout submenu, Transition, Edit theme, Change theme)"
+],
+[
+"Alt + R (Chrome) / Alt + Shift + R (other browsers)",
+"Arrange menu (Order submenu, Align submenu, Center on page, Distribute, Rotate submenu, Group - Ctrl+Alt+G, Ungroup - Ctrl+Alt+Shift+G)"
+],
+[
+"Alt + T (Chrome) / Alt + Shift + T (other browsers)",
+"Tools menu (Spelling submenu, Explore - Ctrl+Alt+Shift+I, Accessibility, Preferences)"
+],
+[
+"Alt + A (Chrome) / Alt + Shift + A (other browsers)",
+"Accessibility menu (present when screen reader support is enabled)"
+],
+[
+"Alt + H (Chrome) / Alt + Shift + H (other browsers)",
+"Help menu (Help, Training, Updates, Report abuse, Privacy, Terms, Keyboard shortcuts - Ctrl+/)"
+],
+"-- Verified: 2026 --",
+"Google Slides gained 'Help me visualize' AI image generation, enhanced template gallery, and closed captions with translation during present mode (press Ctrl + Shift + C during a slideshow)."
+]

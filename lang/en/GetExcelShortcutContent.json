@@ -1,0 +1,1290 @@
+[
+"MICROSOFT EXCEL KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Microsoft Excel 2016, 2019, 2021, 2024, and Microsoft 365 (desktop).",
+"Verified against Microsoft 365 documentation current as of 2026.",
+"Most shortcuts also apply to Excel 2013. Excel Online shortcuts may differ.",
+"-- Navigation --",
+[
+"Arrow Keys",
+"Move one cell in direction of arrow"
+],
+[
+"Tab / Shift + Tab",
+"Move one cell to the right / left"
+],
+[
+"Enter / Shift + Enter",
+"Move one cell down / up"
+],
+[
+"Ctrl + Arrow Key",
+"Move to the edge of the current data region"
+],
+[
+"Home",
+"Move to the beginning of the row"
+],
+[
+"Ctrl + Home",
+"Move to the beginning of the worksheet (cell A1)"
+],
+[
+"Ctrl + End",
+"Move to the last cell on the worksheet, in the lowest used row of the rightmost used column"
+],
+[
+"Page Up / Page Down",
+"Move one screen up / down in the worksheet"
+],
+[
+"Alt + Page Up / Alt + Page Down",
+"Move one screen left / right in the worksheet"
+],
+[
+"F5 or Ctrl + G",
+"Open the Go To dialog box"
+],
+[
+"Ctrl + Alt + V",
+"Open the Paste Special dialog box"
+],
+[
+"Ctrl + Q",
+"Display Quick Analysis options for selected data"
+],
+[
+"Ctrl + T",
+"Create a table (Create Table dialog box; Ctrl + L also works)"
+],
+[
+"Ctrl + 9",
+"Hide the selected rows"
+],
+[
+"Ctrl + 0",
+"Hide the selected columns"
+],
+"-- Selection --",
+[
+"Shift + Arrow Key",
+"Extend the selection by one cell"
+],
+[
+"Ctrl + Shift + Arrow Key",
+"Extend the selection to the last nonblank cell in the same column or row as the active cell"
+],
+[
+"Ctrl + Spacebar",
+"Select an entire column"
+],
+[
+"Shift + Spacebar",
+"Select an entire row"
+],
+[
+"Ctrl + A or Ctrl + Shift + Spacebar",
+"Select the entire worksheet or current data region"
+],
+[
+"Shift + F8",
+"Add a non-adjacent cell or range to a selection of cells by using the arrow keys"
+],
+"-- Editing --",
+[
+"F2",
+"Edit the active cell and position the insertion point at the end of the cell contents"
+],
+[
+"Alt + Enter",
+"Start a new line in the same cell"
+],
+[
+"Ctrl + ;",
+"Enter the current date"
+],
+[
+"Ctrl + Shift + :",
+"Enter the current time"
+],
+[
+"Ctrl + D",
+"Use the Fill Down command to copy the contents and format of the topmost cell of a selected range into the cells below"
+],
+[
+"Ctrl + R",
+"Use the Fill Right command to copy the contents and format of the leftmost cell of a selected range into the cells to the right"
+],
+[
+"Delete",
+"Clear the content of selected cells"
+],
+[
+"Ctrl + - (minus)",
+"Display the Delete dialog box to delete selected cells"
+],
+[
+"Ctrl + Shift + + (plus)",
+"Display the Insert dialog box to insert blank cells"
+],
+[
+"Shift + F2",
+"Insert or edit a cell note"
+],
+[
+"Ctrl + Shift + F2",
+"Insert or edit a threaded comment"
+],
+"-- Formatting --",
+[
+"Ctrl + 1",
+"Open the Format Cells dialog box"
+],
+[
+"Ctrl + B",
+"Apply or remove bold formatting"
+],
+[
+"Ctrl + I",
+"Apply or remove italic formatting"
+],
+[
+"Ctrl + U",
+"Apply or remove underlining"
+],
+[
+"Ctrl + 5",
+"Apply or remove strikethrough formatting"
+],
+[
+"Alt + H, B",
+"Access Border options on Home tab"
+],
+[
+"Ctrl + Shift + ~",
+"Apply the General number format"
+],
+[
+"Ctrl + Shift + $",
+"Apply the Currency format with two decimal places"
+],
+[
+"Ctrl + Shift + %",
+"Apply the Percentage format with no decimal places"
+],
+[
+"Ctrl + Shift + #",
+"Apply the Date format with the day, month, and year"
+],
+[
+"Ctrl + Shift + @",
+"Apply the Time format with the hour and minute, and AM or PM"
+],
+[
+"Ctrl + Shift + !",
+"Apply the Number format with two decimal places, thousands separator, and minus sign (-) for negative values"
+],
+"-- Formulas --",
+"= (equals):             Start a formula",
+[
+"F4",
+"Cycle through all combinations of absolute and relative references in a formula if a cell reference or range is selected"
+],
+[
+"Shift + F3",
+"Open the Insert Function dialog box"
+],
+[
+"Ctrl + Grave accent",
+"Switch between displaying cell values and cell formulas"
+],
+[
+"Alt + = (equals)",
+"Insert the AutoSum formula"
+],
+[
+"F9",
+"Calculate all worksheets in all open workbooks"
+],
+[
+"Shift + F9",
+"Calculate the active worksheet"
+],
+[
+"Ctrl + Shift + U",
+"Expand or collapse the formula bar"
+],
+"-- Worksheet & Workbook Management --",
+[
+"Ctrl + Page Down / Ctrl + Page Up",
+"Switch to the next / previous worksheet"
+],
+[
+"Shift + F11 or Alt + Shift + F1",
+"Add / insert a new worksheet (new sheet)"
+],
+[
+"Ctrl + F4 or Ctrl + W",
+"Close the selected workbook window"
+],
+[
+"F11",
+"Create a chart of the data in the current range in a separate Chart sheet"
+],
+[
+"Alt + F1",
+"Create an embedded chart of the data in the current range"
+],
+[
+"Ctrl + F1",
+"Show or hide the ribbon"
+],
+[
+"Ctrl + Tab / Ctrl + Shift + Tab",
+"Switch to the next / previous open workbook"
+],
+"-- Ribbon Key Tips (Alt Key Access) --",
+"Press and release Alt (or F10) to show Key Tips (letter badges) on each tab.",
+"Then press the letter for the tab, followed by the letter(s) for the command.",
+"Press Esc or Alt again to cancel. Key Tips also work on the Quick Access Toolbar.",
+"-- Top-Level Tabs --",
+[
+"Alt + F",
+"File (Backstage view)"
+],
+[
+"Alt + H",
+"Home tab"
+],
+[
+"Alt + N",
+"Insert tab"
+],
+[
+"Alt + P",
+"Page Layout tab"
+],
+[
+"Alt + M",
+"Formulas tab"
+],
+[
+"Alt + A",
+"Data tab"
+],
+[
+"Alt + R",
+"Review tab"
+],
+[
+"Alt + W",
+"View tab"
+],
+[
+"Alt + JI",
+"Draw tab (when enabled)"
+],
+[
+"Alt + JP",
+"Picture Format (contextual, when picture selected)"
+],
+[
+"Alt + JT",
+"Table Design (contextual, when table selected)"
+],
+[
+"Alt + JC",
+"Chart Design (contextual, when chart selected)"
+],
+[
+"Alt + JA",
+"Format (contextual, chart/shape Format tab)"
+],
+[
+"Alt + JX",
+"PivotTable Analyze (contextual)"
+],
+[
+"Alt + JY",
+"PivotTable Design (contextual)"
+],
+[
+"Alt + Y",
+"Help tab"
+],
+[
+"Alt + Q",
+"Search / Tell Me what you want to do"
+],
+[
+"Alt + 1..9",
+"Activate Quick Access Toolbar item 1-9"
+],
+"-- File (Backstage) Menu (Alt + F, then) --",
+[
+"H",
+"Home"
+],
+[
+"N",
+"New"
+],
+[
+"O",
+"Open"
+],
+[
+"I",
+"Info"
+],
+[
+"S",
+"Save"
+],
+[
+"A",
+"Save As"
+],
+[
+"P",
+"Print"
+],
+[
+"D",
+"Share"
+],
+[
+"E",
+"Export"
+],
+[
+"T",
+"Options"
+],
+[
+"C",
+"Close"
+],
+"-- Home Tab (Alt + H, then) --",
+[
+"V",
+"Paste"
+],
+[
+"VS",
+"Paste Special"
+],
+[
+"VV",
+"Paste Values"
+],
+[
+"X",
+"Cut"
+],
+[
+"C",
+"Copy"
+],
+[
+"FP",
+"Format Painter"
+],
+[
+"FF",
+"Font Name"
+],
+[
+"FS",
+"Font Size"
+],
+[
+"FG",
+"Increase Font Size"
+],
+[
+"FK",
+"Decrease Font Size"
+],
+[
+"1",
+"Bold"
+],
+[
+"2",
+"Italic"
+],
+[
+"3",
+"Underline"
+],
+[
+"B",
+"Borders"
+],
+[
+"H",
+"Fill Color"
+],
+[
+"FC",
+"Font Color"
+],
+[
+"AL",
+"Align Left"
+],
+[
+"AC",
+"Align Center"
+],
+[
+"AR",
+"Align Right"
+],
+[
+"AT",
+"Align Top"
+],
+[
+"AM",
+"Align Middle"
+],
+[
+"AB",
+"Align Bottom"
+],
+[
+"6",
+"Decrease Indent"
+],
+[
+"5",
+"Increase Indent"
+],
+[
+"W",
+"Wrap Text"
+],
+[
+"M",
+"Merge & Center menu (M=Merge&Center, A=Merge Across, M=Merge Cells, U=Unmerge)"
+],
+[
+"N",
+"Number Format dropdown"
+],
+[
+"AN",
+"Accounting Number Format"
+],
+[
+"P",
+"Percent Style"
+],
+[
+"K",
+"Comma Style"
+],
+[
+"0",
+"Increase Decimal"
+],
+[
+"9",
+"Decrease Decimal"
+],
+[
+"L",
+"Conditional Formatting (H=Highlight, T=Top/Bottom, D=Data Bars, S=Color Scales, I=Icon Sets, N=New Rule, C=Clear, R=Manage)"
+],
+[
+"T",
+"Format as Table"
+],
+[
+"J",
+"Cell Styles"
+],
+[
+"II",
+"Insert Cells (then R=Rows, C=Columns, S=Sheet)"
+],
+[
+"IR",
+"Insert Sheet Rows"
+],
+[
+"IC",
+"Insert Sheet Columns"
+],
+[
+"IS",
+"Insert Sheet"
+],
+[
+"D",
+"Delete Cells (then R=Rows, C=Columns, S=Sheet)"
+],
+[
+"E",
+"Format menu (H=Row Height, W=Column Width, A=AutoFit Row, I=AutoFit Column, R=Rename Sheet, M=Move Sheet, T=Tab Color, P=Protect Sheet, L=Lock Cell, E=Format Cells)"
+],
+[
+"U",
+"AutoSum"
+],
+[
+"FD",
+"Fill menu (D=Down, R=Right, U=Up, L=Left, S=Series, J=Justify, F=Flash Fill)"
+],
+[
+"E2",
+"Clear menu (A=All, F=Formats, C=Contents, M=Comments, L=Hyperlinks, R=Remove Hyperlinks)"
+],
+[
+"SO",
+"Sort & Filter (S=A-Z, O=Z-A, U=Custom, F=Filter, C=Clear, Y=Reapply)"
+],
+[
+"FD2",
+"Find & Select (F=Find, R=Replace, G=Go To, S=Go To Special, M=Formulas, C=Comments, T=Conditional Formatting, O=Objects)"
+],
+[
+"FY",
+"Analyze Data (Ideas / Analyze Data pane - M365)"
+],
+"-- Insert Tab (Alt + N, then) --",
+[
+"V",
+"PivotTable (R=Recommended PivotTable)"
+],
+[
+"VR",
+"Recommended PivotTables"
+],
+[
+"T",
+"Table"
+],
+[
+"SR",
+"Recommended Charts"
+],
+[
+"P",
+"Pictures (PD=This Device, PF=Stock Images, PO=Online Pictures)"
+],
+[
+"SH",
+"Shapes"
+],
+[
+"M",
+"SmartArt"
+],
+[
+"S1",
+"Icons"
+],
+[
+"SC",
+"Screenshot"
+],
+[
+"3D",
+"3D Models"
+],
+[
+"N1",
+"Insert Column or Bar Chart"
+],
+[
+"N2",
+"Insert Hierarchy Chart"
+],
+[
+"N3",
+"Insert Waterfall/Funnel/Stock Chart"
+],
+[
+"N4",
+"Insert Line or Area Chart"
+],
+[
+"N5",
+"Insert Statistic Chart"
+],
+[
+"N6",
+"Insert Combo Chart"
+],
+[
+"N7",
+"Insert Pie or Doughnut Chart"
+],
+[
+"N8",
+"Insert Scatter or Bubble Chart"
+],
+[
+"N9",
+"Insert Surface or Radar Chart"
+],
+[
+"MP",
+"Maps (filled / 3D)"
+],
+[
+"PT",
+"PivotChart"
+],
+[
+"SL",
+"Slicer"
+],
+[
+"SE",
+"Timeline"
+],
+[
+"I",
+"Link / Hyperlink"
+],
+[
+"NC",
+"Comment / New Comment"
+],
+[
+"NT",
+"Note (New Note)"
+],
+[
+"X",
+"Text Box"
+],
+[
+"H",
+"Header & Footer"
+],
+[
+"W",
+"WordArt"
+],
+[
+"SG",
+"Signature Line"
+],
+[
+"J",
+"Object"
+],
+[
+"E",
+"Equation"
+],
+[
+"U",
+"Symbol"
+],
+[
+"SS",
+"Sparklines (then L=Line, O=Column, W=Win/Loss)"
+],
+"-- Page Layout Tab (Alt + P, then) --",
+[
+"TH",
+"Themes"
+],
+[
+"TC",
+"Theme Colors"
+],
+[
+"TF",
+"Theme Fonts"
+],
+[
+"TE",
+"Theme Effects"
+],
+[
+"M",
+"Margins"
+],
+[
+"O",
+"Orientation"
+],
+[
+"SZ",
+"Size"
+],
+[
+"RP",
+"Print Area (S=Set, C=Clear, A=Add to)"
+],
+[
+"B",
+"Breaks (I=Insert, R=Remove, A=Reset)"
+],
+[
+"BG",
+"Background"
+],
+[
+"I",
+"Print Titles (opens Page Setup)"
+],
+[
+"SP",
+"Scale to Width"
+],
+[
+"SH",
+"Scale to Height"
+],
+[
+"SC",
+"Scale percentage"
+],
+[
+"VG",
+"View Gridlines (toggle)"
+],
+[
+"PG",
+"Print Gridlines (toggle)"
+],
+[
+"VH",
+"View Headings"
+],
+[
+"PH",
+"Print Headings"
+],
+[
+"AF",
+"Bring Forward"
+],
+[
+"AE",
+"Send Backward"
+],
+[
+"APP",
+"Selection Pane"
+],
+[
+"AA",
+"Align"
+],
+[
+"AG",
+"Group"
+],
+[
+"RR",
+"Rotate"
+],
+"-- Formulas Tab (Alt + M, then) --",
+[
+"F",
+"Insert Function"
+],
+[
+"U",
+"AutoSum (S=Sum, A=Average, C=Count, I=Min, X=Max, M=More)"
+],
+[
+"R",
+"Recently Used"
+],
+[
+"I",
+"Financial"
+],
+[
+"E",
+"Logical"
+],
+[
+"T",
+"Text"
+],
+[
+"D",
+"Date & Time"
+],
+[
+"L",
+"Lookup & Reference"
+],
+[
+"G",
+"Math & Trig"
+],
+[
+"Q",
+"More Functions (S=Statistical, E=Engineering, C=Cube, I=Information, P=Compatibility, W=Web)"
+],
+[
+"MD",
+"Define Name (Alt, M, M, D)"
+],
+[
+"MN",
+"Define Name (Name a cell range)"
+],
+[
+"MS",
+"Use in Formula"
+],
+[
+"MC",
+"Create from Selection"
+],
+[
+"P",
+"Trace Precedents"
+],
+[
+"D2",
+"Trace Dependents"
+],
+[
+"A1",
+"Remove Arrows"
+],
+[
+"H1",
+"Show Formulas (toggle - same as Ctrl+)"
+],
+[
+"J",
+"Error Checking"
+],
+[
+"V",
+"Evaluate Formula"
+],
+[
+"W",
+"Watch Window"
+],
+[
+"X",
+"Calculation Options (A=Automatic, D=Automatic Except Tables, M=Manual)"
+],
+[
+"B",
+"Calculate Now (F9)"
+],
+[
+"J2",
+"Calculate Sheet (Shift+F9)"
+],
+"-- Data Tab (Alt + A, then) --",
+[
+"FT",
+"From Text/CSV"
+],
+[
+"FW",
+"From Web"
+],
+[
+"FS",
+"From SharePoint / Other Sources"
+],
+[
+"PN",
+"Get Data / New Query"
+],
+[
+"RA",
+"Refresh All"
+],
+[
+"R",
+"Refresh"
+],
+[
+"QP",
+"Query Properties"
+],
+[
+"SA",
+"Sort A to Z"
+],
+[
+"SD",
+"Sort Z to A"
+],
+[
+"SS",
+"Sort dialog"
+],
+[
+"T",
+"Filter (toggle)"
+],
+[
+"C",
+"Clear Filter"
+],
+[
+"Y",
+"Reapply Filter"
+],
+[
+"V",
+"Advanced Filter"
+],
+[
+"E",
+"Text to Columns"
+],
+[
+"FF",
+"Flash Fill"
+],
+[
+"M",
+"Remove Duplicates"
+],
+[
+"D",
+"Data Validation (V=Validation, M=Circle Invalid, R=Clear Circles)"
+],
+[
+"C2",
+"Consolidate"
+],
+[
+"W",
+"What-If Analysis (S=Scenario Manager, G=Goal Seek, T=Data Table)"
+],
+[
+"FC",
+"Forecast Sheet"
+],
+[
+"G",
+"Group"
+],
+[
+"U",
+"Ungroup"
+],
+[
+"B",
+"Subtotal"
+],
+"-- Review Tab (Alt + R, then) --",
+[
+"S",
+"Spelling (F7)"
+],
+[
+"TH",
+"Thesaurus"
+],
+[
+"W",
+"Workbook Statistics"
+],
+[
+"A",
+"Check Accessibility"
+],
+[
+"L",
+"Language"
+],
+[
+"LT",
+"Translate"
+],
+[
+"AC",
+"Smart Lookup"
+],
+[
+"NC",
+"New Comment"
+],
+[
+"DC",
+"Delete Comment"
+],
+[
+"PC",
+"Previous Comment"
+],
+[
+"NE",
+"Next Comment"
+],
+[
+"SL",
+"Show Comments"
+],
+[
+"N",
+"Notes (menu: N=New, D=Delete, P=Previous, E=Next, S=Show/Hide, A=Show All, T=Convert to Comments)"
+],
+[
+"P",
+"Protect Sheet"
+],
+[
+"PW",
+"Protect Workbook"
+],
+[
+"AW",
+"Allow Edit Ranges"
+],
+[
+"U",
+"Unshare Workbook (legacy)"
+],
+[
+"H",
+"Hide Ink"
+],
+[
+"LO",
+"Read Aloud (M365)"
+],
+"-- View Tab (Alt + W, then) --",
+[
+"L",
+"Normal view"
+],
+[
+"I",
+"Page Break Preview"
+],
+[
+"P",
+"Page Layout view"
+],
+[
+"CV",
+"Custom Views"
+],
+[
+"R",
+"Ruler (toggle, in Page Layout)"
+],
+[
+"VG",
+"Gridlines (toggle)"
+],
+[
+"FB",
+"Formula Bar (toggle)"
+],
+[
+"VH",
+"Headings (toggle)"
+],
+[
+"J",
+"Zoom"
+],
+[
+"1",
+"100% zoom"
+],
+[
+"G",
+"Zoom to Selection"
+],
+[
+"N2",
+"New Window"
+],
+[
+"A",
+"Arrange All"
+],
+[
+"F",
+"Freeze Panes (F=Freeze Panes, R=Freeze Top Row, C=Freeze First Column, F=Unfreeze)"
+],
+[
+"S",
+"Split"
+],
+[
+"H",
+"Hide window"
+],
+[
+"U",
+"Unhide window"
+],
+[
+"B",
+"View Side by Side"
+],
+[
+"SS",
+"Synchronous Scrolling"
+],
+[
+"RW",
+"Reset Window Position"
+],
+[
+"W",
+"Switch Windows"
+],
+[
+"MM",
+"Macros (V=View, R=Record, U=Use Relative References)"
+],
+[
+"MR",
+"Record Macro"
+],
+"-- Help Tab (Alt + Y, then) --",
+[
+"H",
+"Help"
+],
+[
+"T",
+"Contact Support"
+],
+[
+"V",
+"Show Training"
+],
+[
+"N",
+"What's New"
+],
+"-- Draw Tab (Alt + JI, then, when enabled) --",
+[
+"SE",
+"Select"
+],
+[
+"EE",
+"Eraser"
+],
+"P1..P4:                 Pens 1-4",
+"H1..H2:                 Highlighters",
+[
+"C",
+"Color"
+],
+[
+"TK",
+"Thickness"
+],
+[
+"D",
+"Draw with Touch (toggle)"
+],
+"-- Developer Tab (Alt + L, if enabled in File > Options > Customize Ribbon) --",
+[
+"V",
+"Visual Basic Editor (Alt + F11 equivalent)"
+],
+[
+"PM",
+"Macros (Alt + F8)"
+],
+[
+"R",
+"Record Macro"
+],
+[
+"U",
+"Use Relative References"
+],
+[
+"PS",
+"Macro Security"
+],
+[
+"P",
+"Add-ins"
+],
+[
+"O",
+"COM Add-ins / Excel Add-ins"
+],
+[
+"I",
+"Insert Control (Form Control / ActiveX)"
+],
+[
+"D",
+"Design Mode (toggle)"
+],
+[
+"XM",
+"XML Map Properties"
+],
+[
+"XR",
+"XML Refresh Data"
+],
+"-- Contextual Tabs (appear when an object is selected) --",
+[
+"Alt + JT",
+"Table Design (when inside a table)"
+],
+[
+"Alt + JP",
+"Picture Format (when picture selected)"
+],
+[
+"Alt + JD",
+"Shape Format (when shape / text box selected)"
+],
+[
+"Alt + JC",
+"Chart Design (when chart selected)"
+],
+[
+"Alt + JA",
+"Chart Format (when chart selected)"
+],
+[
+"Alt + JX",
+"PivotTable Analyze (when inside a PivotTable)"
+],
+[
+"Alt + JY",
+"PivotTable Design (when inside a PivotTable)"
+],
+[
+"Alt + JS",
+"Sparkline (when a sparkline cell is active)"
+],
+[
+"Alt + JR",
+"Slicer (when a slicer is selected)"
+],
+[
+"Alt + JN",
+"SmartArt Design"
+],
+"-- Quick Access Toolbar --",
+[
+"Alt + 1..9",
+"Activate QAT button 1-9"
+],
+[
+"Alt + 01..09",
+"Activate QAT buttons 10-18"
+]
+]

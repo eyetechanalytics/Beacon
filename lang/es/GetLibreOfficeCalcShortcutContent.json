@@ -1,0 +1,334 @@
+{
+ "LIBREOFFICE CALC KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DE LIBREOFFICE CALC (teclas de la versión en inglés, sin comprobar en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: LibreOffice Calc 7.x and 24.x (The Document Foundation, free).": "Se aplica a: LibreOffice Calc 7.x y 24.x (The Document Foundation, gratuito).",
+ "Shortcuts match OpenOffice Calc. Windows defaults shown.": "Los atajos coinciden con los de OpenOffice Calc. Se muestran los valores predeterminados de Windows.",
+ "-- Navigation --": "-- Navegación --",
+ "Arrow Keys\tMove one cell in direction of arrow": [
+  "Arrow Keys",
+  "Moverse una celda en la dirección de la flecha"
+ ],
+ "Tab / Shift + Tab\tMove one cell right / left": [
+  "Tab / Shift + Tab",
+  "Moverse una celda a la derecha / izquierda"
+ ],
+ "Enter / Shift + Enter\tMove one cell down / up": [
+  "Enter / Shift + Enter",
+  "Moverse una celda hacia abajo / arriba"
+ ],
+ "Ctrl + Home\tGo to cell A1": [
+  "Ctrl + Home",
+  "Ir a la celda A1"
+ ],
+ "Ctrl + End\tGo to last used cell": [
+  "Ctrl + End",
+  "Ir a la última celda usada"
+ ],
+ "Ctrl + Arrow Key\tJump to edge of data region": [
+  "Ctrl + Arrow Key",
+  "Saltar al borde de la región de datos"
+ ],
+ "Page Up / Page Down\tMove one screen up/down": [
+  "Page Up / Page Down",
+  "Moverse una pantalla hacia arriba / abajo"
+ ],
+ "Alt + Page Down/Up\tMove one screen right/left": [
+  "Alt + Page Down/Up",
+  "Moverse una pantalla a la derecha / izquierda"
+ ],
+ "F5\tOpen Navigator": [
+  "F5",
+  "Abrir el Navegador"
+ ],
+ "Ctrl + Page Down/Up\tMove to next/previous sheet tab": [
+  "Ctrl + Page Down/Up",
+  "Ir a la hoja siguiente / anterior"
+ ],
+ "-- Cell Entry & Editing --": "-- Entrada y edición de celdas --",
+ "F2\tEnter cell edit mode (edit formula/content)": [
+  "F2",
+  "Entrar en el modo de edición de la celda (editar la fórmula o el contenido)"
+ ],
+ "Escape\tCancel cell entry": [
+  "Escape",
+  "Cancelar la entrada en la celda"
+ ],
+ "Delete\tClear cell contents": [
+  "Delete",
+  "Borrar el contenido de la celda"
+ ],
+ "Ctrl + Delete\tDelete from cursor to end of cell content": [
+  "Ctrl + Delete",
+  "Eliminar desde el cursor hasta el final del contenido de la celda"
+ ],
+ "Ctrl + D\tFill down (copy top cell to selection below)": [
+  "Ctrl + D",
+  "Rellenar hacia abajo (copia la celda superior en la selección)"
+ ],
+ "Ctrl + R\tFill right (copy leftmost cell to selection right)": [
+  "Ctrl + R",
+  "Rellenar hacia la derecha (copia la celda izquierda en la selección)"
+ ],
+ "Ctrl + Shift + Semicolon\tEnter current date": [
+  "Ctrl + Shift + Semicolon",
+  "Insertar la fecha actual"
+ ],
+ "Ctrl + Shift + :\tEnter current time": [
+  "Ctrl + Shift + :",
+  "Insertar la hora actual"
+ ],
+ "Ctrl + '\tCopy formula from cell above (without adjusting references)": [
+  "Ctrl + '",
+  "Copiar la fórmula de la celda de arriba (sin ajustar las referencias)"
+ ],
+ "Ctrl + ` (grave)\tToggle display of cell formulas": [
+  "Ctrl + ` (grave)",
+  "Mostrar u ocultar las fórmulas de las celdas"
+ ],
+ "-- Formulas --": "-- Fórmulas --",
+ "= :                     Begin entering a formula": "= :                     Empezar a escribir una fórmula",
+ "Ctrl + Shift + Enter\tEnter array formula": [
+  "Ctrl + Shift + Enter",
+  "Introducir una fórmula matricial"
+ ],
+ "Ctrl + F3\tOpen Define Names dialog": [
+  "Ctrl + F3",
+  "Abrir el cuadro de diálogo Definir nombres"
+ ],
+ "F3\tOpen Name Box / paste named range": [
+  "F3",
+  "Abrir el Cuadro de nombre / pegar un intervalo con nombre"
+ ],
+ "Shift + Ctrl + F3\tDefine name for selection": [
+  "Shift + Ctrl + F3",
+  "Definir un nombre para la selección"
+ ],
+ "F4\tCycle through absolute/relative cell references": [
+  "F4",
+  "Recorrer las referencias absolutas y relativas"
+ ],
+ "Ctrl + F2\tOpen Function Wizard": [
+  "Ctrl + F2",
+  "Abrir el Asistente de funciones"
+ ],
+ "Ctrl + F7\tOpen Thesaurus (cell contains text)": [
+  "Ctrl + F7",
+  "Abrir el diccionario de sinónimos (si la celda contiene texto)"
+ ],
+ "Ctrl + Shift + F9\tRecalculate all formulas": [
+  "Ctrl + Shift + F9",
+  "Recalcular todas las fórmulas"
+ ],
+ "F9\tRecalculate changed formulas in the current sheet": [
+  "F9",
+  "Recalcular las fórmulas modificadas de la hoja actual"
+ ],
+ "Shift + Ctrl + F2\tMove cursor to the Input line": [
+  "Shift + Ctrl + F2",
+  "Mover el cursor a la línea de entrada"
+ ],
+ "Ctrl + F1\tDisplay the comment attached to the current cell": [
+  "Ctrl + F1",
+  "Mostrar el comentario de la celda actual"
+ ],
+ "Ctrl + F8\tHighlight cells containing values": [
+  "Ctrl + F8",
+  "Resaltar las celdas que contienen valores"
+ ],
+ "-- Formatting --": "-- Formato --",
+ "Ctrl + 1\tOpen Format Cells dialog": [
+  "Ctrl + 1",
+  "Abrir el cuadro de diálogo Formato de celdas"
+ ],
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + Shift + 1\tApply number format (two decimal places)": [
+  "Ctrl + Shift + 1",
+  "Aplicar el formato de número (dos decimales)"
+ ],
+ "Ctrl + Shift + 2\tApply standard exponential format": [
+  "Ctrl + Shift + 2",
+  "Aplicar el formato exponencial estándar"
+ ],
+ "Ctrl + Shift + 3\tApply date format": [
+  "Ctrl + Shift + 3",
+  "Aplicar el formato de fecha"
+ ],
+ "Ctrl + Shift + 4\tApply currency format": [
+  "Ctrl + Shift + 4",
+  "Aplicar el formato de moneda"
+ ],
+ "Ctrl + Shift + 5\tApply percentage format": [
+  "Ctrl + Shift + 5",
+  "Aplicar el formato de porcentaje"
+ ],
+ "Ctrl + Shift + 6\tApply standard format": [
+  "Ctrl + Shift + 6",
+  "Aplicar el formato estándar"
+ ],
+ "-- Selection --": "-- Selección --",
+ "Ctrl + A\tSelect all cells": [
+  "Ctrl + A",
+  "Seleccionar todas las celdas"
+ ],
+ "Ctrl + Shift + End\tExtend selection to last used cell": [
+  "Ctrl + Shift + End",
+  "Ampliar la selección hasta la última celda usada"
+ ],
+ "Ctrl + Shift + Home\tExtend selection to A1": [
+  "Ctrl + Shift + Home",
+  "Ampliar la selección hasta A1"
+ ],
+ "Ctrl + Space\tSelect entire column": [
+  "Ctrl + Space",
+  "Seleccionar toda la columna"
+ ],
+ "Shift + Space\tSelect entire row": [
+  "Shift + Space",
+  "Seleccionar toda la fila"
+ ],
+ "Ctrl + Shift + Space\tSelect all cells in the sheet": [
+  "Ctrl + Shift + Space",
+  "Seleccionar todas las celdas de la hoja"
+ ],
+ "F8\tToggle Extended Selection mode": [
+  "F8",
+  "Activar o desactivar el modo de selección extendida"
+ ],
+ "Shift + F8\tToggle Additional Selection mode (add ranges)": [
+  "Shift + F8",
+  "Activar o desactivar el modo de selección adicional (añadir intervalos)"
+ ],
+ "-- Rows, Columns & Sheets --": "-- Filas, columnas y hojas --",
+ "Ctrl + + (plus)\tInsert rows/columns (after selecting them)": [
+  "Ctrl + + (plus)",
+  "Insertar filas o columnas (después de seleccionarlas)"
+ ],
+ "Ctrl + - (minus)\tDelete rows/columns": [
+  "Ctrl + - (minus)",
+  "Eliminar filas o columnas"
+ ],
+ "Insert sheet\tNo official default shortcut found; use Sheet > Insert Sheet or the sheet tab plus button": [
+  "Insert sheet",
+  "No se ha encontrado un atajo oficial predeterminado; use Hoja > Insertar hoja o el botón más de las pestañas de hojas"
+ ],
+ "Ctrl + Shift + Page Down\tSelect current and next sheet": [
+  "Ctrl + Shift + Page Down",
+  "Seleccionar la hoja actual y la siguiente"
+ ],
+ "F11\tOpen Styles and Formatting sidebar": [
+  "F11",
+  "Abrir la barra lateral Estilos y formato"
+ ],
+ "-- Find & AutoFilter --": "-- Buscar y filtro automático --",
+ "Ctrl + F\tOpen Find toolbar": [
+  "Ctrl + F",
+  "Abrir la barra de búsqueda"
+ ],
+ "Ctrl + H\tFind & Replace": [
+  "Ctrl + H",
+  "Buscar y reemplazar"
+ ],
+ "Ctrl + Shift + L\tToggle AutoFilter": [
+  "Ctrl + Shift + L",
+  "Activar o desactivar el filtro automático"
+ ],
+ "Ctrl + Shift + R\tRedraw the document view": [
+  "Ctrl + Shift + R",
+  "Volver a dibujar la vista del documento"
+ ],
+ "-- Miscellaneous --": "-- Varios --",
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + P\tPrint": [
+  "Ctrl + P",
+  "Imprimir"
+ ],
+ "Ctrl + S\tSave": [
+  "Ctrl + S",
+  "Guardar"
+ ],
+ "F7\tSpellcheck in cell text": [
+  "F7",
+  "Revisar la ortografía del texto de la celda"
+ ],
+ "-- Menu Mnemonics (Alt Menu Access) --": "-- Letras de los menús (acceso a los menús con Alt) --",
+ "Press and release Alt (or F10) to activate the menu bar, then press the letter shown with an underscore on the menu name.": "Pulse y suelte Alt (o F10) para activar la barra de menús y después pulse la letra subrayada del nombre del menú. Las letras de abajo son las de la interfaz en inglés y no se han comprobado en español.",
+ "Alt + F\tFile menu (N New, O Open, C Recent, W Close, S Save, A Save As, V Save a Copy, R Reload, E Export, X Export as PDF, S Send, P Properties, G Digital Signatures, T Templates, R Print Preview, P Print, I Printer Settings, X Exit)": [
+  "Alt + F",
+  "Menú Archivo (nuevo, abrir, recientes, cerrar, guardar, guardar como, exportar, exportar a PDF, enviar, propiedades, firmas digitales, plantillas, previsualización de impresión, imprimir, salir)"
+ ],
+ "Alt + E\tEdit menu (U Undo, R Redo, T Repeat, X Cut, C Copy, P Paste, S Paste Special, A Select All, M Mode, F Find, H Find & Replace, O Track Changes, E External Links, O Object, H Headers and Footers)": [
+  "Alt + E",
+  "Menú Editar (deshacer, rehacer, repetir, cortar, copiar, pegar, pegado especial, seleccionar todo, buscar, buscar y reemplazar, control de cambios, enlaces externos, objeto)"
+ ],
+ "Alt + V\tView menu (N Normal, V Value Highlighting, S Show Formula, K Column & Row Headers, G Gridlines, F Formatting Marks, E Page Break, L Navigator, T Toolbars, S Status Bar, Z Zoom, F Full Screen)": [
+  "Alt + V",
+  "Menú Ver (normal, resalte de valores, mostrar fórmulas, cabeceras de filas y columnas, líneas de cuadrícula, marcas de formato, salto de página, Navegador, barras de herramientas, barra de estado, escala, pantalla completa)"
+ ],
+ "Alt + I\tInsert menu (I Image, C Chart, O Object, M Media, T Text Box, H Hyperlink, S Special Character, F Function, N Named Ranges and Expressions, H Sheet from File, P Page Break, A Cell Comment, E Header and Footer, D Date, T Time)": [
+  "Alt + I",
+  "Menú Insertar (imagen, gráfico, objeto, multimedia, cuadro de texto, hiperenlace, carácter especial, función, intervalos con nombre, hoja desde archivo, salto de página, comentario, cabecera y pie, fecha, hora)"
+ ],
+ "Alt + O\tFormat menu (H Character, P Paragraph, C Cells - Ctrl+1, R Rows submenu, C Columns submenu, M Merge Cells, A AutoFormat Styles, C Conditional, L Print Ranges, S Styles, I Image, T Text, N Spacing, A Align, W Wrap, R Anchor, G Group, F Flip, O Rotate, X Clear Direct Formatting)": [
+  "Alt + O",
+  "Menú Formato (carácter, párrafo, celdas con Ctrl+1, filas, columnas, combinar celdas, estilos de formato automático, condicional, zonas de impresión, estilos, imagen, texto, alinear, agrupar, limpiar formato directo)"
+ ],
+ "Alt + Y\tStyles menu (E Edit Style, U Update Selected, N New Style, M Manage Styles - F11)": [
+  "Alt + Y",
+  "Menú Estilos (editar estilo, actualizar el seleccionado, estilo nuevo, gestionar estilos con F11)"
+ ],
+ "Alt + S\tSheet menu (I Insert Sheet, V Insert Sheet from File, L Link External Data, R Insert Rows, U Insert Columns, A Insert Cells, N Cell Comment, D Delete Cells, D Delete Rows, D Delete Columns, D Delete Sheet, H Clear Cells, F Fill Cells, M Move or Copy Sheet, R Rename Sheet, V Visibility, S Sheet Events, C Cycle Cell Reference Types, Y Named Ranges)": [
+  "Alt + S",
+  "Menú Hoja (insertar hoja, hoja desde archivo, enlazar datos externos, insertar filas, columnas o celdas, comentario, eliminar celdas, filas, columnas u hoja, vaciar celdas, rellenar celdas, mover o copiar hoja, cambiar nombre, visibilidad, intervalos con nombre)"
+ ],
+ "Alt + D\tData menu (F Define Range, S Select Range, R Sort, F AutoFilter, S Standard Filter, A Advanced Filter, M More Filters, O Reset Filter, P Pivot Table, U Subtotals, V Validity, O Consolidate, G Group and Outline submenu, S Statistics submenu, T Text to Columns, R Refresh Range, C Calculate)": [
+  "Alt + D",
+  "Menú Datos (definir intervalo, seleccionar intervalo, ordenar, filtro automático, filtro estándar, filtro avanzado, tabla dinámica, subtotales, validez, consolidar, grupo y esquema, estadísticas, texto a columnas, actualizar intervalo, calcular)"
+ ],
+ "Alt + T\tTools menu (S Spelling - F7, A AutoInput, U AutoCorrect Options, L Language, W Word Count, Y Cell Contents, G Goal Seek, R Solver, M Macros, N Extensions, C Customize, O Options)": [
+  "Alt + T",
+  "Menú Herramientas (ortografía con F7, entrada automática, corrección automática, idioma, contar palabras, búsqueda del valor destino, Solver, macros, extensiones, personalizar, opciones)"
+ ],
+ "Alt + W\tWindow menu (W New Window, C Close Window, list of open documents)": [
+  "Alt + W",
+  "Menú Ventana (ventana nueva, cerrar ventana, lista de documentos abiertos)"
+ ],
+ "Alt + H\tHelp menu (H LibreOffice Help - F1, U What's This?, N User Guides, G Get Help Online, S Send Feedback, R Restart in Safe Mode, L License Information, C Check for Updates, A About)": [
+  "Alt + H",
+  "Menú Ayuda (ayuda de LibreOffice con F1, ¿qué es esto?, guías de usuario, ayuda en línea, enviar comentarios, reiniciar en modo seguro, licencia, buscar actualizaciones, acerca de)"
+ ],
+ "-- Notebookbar (Optional Tabbed UI / Ribbon-style) --": "-- Barra de pestañas (interfaz opcional de tipo cinta) --",
+ "Enable: View > User Interface > (Tabbed, Tabbed Compact, Groupedbar Compact, Contextual Single, or Contextual Groups).": "Para activarla: Ver > Interfaz de usuario > (En pestañas, En pestañas compacta, Agrupada compacta, Contextual sencilla o Contextual en grupos).",
+ "The Tabbed mode presents File / Home / Insert / Layout / Data / Review / View tabs in Calc.": "El modo En pestañas muestra en Calc las pestañas Archivo, Inicio, Insertar, Disposición, Datos, Revisión y Ver.",
+ "Access keys: the classic Alt menu mnemonics above still work in all UI modes.": "Teclas de acceso: las letras de menú clásicas con Alt siguen funcionando en todos los modos de interfaz.",
+ "Ctrl + Alt + Shift + Home\tToggle main menu bar visibility": [
+  "Ctrl + Alt + Shift + Home",
+  "Mostrar u ocultar la barra de menús principal"
+ ],
+ "F10\tActivate the menu bar (move focus to File menu)": [
+  "F10",
+  "Activar la barra de menús (lleva el foco al menú Archivo)"
+ ],
+ "Esc\tReturn focus to the spreadsheet from the menu or toolbar": [
+  "Esc",
+  "Devolver el foco a la hoja desde el menú o la barra de herramientas"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --"
+}

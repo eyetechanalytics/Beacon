@@ -1,0 +1,212 @@
+[
+"WINDOWS PHOTOS APP SHORTCUTS",
+"-- Navigation --",
+[
+"Left/Right Arrow",
+"Previous/Next photo"
+],
+[
+"Page Up/Page Down",
+"Previous/Next photo"
+],
+[
+"Home",
+"First photo in collection"
+],
+[
+"End",
+"Last photo in collection"
+],
+[
+"Backspace",
+"Go back to previous view"
+],
+[
+"Esc",
+"Exit full screen or close app"
+],
+"-- Viewing --",
+[
+"Spacebar or Enter",
+"Start/pause slideshow"
+],
+[
+"F11",
+"Toggle full screen"
+],
+[
+"Ctrl + Plus (+)",
+"Zoom in"
+],
+[
+"Ctrl + Minus (-)",
+"Zoom out"
+],
+[
+"Ctrl + 0",
+"Fit to screen"
+],
+[
+"Ctrl + 1",
+"Actual size"
+],
+[
+"R",
+"Rotate clockwise"
+],
+[
+"Shift + R",
+"Rotate counter-clockwise"
+],
+[
+"I",
+"Show/hide info panel"
+],
+"-- File Operations --",
+[
+"Ctrl + O",
+"Open file"
+],
+[
+"Ctrl + S",
+"Save (when editing)"
+],
+[
+"Ctrl + Shift + S",
+"Save As"
+],
+[
+"Ctrl + P",
+"Print"
+],
+[
+"Delete",
+"Delete photo"
+],
+[
+"Ctrl + D",
+"Duplicate"
+],
+[
+"F2",
+"Rename"
+],
+[
+"Ctrl + C",
+"Copy"
+],
+[
+"Ctrl + X",
+"Cut"
+],
+[
+"Ctrl + V",
+"Paste"
+],
+"-- Editing --",
+[
+"Ctrl + E",
+"Edit photo"
+],
+[
+"Ctrl + Z",
+"Undo"
+],
+[
+"Ctrl + Y",
+"Redo"
+],
+[
+"Ctrl + Shift + C",
+"Crop"
+],
+[
+"Enter",
+"Apply edit"
+],
+[
+"Esc",
+"Cancel edit"
+],
+"-- Sharing and Organization --",
+[
+"Ctrl + Shift + E",
+"Share"
+],
+[
+"Ctrl + Alt + A",
+"Add to album"
+],
+[
+"Ctrl + L",
+"Add to favorites"
+],
+[
+"Ctrl + T",
+"Set as background"
+],
+"-- Video Playback --",
+[
+"K or Spacebar",
+"Play/pause video"
+],
+[
+"J",
+"Rewind 10 seconds"
+],
+[
+"L",
+"Fast forward 10 seconds"
+],
+[
+"Left/Right Arrow",
+"Frame by frame (when paused)"
+],
+[
+"M",
+"Mute/unmute"
+],
+[
+"F",
+"Full screen"
+],
+"-- Collections and Albums --",
+[
+"Ctrl + N",
+"New album"
+],
+[
+"Ctrl + A",
+"Select all"
+],
+[
+"Ctrl + Click",
+"Multi-select items"
+],
+[
+"Shift + Click",
+"Select range"
+],
+[
+"F5",
+"Refresh collection"
+],
+"-- Search and Filter --",
+[
+"Ctrl + F",
+"Search photos"
+],
+[
+"Ctrl + 1",
+"Sort by date"
+],
+[
+"Ctrl + 2",
+"Sort by name"
+],
+[
+"Ctrl + 3",
+"Group by date"
+],
+"Note: Features may vary based on Windows version and Photos app updates."
+]

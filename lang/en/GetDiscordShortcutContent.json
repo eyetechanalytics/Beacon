@@ -1,0 +1,160 @@
+[
+"DISCORD KEYBOARD SHORTCUTS",
+"-- Version Note --",
+"Applicable to: Discord desktop app for Windows/Linux (2022–present).",
+"Mac uses Cmd instead of Ctrl. Web app shortcuts are largely the same.",
+"Note: Windows/Linux desktop app defaults.",
+"-- Navigation --",
+[
+"Ctrl + K",
+"Quick Switcher (jump to any server, channel, or DM)"
+],
+[
+"Ctrl + Alt + Up / Down",
+"Navigate between servers"
+],
+[
+"Alt + Up / Down",
+"Navigate between channels"
+],
+[
+"Alt + Shift + Up / Down",
+"Navigate between unread channels"
+],
+[
+"Ctrl + ]",
+"Go forward"
+],
+[
+"Escape",
+"Mark channel as read"
+],
+[
+"Shift + Escape",
+"Mark server as read"
+],
+[
+"Ctrl + Shift + Alt + Up / Down",
+"Navigate between unread channels with mentions"
+],
+"-- Messaging --",
+[
+"Up Arrow",
+"Edit your last message (when input is empty)"
+],
+[
+"Shift + Enter",
+"New line in message"
+],
+[
+"Ctrl + Enter",
+"Send message (when Ctrl+Enter is set to send)"
+],
+[
+"Alt + Click (message)",
+"Pin / mark as unread"
+],
+[
+"Ctrl + R",
+"Add reaction to last message"
+],
+[
+"Ctrl + I",
+"Toggle mentions popout (Inbox)"
+],
+[
+"Ctrl + F",
+"Search in current server"
+],
+[
+"Ctrl + E",
+"Toggle emoji picker"
+],
+[
+"Ctrl + P",
+"Toggle pins popout"
+],
+[
+"Ctrl + Shift + U",
+"Upload a file"
+],
+[
+"Ctrl + Shift + T",
+"Create a private group"
+],
+[
+"Ctrl + Alt + A",
+"Return to active audio channel"
+],
+"-- Message Formatting --",
+[
+"Ctrl + B",
+"Bold"
+],
+[
+"Ctrl + I",
+"Italic"
+],
+[
+"Ctrl + U",
+"Underline"
+],
+[
+"Ctrl + Shift + S",
+"Spoiler tag"
+],
+"-- Voice & Video --",
+[
+"Ctrl + Shift + M",
+"Toggle mute"
+],
+[
+"Ctrl + Shift + D",
+"Toggle deafen"
+],
+[
+"Ctrl + Shift + V",
+"Toggle video"
+],
+[
+"Ctrl + Shift + H",
+"Get help"
+],
+[
+"Ctrl +",
+"Toggle overlay (in-game)"
+],
+"-- App & Window --",
+[
+"Ctrl + ,",
+"Open User Settings"
+],
+[
+"Ctrl + /",
+"Show keyboard shortcuts"
+],
+[
+"Ctrl + Shift + N",
+"Create a new server"
+],
+[
+"Ctrl + Shift + W",
+"Close Discord window (not quit)"
+],
+[
+"Ctrl + Shift + F",
+"Toggle full screen"
+],
+[
+"Ctrl + = / -",
+"Zoom in / out"
+],
+[
+"Ctrl + 0",
+"Reset zoom"
+],
+[
+"F1",
+"Open help"
+]
+]

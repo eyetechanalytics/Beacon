@@ -1,0 +1,491 @@
+{
+ "MICROSOFT ONENOTE ONLINE SHORTCUTS": "ATAJOS DE TECLADO DE MICROSOFT ONENOTE PARA LA WEB (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Version Note --": "-- Nota sobre la versión --",
+ "Applicable to: OneNote for the Web (browser-based, Microsoft 365).": "Se aplica a: OneNote para la Web (en el navegador, Microsoft 365).",
+ "For the OneNote desktop app, some shortcuts may differ.": "En la aplicación de escritorio de OneNote, algunos atajos pueden ser distintos.",
+ "-- General --": "-- General --",
+ "Ctrl + N\tNew page": [
+  "Ctrl + N",
+  "Página nueva"
+ ],
+ "Ctrl + Alt + N\tNew section": [
+  "Ctrl + Alt + N",
+  "Sección nueva"
+ ],
+ "Ctrl + Alt + G\tNew section group": [
+  "Ctrl + Alt + G",
+  "Grupo de secciones nuevo"
+ ],
+ "Ctrl + S\tSave (auto-saves, but forces sync)": [
+  "Ctrl + S",
+  "Guardar (se guarda solo, pero fuerza la sincronización)"
+ ],
+ "Ctrl + Z\tUndo": [
+  "Ctrl + Z",
+  "Deshacer"
+ ],
+ "Ctrl + Y\tRedo": [
+  "Ctrl + Y",
+  "Rehacer"
+ ],
+ "Ctrl + F\tSearch": [
+  "Ctrl + F",
+  "Buscar"
+ ],
+ "Ctrl + O\tOpen different notebook": [
+  "Ctrl + O",
+  "Abrir otro bloc de notas"
+ ],
+ "-- Text Formatting --": "-- Formato de texto --",
+ "Ctrl + B\tBold": [
+  "Ctrl + B",
+  "Negrita"
+ ],
+ "Ctrl + I\tItalic": [
+  "Ctrl + I",
+  "Cursiva"
+ ],
+ "Ctrl + U\tUnderline": [
+  "Ctrl + U",
+  "Subrayado"
+ ],
+ "Ctrl + Shift + H\tHighlight text": [
+  "Ctrl + Shift + H",
+  "Resaltar el texto"
+ ],
+ "Ctrl + Shift + >\tIncrease font size": [
+  "Ctrl + Shift + >",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Shift + <\tDecrease font size": [
+  "Ctrl + Shift + <",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + Shift + -\tStrikethrough": [
+  "Ctrl + Shift + -",
+  "Tachado"
+ ],
+ "Ctrl + Spacebar\tClear formatting": [
+  "Ctrl + Spacebar",
+  "Borrar el formato"
+ ],
+ "-- Lists and Structure --": "-- Listas y estructura --",
+ "Ctrl + .\tBulleted list": [
+  "Ctrl + .",
+  "Lista con viñetas"
+ ],
+ "Ctrl + /\tNumbered list": [
+  "Ctrl + /",
+  "Lista numerada"
+ ],
+ "Tab\tIncrease indent": [
+  "Tab",
+  "Aumentar la sangría"
+ ],
+ "Shift + Tab\tDecrease indent": [
+  "Shift + Tab",
+  "Reducir la sangría"
+ ],
+ "Enter\tNew line or list item": [
+  "Enter",
+  "Línea nueva o elemento de lista nuevo"
+ ],
+ "Shift + Enter\tLine break without new list item": [
+  "Shift + Enter",
+  "Salto de línea sin crear un elemento de lista"
+ ],
+ "-- Tags --": "-- Etiquetas --",
+ "Ctrl + 1\tTo Do tag": [
+  "Ctrl + 1",
+  "Etiqueta Tareas pendientes"
+ ],
+ "Ctrl + 2\tImportant tag": [
+  "Ctrl + 2",
+  "Etiqueta Importante"
+ ],
+ "Ctrl + 3\tQuestion tag": [
+  "Ctrl + 3",
+  "Etiqueta Pregunta"
+ ],
+ "Ctrl + 4\tRemember for later tag": [
+  "Ctrl + 4",
+  "Etiqueta Recordar para más adelante"
+ ],
+ "Ctrl + 5\tDefinition tag": [
+  "Ctrl + 5",
+  "Etiqueta Definición"
+ ],
+ "Ctrl + 6\tHighlight tag": [
+  "Ctrl + 6",
+  "Etiqueta Resaltar"
+ ],
+ "Ctrl + 7\tContact tag": [
+  "Ctrl + 7",
+  "Etiqueta Contacto"
+ ],
+ "Ctrl + 8\tAddress tag": [
+  "Ctrl + 8",
+  "Etiqueta Dirección"
+ ],
+ "Ctrl + 9\tPhone Number tag": [
+  "Ctrl + 9",
+  "Etiqueta Número de teléfono"
+ ],
+ "Ctrl + 0\tRemove tags": [
+  "Ctrl + 0",
+  "Quitar las etiquetas"
+ ],
+ "-- Tables --": "-- Tablas --",
+ "Tab\tNext cell (creates table if not in one)": [
+  "Tab",
+  "Celda siguiente (crea una tabla si no está en una)"
+ ],
+ "Shift + Tab\tPrevious cell": [
+  "Shift + Tab",
+  "Celda anterior"
+ ],
+ "Enter\tNew row": [
+  "Enter",
+  "Fila nueva"
+ ],
+ "Ctrl + Enter\tInsert row below": [
+  "Ctrl + Enter",
+  "Insertar una fila debajo"
+ ],
+ "Alt + Home/End\tFirst/last cell in row": [
+  "Alt + Home/End",
+  "Primera / última celda de la fila"
+ ],
+ "Alt + Page Up/Down\tGo to first/last page in a section": [
+  "Alt + Page Up/Down",
+  "Ir a la primera / última página de la sección"
+ ],
+ "-- Navigation --": "-- Navegación --",
+ "Ctrl + Home\tGo to beginning of page": [
+  "Ctrl + Home",
+  "Ir al principio de la página"
+ ],
+ "Ctrl + End\tGo to end of page": [
+  "Ctrl + End",
+  "Ir al final de la página"
+ ],
+ "Page Up/Page Down\tScroll up/down": [
+  "Page Up/Page Down",
+  "Desplazarse hacia arriba / abajo"
+ ],
+ "Ctrl + Page Up\tGo to previous page in the notebook": [
+  "Ctrl + Page Up",
+  "Ir a la página anterior del bloc de notas"
+ ],
+ "Ctrl + Page Down\tGo to next page in the notebook": [
+  "Ctrl + Page Down",
+  "Ir a la página siguiente del bloc de notas"
+ ],
+ "Ctrl + G\tGo to page": [
+  "Ctrl + G",
+  "Ir a una página"
+ ],
+ "Ctrl + Alt + H\tGo to Home": [
+  "Ctrl + Alt + H",
+  "Ir a Inicio"
+ ],
+ "-- Editing --": "-- Edición --",
+ "Ctrl + A\tSelect all": [
+  "Ctrl + A",
+  "Seleccionar todo"
+ ],
+ "Ctrl + X\tCut": [
+  "Ctrl + X",
+  "Cortar"
+ ],
+ "Ctrl + C\tCopy": [
+  "Ctrl + C",
+  "Copiar"
+ ],
+ "Ctrl + V\tPaste": [
+  "Ctrl + V",
+  "Pegar"
+ ],
+ "Ctrl + K\tInsert hyperlink": [
+  "Ctrl + K",
+  "Insertar un hiperenlace"
+ ],
+ "Alt + F7\tMove to next misspelled word": [
+  "Alt + F7",
+  "Ir a la siguiente palabra mal escrita"
+ ],
+ "Alt + Shift + Up/Down Arrow\tMove current page up/down": [
+  "Alt + Shift + Up/Down Arrow",
+  "Subir o bajar la página actual"
+ ],
+ "Delete\tDelete selected content": [
+  "Delete",
+  "Eliminar el contenido seleccionado"
+ ],
+ "F2\tRename page/section": [
+  "F2",
+  "Cambiar el nombre de la página o la sección"
+ ],
+ "-- Insert --": "-- Insertar --",
+ "Alt + Shift + D\tInsert date": [
+  "Alt + Shift + D",
+  "Insertar la fecha"
+ ],
+ "Alt + Shift + T\tInsert time": [
+  "Alt + Shift + T",
+  "Insertar la hora"
+ ],
+ "Alt + Shift + F\tInsert date and time": [
+  "Alt + Shift + F",
+  "Insertar la fecha y la hora"
+ ],
+ "Ctrl + Alt + 1\tInsert header 1": [
+  "Ctrl + Alt + 1",
+  "Insertar un título 1"
+ ],
+ "Ctrl + Alt + 2\tInsert header 2": [
+  "Ctrl + Alt + 2",
+  "Insertar un título 2"
+ ],
+ "Ctrl + Alt + 3\tInsert header 3": [
+  "Ctrl + Alt + 3",
+  "Insertar un título 3"
+ ],
+ "-- Ribbon Key Tips (OneNote for the Web) --": "-- Sugerencias de teclas de la cinta (OneNote para la Web) --",
+ "Press Alt + Windows key (or F10) to display Key Tips on the simplified ribbon.": "Pulse Alt + tecla Windows (o F10) para ver las sugerencias de teclas de la cinta simplificada. Las letras son las de la interfaz en inglés.",
+ "Then press the letter for the tab, followed by the letter(s) for the command.": "Después pulse la letra de la pestaña y luego la letra o letras del comando.",
+ "Press Esc to cancel Key Tips.": "Pulse Esc para cancelar las sugerencias de teclas.",
+ "-- Top-Level Tabs --": "-- Pestañas principales --",
+ "Alt + WinKey, F\tFile": [
+  "Alt + WinKey, F",
+  "Archivo"
+ ],
+ "Alt + WinKey, H\tHome": [
+  "Alt + WinKey, H",
+  "Inicio"
+ ],
+ "Alt + WinKey, N\tInsert": [
+  "Alt + WinKey, N",
+  "Insertar"
+ ],
+ "Alt + WinKey, D\tDraw (when enabled)": [
+  "Alt + WinKey, D",
+  "Dibujar (si está activada)"
+ ],
+ "Alt + WinKey, W\tView": [
+  "Alt + WinKey, W",
+  "Vista"
+ ],
+ "Alt + WinKey, Y\tHelp": [
+  "Alt + WinKey, Y",
+  "Ayuda"
+ ],
+ "Alt + WinKey, Q\tSearch / Tell Me": [
+  "Alt + WinKey, Q",
+  "Buscar / ¿Qué desea hacer?"
+ ],
+ "-- Home Tab (Alt + WinKey, H, then) --": "-- Pestaña Inicio (la letra de la pestaña y después) --",
+ "V\tPaste": [
+  "V",
+  "Pegar"
+ ],
+ "X\tCut": [
+  "X",
+  "Cortar"
+ ],
+ "C\tCopy": [
+  "C",
+  "Copiar"
+ ],
+ "FP\tFormat Painter": [
+  "=OO",
+  "Copiar formato"
+ ],
+ "FF\tFont": [
+  "FF",
+  "Fuente"
+ ],
+ "FS\tFont Size": [
+  "=TA",
+  "Tamaño de fuente"
+ ],
+ "1\tBold": [
+  "1",
+  "Negrita"
+ ],
+ "2\tItalic": [
+  "2",
+  "Cursiva"
+ ],
+ "3\tUnderline": [
+  "3",
+  "Subrayado"
+ ],
+ "4\tStrikethrough": [
+  "4",
+  "Tachado"
+ ],
+ "FC\tFont Color": [
+  "=DO",
+  "Color de fuente"
+ ],
+ "H\tHighlight": [
+  "H",
+  "Resaltar"
+ ],
+ "AL\tAlign Left": [
+  "AL",
+  "Alinear a la izquierda"
+ ],
+ "AC\tCenter": [
+  "=EE",
+  "Centrar"
+ ],
+ "AR\tAlign Right": [
+  "AR",
+  "Alinear a la derecha"
+ ],
+ "U\tBullets": [
+  "=ÑV",
+  "Viñetas"
+ ],
+ "N\tNumbering": [
+  "=IN",
+  "Numeración"
+ ],
+ "AO\tDecrease Indent": [
+  "=KI",
+  "Disminuir sangría"
+ ],
+ "AI\tIncrease Indent": [
+  "=QU",
+  "Aumentar sangría"
+ ],
+ "S\tStyles": [
+  "S",
+  "Estilos"
+ ],
+ "T1..T9:                 Tags (To Do, Important, Question, etc.)": "T1..T9:                 Etiquetas (Tareas pendientes, Importante, Pregunta, etc.)",
+ "D\tDictate (M365)": [
+  "D",
+  "Dictar (Microsoft 365)"
+ ],
+ "LO\tImmersive Reader": [
+  "LO",
+  "Lector inmersivo"
+ ],
+ "-- Insert Tab (Alt + WinKey, N, then) --": "-- Pestaña Insertar (la letra de la pestaña y después) --",
+ "T\tTable": [
+  "=BA",
+  "Tabla"
+ ],
+ "P\tPictures (then PD=This Device, PO=Online Pictures)": [
+  "P",
+  "Imágenes (dentro del menú, siga las letras en pantalla)"
+ ],
+ "F\tFile Attachment": [
+  "F",
+  "Datos adjuntos"
+ ],
+ "I\tLink": [
+  "I",
+  "Vínculo"
+ ],
+ "K\tSticker": [
+  "K",
+  "Adhesivo"
+ ],
+ "E\tEmoji": [
+  "E",
+  "Emoji"
+ ],
+ "X\tSymbol": [
+  "X",
+  "Símbolo"
+ ],
+ "Q\tEquation": [
+  "Q",
+  "Ecuación"
+ ],
+ "PT\tPrint-out / PDF printout": [
+  "PT",
+  "Copia impresa / copia impresa de PDF"
+ ],
+ "M\tMeeting details (Outlook meeting paste)": [
+  "M",
+  "Detalles de la reunión (de Outlook)"
+ ],
+ "-- Draw Tab (Alt + WinKey, D, then) --": "-- Pestaña Dibujar (la letra de la pestaña y después) --",
+ "SE\tSelect": [
+  "SE",
+  "Seleccionar (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "EE\tEraser": [
+  "EE",
+  "Borrador (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "P1..P4:                 Pens 1-4": "Lápices y marcadores: se eligen en la galería de herramientas de dibujo",
+ "H1..H2:                 Highlighters": "Las letras de cada lápiz y marcador no se han comprobado en español",
+ "C\tColor": [
+  "C",
+  "Color (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "TK\tThickness": [
+  "TK",
+  "Grosor (letra de Word en inglés, sin comprobar en español)"
+ ],
+ "I\tInk to Text / Ink to Math": [
+  "I",
+  "Entrada de lápiz a texto / a matemáticas"
+ ],
+ "-- View Tab (Alt + WinKey, W, then) --": "-- Pestaña Vista (la letra de la pestaña y después) --",
+ "R\tRuled lines / Grid": [
+  "R",
+  "Líneas de pauta / cuadrícula"
+ ],
+ "PC\tPage Color": [
+  "PC",
+  "Color de página"
+ ],
+ "Z\tZoom In / Out / 100%": [
+  "Z",
+  "Acercar / alejar / 100 %"
+ ],
+ "N\tShow/Hide Navigation": [
+  "N",
+  "Mostrar u ocultar la navegación"
+ ],
+ "I\tImmersive Reader": [
+  "I",
+  "Lector inmersivo"
+ ],
+ "M\tAlways on top / Mini-view (M365)": [
+  "M",
+  "Siempre visible / minivista (Microsoft 365)"
+ ],
+ "D\tDark mode toggle": [
+  "D",
+  "Activar o desactivar el modo oscuro"
+ ],
+ "-- Help Tab (Alt + WinKey, Y, then) --": "-- Pestaña Ayuda (la letra de la pestaña y después) --",
+ "H\tHelp": [
+  "=A",
+  "Ayuda"
+ ],
+ "T\tTraining": [
+  "T",
+  "Aprendizaje"
+ ],
+ "N\tWhat's New": [
+  "N",
+  "Novedades"
+ ],
+ "F\tFeedback": [
+  "F",
+  "Comentarios"
+ ],
+ "-- Verified: 2026 --": "-- Verificado: 2026 --",
+ "Note: OneNote for the Web uses the simplified (tabbed) ribbon. Some tags and": "Nota: OneNote para la Web usa la cinta simplificada (en pestañas). Algunas etiquetas y",
+ "advanced insert options (e.g., Recording audio, Embed) are only available in the": "opciones avanzadas de inserción (por ejemplo, grabar audio o insertar contenido) solo están en la",
+ "desktop OneNote app. Draw tab appears only when a compatible device or pen is in use.": "aplicación de escritorio de OneNote. La pestaña Dibujar aparece solo con un dispositivo o lápiz compatible."
+}

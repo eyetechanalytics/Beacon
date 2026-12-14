@@ -1,0 +1,188 @@
+[
+"VLC MEDIA PLAYER SHORTCUTS",
+"-- Playback --",
+[
+"Space",
+"Play / Pause"
+],
+[
+"S",
+"Stop Playback"
+],
+[
+"N",
+"Next Item in Playlist"
+],
+[
+"P",
+"Previous Item in Playlist"
+],
+[
+"+ (plus)",
+"Faster Playback Speed"
+],
+"- (minus):            Slower Playback Speed",
+"=:                    Normal Playback Speed",
+[
+"] (right bracket)",
+"Faster Playback Speed (fine)"
+],
+[
+"[ (left bracket)",
+"Slower Playback Speed (fine)"
+],
+[
+"E",
+"Next Frame"
+],
+"-- Seeking --",
+[
+"Shift + Left Arrow",
+"Very Short Jump Back (3 sec)"
+],
+[
+"Shift + Right Arrow",
+"Very Short Jump Forward (3 sec)"
+],
+[
+"Alt + Left Arrow",
+"Short Jump Back (10 sec)"
+],
+[
+"Alt + Right Arrow",
+"Short Jump Forward (10 sec)"
+],
+[
+"Ctrl + Left Arrow",
+"Medium Jump Back (1 min)"
+],
+[
+"Ctrl + Right Arrow",
+"Medium Jump Forward (1 min)"
+],
+[
+"Ctrl + Alt + Left Arrow",
+"Long Jump Back (5 min)"
+],
+[
+"Ctrl + Alt + Right Arrow",
+"Long Jump Forward (5 min)"
+],
+[
+"Ctrl + T",
+"Go to Specific Time"
+],
+"-- Audio --",
+[
+"Ctrl + Up Arrow",
+"Increase Volume"
+],
+[
+"Ctrl + Down Arrow",
+"Decrease Volume"
+],
+[
+"M",
+"Mute / Unmute"
+],
+[
+"B",
+"Cycle Audio Track"
+],
+[
+"Ctrl + E",
+"Extended Settings (Adjustments and Effects)"
+],
+"-- Video & Display --",
+[
+"F",
+"Toggle Fullscreen"
+],
+[
+"Esc",
+"Exit Fullscreen"
+],
+[
+"A",
+"Cycle Aspect Ratio"
+],
+[
+"Z",
+"Cycle Zoom Modes"
+],
+[
+"T",
+"Show Time Elapsed / Remaining"
+],
+[
+"Ctrl + H",
+"Hide / Show Menus and Controls (Minimal View)"
+],
+[
+"O",
+"Toggle Original Video Size (autoscaling)"
+],
+[
+"I",
+"Show Controller in Fullscreen"
+],
+[
+"Ctrl + J",
+"Codec Information"
+],
+"-- Subtitles --",
+[
+"V",
+"Cycle Subtitle Track"
+],
+[
+"G",
+"Decrease Subtitle Delay"
+],
+[
+"H",
+"Increase Subtitle Delay"
+],
+[
+"Shift + V",
+"Toggle Subtitle Visibility"
+],
+[
+"Shift + S",
+"Take Snapshot"
+],
+[
+"Shift + R",
+"Start / Stop Recording"
+],
+"-- File and Interface --",
+[
+"Ctrl + O",
+"Open File..."
+],
+[
+"Ctrl + D",
+"Open Disc..."
+],
+[
+"Ctrl + N",
+"Open Network Stream..."
+],
+[
+"Ctrl + L",
+"Open Playlist Window"
+],
+[
+"Ctrl + I",
+"Media Information Window"
+],
+[
+"Ctrl + P",
+"Preferences Window"
+],
+[
+"Ctrl + Q",
+"Quit VLC"
+],
+"Note: Some shortcuts might be configurable in VLC's preferences."
+]

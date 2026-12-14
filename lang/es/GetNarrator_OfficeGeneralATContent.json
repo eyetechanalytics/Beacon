@@ -1,0 +1,43 @@
+{
+ "-- General Narrator + Office Application Commands --": "-- Comandos generales del Narrador en las aplicaciones de Office --",
+ "CapsLock + Space\tToggle Scan Mode on/off": [
+  "CapsLock + Space",
+  "Activar o desactivar el modo de examen"
+ ],
+ "CapsLock + Down Arrow\tStart reading from the current position": [
+  "CapsLock + Down Arrow",
+  "Empezar a leer desde la posición actual"
+ ],
+ "CapsLock + I\tRead current line": [
+  "CapsLock + I",
+  "Leer la línea actual"
+ ],
+ "Ctrl + CapsLock + K\tRead current paragraph": [
+  "Ctrl + CapsLock + K",
+  "Leer el párrafo actual"
+ ],
+ "CapsLock + K\tRead current word": [
+  "CapsLock + K",
+  "Leer la palabra actual"
+ ],
+ "CapsLock + Comma\tRead current character": [
+  "CapsLock + Comma",
+  "Leer el carácter actual"
+ ],
+ "CapsLock + F2\tShow commands for current element": [
+  "CapsLock + F2",
+  "Mostrar los comandos del elemento actual"
+ ],
+ "Ctrl + Shift + Alt + Right Arrow\tRead current row (in tables)": [
+  "Ctrl + Shift + Alt + Right Arrow",
+  "Leer la fila actual (en tablas)"
+ ],
+ "Ctrl + Shift + Alt + Down Arrow\tRead current column (in tables)": [
+  "Ctrl + Shift + Alt + Down Arrow",
+  "Leer la columna actual (en tablas)"
+ ],
+ "Ctrl\tStop reading": [
+  "Ctrl",
+  "Detener la lectura"
+ ]
+}

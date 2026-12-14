@@ -1,0 +1,248 @@
+{
+ "COMMAND PROMPT KEYBOARD SHORTCUTS": "ATAJOS DE TECLADO DEL SÍMBOLO DEL SISTEMA (teclas de la versión en inglés; las de letras no se han comprobado en español)",
+ "-- Navigation --": "-- Navegación --",
+ "Up/Down Arrow\tCycle through command history": [
+  "Up/Down Arrow",
+  "Recorrer el historial de comandos"
+ ],
+ "Left/Right Arrow\tMove cursor within command": [
+  "Left/Right Arrow",
+  "Mover el cursor dentro del comando"
+ ],
+ "Home\tMove cursor to beginning of line": [
+  "Home",
+  "Mover el cursor al principio de la línea"
+ ],
+ "End\tMove cursor to end of line": [
+  "End",
+  "Mover el cursor al final de la línea"
+ ],
+ "Ctrl + Left/Right\tMove cursor by word": [
+  "Ctrl + Left/Right",
+  "Mover el cursor palabra por palabra"
+ ],
+ "Page Up/Page Down\tScroll through output": [
+  "Page Up/Page Down",
+  "Desplazarse por la salida"
+ ],
+ "Ctrl + Home\tIf the command line is empty, move the viewport to the top of the buffer; otherwise delete all characters left of the cursor": [
+  "Ctrl + Home",
+  "Con la línea de comandos vacía, lleva la vista al principio del búfer; si no, elimina todo lo que hay a la izquierda del cursor"
+ ],
+ "Ctrl + End\tIf the command line is empty, move the viewport to the command line; otherwise delete all characters right of the cursor": [
+  "Ctrl + End",
+  "Con la línea de comandos vacía, lleva la vista a la línea de comandos; si no, elimina todo lo que hay a la derecha del cursor"
+ ],
+ "-- Text Selection and Editing --": "-- Selección y edición de texto --",
+ "Ctrl + A\tSelect all text": [
+  "Ctrl + A",
+  "Seleccionar todo el texto"
+ ],
+ "Ctrl + C\tCopy selected text to clipboard": [
+  "Ctrl + C",
+  "Copiar el texto seleccionado al portapapeles"
+ ],
+ "Ctrl + V\tPaste from clipboard": [
+  "Ctrl + V",
+  "Pegar desde el portapapeles"
+ ],
+ "Ctrl + X\tCut selected text": [
+  "Ctrl + X",
+  "Cortar el texto seleccionado"
+ ],
+ "Shift + Arrow Keys\tSelect text": [
+  "Shift + Arrow Keys",
+  "Seleccionar texto"
+ ],
+ "Shift + Home\tSelect from cursor to beginning of line": [
+  "Shift + Home",
+  "Seleccionar desde el cursor hasta el principio de la línea"
+ ],
+ "Shift + End\tSelect from cursor to end of line": [
+  "Shift + End",
+  "Seleccionar desde el cursor hasta el final de la línea"
+ ],
+ "Ctrl + Shift + Left/Right\tSelect by word": [
+  "Ctrl + Shift + Left/Right",
+  "Seleccionar palabra por palabra"
+ ],
+ "Ctrl + Shift + Home\tSelect from cursor to beginning of buffer": [
+  "Ctrl + Shift + Home",
+  "Seleccionar desde el cursor hasta el principio del búfer"
+ ],
+ "Ctrl + Shift + End\tSelect from cursor to end of buffer": [
+  "Ctrl + Shift + End",
+  "Seleccionar desde el cursor hasta el final del búfer"
+ ],
+ "-- Command Editing --": "-- Edición de comandos --",
+ "Backspace\tDelete character before cursor": [
+  "Backspace",
+  "Eliminar el carácter anterior al cursor"
+ ],
+ "Delete\tDelete character after cursor": [
+  "Delete",
+  "Eliminar el carácter posterior al cursor"
+ ],
+ "Ctrl + Backspace\tDelete word before cursor": [
+  "Ctrl + Backspace",
+  "Eliminar la palabra anterior al cursor"
+ ],
+ "Ctrl + Delete\tDelete word after cursor": [
+  "Ctrl + Delete",
+  "Eliminar la palabra posterior al cursor"
+ ],
+ "Ctrl + M\tEnter Mark mode": [
+  "Ctrl + M",
+  "Entrar en el modo Marcar"
+ ],
+ "Ctrl + Up/Down Arrow\tMove up/down one line in the output history": [
+  "Ctrl + Up/Down Arrow",
+  "Subir o bajar una línea en el historial de salida"
+ ],
+ "Alt + F7\tDelete all commands stored in the history buffer": [
+  "Alt + F7",
+  "Eliminar todos los comandos guardados en el historial"
+ ],
+ "Esc\tClear current command line": [
+  "Esc",
+  "Borrar la línea de comandos actual"
+ ],
+ "F1\tPaste single character from previous command": [
+  "F1",
+  "Pegar un carácter del comando anterior"
+ ],
+ "F2\tPaste from previous command up to specified character": [
+  "F2",
+  "Pegar del comando anterior hasta el carácter indicado"
+ ],
+ "F3\tPaste remainder of previous command": [
+  "F3",
+  "Pegar el resto del comando anterior"
+ ],
+ "F4\tDelete up to specified character": [
+  "F4",
+  "Eliminar hasta el carácter indicado"
+ ],
+ "F5\tCopy the previous command (template) into the current command line": [
+  "F5",
+  "Copiar el comando anterior (plantilla) a la línea de comandos actual"
+ ],
+ "F6\tInsert Ctrl+Z character": [
+  "F6",
+  "Insertar el carácter Ctrl+Z"
+ ],
+ "F7\tDisplay command history in a dialog": [
+  "F7",
+  "Mostrar el historial de comandos en un cuadro"
+ ],
+ "F8\tSearch command history": [
+  "F8",
+  "Buscar en el historial de comandos"
+ ],
+ "F9\tSelect command by number from history": [
+  "F9",
+  "Elegir un comando del historial por su número"
+ ],
+ "-- View and Window Management --": "-- Vista y ventanas --",
+ "Alt + Enter\tToggle full screen mode": [
+  "Alt + Enter",
+  "Activar o desactivar la pantalla completa"
+ ],
+ "Alt + F4\tClose Command Prompt": [
+  "Alt + F4",
+  "Cerrar el Símbolo del sistema"
+ ],
+ "Alt + Space\tOpen window system menu": [
+  "Alt + Space",
+  "Abrir el menú del sistema de la ventana"
+ ],
+ "Ctrl + Plus (+)\tIncrease font size": [
+  "Ctrl + Plus (+)",
+  "Aumentar el tamaño de fuente"
+ ],
+ "Ctrl + Minus (-)\tDecrease font size": [
+  "Ctrl + Minus (-)",
+  "Reducir el tamaño de fuente"
+ ],
+ "Ctrl + Mouse Wheel\tZoom in/out": [
+  "Ctrl + Mouse Wheel",
+  "Acercar / alejar"
+ ],
+ "Ctrl + Shift + Mouse Wheel\tChange window transparency": [
+  "Ctrl + Shift + Mouse Wheel",
+  "Cambiar la transparencia de la ventana"
+ ],
+ "Ctrl + 0\tReset font size to default": [
+  "Ctrl + 0",
+  "Restablecer el tamaño de fuente predeterminado"
+ ],
+ "Alt + F10\tDelete all doskey macro definitions": [
+  "Alt + F10",
+  "Eliminar todas las macros de doskey"
+ ],
+ "-- Search --": "-- Búsqueda --",
+ "Ctrl + F\tOpen Find dialog": [
+  "Ctrl + F",
+  "Abrir el cuadro de diálogo Buscar"
+ ],
+ "F3\tFind next": [
+  "F3",
+  "Buscar siguiente"
+ ],
+ "Shift + F3\tFind previous": [
+  "Shift + F3",
+  "Buscar anterior"
+ ],
+ "-- Control Commands --": "-- Comandos de control --",
+ "Ctrl + C\tInterrupt/terminate running command": [
+  "Ctrl + C",
+  "Interrumpir o terminar el comando en ejecución"
+ ],
+ "Ctrl + Z\tSuspend current command (Ctrl+C preferred)": [
+  "Ctrl + Z",
+  "Suspender el comando actual (es preferible Ctrl+C)"
+ ],
+ "Ctrl + Break\tForce break": [
+  "Ctrl + Break",
+  "Forzar la interrupción"
+ ],
+ "Ctrl + S\tPause output scrolling": [
+  "Ctrl + S",
+  "Pausar el desplazamiento de la salida"
+ ],
+ "Ctrl + Q\tResume output scrolling": [
+  "Ctrl + Q",
+  "Reanudar el desplazamiento de la salida"
+ ],
+ "Tab\tAuto-complete file/folder names": [
+  "Tab",
+  "Autocompletar nombres de archivos y carpetas"
+ ],
+ "Ctrl + D\tEnd of file marker (some commands)": [
+  "Ctrl + D",
+  "Marca de fin de archivo (algunos comandos)"
+ ],
+ "-- Window Operations --": "-- Operaciones con ventanas --",
+ "Alt + Tab\tSwitch between open windows": [
+  "Alt + Tab",
+  "Cambiar entre las ventanas abiertas"
+ ],
+ "Windows + Number\tSwitch to specific Command Prompt window": [
+  "Windows + Number",
+  "Cambiar a una ventana concreta del Símbolo del sistema"
+ ],
+ "Shift + Right-click\tOpen Command Prompt here (in File Explorer)": [
+  "Shift + Right-click",
+  "Abrir el Símbolo del sistema aquí (en el Explorador de archivos)"
+ ],
+ "-- Special Characters --": "-- Caracteres especiales --",
+ "Ctrl + Shift + 2\tInsert null character": [
+  "Ctrl + Shift + 2",
+  "Insertar el carácter nulo"
+ ],
+ "Ctrl + ]\tInsert escape character": [
+  "Ctrl + ]",
+  "Insertar el carácter de escape"
+ ],
+ "Note: Some shortcuts may require Windows 10 version 1803 or later for full functionality.": "Nota: algunos atajos requieren Windows 10 versión 1803 o posterior para funcionar por completo."
+}
